@@ -1,35 +1,35 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 113",
+ "edition": "Vol. I - No. 114",
  "items": [
   {
-   "slug": "lucara-q3-revenue-rises-19-percent-to-61-1m-on-1303-carat-diamond-sale",
-   "desk": "Diamonds",
-   "title": "Lucara Q3 revenue rises 19% to $61.1m on 1,303-carat diamond sale"
+   "slug": "signet-same-store-sales-fall-2-2-percent-as-bridal-softens",
+   "desk": "Retail & Tech",
+   "title": "Signet Q3 same-store sales fall 2.2% as bridal softens"
   },
   {
-   "slug": "fossil-year-to-date-sales-fall-2-5-percent-over-a-period-one-week-shorter",
+   "slug": "swiss-watch-exports-rise-9-1-percent-in-october-for-a-fifth-month",
    "desk": "Watches",
-   "title": "Fossil year-to-date net sales fall 2.5% over a period one week shorter"
+   "title": "Swiss watch exports rise 9.1% in October for a fifth month"
   },
   {
-   "slug": "christies-shanghai-sells-90-80-carat-starlight-necklace-for-cny-8-32m",
+   "slug": "christies-silver-sale-totals-30-9m-led-by-a-12-1m-tureen",
    "desk": "Auctions",
-   "title": "Christie's Shanghai sells 90.80-carat Starlight necklace for CNY 8.32m"
+   "title": "Christie's silver sale totals £30.9m, led by a £12.1m tureen"
   },
   {
-   "slug": "lbma-adds-fujian-jinyudeshang-refinery-to-gold-good-delivery-list",
-   "desk": "Gold & Metals",
-   "title": "LBMA adds Fujian Jinyudeshang Refinery to its gold Good Delivery List"
+   "slug": "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat",
+   "desk": "Gemstones",
+   "title": "Gemfields sells all 45 emerald lots at an average $160.47 a carat"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-11-13T17:00:00Z, tape's 05:00 ET opening mark 15 Nov",
+ "tape_ts": "Kitco bid, board stamp 2026-12-04T17:00:00Z, tape's 05:00 ET opening mark 5 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
    "px": "3,883.40",
-   "chg": "+0.0000% vs 14 Nov mark",
+   "chg": "+0.0% vs 15 Nov mark",
    "dir": "flat",
    "pts": [
     5,
@@ -86,7 +86,7 @@
    "name": "Platinum / oz",
    "code": "XPT",
    "px": "1,487.00",
-   "chg": "+0.0000% vs 14 Nov mark",
+   "chg": "+0.0% vs 15 Nov mark",
    "dir": "flat",
    "pts": [
     2,
@@ -105,7 +105,7 @@
    "name": "Silver / oz",
    "code": "XAG",
    "px": "48.631",
-   "chg": "+0.0000% vs 14 Nov mark",
+   "chg": "+0.0% vs 15 Nov mark",
    "dir": "flat",
    "pts": [
     2,
@@ -121,10 +121,10 @@
    ]
   }
  ],
- "editionDate": "2026-11-15",
+ "editionDate": "2026-12-05",
  "printed": {
-  "editionDate": "2026-11-15",
-  "clock": "06:19 EST",
+  "editionDate": "2026-12-05",
+  "clock": "06:16 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }

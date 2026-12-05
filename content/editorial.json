@@ -159263,5 +159263,747 @@
    "why": "August's three Chinese listing changes, and why a notice is a settlement fact."
   },
   "corrections": []
+ },
+ "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat": {
+  "v": 3,
+  "kicker": "Emerald auctions",
+  "figures": {
+   "asof": "Gemfields RNS, 27 November 2026 · higher-quality rough emerald auction, 12 to 26 November 2026 · US dollars",
+   "cells": [
+    {
+     "n": "$35.3m",
+     "dir": "up",
+     "label": "Auction revenue",
+     "q": "from $26.8m in May 2026",
+     "src": 0
+    },
+    {
+     "n": "$160.47",
+     "dir": "up",
+     "label": "Average per carat",
+     "q": "from $146.08 in May",
+     "src": 0
+    },
+    {
+     "n": "220,059",
+     "dir": "up",
+     "label": "Carats sold",
+     "q": "100% by weight",
+     "src": 0
+    },
+    {
+     "n": "$91.7m",
+     "dir": "up",
+     "label": "2026 emerald auctions",
+     "q": "third-highest year since 2009",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Every lot sold.",
+   "text": "Gemfields sold all 45 lots of higher-quality rough emeralds for $35.3m in an auction held from 12 to 26 November, its 27 November announcement says."
+  },
+  "means": [
+   {
+    "who": "If you buy Zambian emerald:",
+    "text": "the per-carat average is up on May but sits just under September 2025's $160.78 and May 2024's $167.51."
+   },
+   {
+    "who": "If you track supply:",
+    "text": "carats sold were the most of the five higher-quality auctions Gemfields tabulates."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a like-for-like price series. Gemfields says each auction's mix varies."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Five higher-quality Kagem emerald auctions",
+   "asof": "Gemfields RNS, 27 November 2026 · all viewed in Bangkok, bid online",
+   "cols": [
+    "Auction",
+    "Lots sold",
+    "Carats sold",
+    "Revenue",
+    "Average a carat"
+   ],
+   "rows": [
+    [
+     "May 2024",
+     "43 of 46",
+     "208,990",
+     "$35.0m",
+     "$167.51"
+    ],
+    [
+     "Nov 2024",
+     "30 of 43",
+     "141,084",
+     "$16.1m",
+     "$113.96"
+    ],
+    [
+     "Sep 2025",
+     "38 of 38",
+     "199,103",
+     "$32.0m",
+     "$160.78"
+    ],
+    [
+     "May 2026",
+     "36 of 37",
+     "183,385",
+     "$26.8m",
+     "$146.08"
+    ],
+    [
+     "Nov 2026",
+     "45 of 45",
+     "220,059",
+     "$35.3m",
+     "$160.47"
+    ]
+   ],
+   "hi": 4,
+   "note": "<b>Source</b> Gemfields' table of its five most recent higher-quality auctions. <b>Excludes</b> a February 2025 second-round sale of unsold November 2024 lots, $4.8m.",
+   "plate": "CC/2026/383"
+  },
+  "sections": [
+   {
+    "h": "Average up on May, under 2024.",
+    "p": [
+     {
+      "lead": "Average up 9.9%.",
+      "text": "The average realised price of $160.47 a carat compares with $146.08 in May 2026, on Carat Capital's division."
+     },
+     {
+      "lead": "Below May 2024's average.",
+      "text": "It remains under May 2024's $167.51 a carat, Gemfields' table shows."
+     }
+    ]
+   },
+   {
+    "h": "More carats, higher average price.",
+    "p": [
+     {
+      "lead": "Revenue up 31.7%.",
+      "text": "Auction revenue was $35.3m against $26.8m in May, on Carat Capital's division."
+     },
+     {
+      "lead": "Carats up 20.0%.",
+      "text": "Carats sold rose to 220,059 from 183,385. Fifty-five companies bid, against 57 in May."
+     }
+    ]
+   },
+   {
+    "h": "A $91.7m emerald year.",
+    "p": [
+     {
+      "lead": "Three auctions add up.",
+      "text": "May's $26.8m, September's commercial-quality $29.6m and November's $35.3m make $91.7m, on Carat Capital's addition."
+     },
+     {
+      "lead": "Third-best since 2009.",
+      "text": "Gemfields calls it the third-highest calendar-year emerald total since its first auction in 2009. The stones come from Kagem in Zambia, 75% owned by Gemfields."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "May 2027, if Gemfields keeps the May timing of 2024 and 2026",
+    "what": "The next higher-quality emerald auction. The test: whether the average holds near $160 a carat."
+   }
+  ],
+  "depth": {
+   "reverse": "If the next higher-quality auction clears below May's $146.08 a carat, November's rise was the mix of goods, not demand.",
+   "built": {
+    "title": "Kagem's two auction grades",
+    "text": "Gemfields sells Kagem's rough emeralds by auction, in higher-quality and commercial-quality sales. Size, colour and clarity vary from one sale to the next, so averages are not always directly comparable, the company says."
+   },
+   "method": "Gemfields RNS, 'Auction Results: Higher-Quality Emeralds', dated 'LONDON, 27 NOVEMBER 2026', via Investegate, door.py 06:2x EST 5 December 2026, 200, 98,827 bytes. Greps: '35.3' 3, '160.47' 3, '91.7' 2, '220,059' 3, 'third-highest' 2, '56th' 1. Table row 'Total sales realised at auction USD 35.0 million USD 16.1 million USD 32.0 million USD 26.8 million USD 35.3 million'; 'Average per carat sales value USD 167.51/carat USD 113.96/carat USD 160.78/carat USD 146.08/carat USD 160.47/carat'; companies bidding 60, 56, 65, 57, 55. National Jeweler, 1 December 2026, 200, 82,497 bytes (the Bureau's capture), calls it Gemfields' 'third and final emerald auction of 2026'. Carat Capital's arithmetic: 160.47/146.08 = 1.0985, 9.9% higher; 35.3/26.8 = 1.3172, 31.7% higher; 220,059/183,385 = 1.2000, 20.0% more; 26.8 + 29.6 + 35.3 = 91.7, with the $29.6m from Gemfields' September commercial-quality result as reported here on 11 September.",
+   "prior": [
+    {
+     "date": "2026-10-20",
+     "slug": "gemfields-ruby-auction-raises-fifty-two-million",
+     "claim": "Gemfields' ruby auction raised $52.0m at $564.54 a carat."
+    },
+    {
+     "date": "2026-09-11",
+     "slug": "gemfields-sells-all-forty-four",
+     "claim": "Commercial-quality emeralds: all 44 lots sold for $29.6m."
+    },
+    {
+     "date": "2026-07-24",
+     "slug": "emeralds-hold-at-146",
+     "claim": "May higher-quality emeralds: $26.8m, 36 of 37 lots, $146.08 a carat."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gemfields Group Limited, Auction Results: Higher-Quality Emeralds (RNS, via Investegate)",
+     "url": "https://www.investegate.co.uk/announcement/rns/gemfields-group-limited--gem/auction-results-higher-quality-emeralds/9896589",
+     "published": "2026-11-27"
+    },
+    {
+     "title": "National Jeweler, Gemfields' higher-quality emerald auction achieves $35M",
+     "url": "https://nationaljeweler.com/articles/15541-gemfields-higher-quality-emerald-auction-achieves-35m",
+     "published": "2026-12-01"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "emeralds-hold-at-146",
+   "why": "May's higher-quality auction, the base for November's rise."
+  }
+ },
+ "christies-silver-sale-totals-30-9m-led-by-a-12-1m-tureen": {
+  "v": 3,
+  "kicker": "Silver at auction",
+  "figures": {
+   "asof": "Christie's press release, London, 2 December 2026 · The Blaquier-Arrieta Collection, Parts I and II · sterling; the release does not state a premium basis",
+   "cells": [
+    {
+     "n": "£30,899,528",
+     "dir": "flat",
+     "label": "Collection total",
+     "q": "Parts I and II",
+     "src": 0
+    },
+    {
+     "n": "£12,125,000",
+     "dir": "flat",
+     "label": "Meissonnier tureen",
+     "q": "Christie's calls it a silver record",
+     "src": 0
+    },
+    {
+     "n": "39.2%",
+     "dir": "flat",
+     "label": "Tureen's share",
+     "q": "of the total, Carat Capital's division",
+     "src": 0
+    },
+    {
+     "n": "41",
+     "dir": "flat",
+     "label": "Bidder countries",
+     "q": "registered, per Christie's",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "The tureen made £12.1m.",
+   "text": "Christie's sold a tureen by Meissonnier for £12,125,000 in London, the lead lot of the Blaquier-Arrieta Collection. The two-part sale totalled £30,899,528."
+  },
+  "means": [
+   {
+    "who": "If you price antique silver:",
+    "text": "one object made 39.2% of the collection's total, on Carat Capital's division."
+   },
+   {
+    "who": "If you court younger buyers:",
+    "text": "Gen Z and Millennials were 34% of new registrants, Christie's says."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a bullion signal. It is one object's price, not the metal's."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The Blaquier-Arrieta Collection, in three currencies",
+   "asof": "Christie's press release, 2 December 2026 · as Christie's prints them",
+   "cols": [
+    "Line",
+    "£",
+    "US$",
+    "€"
+   ],
+   "rows": [
+    [
+     "Part I",
+     "24,253,000",
+     "31,844,189",
+     "29,006,588"
+    ],
+    [
+     "Part II",
+     "6,646,528",
+     "8,700,305",
+     "7,962,541"
+    ],
+    [
+     "Total",
+     "30,899,528",
+     "40,544,494",
+     "36,969,129"
+    ],
+    [
+     "Meissonnier tureen",
+     "12,125,000",
+     "15,920,125",
+     "14,501,500"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> Christie's press release, 2 December 2026. <b>Arithmetic</b> Carat Capital's: Part I plus Part II make the total. The tureen sold in Part I.",
+   "plate": "CC/2026/382"
+  },
+  "sections": [
+   {
+    "h": "One tureen, 39.2% of total.",
+    "p": [
+     {
+      "lead": "Two parts, one total.",
+      "text": "Part I, which included the tureen, realised £24,253,000; Part II realised £6,646,528. Together they make the £30,899,528 total, or £30.9m, on Carat Capital's addition."
+     },
+     {
+      "lead": "A record, says Christie's.",
+      "text": "The £12.1m tureen sold after more than 15 minutes of bidding. Christie's calls the price a new world auction record for silver."
+     }
+    ]
+   },
+   {
+    "h": "Bidders from 41 countries.",
+    "p": [
+     {
+      "lead": "Share of younger registrants.",
+      "text": "Registered bidders came from 41 countries. Gen Z and Millennials were 34% of new registrants, Christie's says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "From 2 December 2026",
+    "what": "Christie's standalone results for Parts I and II. The test: whether they state that the totals include buyer's premium."
+   }
+  ],
+  "depth": {
+   "reverse": "If Christie's results show the totals exclude buyer's premium, buyers paid more than £30.9m and the tureen cost more than £12.1m.",
+   "built": {
+    "title": "What the total holds",
+    "text": "Christie's release gives each part's result and the combined total in three currencies. It does not say whether those figures include buyer's premium, and it names no prior record for silver."
+   },
+   "method": "Christie's press release, https://press.christies.com/?p=234261, door.py by the Bureau 04:32 EST 5 December 2026, 301 then 200, 164,634 bytes, read by me in those bytes. Greps: '30,899,528' 1, '12,125,000' 1, '24,253,000' 1, '6,646,528' 1, 'record for silver' 2, '41 countries' 1, '34%' 1, '10 hours' 1, 'premium' 0. The release's sentence: 'The star of the show was the much-anticipated masterpiece Tureen by Meissonnier which set a new world auction record for silver, selling for £12,125,000'. The record is Christie's claim; the prior record is not named in the release and was not traced. The page title says 'Totalling more than £30.8 million'; the body total is £30,899,528, used here. Part I is dated 1 December 2026 in the release's related-links list. Carat Capital's arithmetic: 24,253,000 + 6,646,528 = 30,899,528; 12,125,000/30,899,528 = 0.3924, so 39.2%.",
+   "prior": [
+    {
+     "date": "2026-11-15",
+     "slug": "christies-shanghai-sells-90-80-carat-starlight-necklace-for-cny-8-32m",
+     "claim": "Christie's Shanghai: lot prices include premium, per its sale total."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Christie's, The Blaquier-Arrieta Collection, Parts I and II, totalling £30,899,528 (press release)",
+     "url": "https://press.christies.com/?p=234261",
+     "published": "2026-12-02"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "christies-shanghai-sells-90-80-carat-starlight-necklace-for-cny-8-32m",
+   "why": "The same house's Shanghai sale, where the price basis was settled from the sale total."
+  }
+ },
+ "swiss-watch-exports-rise-9-1-percent-in-october-for-a-fifth-month": {
+  "v": 3,
+  "kicker": "Watch exports",
+  "figures": {
+   "asof": "FH, Swiss watchmaking in October 2026 · released 19 November 2026 · exports in Swiss francs, not retail sales",
+   "cells": [
+    {
+     "n": "CHF 2,456.4m",
+     "dir": "up",
+     "label": "Total exports, October",
+     "q": "+9.1% on October 2025",
+     "src": 0
+    },
+    {
+     "n": "+60.8%",
+     "dir": "up",
+     "label": "United States",
+     "q": "CHF 363.7m, tariff base effect",
+     "src": 0
+    },
+    {
+     "n": "−12.1%",
+     "dir": "down",
+     "label": "Mainland China",
+     "q": "CHF 166.9m",
+     "src": 0
+    },
+    {
+     "n": "+3.4%",
+     "dir": "up",
+     "label": "January to October",
+     "q": "close to CHF 22bn, per FH",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A fifth monthly rise.",
+   "text": "Swiss watch exports rose 9.1% to CHF 2,456.4m in October, FH figures show. The federation calls it a fifth consecutive month of steady growth."
+  },
+  "means": [
+   {
+    "who": "If you buy for the US:",
+    "text": "the 60.8% rise sits on a base FH links to US tariffs; over ten months US exports were 0.1% lower, FH says."
+   },
+   {
+    "who": "If you sell in Greater China:",
+    "text": "Hong Kong rose 7.3% and mainland China fell 12.1%."
+   },
+   {
+    "who": "What this is not:",
+    "text": "retail demand. FH counts exports, and France's 101.6% rise was mainly re-exports."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Six main markets, October 2026",
+   "asof": "FH, Swiss watchmaking in October 2026 · CHF million · change on October 2025",
+   "cols": [
+    "Market",
+    "CHF m",
+    "Change",
+    "Share"
+   ],
+   "rows": [
+    [
+     "United States",
+     "363.7",
+     "+60.8%",
+     "14.8%"
+    ],
+    [
+     "France",
+     "239.8",
+     "+101.6%",
+     "9.8%"
+    ],
+    [
+     "Hong Kong",
+     "178.2",
+     "+7.3%",
+     "7.3%"
+    ],
+    [
+     "Japan",
+     "177.0",
+     "−2.1%",
+     "7.2%"
+    ],
+    [
+     "China",
+     "166.9",
+     "−12.1%",
+     "6.8%"
+    ],
+    [
+     "United Kingdom",
+     "163.1",
+     "+6.5%",
+     "6.6%"
+    ],
+    [
+     "Six markets",
+     "1,288.7",
+     "+24.5%",
+     "52.5%"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> FH commentary, October 2026, main markets table. <b>Basis</b> customs export values; FH says France's rise was mainly re-exports.",
+   "plate": "CC/2026/381"
+  },
+  "sections": [
+   {
+    "h": "Steel and bimetal led value.",
+    "p": [
+     {
+      "lead": "Steel up 11.2%.",
+      "text": "Steel wristwatch exports rose 11.2% to CHF 778.0m. Gold-steel models rose 28.3%."
+     },
+     {
+      "lead": "Precious metal flat.",
+      "text": "Precious-metal watches, the largest value group in FH's table at CHF 859.2m, rose 0.4%."
+     },
+     {
+      "lead": "Under CHF 500: +23.5%.",
+      "text": "Watches with an export price under CHF 500 rose 23.5%; those over CHF 3,000 rose 9.0%, FH says."
+     }
+    ]
+   },
+   {
+    "h": "The US rise rests on tariffs.",
+    "p": [
+     {
+      "lead": "US up 60.8%.",
+      "text": "Exports to the US were CHF 363.7m. FH says the rise is still driven by a favourable base effect linked to US tariffs."
+     },
+     {
+      "lead": "France on re-exports.",
+      "text": "France rose 101.6% to CHF 239.8m, mainly from re-exporting to other markets, FH says. The European Union grew 9.2%."
+     }
+    ]
+   },
+   {
+    "h": "Asia split; the year rises.",
+    "p": [
+     {
+      "lead": "China fell 12.1%.",
+      "text": "Exports to mainland China were CHF 166.9m and Japan's fell 2.1%. Hong Kong rose 7.3%."
+     },
+     {
+      "lead": "Ten months up 3.4%.",
+      "text": "Exports from January to October were close to CHF 22bn, 3.4% higher than a year earlier, FH says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "17 December 2026",
+    "what": "FH's November figures. The test: whether a sixth monthly rise follows as the US base effect fades."
+   }
+  ],
+  "depth": {
+   "reverse": "If November exports fall once the US tariff base effect fades, October's growth was the comparison, not demand.",
+   "built": {
+    "title": "Exports, not sales",
+    "text": "FH publishes customs export values for all Swiss watch companies, in francs. It is not sales to consumers, and a market such as France can rise on goods re-exported elsewhere."
+   },
+   "method": "FH commentary PDF, door.py 06:2x EST 5 December 2026, 200, 164,746 bytes (identical to the Bureau's 04:31 copy by cmp); tables PDF, 200, 143,868 bytes (identical by cmp). Text extracted with PDFKit. Greps: '2,456.4' 1, '+9.1%' 1, 'fifth consecutive' 1, '363.7' 1, '+60.8%' 2, '0.1%' 1, '239.8' 1, '+101.6%' 2, '166.9' 1, '-12.1%' 2, '778.0' 1, '859.2' 1, '23.5%' 1, '9.2%' 1. FH's sentences: 'The United States posted strong growth (+60.8%), still driven by a favourable base effect linked to US tariffs' and 'The sharp increase in France (+101.6%) was mainly the result of re-exporting to other markets.' Tables PDF: 'Oct 25 2,250.7 Oct 26 2,456.4 +9.1%'; 2,456.4/2,250.7 = 1.0914. The release date, 19 November 2026, is the next-release date FH's statistics page carried on 20 October; FH's PDFs carry no day. FH's statistics page, door.py 5 December 2026, 200, 18,944 bytes, gives the next results as 17/12/2026. The share column is FH's. Over ten months, FH gives total exports 'close to 22 billion francs', +3.4%.",
+   "prior": [
+    {
+     "date": "2026-10-20",
+     "slug": "swiss-watch-exports-rise-eleven-point-seven",
+     "claim": "September: exports rose 11.7%, a fourth straight monthly gain."
+    },
+    {
+     "date": "2026-09-17",
+     "slug": "nine-one-up-nineteen-four-down",
+     "claim": "August: exports rose 9.1% as US shipments fell 19.4%."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Federation of the Swiss Watch Industry FH, Swiss watchmaking in October 2026 (PDF)",
+     "url": "https://www.fhs.swiss/eng/statistics/pdf/comm_261010_a.pdf",
+     "published": "2026-11-19"
+    },
+    {
+     "title": "FH, Swiss watch exports, October 2026, tables (PDF)",
+     "url": "https://www.fhs.swiss/eng/statistics/pdf/a_261010_a.pdf",
+     "published": "2026-11-19"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "swiss-watch-exports-rise-eleven-point-seven",
+   "why": "September's print, the fourth of the five rising months."
+  }
+ },
+ "signet-same-store-sales-fall-2-2-percent-as-bridal-softens": {
+  "v": 3,
+  "kicker": "Jewellery retail",
+  "figures": {
+   "asof": "Signet release and Form 10-Q, 2 December 2026 · 13 weeks to 31 October 2026 (Q3 FY27) against 13 weeks to 1 November 2025 · US dollars",
+   "cells": [
+    {
+     "n": "−2.2%",
+     "dir": "down",
+     "label": "Same-store sales",
+     "q": "Q3, against +3.4% a year earlier",
+     "src": 0
+    },
+    {
+     "n": "$591.7m",
+     "dir": "down",
+     "label": "Bridal sales",
+     "q": "from $640.0m, 10-Q category table",
+     "src": 1
+    },
+    {
+     "n": "38.7%",
+     "dir": "up",
+     "label": "Q3 gross margin",
+     "q": "share of sales, +140 bp, about $21m tariff refunds",
+     "src": 0
+    },
+    {
+     "n": "$6.8bn",
+     "dir": "down",
+     "label": "Top of sales outlook",
+     "q": "lowered from $6.9bn",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Q3 same-store sales fell.",
+   "text": "Signet's same-store sales fell 2.2% in its third quarter, against a 3.4% rise a year earlier. The company names a softening in the jewelry industry later in the quarter, particularly in bridal."
+  },
+  "means": [
+   {
+    "who": "If you sell bridal:",
+    "text": "Signet's bridal sales fell 7.5%, on Carat Capital's division of its 10-Q table, while its watch sales rose 6.8%."
+   },
+   {
+    "who": "If you supply it for the holidays:",
+    "text": "its fourth-quarter guide runs from a 3.0% same-store fall to a 2.0% rise."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a like-for-like swing. Third-quarter same-store sales exclude James Allen and Blue Nile."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Sales by category, third quarter",
+   "asof": "Signet Form 10-Q, sales by product · 13 weeks to 31 October 2026 and to 1 November 2025 · $ million",
+   "cols": [
+    "Category",
+    "Q3 FY27",
+    "Q3 FY26",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Bridal",
+     "591.7",
+     "640.0",
+     "−7.5%"
+    ],
+    [
+     "Fashion",
+     "434.5",
+     "459.2",
+     "−5.4%"
+    ],
+    [
+     "Watches",
+     "78.9",
+     "73.9",
+     "+6.8%"
+    ],
+    [
+     "Services",
+     "193.2",
+     "185.6",
+     "+4.1%"
+    ],
+    [
+     "Total sales",
+     "1,346.3",
+     "1,391.8",
+     "−3.3%"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Signet Form 10-Q, filed 2 December 2026. <b>Change</b> Carat Capital's division; Signet prints no category percentages. The table's Other line is not shown.",
+   "plate": "CC/2026/380"
+  },
+  "sections": [
+   {
+    "h": "Bridal led Q3's fall.",
+    "p": [
+     {
+      "lead": "Bridal fell 7.5%.",
+      "text": "Bridal sales were $591.7m against $640.0m, on Carat Capital's division of the 10-Q table. Signet names a broad-based industry softening later in the quarter, particularly in bridal."
+     },
+     {
+      "lead": "Watches rose 6.8%.",
+      "text": "Watch sales were $78.9m against $73.9m, the same table shows."
+     },
+     {
+      "lead": "Prices rose about 4%.",
+      "text": "Merchandise average unit retail rose about 4% in the quarter, with growth in both bridal and fashion, Signet says."
+     }
+    ]
+   },
+   {
+    "h": "Refunds helped Q3 gross margin.",
+    "p": [
+     {
+      "lead": "Q3 gross margin rose.",
+      "text": "Gross margin was 38.7% of sales, up 140 basis points. Signet credits about $21m of refunds for tariffs previously paid, partly offset by higher gold costs."
+     },
+     {
+      "lead": "Q3 operating income rose.",
+      "text": "Operating income was $48.2m against $23.9m a year earlier. The tariff refund was $12m more than expected, the company says."
+     }
+    ]
+   },
+   {
+    "h": "Sales range lowered, EPS narrowed.",
+    "p": [
+     {
+      "lead": "Sales top end lowered.",
+      "text": "Signet now expects full-year sales of $6.7bn to $6.8bn, against $6.7bn to $6.9bn before."
+     },
+     {
+      "lead": "Same-store guide lowered.",
+      "text": "Its same-store guide runs from a 0.5% fall to a 1.2% rise, against flat to 2.5% before."
+     },
+     {
+      "lead": "EPS midpoint raised.",
+      "text": "Adjusted EPS guidance narrowed to $11.20 to $11.85. Its midpoint rose 22.5 cents, on Carat Capital's arithmetic."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Fourth quarter, to 31 January 2027",
+    "what": "Signet's guide of $2.25bn to $2.35bn in sales. The test: whether bridal stops falling."
+   }
+  ],
+  "depth": {
+   "reverse": "If fourth-quarter bridal sales grow on a like-for-like basis, the third-quarter fall was a pause, not a turn.",
+   "built": {
+    "title": "Same-store sales",
+    "text": "Signet's same-store sales include physical stores and e-commerce. The third-quarter figure excludes James Allen and Blue Nile, because James Allen was repositioned into Blue Nile in May, the 10-Q says."
+   },
+   "method": "Signet release (Exhibit 99.1), EDGAR, saved by the Bureau with an identifying user agent at 04:31 EST 5 December 2026, 482,962 bytes, text 37,802 bytes; Form 10-Q, 2,336,646 bytes, text 204,429 bytes. Both read by me in those saved bytes. Release greps: '1,346.3' 3, '1,391.8' 2, '(2.2)' 2, '38.7' 1, '140 basis' 1, '21 million' 1, '12 million more' 1, '6.8 billion' 1, '6.9 billion' 1, '11.20' 1, '11.85' 1, '10.45' 1, '12.15' 1, 'softening' 1. Dateline 'HAMILTON, Bermuda, December 2, 2026'. Guidance table: 'Updated Fiscal 2027 Previous Fiscal 2027 Total sales $6.7 to $6.8 billion $6.7 to $6.9 billion Same store sales (0.5%) to +1.2% Flat to +2.5% ... Adjusted diluted EPS $11.20 to $11.85 $10.45 to $12.15'. Fourth quarter: 'Total sales $2.25 to $2.35 billion Same store sales (3.0%) to +2.0%'. 10-Q row: 'Bridal $ 564.5 $ 27.2 $ — $ 591.7 $ 611.3 $ 28.7 $ — $ 640.0', Fashion 434.5 against 459.2, Watches 78.9 against 73.9, Services 193.2 against 185.6. 10-Q: 'Same store sales in the third quarter excluded James Allen and Blue Nile due to the impacts of the transition and repositioning of the James Allen brand into Blue Nile in May.' Carat Capital's arithmetic: 591.7/640.0 = 0.9245, 7.5% lower; 434.5/459.2 = 0.9462, 5.4% lower; 78.9/73.9 = 1.0677, 6.8% higher; 193.2/185.6 = 1.0409, 4.1% higher; 1,346.3/1,391.8 = 0.9673, 3.3% lower. EPS midpoints: (11.20 + 11.85)/2 = 11.525 against (10.45 + 12.15)/2 = 11.30, 22.5 cents higher. Signet gives no bridal same-store figure, units or lab-grown share; none is printed. Nine-month same-store sales were +0.7% (release table). The chief executive's Black Friday comment gives no figure.",
+   "prior": [
+    {
+     "date": "2026-10-18",
+     "slug": "richemont-and-signet-weigh-the-de-beers-bid",
+     "claim": "Richemont and Signet were reported in talks to join the De Beers bid."
+    },
+    {
+     "date": "2026-09-09",
+     "slug": "signet-comps-up-sales-down",
+     "claim": "Second quarter: same-store sales rose 2.2% as total sales fell 0.5%."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Signet Jewelers, third quarter fiscal 2027 results (Exhibit 99.1, SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000290/fy27ex99112x02x26pressrele.htm",
+     "published": "2026-12-02"
+    },
+    {
+     "title": "Signet Jewelers, Form 10-Q for the quarter ended 31 October 2026 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000291/sig-20261031.htm",
+     "published": "2026-12-02"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "signet-comps-up-sales-down",
+   "why": "The quarter before, when same-store sales still rose 2.2%."
+  }
  }
 }
