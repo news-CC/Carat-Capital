@@ -3,8 +3,50 @@
  "intro": "Eight weeks of the trade, kept the way a ledger should be kept — dated, sourced, and in one place. New entries are added at the top each week; the quarter's running numbers live in the Almanac below.",
  "weeks": [
   {
-   "label": "This week - August 20 to September 23",
+   "label": "From August 20, newest first",
    "entries": [
+    {
+     "d": "diamonds",
+     "h": "A sub-head stated GJEPC's context as fact",
+     "t": "Corrected 5 December 2026: india-cut-and-polished-exports-rise-10-5-percent-in-october.html (No. 112) carried the sub-head 'Diwali moved the month.' and gave the US (29.92%) and UAE (12.26%) seven-month falls without the base effects the release names. The sub-head now reads 'GJEPC points to Diwali's move.' and both bases are attributed to Kiran Gems' Dinesh Lakhani. What was right as published: every figure.",
+     "s": "Carat Capital, a-india-cut-and-polished-exports-rise-10-5-percent-in-october.html"
+    },
+    {
+     "d": "watches",
+     "h": "Seiko's presentation was dated a day early",
+     "t": "Corrected 5 December 2026: citizen-and-seiko-raise-watch-sales-forecasts-to-242bn-and-236bn-yen.html (No. 112) dated Seiko's results presentation 10 November 2026 in its sources; the cover reads 11 November 2026. The 10 November forecast date stands. What was right as published: every figure.",
+     "s": "Carat Capital, a-citizen-and-seiko-raise-watch-sales-forecasts-to-242bn-and-236bn-yen.html"
+    },
+    {
+     "d": "retail-tech",
+     "h": "Two Senco lines lost their base",
+     "t": "Corrected 5 December 2026: senco-gold-q2-revenue-rises-34-percent-as-release-gives-two-profit-figures.html (No. 112) said the quarterly revenue columns add to the half (they add to within rounding, 5,114.7 against 5,114.8) and gave inventory and borrowings rises without bases. Borrowings now read from ₹2,346.0 crore to ₹2,612.7 crore; inventory now prints as a level, because the release gives no starting figure. What was right as published: every figure.",
+     "s": "Carat Capital, a-senco-gold-q2-revenue-rises-34-percent-as-release-gives-two-profit-figures.html"
+    },
+    {
+     "d": "auctions",
+     "h": "The Starlight's price basis was left open",
+     "t": "Corrected 5 December 2026: christies-shanghai-sells-90-80-carat-starlight-necklace-for-cny-8-32m.html (No. 113) said the lot page does not state whether the CNY 8,320,000 includes the premium. The sale page it cited shows the 27 lot prices sum to the CNY 38,620,160 hammer-plus-premium total, so it does. The same page now notes the necklace's 2013 Hong Kong sale at HKD 28,120,000. What was right as published: every figure.",
+     "s": "Carat Capital, a-christies-shanghai-sells-90-80-carat-starlight-necklace-for-cny-8-32m.html"
+    },
+    {
+     "d": "watches",
+     "h": "Fossil's implied quarter mixed two bases",
+     "t": "Corrected 5 December 2026: fossil-year-to-date-sales-fall-2-5-percent-over-a-period-one-week-shorter.html (No. 113) implied a fourth quarter of $274.3m to $284.3m by subtracting reported sales from an outlook that excludes currency effects, and did not cite the release that carries the outlook. It now reads about $274m to $286m, cites the 10 November release, and says the 30-store count includes franchise conversions. What was right as published: every reported figure.",
+     "s": "Carat Capital, a-fossil-year-to-date-sales-fall-2-5-percent-over-a-period-one-week-shorter.html"
+    },
+    {
+     "d": "diamonds",
+     "h": "Lucara's comparison lacked its period basis",
+     "t": "Corrected 5 December 2026: lucara-q3-revenue-rises-19-percent-to-61-1m-on-1303-carat-diamond-sale.html (No. 113) compared a 97-day Q3 2026 with Q3 2025 without saying the release gives no length for Q3 2025. The page now says the 19% and 12% rises are not shown per day. What was right as published: every figure.",
+     "s": "Carat Capital, a-lucara-q3-revenue-rises-19-percent-to-61-1m-on-1303-carat-diamond-sale.html"
+    },
+    {
+     "d": "standards",
+     "h": "The Record's top label had stopped at 23 September",
+     "t": "Corrected 5 December 2026: the-record.html headed its newest section 'This week - August 20 to September 23' while that section held entries to 14 November. It now reads 'From August 20, newest first'. What was right as published: every entry.",
+     "s": "Carat Capital, the-record.html"
+    },
     {
      "d": "retail-tech",
      "h": "A Group profit figure was set under the Maisons",

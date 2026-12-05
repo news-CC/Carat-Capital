@@ -157835,7 +157835,7 @@
    },
    {
     "who": "If you sell into the US:",
-    "text": "seven-month polished exports to the USA fell 29.92%, and to the UAE 12.26%, GJEPC says."
+    "text": "seven-month polished exports to the USA fell 29.92% against a base Kiran Gems' Dinesh Lakhani says front-loading lifted. The UAE's 12.26% fall reflects a high base too, Lakhani says."
    },
    {
     "who": "What this is not:",
@@ -157916,7 +157916,7 @@
     ]
    },
    {
-    "h": "Diwali moved the month.",
+    "h": "GJEPC points to Diwali's move.",
     "p": [
      {
       "lead": "Calendar, per GJEPC.",
@@ -157954,7 +157954,7 @@
     "title": "Value, not volume",
     "text": "GJEPC reports exports in US dollars and rupees. A higher value can mean more stones, dearer stones or a weaker rupee, and the October release gives no carat count."
    },
-   "method": "GJEPC press release, door.py 06:01 EST 14 November 2026, 200, 47,330 bytes (the Bureau's capture was the same size), page stamp 'Nov 13, 2026'. Exact-string greps of the saved bytes: '10.50%' 2, '1.13 billion' 1, '4.50%' 2, '6.95 billion' 1, '19.26%' 1, '4.74%' 1, '2.92 billion' 2, '34.01%' 6, '170.46 million' 1, '81.02%' 1, '1.26 billion' 1, '48.20%' 2, '855.56 million' 1, '933.15 million' 2, '17.22 billion' 1, '29.92%' 1, '12.26%' 1, 'Diwali' 3, 'firming' 2, 'pace of decline has moderated' 1, 'physical volumes' 1. The release gives values only: 'carat' 0 hits in the 47,330 bytes, read 06:01 EST 14 November; 'index' 3 hits, all page links. The September figure, 5.4% lower at $1.29 billion, is from GJEPC's September statement as reported on this site on 18 October. Kirit Bhansali's and Vijaykumar Mangukiya's views are paraphrased from the release, which names each speaker. Diwali's dates are as the release states them.",
+   "method": "GJEPC press release, door.py 06:01 EST 14 November 2026, 200, 47,330 bytes (the Bureau's capture was the same size), page stamp 'Nov 13, 2026'. Exact-string greps of the saved bytes: '10.50%' 2, '1.13 billion' 1, '4.50%' 2, '6.95 billion' 1, '19.26%' 1, '4.74%' 1, '2.92 billion' 2, '34.01%' 6, '170.46 million' 1, '81.02%' 1, '1.26 billion' 1, '48.20%' 2, '855.56 million' 1, '933.15 million' 2, '17.22 billion' 1, '29.92%' 1, '12.26%' 1, 'Diwali' 3, 'front-loading' 1 and 'high base from last year' 1 (both in Dinesh Lakhani's quoted block, re-read 06:0x EST 5 December 2026 in the same saved file), 'firming' 2, 'pace of decline has moderated' 1, 'physical volumes' 1. The release gives values only: 'carat' 0 hits in the 47,330 bytes, read 06:01 EST 14 November; 'index' 3 hits, all page links. The September figure, 5.4% lower at $1.29 billion, is from GJEPC's September statement as reported on this site on 18 October. Kirit Bhansali's and Vijaykumar Mangukiya's views are paraphrased from the release, which names each speaker. Diwali's dates are as the release states them.",
    "prior": [
     {
      "date": "2026-10-18",
@@ -157978,6 +157978,9 @@
      "url": "https://caratcapital.org/a-one-nineteen-billion-of-gold-jewellery.html",
      "published": "2026-10-18"
     }
+   ],
+   "corrections": [
+    "Corrected, 5 December 2026: a sub-head read 'Diwali moved the month.', stating as a finding the cause GJEPC offers as context; it now reads 'GJEPC points to Diwali's move.' The US and UAE seven-month falls were printed without the base effect the release names: Kiran Gems' Dinesh Lakhani says last year's US front-loading and a high UAE base shape both. That is now said. What was right as published: every figure."
    ]
   },
   "next": {
@@ -158163,10 +158166,13 @@
      "published": "2026-11-10"
     },
     {
-     "title": "Seiko Group Corporation, results presentation for the first half of FY2026",
+     "title": "Seiko Group Corporation, results presentation for the first half of FY2026 (dated 11 November 2026 on its cover; forecasts as of 10 November)",
      "url": "https://www.seiko.co.jp/en/ir/2026/11/10/e_irpFY2026Q2.pdf",
-     "published": "2026-11-10"
+     "published": "2026-11-11"
     }
+   ],
+   "corrections": [
+    "Corrected, 5 December 2026: the sources list dated Seiko's results presentation 10 November 2026; its cover reads 11 November 2026. The forecast date of 10 November in the body stands, as the presentation's own forecast column heads it. What was right as published: every figure."
    ]
   },
   "next": {
@@ -158222,7 +158228,7 @@
    },
    {
     "who": "If you lend or supply gold:",
-    "text": "inventory rose to ₹5,487.8 crore and borrowings to ₹2,612.7 crore ahead of the festive season."
+    "text": "borrowings rose to ₹2,612.7 crore from ₹2,346.0 crore before the festive season. Inventory stood at ₹5,487.8 crore."
    },
    {
     "who": "What this is not:",
@@ -158278,7 +158284,7 @@
     ]
    ],
    "hi": 3,
-   "note": "<b>Source</b> Senco Gold press release, 14 November 2026. <b>Arithmetic</b> Carat Capital's: the Q1 and Q2 columns add to the half for revenue and EBIT. For EBITDA, 213.1 + 90.2 = 303.3 against 391.2; for table profit, 101.1 + 83.5 = 184.6 against 187.8.",
+   "note": "<b>Source</b> Senco Gold press release, 14 November 2026. <b>Arithmetic</b> Carat Capital's: the Q1 and Q2 columns add to the half for revenue to within rounding (3,056.0 + 2,058.7 = 5,114.7 against 5,114.8) and exactly for EBIT. For EBITDA, 213.1 + 90.2 = 303.3 against 391.2; for table profit, 101.1 + 83.5 = 184.6 against 187.8.",
    "plate": "CC/2026/374"
   },
   "sections": [
@@ -158342,7 +158348,7 @@
     "title": "EBIT above EBITDA",
     "text": "EBITDA is earnings before interest, tax, depreciation and amortisation. EBIT is normally the smaller of the two. Here it is larger, which only income outside EBITDA, such as other income, can explain; the release does not say."
    },
-   "method": "Senco Gold press release filed with NSE, door.py 06:01 EST 14 November 2026, 200, 658,629 bytes, dated 'November 14, 2026'. Text extracted with PyMuPDF, 12,963 bytes. Greps: '2,058.7' 1, '1,536.1' 1, '5,114.8' 2, '90.2' 1, '106.5' 1, '391.2' 1, '213.1' 1, '190.0' 1, '396.9' 1, '83.5' 1, '48.8' 1, '101.1' 1, '187.8' 2, '86.7' 1, '78%' 1, '71%' 1, '5,487.8' 1, '2,612.7' 1, 'four days' 1, '15 days' 1. Table row: 'Profit after Tax (PAT) 83.5 48.8 71% 101.1 -17% 187.8 153.4 22%'. Commentary: 'Consolidated PAT for Q2 FY27 stood at ₹86.7 crore'. Bullet: 'PAT growth of 78% YoY in Q2'. Carat Capital's arithmetic: 86.7/48.8 = 1.777, so 78%; 83.5/48.8 = 1.711, so 71%; 101.1 + 86.7 = 187.8; 101.1 + 83.5 = 184.6; 213.1 + 90.2 = 303.3 against 391.2. The statutory results were filed as a scanned board document and were not read; this article does not say which profit figure is right.",
+   "method": "Senco Gold press release filed with NSE, door.py 06:01 EST 14 November 2026, 200, 658,629 bytes, dated 'November 14, 2026'. Text extracted with PyMuPDF, 12,963 bytes. Greps: '2,058.7' 1, '1,536.1' 1, '5,114.8' 2, '90.2' 1, '106.5' 1, '391.2' 1, '213.1' 1, '190.0' 1, '396.9' 1, '83.5' 1, '48.8' 1, '101.1' 1, '187.8' 2, '86.7' 1, '78%' 1, '71%' 1, '5,487.8' 1, '2,612.7' 1, '2,346.0' 1, '3,056.0' 1, 'four days' 1, '15 days' 1. Table row: 'Profit after Tax (PAT) 83.5 48.8 71% 101.1 -17% 187.8 153.4 22%'. Commentary: 'Consolidated PAT for Q2 FY27 stood at ₹86.7 crore'. Bullet: 'PAT growth of 78% YoY in Q2'. Carat Capital's arithmetic: 86.7/48.8 = 1.777, so 78%; 83.5/48.8 = 1.711, so 71%; 101.1 + 86.7 = 187.8; 101.1 + 83.5 = 184.6; 213.1 + 90.2 = 303.3 against 391.2. The statutory results were filed as a scanned board document and were not read; this article does not say which profit figure is right.",
    "prior": [
     {
      "date": "2026-11-11",
@@ -158356,6 +158362,9 @@
      "url": "https://nsearchives.nseindia.com/corporate/Sencogold_14112026122808_SE_Intimation_Press_Release_Q2_FY_27.pdf",
      "published": "2026-11-14"
     }
+   ],
+   "corrections": [
+    "Corrected, 5 December 2026: the table note said the first- and second-quarter columns add to the half for revenue; they add to within rounding, 5,114.7 against 5,114.8. The desk's view gave rises in inventory and borrowings with no starting level; borrowings now carry the release's base of ₹2,346.0 crore, and inventory now prints as a level, because the release gives no starting figure for it. What was right as published: every figure."
    ]
   },
   "next": {
@@ -158661,7 +158670,7 @@
     "p": [
      {
       "lead": "Q3 ran 97 days.",
-      "text": "The quarter ran from 26 June to 30 September after a move to calendar-month reporting; Q2 ran 92 days. Karowe processed 829,822 tonnes of ore."
+      "text": "The quarter ran from 26 June to 30 September after a move to calendar-month reporting; Q2 ran 92 days. Karowe processed 829,822 tonnes of ore. The release does not give Q3 2025's length, so the 19% and 12% rises are not per day."
      },
      {
       "lead": "More carats sold.",
@@ -158719,6 +158728,9 @@
      "url": "https://lucaradiamond.com/newsroom/news-releases/lucara-announces-q3-2026-results-122941/",
      "published": "2026-11-13"
     }
+   ],
+   "corrections": [
+    "Corrected, 5 December 2026: the page compared Q3 2026 with Q3 2025 and printed Q3 2026's 97 days without saying the release gives no length for Q3 2025. It now says so: the 19% revenue rise and the 12% rise in carats sold are not shown per day. What was right as published: every figure."
    ]
   },
   "next": {
@@ -158842,8 +158854,8 @@
       "text": "Europe sales were $212.5m against $235.7m, which the filing ties to the geopolitical climate in Europe and the Middle East. Americas net sales were about flat; Asia rose 2.6%, led by India."
      },
      {
-      "lead": "Closures, about 220 points.",
-      "text": "Store rationalisation comprised about 220 basis points of the decline, Fossil says. It has 30 fewer stores, or 14.7%, than at the end of the year-ago quarter."
+      "lead": "Store rationalisation weighed.",
+      "text": "Store rationalisation comprised about 220 basis points of the decline, Fossil says. It has 30 fewer stores, or 14.7%, than at the end of the year-ago quarter. The count includes stores converted to franchises when it sold its South Africa subsidiary."
      }
     ]
    },
@@ -158877,7 +158889,7 @@
   "watch": [
    {
     "when": "Q4 2026 results",
-    "what": "Fossil's 2026 outlook of $980m to $990m in net sales. The test: whether the fourth quarter delivers the $274.3m to $284.3m that range implies."
+    "what": "Fossil's 2026 outlook of $980m to $990m in net sales, which excludes currency effects. The test: whether the fourth quarter delivers roughly the $274m to $286m that range would imply."
    }
   ],
   "depth": {
@@ -158886,7 +158898,7 @@
     "title": "Fossil's 52- and 53-week year",
     "text": "Fossil's fiscal year periodically runs 53 weeks instead of 52. The year ended 3 January 2026 had 53, with the extra week in the first quarter, the filing says."
    },
-   "method": "Fossil's 10-Q, https://www.sec.gov/Archives/edgar/data/883569/000088356926000073/fosl-20261003.htm: door.py 06:02 EST 15 November 2026 returned 403, 4,819 bytes (EDGAR refuses that identity); curl with an identifying user agent at 06:02 EST returned 200, 2,319,968 bytes, the size of the shop desk's 03:51 copy. Text extracted to 197,743 bytes. Greps: '18.2 million' 1, '705.7' 1, '723.9' 1, '220 basis points' 1, 'thirty-nine week period' 1, 'forty week period' 1, '60.6%' 1, '40.6 million' 1. The sentence: 'Net sales decreased by $18.2 million, or 2.5% (2.7% in constant currency), for the Year To Date Period compared to the Prior Year YTD Period, with declines primarily in our Europe segment'. The basis note: 'the thirty-nine week period ended October 3, 2026 (\"Year To Date Period\") as compared to the forty week period ended October 4, 2025'. The filing gives no 39-week figure for 2025 and does not size the extra week. Carat Capital's arithmetic: 705.7 - 723.9 = -18.2; 980 - 705.7 = 274.3 and 990 - 705.7 = 284.3 for the outlook's remaining quarter, which is 13 weeks in a 52-week year. Gross margin and operating income are the filing's own Year To Date figures. Store count: 'reduced our store footprint by 30 stores (14.7%), since the end of the Prior Year Quarter'.",
+   "method": "Fossil's 10-Q, https://www.sec.gov/Archives/edgar/data/883569/000088356926000073/fosl-20261003.htm: door.py 06:02 EST 15 November 2026 returned 403, 4,819 bytes (EDGAR refuses that identity); curl with an identifying user agent at 06:02 EST returned 200, 2,319,968 bytes, the size of the shop desk's 03:51 copy. Text extracted to 197,743 bytes. Greps: '18.2 million' 1, '705.7' 1, '723.9' 1, '220 basis points' 1, 'thirty-nine week period' 1, 'forty week period' 1, '60.6%' 1, '40.6 million' 1. The sentence: 'Net sales decreased by $18.2 million, or 2.5% (2.7% in constant currency), for the Year To Date Period compared to the Prior Year YTD Period, with declines primarily in our Europe segment'. The basis note: 'the thirty-nine week period ended October 3, 2026 (\"Year To Date Period\") as compared to the forty week period ended October 4, 2025'. The filing gives no 39-week figure for 2025 and does not size the extra week. Carat Capital's arithmetic: 705.7 - 723.9 = -18.2; the outlook excludes currency effects, so subtracting reported sales is approximate: 980 - 705.7 = 274.3 and 990 - 705.7 = 284.3 on reported sales; on constant currency, 723.9 x (1 - 0.027) = 704.4, giving 275.6 and 285.6. Hence about $274m to $286m for the remaining quarter, 13 weeks in a 52-week year. Gross margin and operating income are the filing's own Year To Date figures. Store count: 'reduced our store footprint by 30 stores (14.7%), since the end of the Prior Year Quarter, including stores converted to franchises with the sale of our South Africa subsidiary'. The outlook: Fossil's 10 November 2026 release, EDGAR exhibit 99.1, curl with an identifying user agent 06:0x EST 5 December 2026, 200, 373,318 bytes: 'Worldwide net sales in the range of $980 million to $990 million' and 'Worldwide net sales and adjusted operating margin guidance exclude impacts from foreign currency'.",
    "prior": [
     {
      "date": "2026-11-11",
@@ -158909,7 +158921,15 @@
      "title": "Fossil Group, Inc., Form 10-Q for the quarter ended 3 October 2026 (SEC EDGAR)",
      "url": "https://www.sec.gov/Archives/edgar/data/883569/000088356926000073/fosl-20261003.htm",
      "published": "2026-11-12"
+    },
+    {
+     "title": "Fossil Group, Inc., third quarter 2026 results release and raised 2026 outlook (Exhibit 99.1, SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/883569/000088356926000069/q32026ex991.htm",
+     "published": "2026-11-10"
     }
+   ],
+   "corrections": [
+    "Corrected, 5 December 2026: What to watch subtracted reported 39-week sales from Fossil's outlook to imply a fourth quarter of $274.3m to $284.3m. The outlook, from Fossil's 10 November release, which this page did not cite, excludes currency effects, so the implied range is approximate: about $274m to $286m. A lead-in called the store effect 'closures'; Fossil's word is rationalisation, and its 30-store count includes stores converted to franchises. What was right as published: every reported figure."
    ]
   },
   "next": {
@@ -158928,7 +158948,7 @@
      "n": "CNY 8,320,000",
      "dir": "flat",
      "label": "Price realised",
-     "q": "basis not stated on the lot page",
+     "q": "includes premium, per the sale total",
      "src": 0
     },
     {
@@ -158965,11 +158985,11 @@
    },
    {
     "who": "If you consign to Shanghai:",
-    "text": "the lot was 21.5% of the sale total, if both share a basis."
+    "text": "the lot was 21.5% of the sale total, both with premium."
    },
    {
     "who": "What this is not:",
-    "text": "a measured miss. The lot page does not say whether the price includes the premium."
+    "text": "a hammer price. Christie's lot prices include the premium."
    }
   ],
   "visual": {
@@ -158985,7 +159005,7 @@
     [
      "Price realised",
      "CNY 8,320,000",
-     "not stated on the lot page"
+     "with premium: the sale's 27 lot prices sum to its total"
     ],
     [
      "Low estimate",
@@ -159021,8 +159041,8 @@
       "text": "The lot made CNY 8,320,000, or CNY 8.32m, against a low estimate of CNY 8,600,000. Christie's says its estimates exclude the buyer's premium."
      },
      {
-      "lead": "Under estimate, either basis.",
-      "text": "If the price includes the premium, the winning bid was lower still. If it excludes the premium, the bid itself fell short of the low estimate."
+      "lead": "Premium included, bid lower.",
+      "text": "The sale page's 27 lot prices sum to its CNY 38,620,160 total, which Christie's defines as hammer plus premium. So the price includes the premium, and the winning bid was lower still."
      }
     ]
    },
@@ -159043,16 +159063,16 @@
   "watch": [
    {
     "when": "From 15 November 2026",
-    "what": "A Christie's results release for the Shanghai sale. The test: whether it states that lot prices include the premium."
+    "what": "A Christie's results release for the Shanghai sale. The test: whether it gives a hammer price for lot 30."
    }
   ],
   "depth": {
-   "reverse": "If Christie's states the price excludes the premium, the buyer paid more than CNY 8,600,000 once fees are added, and the lot cleared its low estimate in cost.",
+   "reverse": "Only a Christie's statement that its lot prices exclude the premium would change this, and its own sale total rules that out.",
    "built": {
     "title": "Price realised and the estimate",
-    "text": "Christie's estimates exclude the buyer's premium, and its sale totals are hammer price plus premium, per its own sale page. The lot page prints a price realised without naming its basis."
+    "text": "Christie's estimates exclude the buyer's premium, and its sale totals are hammer price plus premium, per its own sale page. The lot page prints a price realised without naming its basis; the sale page's lot prices sum to its premium-inclusive total, which settles it."
    },
-   "method": "Christie's lot page, https://www.christies.com/en/lot/lot-6610247, door.py 06:02 EST 15 November 2026, 200, 116,994 bytes: '8,320,000' 1 hit, '8,600,000' 1, '18,000,000' 1, '90.80' 2, 'Light Brown' 1, 'VS2' 1, '\"lot_id_txt\":\"30\"' 1; page data '\"price_realised_txt\":\"CNY 8,320,000\"' and '\"estimate_txt\":\"CNY 8,600,000 – CNY 18,000,000\"'; tooltip 'Estimates do not reflect the final hammer price and do not include buyer's premium'. The name is in the lot title in capitals ('STARLIGHT'), so a case-sensitive grep for 'Starlight' reads 0 on this page. Sale page, https://www.christies.com/en/auction/auction-31225, 200, 149,898 bytes: '\"auction_total\":{\"total\":\"38,620,160\"' 1 hit; tooltip 'Sales totals are hammer price plus buyer's premium.' Carat Capital's arithmetic: 8,320,000/8,600,000 = 0.967, not printed as a percentage because the two may be on different bases; 8,320,000/38,620,160 = 0.2154, so 21.5% on a common basis. The sale page's introduction calls the necklace 'a masterwork' showcasing 90.80 carats of coloured diamonds; the GIA line on the lot page grades the centre stone Light Brown.",
+   "method": "Christie's lot page, https://www.christies.com/en/lot/lot-6610247, door.py 06:02 EST 15 November 2026, 200, 116,994 bytes: '8,320,000' 1 hit, '8,600,000' 1, '18,000,000' 1, '90.80' 2, 'Light Brown' 1, 'VS2' 1, '\"lot_id_txt\":\"30\"' 1; page data '\"price_realised_txt\":\"CNY 8,320,000\"' and '\"estimate_txt\":\"CNY 8,600,000 – CNY 18,000,000\"'; tooltip 'Estimates do not reflect the final hammer price and do not include buyer's premium'. The name is in the lot title in capitals ('STARLIGHT'), so a case-sensitive grep for 'Starlight' reads 0 on this page. Sale page, https://www.christies.com/en/auction/auction-31225, 200, 149,898 bytes: '\"auction_total\":{\"total\":\"38,620,160\"' 1 hit; tooltip 'Sales totals are hammer price plus buyer's premium.' Carat Capital's arithmetic: 8,320,000/8,600,000 = 0.967, not printed as a percentage because the two may be on different bases; 8,320,000/38,620,160 = 0.2154, so 21.5% on a common basis. The sale page's introduction calls the necklace 'a masterwork' showcasing 90.80 carats of coloured diamonds; the GIA line on the lot page grades the centre stone Light Brown. Added 5 December 2026: the sale page's 27 'price_realised_txt' values, read from the same 149,898 saved bytes, sum to 38,620,160, the auction_total, to the yuan (Carat Capital's sum, lot by lot). The 2013 sale: Christie's lot page https://www.christies.com/en/lot/lot-5749782, door.py 06:01 EST 5 December 2026, 200, 104,419 bytes: '\"price_realised_txt\":\"HKD 28,120,000\"' 1 hit, 'HKD 24,000,000 – HKD 35,000,000' 1, '\"start_date\":\"2013-11-26T05:30Z\"' 1, 'Lot 1978' 1, '90.80' 3, '2145977638' 1; the 2026 lot page's Provenance line reads 'Christie's Hong Kong, 26 November 2013, Lot 1978' and carries the same GIA report number. The 2013 page's only 'premium' strings are the calculator label, so it does not state its price basis either. No currency conversion is printed: no HKD and CNY rates were sourced for the two dates.",
    "prior": [
     {
      "date": "2026-11-14",
@@ -159070,7 +159090,16 @@
      "title": "Christie's, Luxury Evening Sale, Shanghai, 13 November 2026 (sale page)",
      "url": "https://www.christies.com/en/auction/auction-31225",
      "published": "2026-11-13"
+    },
+    {
+     "title": "Christie's, the 'Starlight' necklace by William Goldberg, lot 1978, Magnificent Jewels, Hong Kong, 26 November 2013 (lot page)",
+     "url": "https://www.christies.com/en/lot/lot-5749782",
+     "published": "2013-11-26"
     }
+   ],
+   "corrections": [
+    "Corrected, 5 December 2026: this page said the lot page does not state whether the CNY 8,320,000 includes the buyer's premium, and left the basis open. The sale page it cited settles it: the 27 lot prices sum to the CNY 38,620,160 total Christie's defines as hammer plus premium. The price includes the premium; the 'if it excludes' reading is removed. What was right as published: every figure, and the headline.",
+    "Added, 5 December 2026: the same necklace, by GIA report 2145977638, sold at Christie's Hong Kong on 26 November 2013, lot 1978, for HKD 28,120,000 against an estimate of HKD 24,000,000 to HKD 35,000,000. That lot page does not state its price basis. No conversion between the two currencies is printed, because no rate was sourced for either date."
    ]
   },
   "next": {
