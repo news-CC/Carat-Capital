@@ -1,10 +1,40 @@
 {
- "updated": "12 Oct 2026",
+ "updated": "8 Aug 2026",
  "intro": "Eight weeks of the trade, kept the way a ledger should be kept — dated, sourced, and in one place. New entries are added at the top each week; the quarter's running numbers live in the Almanac below.",
  "weeks": [
   {
    "label": "From August 20, newest first",
    "entries": [
+    {
+     "d": "gold-metals",
+     "h": "The Almanac's date was later than its tables",
+     "t": "Corrected 6 December 2026: almanac.html read 'Updated 12 Oct 2026'. Its six tables have not changed since the file holding them was first published on 8 August 2026, so the page now reads 'Updated 8 Aug 2026'. No figure changed.",
+     "s": "Carat Capital, almanac.html"
+    },
+    {
+     "d": "auctions",
+     "h": "Christie's totals include premium",
+     "t": "Corrected 6 December 2026: christies-silver-sale-totals-30-9m-led-by-a-12-1m-tureen.html (No. 114) said the release did not state a premium basis and left open whether the totals exclude buyer's premium. Christie's sale pages for both parts say totals are hammer price plus buyer's premium. What was right as published: every figure.",
+     "s": "Carat Capital, a-christies-silver-sale-totals-30-9m-led-by-a-12-1m-tureen.html"
+    },
+    {
+     "d": "gemstones",
+     "h": "Kagem's May auction was not in London",
+     "t": "Corrected 6 December 2026: emeralds-hold-at-146.html, gemfields-covers-the-ruby.html and kagem-comes-to-jaipur.html said Kagem's May 2026 higher-quality emerald auction was held in London. Gemfields' 22 May announcement says lots were viewed in Bangkok and bid online. The Jaipur page's headline, dek and argument are rewritten. What was right as published: every figure.",
+     "s": "Carat Capital, a-emeralds-hold-at-146.html"
+    },
+    {
+     "d": "retail-tech",
+     "h": "Signet's bridal total includes a closed brand",
+     "t": "Corrected 6 December 2026: signet-same-store-sales-fall-2-2-percent-as-bridal-softens.html (No. 114) gave bridal's 7.5% fall without saying the total includes James Allen, at nothing in Q3 against $27.8m a year earlier per the 10-Q's brand table. The page now says so. What was right as published: every figure.",
+     "s": "Carat Capital, a-signet-same-store-sales-fall-2-2-percent-as-bridal-softens.html"
+    },
+    {
+     "d": "watches",
+     "h": "Five method notes paraphrased",
+     "t": "Corrected 6 December 2026: the method notes of fossil-year-to-date-sales-fall-2-5-percent-over-a-period-one-week-shorter.html, lbma-adds-fujian-jinyudeshang-refinery-to-gold-good-delivery-list.html, swiss-watch-exports-rise-9-1-percent-in-october-for-a-fifth-month.html, gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat.html, signet-same-store-sales-fall-2-2-percent-as-bridal-softens.html and christies-silver-sale-totals-30-9m-led-by-a-12-1m-tureen.html quoted source passages of 15 words or more. They are paraphrased with the document named. What was right as published: every figure.",
+     "s": "Carat Capital, a-fossil-year-to-date-sales-fall-2-5-percent-over-a-period-one-week-shorter.html"
+    },
     {
      "d": "diamonds",
      "h": "A sub-head stated GJEPC's context as fact",
@@ -1352,7 +1382,7 @@
     {
      "d": "gemstones",
      "h": "Kagem shows rough emeralds at the 13th India Rough Gemstones Sourcing Show in Jaipur, nineteen days and no published price",
-     "t": "The Gem and Jewellery Export Promotion Council's release of 25 August 2026 records the 13th India Rough Gemstones Sourcing Show opening in Jaipur on 24 August and running to 11 September, a nineteen-day window. Kagem Mining Ltd of Zambia is named as showing rough emeralds, and is the only source-country miner named. The council puts attendance at more than 60 Indian coloured-gemstone manufacturers, its own count and not independently audited. R.K. Chandan, Commissioner of Customs at Jaipur, was chief guest, with Jeevan Ram Dhaka, Assistant Commissioner of Customs at ACC Jaipur, Yogendra Garg, the council's regional chairman for Rajasthan, and D.P. Khandelwal, convener of its coloured gemstones panel. The stated purpose is to let Indian manufacturers buy rough at source without travelling abroad. Kagem is Gemfields' Zambian emerald mine, 75% owned with the Industrial Development Corporation of Zambia holding the rest; its higher-quality rough auction held in London across May took $26.8 million, clearing 36 of 37 lots and 183,385 of 185,135 carats at an average $146.08 a carat, as this paper reported on 24 July, and Gemfields took $102.9 million from auctions across the first half of 2026, up 72%, as reported here on 31 July. No value, carat weight, lot count, sale mechanism or result has been published for the Jaipur show, which does not close until 11 September.",
+     "t": "The Gem and Jewellery Export Promotion Council's release of 25 August 2026 records the 13th India Rough Gemstones Sourcing Show opening in Jaipur on 24 August and running to 11 September, a nineteen-day window. Kagem Mining Ltd of Zambia is named as showing rough emeralds, and is the only source-country miner named. The council puts attendance at more than 60 Indian coloured-gemstone manufacturers, its own count and not independently audited. R.K. Chandan, Commissioner of Customs at Jaipur, was chief guest, with Jeevan Ram Dhaka, Assistant Commissioner of Customs at ACC Jaipur, Yogendra Garg, the council's regional chairman for Rajasthan, and D.P. Khandelwal, convener of its coloured gemstones panel. The stated purpose is to let Indian manufacturers buy rough at source without travelling abroad. Kagem is Gemfields' Zambian emerald mine, 75% owned with the Industrial Development Corporation of Zambia holding the rest; its higher-quality rough auction, viewed in Bangkok and bid online across May, took $26.8 million, clearing 36 of 37 lots and 183,385 of 185,135 carats at an average $146.08 a carat, as this paper reported on 24 July, and Gemfields took $102.9 million from auctions across the first half of 2026, up 72%, as reported here on 31 July. No value, carat weight, lot count, sale mechanism or result has been published for the Jaipur show, which does not close until 11 September.",
      "s": "GJEPC release, 25 August 2026; Carat Capital, 24 and 31 July 2026"
     },
     {
