@@ -160019,7 +160019,7 @@
     "title": "Same-store sales",
     "text": "Signet's same-store sales include physical stores and e-commerce. The third-quarter figure excludes James Allen and Blue Nile, because James Allen was repositioned into Blue Nile in May, the 10-Q says."
    },
-   "method": "Signet release (Exhibit 99.1), EDGAR, saved by the Bureau with an identifying user agent at 04:31 EST 5 December 2026, 482,962 bytes, text 37,802 bytes; Form 10-Q, 2,336,646 bytes, text 204,429 bytes. Both read by me in those saved bytes. Release greps: '1,346.3' 3, '1,391.8' 2, '(2.2)' 2, '38.7' 1, '140 basis' 1, '21 million' 1, '12 million more' 1, '6.8 billion' 1, '6.9 billion' 1, '11.20' 1, '11.85' 1, '10.45' 1, '12.15' 1, 'softening' 1. Dateline 'HAMILTON, Bermuda, December 2, 2026'. Guidance table, updated against previous: total sales $6.7 to $6.8 billion against $6.7 to $6.9 billion; same-store sales (0.5%) to +1.2% against flat to +2.5%; adjusted diluted EPS $11.20 to $11.85 against $10.45 to $12.15. Fourth quarter: total sales $2.25 to $2.35 billion, same-store sales (3.0%) to +2.0%. 10-Q category table, Bridal row: North America 564.5, International 27.2, total 591.7, against 611.3, 28.7 and 640.0; Fashion 434.5 against 459.2, Watches 78.9 against 73.9, Services 193.2 against 185.6. The 10-Q says third-quarter same-store sales excluded James Allen and Blue Nile, after James Allen moved into Blue Nile in May. Its brand table, James Allen row: no sales in Q3 against 27.8 a year earlier; its sales discussion says totals were 'negatively impacted by the decommissioning of the James Allen website' (9 words). The filing does not split James Allen by category. Carat Capital's arithmetic: 591.7/640.0 = 0.9245, 7.5% lower; 434.5/459.2 = 0.9462, 5.4% lower; 78.9/73.9 = 1.0677, 6.8% higher; 193.2/185.6 = 1.0409, 4.1% higher; 1,346.3/1,391.8 = 0.9673, 3.3% lower. EPS midpoints: (11.20 + 11.85)/2 = 11.525 against (10.45 + 12.15)/2 = 11.30, 22.5 cents higher. Signet gives no bridal same-store figure, units or lab-grown share; none is printed. Nine-month same-store sales were +0.7% (release table). The chief executive's Black Friday comment gives no figure.",
+   "method": "Signet release (Exhibit 99.1), EDGAR, saved by the Bureau with an identifying user agent at 04:31 EST 5 December 2026, 482,962 bytes, text 37,802 bytes; Form 10-Q, 2,336,646 bytes, text 204,429 bytes. Both read by me in those saved bytes. Release greps: '1,346.3' 3, '1,391.8' 2, '(2.2)' 2, '38.7' 1, '140 basis' 1, '21 million' 1, '12 million more' 1, '6.8 billion' 1, '6.9 billion' 1, '11.20' 1, '11.85' 1, '10.45' 1, '12.15' 1, 'softening' 1. Dateline 'HAMILTON, Bermuda, December 2, 2026'. Guidance table, updated against previous: total sales $6.7 to $6.8 billion against $6.7 to $6.9 billion; same-store sales (0.5%) to +1.2% against flat to +2.5%; adjusted diluted EPS $11.20 to $11.85 against $10.45 to $12.15. Fourth quarter: total sales $2.25 to $2.35 billion, same-store sales (3.0%) to +2.0%. 10-Q category table, Bridal row: North America 564.5, International 27.2, total 591.7, against 611.3, 28.7 and 640.0; Fashion 434.5 against 459.2, Watches 78.9 against 73.9, Services 193.2 against 185.6. The 10-Q says third-quarter same-store sales excluded James Allen and Blue Nile, after James Allen moved into Blue Nile in May. Its brand table, James Allen row: no sales in Q3 against 27.8 a year earlier; its sales discussion says totals were 'negatively impacted by the decommissioning of the James Allen website' (10 words). The filing does not split James Allen by category. Carat Capital's arithmetic: 591.7/640.0 = 0.9245, 7.5% lower; 434.5/459.2 = 0.9462, 5.4% lower; 78.9/73.9 = 1.0677, 6.8% higher; 193.2/185.6 = 1.0409, 4.1% higher; 1,346.3/1,391.8 = 0.9673, 3.3% lower. EPS midpoints: (11.20 + 11.85)/2 = 11.525 against (10.45 + 12.15)/2 = 11.30, 22.5 cents higher. Signet gives no bridal same-store figure, units or lab-grown share; none is printed. Nine-month same-store sales were +0.7% (release table). The chief executive's Black Friday comment gives no figure.",
    "prior": [
     {
      "date": "2026-10-18",
@@ -160051,6 +160051,724 @@
   "next": {
    "slug": "signet-comps-up-sales-down",
    "why": "The quarter before, when same-store sales still rose 2.2%."
+  }
+ },
+ "movado-third-quarter-operating-income-rises-46-percent-to-17-1m": {
+  "v": 3,
+  "kicker": "Watch results",
+  "figures": {
+   "asof": "Movado Group Form 10-Q, filed 24 November 2026 · three months to 31 October 2026 (Q3 FY27) against the same months of 2025 · US dollars",
+   "cells": [
+    {
+     "n": "$17.1m",
+     "dir": "up",
+     "label": "Operating income",
+     "q": "from $11.7m a year earlier",
+     "src": 0
+    },
+    {
+     "n": "$198.3m",
+     "dir": "up",
+     "label": "Net sales",
+     "q": "Q3, +6.5%, from $186.1m",
+     "src": 0
+    },
+    {
+     "n": "56.4%",
+     "dir": "up",
+     "label": "Gross margin",
+     "q": "Q3 share of net sales, from 54.3%",
+     "src": 0
+    },
+    {
+     "n": "$5.0m",
+     "dir": "flat",
+     "label": "Early shipments",
+     "q": "approximately, per the 10-Q",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Operating income rose.",
+   "text": "Movado's operating income rose 46% to $17.1m in its third quarter, from $11.7m a year earlier. Third-quarter net sales rose, helped by shipments that came earlier than planned."
+  },
+  "means": [
+   {
+    "who": "If you hold Movado:",
+    "text": "about $5.0m of third-quarter net sales is timing, the 10-Q says: shipments that came earlier than planned."
+   },
+   {
+    "who": "If you stock its licensed brands:",
+    "text": "licensed-brand net sales rose 8.3% in the watch segment, against 5.0% for its owned brands."
+   },
+   {
+    "who": "What this is not:",
+    "text": "the EBEL sale. The 10-Q expects it to close in the fourth quarter."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Movado, third quarter against a year earlier",
+   "asof": "Form 10-Q, statement of operations · three months to 31 October · $ million",
+   "cols": [
+    "Line",
+    "Q3 FY27",
+    "Q3 FY26",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Net sales",
+     "198.3",
+     "186.1",
+     "+6.5%"
+    ],
+    [
+     "Gross profit",
+     "111.8",
+     "101.1",
+     "+10.6%"
+    ],
+    [
+     "Selling and admin costs",
+     "94.6",
+     "89.3",
+     "+5.9%"
+    ],
+    [
+     "Operating income",
+     "17.1",
+     "11.7",
+     "+46.2%"
+    ],
+    [
+     "Net income attributable to Movado Group",
+     "12.9",
+     "9.6",
+     "+34.1%"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> Movado Group Form 10-Q, filed 24 November 2026, figures in thousands rounded to millions. <b>Change</b> Carat Capital's division of the 10-Q's thousands.",
+   "plate": "CC/2026/384"
+  },
+  "sections": [
+   {
+    "h": "Early shipments lifted sales.",
+    "p": [
+     {
+      "lead": "Some shipments came early.",
+      "text": "Net sales were $198.3m against $186.1m. About $5.0m was customer shipments that came earlier than planned, the 10-Q says."
+     },
+     {
+      "lead": "US sales led.",
+      "text": "US watch and accessory sales rose 17.6% to $63.7m, on wholesale demand and sales mix. International sales rose 2.5%."
+     }
+    ]
+   },
+   {
+    "h": "Mix widened the gross margin.",
+    "p": [
+     {
+      "lead": "Mix added margin.",
+      "text": "Gross margin was 56.4% of sales against 54.3%. Movado credits a favourable sales mix, partly offset by fixed and shipping costs."
+     },
+     {
+      "lead": "Marketing cost more.",
+      "text": "Selling and administrative costs rose 5.9% to $94.6m, led by $5.4m more marketing spend."
+     }
+    ]
+   },
+   {
+    "h": "EBEL sale expected in Q4.",
+    "p": [
+     {
+      "lead": "Q4 closing expected.",
+      "text": "Movado agreed in October to sell 95% of EBEL for about $66.5m. The 10-Q expects the deal to close in the fourth quarter.",
+      "links": {
+       "sell 95% of EBEL": "a-sixty-six-five-for-ninety-five-of-ebel.html"
+      }
+     },
+     {
+      "lead": "Nine months rose.",
+      "text": "Nine-month operating income was $39.0m against $16.0m a year earlier, the 10-Q shows.",
+      "links": {
+       "Nine-month operating income": "a-twenty-one-nine-million-at-movado.html"
+      }
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Fourth quarter, to 31 January 2027",
+    "what": "Movado's next quarterly results. The test: whether sales hold without the $5.0m of early shipments."
+   },
+   {
+    "when": "Fourth quarter FY27",
+    "what": "Movado expects the EBEL sale to close, at about $66.5m for 95%. The test: whether the price moves at closing."
+   }
+  ],
+  "depth": {
+   "reverse": "If fourth-quarter sales fall by more than the $5.0m that shipped early, the third quarter's gain was timing, not demand.",
+   "built": {
+    "title": "Operating income",
+    "text": "Gross profit less selling, general and administrative costs, before other income, interest and tax. Movado's segment table splits the $17.1m into $14.5m from watch and accessory brands and $2.6m from company stores."
+   },
+   "method": "Movado Group Form 10-Q for the three months to 31 October 2026, EDGAR, saved by the Bureau with an identifying user agent at 04:3x EST 6 December 2026, 3,591,683 bytes, text 174,965 characters, read by me in those bytes. EDGAR filing index, curl with an identifying user agent 06:4x EST 6 December 2026, 200, 10,058 bytes: Filing Date 2026-11-24, Accepted 2026-11-24 09:50:00. Greps: '198,292' 7, '186,132' 7, '17,140' 2, '11,725' 2, '111,771' 2, '101,056' 2, '94,631' and '89,331' each 2, '56.4%' 1, '54.3%' 1, '12,853' 2, '9,583' 2. Statement of operations, thousands: net sales 198,292 against 186,132; gross profit 111,771 against 101,056; selling, general and administrative 94,631 against 89,331; operating income 17,140 against 11,725; nine months 39,033 against 16,023; net income attributable to Movado 12,853 against 9,583. The 10-Q says net sales 'included approximately $5.0 million of customer shipments that occurred earlier than originally anticipated' (13 words). Segment text: US watch and accessory sales $63.7m, up 17.6%; International $111.3m, up 2.5%; licensed brands up 8.3%, owned brands up 5.0%; marketing up $5.4m; segment operating income 14,531 and 2,609. EBEL, Note 3: agreement effective 5 October 2026, about $66.5m for 95%, close expected in the fourth quarter of fiscal 2027. Carat Capital's arithmetic: 198,292/186,132 = 1.0653, 6.5% higher; 17,140/11,725 = 1.4618, 46.2% higher, 46% in the headline; 111,771/101,056 = 1.1060; 94,631/89,331 = 1.0593; 12,853/9,583 = 1.3412. 39,033 less 17,140 = 21,893, equal to the first-half operating income reported here on 4 September. The 10-Q carries no sales forecast: 'outlook' returns 0 hits in its text, and its 10 'guidance' hits are accounting standards.",
+   "prior": [
+    {
+     "date": "2026-10-09",
+     "slug": "sixty-six-five-for-ninety-five-of-ebel",
+     "claim": "Movado agreed to sell 95% of EBEL for $66.5m, keeping 5%."
+    },
+    {
+     "date": "2026-09-04",
+     "slug": "twenty-one-nine-million-at-movado",
+     "claim": "First-half operating income rose 409% to $21.9m."
+    },
+    {
+     "date": "2026-08-27",
+     "slug": "the-same-figure-the-other-way",
+     "claim": "Movado's second-quarter sales rose 4.9%, the figure by which Fossil's fell."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Movado Group, Form 10-Q for the quarter ended 31 October 2026 (EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/72573/000119312526473574/mov-20261031.htm",
+     "published": "2026-11-24T09:50:00-05:00"
+    },
+    {
+     "title": "EDGAR filing index, accession 0001193125-26-473574",
+     "url": "https://www.sec.gov/Archives/edgar/data/72573/000119312526473574/0001193125-26-473574-index.htm",
+     "published": "2026-11-24"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "twenty-one-nine-million-at-movado",
+   "why": "The first half this quarter extends: $21.9m of operating income to July."
+  }
+ },
+ "phillips-hong-kong-watch-sale-totals-hk-601-2m-all-325-lots-sold": {
+  "v": 3,
+  "kicker": "Watch auction",
+  "figures": {
+   "asof": "Phillips in Association with Bacs & Russo, release, Hong Kong, 22 November 2026 · The Hong Kong Watch Auction: XXIII, 21 and 22 November · prices include buyer's premium",
+   "cells": [
+    {
+     "n": "HK$601.2m",
+     "dir": "flat",
+     "label": "Sale total",
+     "q": "US$76.7m at Phillips' rate",
+     "src": 0
+    },
+    {
+     "n": "325 of 325",
+     "dir": "flat",
+     "label": "Lots sold",
+     "q": "100% by lot and value",
+     "src": 0
+    },
+    {
+     "n": "HK$34.2m",
+     "dir": "flat",
+     "label": "Top lot",
+     "q": "Patek Philippe ref. 2499",
+     "src": 0
+    },
+    {
+     "n": "19",
+     "dir": "flat",
+     "label": "Lots over US$1m",
+     "q": "an Asian record, Phillips says",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Every lot sold.",
+   "text": "Phillips sold all 325 lots of its Hong Kong Watch Auction XXIII on 21 and 22 November for HK$601.2m. It calls this the first watch auction in Asia past HK$600m."
+  },
+  "means": [
+   {
+    "who": "If you consign independents:",
+    "text": "Mark Cho's Journe Résonance made HK$20,562,500, 1.71 times its high estimate, Phillips says."
+   },
+   {
+    "who": "If you price vintage Patek:",
+    "text": "a Patek Philippe reference 2499 First Series made HK$34.2m, the sale's top lot."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a hammer total. Phillips' prices include buyer's premium."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The top four lots and the total",
+   "asof": "Phillips release, 22 November 2026 · prices include buyer's premium · US$ at Phillips' rate, HK$1 = US$0.1276",
+   "cols": [
+    "Lot",
+    "HK$",
+    "US$"
+   ],
+   "rows": [
+    [
+     "Patek Philippe ref. 2499 First Series, yellow gold",
+     "34,175,000",
+     "4,360,730"
+    ],
+    [
+     "F.P. Journe Tourbillon Souverain, platinum",
+     "28,730,000",
+     "3,665,948"
+    ],
+    [
+     "Patek Philippe ref. 1518R, pink gold",
+     "25,100,000",
+     "3,202,760"
+    ],
+    [
+     "F.P. Journe Résonance RT, Mark Cho",
+     "20,562,500",
+     "2,623,711"
+    ],
+    [
+     "Sale total, 325 lots",
+     "601,225,900",
+     "76,716,425"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Phillips release, 22 November 2026, figures as printed. Lots are those Phillips names; it does not rank the full sale.",
+   "plate": "CC/2026/386"
+  },
+  "sections": [
+   {
+    "h": "Patek and Journe led.",
+    "p": [
+     {
+      "lead": "A 2499 led.",
+      "text": "A Patek Philippe reference 2499 First Series in yellow gold sold for HK$34,175,000. A Journe Tourbillon Souverain in platinum followed at HK$28,730,000."
+     },
+     {
+      "lead": "The Résonance beat estimate.",
+      "text": "Mark Cho's Journe Résonance sold for HK$20,562,500, against an estimate of HK$6m to HK$12m.",
+      "links": {
+       "an estimate of HK$6m to HK$12m": "a-phillips-puts-six-to-twelve-million-on-a-journe.html"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Bidders from 70 countries and regions.",
+    "p": [
+     {
+      "lead": "Bidders registered widely.",
+      "text": "Phillips counts 1,800 registered bidders from 70 countries and regions."
+     },
+     {
+      "lead": "20% of bidders new.",
+      "text": "Collectors under 40 were 35% of participants, and 20% of bidders were new to Phillips, the house says."
+     },
+     {
+      "lead": "Records, per Phillips.",
+      "text": "Phillips says 19 lots above US$1m is a record for any auction house in Asia. It says the total beat its full-year 2025 Asian watch total, which the release does not print."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "7 December 2026",
+    "what": "Sotheby's New York sale of 30 watches, which it expects to make more than $9m. The test: whether a sale outside Asia also sells every lot."
+   }
+  ],
+  "depth": {
+   "reverse": "If Phillips' next Hong Kong watch sale sells well under 100% by lot, this result was one consignment list's strength, not the market's.",
+   "built": {
+    "title": "Sold by lot, sold by value",
+    "text": "Phillips prints both at 100%: every lot offered found a buyer. Its prices achieved include the hammer price plus buyer's premium; its estimates do not, so a price over a high estimate includes the premium."
+   },
+   "method": "Phillips release PDF, door.py 06:3x EST 6 December 2026, 200, 556,366 bytes, identical by cmp to the Bureau's 04:3x copy; text extracted with PDFKit, 13,188 bytes. Greps: '601,225,900' 1, '76,716,425' 1, '34,175,000' 2, '28,730,000' 3, '25,100,000' 1, '20,562,500' 1, '1,800' 2, 'Lots Sold: 325 | Lots Offered: 325' 1, 'HK$1 = US$0.1276' 1. Its footnote: 'prices achieved include the hammer price plus buyer's premium' (9 words). The Asian record Phillips names belongs to the 19 lots above US$1m, not to the total; for the total Phillips says it is the first watch auction in Asia past HK$600m and the most valuable staged in the region. Its comparison with its full-year 2025 Asian watch total carries no figure: '2025' appears 6 times in the text, once in that headline line with no number beside it, and five times in lines on its Geneva sales and its worldwide 2025 watch total, above $290 million. Carat Capital's arithmetic: 601,225,900 x 0.1276 = 76,716,425; 20,562,500/12,000,000 = 1.71, Phillips' multiple, on the HK$12m high estimate reported here on 21 October. No prior Asian record was traced by Carat Capital.",
+   "prior": [
+    {
+     "date": "2026-11-08",
+     "slug": "phillips-geneva-sells-a-journe-at-chf-8-68m",
+     "claim": "Phillips Geneva sold a Journe at CHF 8.68m and a Patek at CHF 6.27m."
+    },
+    {
+     "date": "2026-10-21",
+     "slug": "phillips-puts-six-to-twelve-million-on-a-journe",
+     "claim": "Phillips estimated Mark Cho's Journe Résonance at HK$6m to HK$12m."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Phillips, The Hong Kong Watch Auction: XXIII results (press release, PDF)",
+     "url": "https://dist.phillips.com/content/web/press/PHILLIPS-SETS-HISTORIC-NEW-BENCHMARK-WITH-THE-MOST-VALUABLE-WATCH-AUCTION-EVER-HELD-IN-ASIA-_1dhj2250.pdf",
+     "published": "2026-11-22"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "phillips-puts-six-to-twelve-million-on-a-journe",
+   "why": "The October preview of this sale's Journe, estimated at HK$6m to HK$12m."
+  }
+ },
+ "shanghai-gold-exchange-admits-goldman-sachs-international-and-luk-fook": {
+  "v": 3,
+  "kicker": "Gold exchange",
+  "figures": {
+   "asof": "Shanghai Gold Exchange notice, 3 December 2026 · read in Chinese",
+   "cells": [
+    {
+     "n": "2",
+     "dir": "up",
+     "label": "Admitted",
+     "q": "as international members",
+     "src": 0
+    },
+    {
+     "n": "2",
+     "dir": "down",
+     "label": "Withdrawn",
+     "q": "a bank branch, a Hong Kong firm",
+     "src": 0
+    },
+    {
+     "n": "3 Dec",
+     "dir": "flat",
+     "label": "Notice date",
+     "q": "signed by the exchange",
+     "src": 0
+    },
+    {
+     "n": "2 Sep",
+     "dir": "flat",
+     "label": "Prior admission",
+     "q": "Chow Tai Seng's Hong Kong arm",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Two joined, two left.",
+   "text": "The Shanghai Gold Exchange admitted Goldman Sachs International and Hong Kong's Luk Fook Group as international members on 3 December. Bank of Tianjin's Shanghai branch and Qinjin International of Hong Kong withdrew."
+  },
+  "means": [
+   {
+    "who": "If you buy from Luk Fook:",
+    "text": "its group now holds exchange membership, as Chow Tai Seng says its Hong Kong arm has since September."
+   },
+   {
+    "who": "If you track Shanghai's members:",
+    "text": "a global bank joined and a mainland bank branch left on the same notice."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a trade or a volume. The notice gives neither."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Who joined and who left",
+   "asof": "Shanghai Gold Exchange notice, 3 December 2026 · names as printed",
+   "cols": [
+    "Firm",
+    "As named in the notice",
+    "Decision"
+   ],
+   "rows": [
+    [
+     "Goldman Sachs International",
+     "Goldman Sachs International",
+     "Admitted"
+    ],
+    [
+     "Luk Fook Group, Hong Kong",
+     "香港六福集团有限公司",
+     "Admitted"
+    ],
+    [
+     "Bank of Tianjin, Shanghai branch",
+     "天津银行股份有限公司上海分行",
+     "Withdrew"
+    ],
+    [
+     "Qinjin International, Hong Kong",
+     "香港秦金国际有限公司",
+     "Withdrew"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Shanghai Gold Exchange notice, 3 December 2026. English names are Carat Capital's renderings, except Goldman Sachs International, which the notice prints in English.",
+   "plate": "CC/2026/387"
+  },
+  "sections": [
+   {
+    "h": "A bank and a jeweller join.",
+    "p": [
+     {
+      "lead": "A bank joined.",
+      "text": "The notice names Goldman Sachs International, in English, as a new international member."
+     },
+     {
+      "lead": "A jeweller joined.",
+      "text": "The second is Luk Fook Group of Hong Kong. It follows Chow Tai Seng's Hong Kong arm, whose filing of 2 September reported its admission.",
+      "links": {
+       "Chow Tai Seng's Hong Kong arm": "a-an-international-member-in-hong-kong.html"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Two members leave.",
+    "p": [
+     {
+      "lead": "Two withdrew.",
+      "text": "The exchange agreed to the withdrawal of Bank of Tianjin's Shanghai branch and of Qinjin International of Hong Kong."
+     },
+     {
+      "lead": "No reasons given.",
+      "text": "The notice runs to three sentences. It gives no reason, volume or trading start date."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date set",
+    "what": "Statements from Luk Fook or Goldman Sachs. The test: whether either says when it will trade on the exchange."
+   }
+  ],
+  "depth": {
+   "reverse": "If either firm says the membership sits with a unit that has no plan to trade, the admission is paperwork, not access.",
+   "built": {
+    "title": "The notice",
+    "text": "The exchange tells its members of admissions and withdrawals by notice. This one, signed and dated 3 December 2026, agrees two admissions and two withdrawals in one decision, after the exchange's review."
+   },
+   "method": "Shanghai Gold Exchange notice, door.py 06:3x EST 6 December 2026, 200, 44,629 bytes, identical by cmp to the Bureau's 04:3x copy, read in Chinese. Greps: '高盛' 1 (title), '六福' 1, '天津银行' 2, '秦金' 1, '2026-12-03' 1. The body says the exchange, after review, agrees to admit Goldman Sachs International and 香港六福集团有限公司 as international members, and agrees to the withdrawal of 天津银行股份有限公司上海分行 and 香港秦金国际有限公司; it is signed '上海黄金交易所 2026年12月3日'. Body length: three sentences, the third being 特此通知, 'hereby notified'; the notice's only figures are its dates. English renderings of the three Chinese names are Carat Capital's. The Bureau's Google News searches in English for the admission returned no item on it (53 and 6 items, 04:3x EST 6 December 2026); wire services were not searched, so no claim of being first is made. The September admission is from Chow Tai Seng's filing 2026-043, reported here on 5 September.",
+   "prior": [
+    {
+     "date": "2026-10-27",
+     "slug": "shanghai-gold-exchange-volume-up-7-6-percent-to-5064-tonnes",
+     "claim": "Exchange volume rose 7.6% on the year to 5,064.6 tonnes in September."
+    },
+    {
+     "date": "2026-09-05",
+     "slug": "an-international-member-in-hong-kong",
+     "claim": "Chow Tai Seng's Hong Kong arm joined as an international member."
+    }
+   ],
+   "sources": [
+    {
+     "title": "上海黄金交易所, 关于吸收高盛国际等两家机构入会和终止天津银行股份有限公司上海分行等两家国际会员资格的通知 (notice, 3 December 2026)",
+     "url": "https://www.sge.com.cn/jjsnotice/10007697",
+     "published": "2026-12-03"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "an-international-member-in-hong-kong",
+   "why": "The last jeweller to join, in September: Chow Tai Seng's Hong Kong arm."
+  }
+ },
+ "mountain-provinces-q3-average-rough-price-falls-to-c-55-from-c-71": {
+  "v": 3,
+  "kicker": "Rough sales",
+  "figures": {
+   "asof": "Mountain Province Diamonds release, Toronto, 27 November 2026 · quarter to 30 September 2026 against Q3 2025 · Canadian dollars unless marked US$",
+   "cells": [
+    {
+     "n": "C$55",
+     "dir": "down",
+     "label": "Average a carat",
+     "q": "Q3, from C$71; US$39 from US$52",
+     "src": 0
+    },
+    {
+     "n": "913,255",
+     "dir": "up",
+     "label": "Carats sold",
+     "q": "from 409,081",
+     "src": 0
+    },
+    {
+     "n": "C$49.8m",
+     "dir": "up",
+     "label": "Sales",
+     "q": "US$35.7m; from C$29.2m",
+     "src": 0
+    },
+    {
+     "n": "C$38.4m",
+     "dir": "down",
+     "label": "Mine operating loss",
+     "q": "from C$3.7m",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Average price fell.",
+   "text": "Mountain Province sold rough at an average C$55 a carat in Q3, against C$71 a year earlier. It sold 913,255 carats, more than twice as many."
+  },
+  "means": [
+   {
+    "who": "If you buy Canadian rough:",
+    "text": "Mountain Province's goods sold at an average US$39 a carat in Q3, against US$52 a year earlier."
+   },
+   {
+    "who": "If you track Gahcho Kué:",
+    "text": "De Beers took the company's 49% interest after the quarter; Mountain Province may buy it back before 31 December 2029."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a market price index."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Mountain Province, third quarter against a year earlier",
+   "asof": "Company release, 27 November 2026 · Canadian dollars unless marked US$",
+   "cols": [
+    "Line",
+    "Q3 2026",
+    "Q3 2025"
+   ],
+   "rows": [
+    [
+     "Carats sold",
+     "913,255",
+     "409,081"
+    ],
+    [
+     "Sales, C$m",
+     "49.8",
+     "29.2"
+    ],
+    [
+     "Sales, US$m",
+     "35.7",
+     "21.2"
+    ],
+    [
+     "Price a carat, C$",
+     "55",
+     "71"
+    ],
+    [
+     "Price a carat, US$",
+     "39",
+     "52"
+    ],
+    [
+     "Loss from mine operations, C$m",
+     "38.4",
+     "3.7"
+    ],
+    [
+     "Carats recovered, 100% basis",
+     "2,088,104",
+     "1,000,887"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> Mountain Province Diamonds release, 27 November 2026, as the company prints it. Recoveries are on a 100% basis; sales are the company's.",
+   "plate": "CC/2026/385"
+  },
+  "sections": [
+   {
+    "h": "Q3: more carats, lower average.",
+    "p": [
+     {
+      "lead": "Recoveries doubled.",
+      "text": "The mine recovered 2,088,104 carats on a 100% basis, 109% more than a year earlier, the release says."
+     },
+     {
+      "lead": "Revenue rose.",
+      "text": "Sales were C$49.8m, or US$35.7m, against C$29.2m in the third quarter of 2025."
+     }
+    ]
+   },
+   {
+    "h": "Losses widened at the mine.",
+    "p": [
+     {
+      "lead": "Mine loss widened.",
+      "text": "Loss from mine operations was C$38.4m, against C$3.7m a year earlier."
+     },
+     {
+      "lead": "Charges in net loss.",
+      "text": "The net loss was C$371.7m, or C$1.75 a share. The release says it includes a derecognition and impairment charge and C$1.6m of foreign exchange losses."
+     }
+    ]
+   },
+   {
+    "h": "De Beers now holds the mine.",
+    "p": [
+     {
+      "lead": "The interest passed.",
+      "text": "After the quarter, De Beers Canada took Mountain Province's 49% participating interest in Gahcho Kué. The company was released from its joint-venture debts to De Beers.",
+      "links": {
+       "De Beers Canada took": "a-de-beers-takes-all-of-gahcho-kue.html"
+      }
+     },
+     {
+      "lead": "An option remains.",
+      "text": "Mountain Province may buy the 49% back before 31 December 2029, for its share of decommissioning costs. Noteholders and Dunebridge agreed a six-month pause on interest and repayments."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Within six months",
+    "what": "The six-month pause agreed by noteholders and Dunebridge. The test: whether Mountain Province announces a restructuring of its remaining debt."
+   },
+   {
+    "when": "Before 31 December 2029",
+    "what": "The option to buy back 49% of Gahcho Kué. The test: whether the company can fund it."
+   }
+  ],
+  "depth": {
+   "reverse": "If Gahcho Kué's other sales for the quarter, once reported, average well above US$39 a carat, the fall here is Mountain Province's mix, not the mine's.",
+   "built": {
+    "title": "Average realised price",
+    "text": "Sales proceeds divided by carats sold. It moves with the mix of sizes and qualities sold as well as with market prices, so one quarter's change is not a like-for-like price change."
+   },
+   "method": "Mountain Province release, door.py 06:3x EST 6 December 2026, 200, 142,294 bytes, the Bureau's byte count. The release says all figures are in Canadian dollars unless otherwise noted. Greps: '913,255' 3, '49.8 million' 3, 'US$35.7' 3, '$55 per carat' 3, 'US$39' 4, '409,081' 2, '$71 per carat' 2, 'US$52' 2, '38.4 million' 2, '3.7 million' 2, '371.7' 2, '2,088,104' 2, '2.30 carats' 2. The release gives Q3 2025 sales as $29.2m (US$21.2 million) from 409,081 carats at $71 (US$52). Carat Capital's arithmetic: 49,800,000/913,255 = C$54.5 a carat, which the release rounds to C$55; 35,700,000/913,255 = US$39.1; 913,255/409,081 = 2.23, so more than twice as many carats. No percentage is printed for the price fall, because the Canadian and US dollar falls differ with the exchange rate: 55/71 = 0.775 and 39/52 = 0.750. The release prints the derecognition and impairment charge as '$314,883' with no unit, so no amount is printed here. Restructuring terms, the 49% option to 31 December 2029 and the six-month suspension are from the chairman's statement in the release.",
+   "prior": [
+    {
+     "date": "2026-10-03",
+     "slug": "de-beers-takes-all-of-gahcho-kue",
+     "claim": "De Beers took 100% of Gahcho Kué, Canada's last mine."
+    },
+    {
+     "date": "2026-08-18",
+     "slug": "one-eleven-up-forty-four-down",
+     "claim": "Second quarter: 111% more carats sold, 44% less per carat."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Mountain Province Diamonds, third quarter 2026 financial results (release)",
+     "url": "https://www.mountainprovince.com/2026-11-27-Mountain-Province-Diamonds-Announces-Third-Quarter-Financial-Results-for-2026",
+     "published": "2026-11-27"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "de-beers-takes-all-of-gahcho-kue",
+   "why": "How De Beers came to hold all of Gahcho Kué."
   }
  }
 }
