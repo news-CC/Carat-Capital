@@ -1,36 +1,31 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 115",
+ "edition": "Vol. I - No. 116",
  "items": [
   {
-   "slug": "movado-third-quarter-operating-income-rises-46-percent-to-17-1m",
-   "desk": "Watches",
-   "title": "Movado third-quarter operating income rises 46% to $17.1m"
-  },
-  {
-   "slug": "mountain-provinces-q3-average-rough-price-falls-to-c-55-from-c-71",
-   "desk": "Diamonds",
-   "title": "Mountain Province's Q3 average rough price falls to C$55 from C$71"
-  },
-  {
-   "slug": "phillips-hong-kong-watch-sale-totals-hk-601-2m-all-325-lots-sold",
+   "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
    "desk": "Auctions",
-   "title": "Phillips Hong Kong watch sale totals HK$601.2m, all 325 lots sold"
+   "title": "Phillips New York watch sale totals $110.1m, all 196 lots sold"
   },
   {
-   "slug": "shanghai-gold-exchange-admits-goldman-sachs-international-and-luk-fook",
-   "desk": "Gold & Metals",
-   "title": "Shanghai Gold Exchange admits Goldman Sachs International, Luk Fook"
+   "slug": "chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent",
+   "desk": "Retail & Technology",
+   "title": "Chow Tai Fook attributable profit rises 98.7%, operating profit falls 18.2%"
+  },
+  {
+   "slug": "botswanas-september-diamond-exports-fall-47-6-percent-from-august",
+   "desk": "Diamonds",
+   "title": "Botswana's September diamond exports fall 47.6% from August"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-04T17:00:00Z, tape's 05:00 ET opening mark 6 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-07T04:58:59Z, tape's 05:00 ET opening mark 7 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,794.10",
-   "chg": "+0.0000% vs 5 Dec mark",
-   "dir": "flat",
+   "px": "3,775.10",
+   "chg": "-0.5008% vs 6 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -85,9 +80,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,376.00",
-   "chg": "+0.0000% vs 5 Dec mark",
-   "dir": "flat",
+   "px": "1,385.00",
+   "chg": "+0.6541% vs 6 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -104,9 +99,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "46.242",
-   "chg": "+0.0000% vs 5 Dec mark",
-   "dir": "flat",
+   "px": "45.775",
+   "chg": "-1.0099% vs 6 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -121,7 +116,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-06",
+ "editionDate": "2026-12-07",
  "printed": {
   "editionDate": "2026-12-06",
   "clock": "06:17 EST",

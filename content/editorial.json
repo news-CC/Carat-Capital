@@ -144789,7 +144789,7 @@
   },
   "sections": [
    {
-    "h": "Steel and bimetal led value",
+    "h": "Steel and bimetal led the rise",
     "p": [
      {
       "lead": "Nine months positive.",
@@ -144870,6 +144870,9 @@
      "url": "https://caratcapital.org/a-nine-one-up-nineteen-four-down.html",
      "published": "2026-09-17"
     }
+   ],
+   "corrections": [
+    "Corrected, 7 December 2026: a sub-head read 'Steel and bimetal led value', which reads as a level. FH's figures here are about the rise: steel and gold-steel watches grew fastest, while precious-metal watches, rising least, are not shown to be smaller by value. It now reads 'Steel and bimetal led the rise'. Raised by Carat Capital's Managing Editor and Standards desk on 6 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -159765,7 +159768,7 @@
   },
   "sections": [
    {
-    "h": "Steel and bimetal led value.",
+    "h": "Steel and bimetal led the rise.",
     "p": [
      {
       "lead": "Steel up 11.2%.",
@@ -159846,7 +159849,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 6 December 2026: two sentences from FH's commentary quoted in the method note ran to 18 and 15 words. They are now paraphrased with the commentary named, under this paper's rule that a quoted source string is under 15 words. Raised by Carat Capital's Standards desk on 5 December 2026. What was right as published: every figure."
+    "Corrected, 6 December 2026: two sentences from FH's commentary quoted in the method note ran to 18 and 15 words. They are now paraphrased with the commentary named, under this paper's rule that a quoted source string is under 15 words. Raised by Carat Capital's Standards desk on 5 December 2026. What was right as published: every figure.",
+    "Corrected, 7 December 2026: a sub-head read 'Steel and bimetal led value', which reads as a level. FH's figures here are about the rise: steel and gold-steel watches grew fastest, while precious-metal watches, rising least, are not shown to be smaller by value. It now reads 'Steel and bimetal led the rise'. Raised by Carat Capital's Managing Editor and Standards desk on 6 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -160211,7 +160215,7 @@
    }
   ],
   "depth": {
-   "reverse": "If fourth-quarter sales fall by more than the $5.0m that shipped early, the third quarter's gain was timing, not demand.",
+   "reverse": "If fourth-quarter sales fall back by the $5.0m that shipped early, then about $5.0m of the third quarter's $12.2m net sales gain was timing.",
    "built": {
     "title": "Operating income",
     "text": "Gross profit less selling, general and administrative costs, before other income, interest and tax. Movado's segment table splits the $17.1m into $14.5m from watch and accessory brands and $2.6m from company stores."
@@ -160246,7 +160250,9 @@
      "published": "2026-11-24"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 7 December 2026: the 'what would change this call' line said a fourth-quarter fall larger than the $5.0m of early shipments would make the third quarter's gain 'timing, not demand'. The 10-Q does not say the shipments came out of the fourth quarter, and $5.0m is about 41% of the $12.2m rise. The line now says about $5.0m of the gain would be timing. Raised by Carat Capital's Standards desk on 6 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "twenty-one-nine-million-at-movado",
@@ -160335,7 +160341,7 @@
     [
      "F.P. Journe Résonance RT, Mark Cho",
      "20,562,500",
-     "2,623,711"
+     "2,623,775"
     ],
     [
      "Sale total, 325 lots",
@@ -160344,7 +160350,7 @@
     ]
    ],
    "hi": 0,
-   "note": "<b>Source</b> Phillips release, 22 November 2026, figures as printed. Lots are those Phillips names; it does not rank the full sale.",
+   "note": "<b>Source</b> Phillips release, 22 November 2026, figures as printed. The four highest of the 19 lots Phillips lists above US$1m, in its order. For the Résonance the release prints US$2,623,711 in its text and US$2,623,775 in its table; the table's figure matches its rate.",
    "plate": "CC/2026/386"
   },
   "sections": [
@@ -160394,7 +160400,7 @@
     "title": "Sold by lot, sold by value",
     "text": "Phillips prints both at 100%: every lot offered found a buyer. Its prices achieved include the hammer price plus buyer's premium; its estimates do not, so a price over a high estimate includes the premium."
    },
-   "method": "Phillips release PDF, door.py 06:3x EST 6 December 2026, 200, 556,366 bytes, identical by cmp to the Bureau's 04:3x copy; text extracted with PDFKit, 13,188 bytes. Greps: '601,225,900' 1, '76,716,425' 1, '34,175,000' 2, '28,730,000' 3, '25,100,000' 1, '20,562,500' 1, '1,800' 2, 'Lots Sold: 325 | Lots Offered: 325' 1, 'HK$1 = US$0.1276' 1. Its footnote: 'prices achieved include the hammer price plus buyer's premium' (9 words). The Asian record Phillips names belongs to the 19 lots above US$1m, not to the total; for the total Phillips says it is the first watch auction in Asia past HK$600m and the most valuable staged in the region. Its comparison with its full-year 2025 Asian watch total carries no figure: '2025' appears 6 times in the text, once in that headline line with no number beside it, and five times in lines on its Geneva sales and its worldwide 2025 watch total, above $290 million. Carat Capital's arithmetic: 601,225,900 x 0.1276 = 76,716,425; 20,562,500/12,000,000 = 1.71, Phillips' multiple, on the HK$12m high estimate reported here on 21 October. No prior Asian record was traced by Carat Capital.",
+   "method": "Phillips release PDF, door.py 06:3x EST 6 December 2026, 200, 556,366 bytes, identical by cmp to the Bureau's 04:3x copy; text extracted with PDFKit, 13,188 bytes. Greps: '601,225,900' 1, '76,716,425' 1, '34,175,000' 2, '28,730,000' 3, '25,100,000' 1, '20,562,500' 1, '1,800' 2, 'Lots Sold: 325 | Lots Offered: 325' 1, 'HK$1 = US$0.1276' 1. Its footnote: 'prices achieved include the hammer price plus buyer's premium' (9 words). The Asian record Phillips names belongs to the 19 lots above US$1m, not to the total; for the total Phillips says it is the first watch auction in Asia past HK$600m and the most valuable staged in the region. Its comparison with its full-year 2025 Asian watch total carries no figure: '2025' appears 6 times in the text, once in that headline line with no number beside it, and five times in lines on its Geneva sales and its worldwide 2025 watch total, above $290 million. Carat Capital's arithmetic: 601,225,900 x 0.1276 = 76,716,425; 20,562,500/12,000,000 = 1.71, Phillips' multiple, on the HK$12m high estimate reported here on 21 October. No prior Asian record was traced by Carat Capital. The watch item's Sotheby's estimate is from Sotheby's 20 October release (door.py 06:1x EST 7 December 2026, 200, 6,040,002 bytes): 'expected to achieve in excess of $9 million' (8 words). 20,562,500 x 0.1276 = 2,623,775.",
    "prior": [
     {
      "date": "2026-11-08",
@@ -160412,9 +160418,16 @@
      "title": "Phillips, The Hong Kong Watch Auction: XXIII results (press release, PDF)",
      "url": "https://dist.phillips.com/content/web/press/PHILLIPS-SETS-HISTORIC-NEW-BENCHMARK-WITH-THE-MOST-VALUABLE-WATCH-AUCTION-EVER-HELD-IN-ASIA-_1dhj2250.pdf",
      "published": "2026-11-22"
+    },
+    {
+     "title": "Sotheby's, The Original Owner Collection, Important Watches, New York, 7 December (press release, PDF)",
+     "url": "https://www.sothebys.com/en/docs/pdf/263066265-rush-watches-press-release-v4-compressed.pdf",
+     "published": "2026-10-20"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 7 December 2026: the table gave the Résonance as US$2,623,711, the figure in Phillips' text; its own lot table and its stated rate give US$2,623,775, now printed, with both noted. The table note said Phillips does not rank the full sale; its list of 19 lots above US$1m runs in price order and these are its top four. Sotheby's release is added to the sources for the watch item. Raised by Carat Capital's Standards desk on 6 December 2026. What was right as published: every other figure."
+   ]
   },
   "next": {
    "slug": "phillips-puts-six-to-twelve-million-on-a-journe",
@@ -160459,12 +160472,12 @@
   },
   "changed": {
    "lead": "Two joined, two left.",
-   "text": "The Shanghai Gold Exchange admitted Goldman Sachs International and Hong Kong's Luk Fook Group as international members on 3 December. Bank of Tianjin's Shanghai branch and Qinjin International of Hong Kong withdrew."
+   "text": "The Shanghai Gold Exchange admitted Goldman Sachs International and a Hong Kong company named Luk Fook Group as international members on 3 December. Bank of Tianjin's Shanghai branch and Qinjin International of Hong Kong withdrew."
   },
   "means": [
    {
-    "who": "If you buy from Luk Fook:",
-    "text": "its group now holds exchange membership, as Chow Tai Seng says its Hong Kong arm has since September."
+    "who": "If you buy from Luk Fook Holdings:",
+    "text": "the notice does not say whether the admitted Hong Kong company belongs to the listed jeweller. Neither has said so."
    },
    {
     "who": "If you track Shanghai's members:",
@@ -160507,20 +160520,20 @@
     ]
    ],
    "hi": 0,
-   "note": "<b>Source</b> Shanghai Gold Exchange notice, 3 December 2026. English names are Carat Capital's renderings, except Goldman Sachs International, which the notice prints in English.",
+   "note": "<b>Source</b> Shanghai Gold Exchange notice, 3 December 2026. English names are Carat Capital's renderings, except Goldman Sachs International, which the notice prints in English. The notice gives no business, stock code or address for any firm.",
    "plate": "CC/2026/387"
   },
   "sections": [
    {
-    "h": "A bank and a jeweller join.",
+    "h": "Goldman and Luk Fook Group join.",
     "p": [
      {
       "lead": "A bank joined.",
       "text": "The notice names Goldman Sachs International, in English, as a new international member."
      },
      {
-      "lead": "A jeweller joined.",
-      "text": "The second is Luk Fook Group of Hong Kong. It follows Chow Tai Seng's Hong Kong arm, whose filing of 2 September reported its admission.",
+      "lead": "A namesake group joined.",
+      "text": "The second is a Hong Kong company the notice names 香港六福集团有限公司, rendered here as Luk Fook Group. The notice does not describe its business. Chow Tai Seng's Hong Kong arm reported its own admission on 2 September.",
       "links": {
        "Chow Tai Seng's Hong Kong arm": "a-an-international-member-in-hong-kong.html"
       }
@@ -160544,16 +160557,16 @@
   "watch": [
    {
     "when": "No date set",
-    "what": "Statements from Luk Fook or Goldman Sachs. The test: whether either says when it will trade on the exchange."
+    "what": "Statements from Goldman Sachs or from Luk Fook Holdings, the listed jeweller. The test: whether the jeweller says the admitted company is its own."
    }
   ],
   "depth": {
-   "reverse": "If either firm says the membership sits with a unit that has no plan to trade, the admission is paperwork, not access.",
+   "reverse": "If Luk Fook Holdings or a Hong Kong company filing shows the admitted firm is the jeweller's, the namesake hedge here comes off; if it is not, the firm is unrelated to the retailer.",
    "built": {
     "title": "The notice",
     "text": "The exchange tells its members of admissions and withdrawals by notice. This one, signed and dated 3 December 2026, agrees two admissions and two withdrawals in one decision, after the exchange's review."
    },
-   "method": "Shanghai Gold Exchange notice, door.py 06:3x EST 6 December 2026, 200, 44,629 bytes, identical by cmp to the Bureau's 04:3x copy, read in Chinese. Greps: '高盛' 1 (title), '六福' 1, '天津银行' 2, '秦金' 1, '2026-12-03' 1. The body says the exchange, after review, agrees to admit Goldman Sachs International and 香港六福集团有限公司 as international members, and agrees to the withdrawal of 天津银行股份有限公司上海分行 and 香港秦金国际有限公司; it is signed '上海黄金交易所 2026年12月3日'. Body length: three sentences, the third being 特此通知, 'hereby notified'; the notice's only figures are its dates. English renderings of the three Chinese names are Carat Capital's. The Bureau's Google News searches in English for the admission returned no item on it (53 and 6 items, 04:3x EST 6 December 2026); wire services were not searched, so no claim of being first is made. The September admission is from Chow Tai Seng's filing 2026-043, reported here on 5 September.",
+   "method": "Shanghai Gold Exchange notice, door.py 06:3x EST 6 December 2026, 200, 44,629 bytes, identical by cmp to the Bureau's 04:3x copy, read in Chinese. Greps: '高盛' 1 (title), '六福' 1, '天津银行' 2, '秦金' 1, '2026-12-03' 1. The body says the exchange, after review, agrees to admit Goldman Sachs International and 香港六福集团有限公司 as international members, and agrees to the withdrawal of 天津银行股份有限公司上海分行 and 香港秦金国际有限公司; it is signed '上海黄金交易所 2026年12月3日'. Body length: three sentences, the third being 特此通知, 'hereby notified'; the notice's only figures are its dates. English renderings of the three Chinese names are Carat Capital's. The Bureau's Google News searches in English for the admission returned no item on it (53 and 6 items, 04:3x EST 6 December 2026); wire services were not searched, so no claim of being first is made. The September admission is from Chow Tai Seng's filing 2026-043, reported here on 5 September. Identity: the listed jeweller is Luk Fook Holdings (International) Ltd, HKEX 0590, whose Chinese name is 六福集团(国际)有限公司; the notice's 香港六福集团有限公司 is a different string, and no filing or statement tying the two was found by Carat Capital or its Standards desk (two web searches, 6 December 2026).",
    "prior": [
     {
      "date": "2026-10-27",
@@ -160573,7 +160586,9 @@
      "published": "2026-12-03"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 7 December 2026: this page's headline, a sub-head, a lead-in and its What it means line called the admitted Hong Kong firm Luk Fook, a jeweller, and said Luk Fook's group now holds exchange membership. The exchange's notice names a company, 香港六福集团有限公司, and gives no business, stock code or address; no source found ties it to the listed jeweller Luk Fook Holdings. The headline was 'Shanghai Gold Exchange admits Goldman Sachs International, Luk Fook'. Raised by Carat Capital's Standards desk on 6 December 2026. What was right as published: the four names, the decisions and the date."
+   ]
   },
   "next": {
    "slug": "an-international-member-in-hong-kong",
@@ -160699,15 +160714,19 @@
     ]
    },
    {
-    "h": "Losses widened at the mine.",
+    "h": "Q3 mine loss widened; EBITDA improved.",
     "p": [
      {
       "lead": "Mine loss widened.",
       "text": "Loss from mine operations was C$38.4m, against C$3.7m a year earlier."
      },
      {
+      "lead": "Q3 adjusted EBITDA improved.",
+      "text": "Q3 adjusted EBITDA, a non-IFRS measure, was a loss of C$4.1m against C$29.0m a year earlier. Cash cost per carat recovered, including capitalised stripping, fell to C$47 from C$121, the release says."
+     },
+     {
       "lead": "Charges in net loss.",
-      "text": "The net loss was C$371.7m, or C$1.75 a share. The release says it includes a derecognition and impairment charge and C$1.6m of foreign exchange losses."
+      "text": "The net loss was C$371.7m, or C$1.75 a share. It includes a derecognition and impairment charge, which the release prints without a unit, and C$1.6m of foreign exchange losses."
      }
     ]
    },
@@ -160744,7 +160763,7 @@
     "title": "Average realised price",
     "text": "Sales proceeds divided by carats sold. It moves with the mix of sizes and qualities sold as well as with market prices, so one quarter's change is not a like-for-like price change."
    },
-   "method": "Mountain Province release, door.py 06:3x EST 6 December 2026, 200, 142,294 bytes, the Bureau's byte count. The release says all figures are in Canadian dollars unless otherwise noted. Greps: '913,255' 3, '49.8 million' 3, 'US$35.7' 3, '$55 per carat' 3, 'US$39' 4, '409,081' 2, '$71 per carat' 2, 'US$52' 2, '38.4 million' 2, '3.7 million' 2, '371.7' 2, '2,088,104' 2, '2.30 carats' 2. The release gives Q3 2025 sales as $29.2m (US$21.2 million) from 409,081 carats at $71 (US$52). Carat Capital's arithmetic: 49,800,000/913,255 = C$54.5 a carat, which the release rounds to C$55; 35,700,000/913,255 = US$39.1; 913,255/409,081 = 2.23, so more than twice as many carats. No percentage is printed for the price fall, because the Canadian and US dollar falls differ with the exchange rate: 55/71 = 0.775 and 39/52 = 0.750. The release prints the derecognition and impairment charge as '$314,883' with no unit, so no amount is printed here. Restructuring terms, the 49% option to 31 December 2029 and the six-month suspension are from the chairman's statement in the release.",
+   "method": "Mountain Province release, door.py 06:3x EST 6 December 2026, 200, 142,294 bytes, the Bureau's byte count. The release says all figures are in Canadian dollars unless otherwise noted. Greps: '913,255' 3, '49.8 million' 3, 'US$35.7' 3, '$55 per carat' 3, 'US$39' 4, '409,081' 2, '$71 per carat' 2, 'US$52' 2, '38.4 million' 2, '3.7 million' 2, '371.7' 2, '2,088,104' 2, '2.30 carats' 2. The release gives Q3 2025 sales as $29.2m (US$21.2 million) from 409,081 carats at $71 (US$52). Carat Capital's arithmetic: 49,800,000/913,255 = C$54.5 a carat, which the release rounds to C$55; 35,700,000/913,255 = US$39.1; 913,255/409,081 = 2.23, so more than twice as many carats. No percentage is printed for the price fall, because the Canadian and US dollar falls differ with the exchange rate: 55/71 = 0.775 and 39/52 = 0.750. The release prints the derecognition and impairment charge as '$314,883' with no unit, so no amount is printed here. Restructuring terms, the 49% option to 31 December 2029 and the six-month suspension are from the chairman's statement in the release. Added 7 December 2026 from the same saved release text (23,845 bytes): 'Adjusted EBITDA 1 of ($4.1) million compared to ($29.0) million in Q3 2025' and '$47 per carat recovered (2025: $121 per carat)'; the charge reads 'derecognition and impairment charge of $314,883' with no unit, so no amount is printed.",
    "prior": [
     {
      "date": "2026-10-03",
@@ -160764,11 +160783,577 @@
      "published": "2026-11-27"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 7 December 2026: this page reported the wider loss from mine operations, C$38.4m against C$3.7m, without the same release's contrary measures. Adjusted EBITDA, a non-IFRS measure, improved to a loss of C$4.1m from C$29.0m, and cash cost per carat recovered fell to C$47 from C$121. Both are now printed, the sub-head says both, and the page notes that the release prints its derecognition and impairment charge without a unit. Raised by Carat Capital's Standards desk on 6 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "de-beers-takes-all-of-gahcho-kue",
    "why": "How De Beers came to hold all of Gahcho Kué."
+  }
+ },
+ "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold": {
+  "v": 3,
+  "kicker": "Watch auction",
+  "figures": {
+   "asof": "Phillips in Association with Bacs & Russo, release, New York, 6 December 2026 · The New York Watch Auction: XV, 5 and 6 December · prices include buyer's premium",
+   "cells": [
+    {
+     "n": "$110.1m",
+     "dir": "flat",
+     "label": "Sale total",
+     "q": "includes buyer's premium",
+     "src": 0
+    },
+    {
+     "n": "196 of 196",
+     "dir": "flat",
+     "label": "Lots sold",
+     "q": "100% by lot and value",
+     "src": 0
+    },
+    {
+     "n": "$8,832,000",
+     "dir": "flat",
+     "label": "Top lot",
+     "q": "Journe Souscription No. 13",
+     "src": 0
+    },
+    {
+     "n": "22",
+     "dir": "flat",
+     "label": "Lots over $1m",
+     "q": "Phillips' count",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Every lot sold.",
+   "text": "Phillips sold all 196 lots of its New York Watch Auction XV for $110.1m, premium included. It says only one other watch auction has passed $100m, also its own."
+  },
+  "means": [
+   {
+    "who": "If you hold Journe:",
+    "text": "six of the sale's ten top lots were F.P. Journe watches, and Phillips says each beat its high estimate."
+   },
+   {
+    "who": "If you price vintage Patek:",
+    "text": "the pink-gold 2499 Second Series, estimated in excess of $3m, sold for $5,565,000."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a hammer total. Phillips' prices include buyer's premium; its estimates do not."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The ten top lots",
+   "asof": "Phillips release, 6 December 2026, 'Top Ten Lots' · prices include buyer's premium, estimates do not",
+   "cols": [
+    "Lot",
+    "Estimate ($)",
+    "Price achieved ($)"
+   ],
+   "rows": [
+    [
+     "F.P. Journe Tourbillon Souscription No. 13",
+     "in excess of 1m",
+     "8,832,000"
+    ],
+    [
+     "F.P. Journe Tourbillon Souverain No. 36/99T",
+     "600,000-1,200,000",
+     "7,017,000"
+    ],
+    [
+     "Akrivia AK-02 Tourbillon, unique",
+     "500,000-1,000,000",
+     "7,017,000"
+    ],
+    [
+     "F.P. Journe Tourbillon Souverain 'Sincere Fine Watches'",
+     "in excess of 1m",
+     "6,049,000"
+    ],
+    [
+     "F.P. Journe Résonance 'Pre-Souscription'",
+     "600,000-1,200,000",
+     "5,565,000"
+    ],
+    [
+     "Patek Philippe ref. 2499 Second Series, pink gold",
+     "in excess of 3m",
+     "5,565,000"
+    ],
+    [
+     "F.P. Journe Tourbillon Souverain 'Régence Losange'",
+     "600,000-1,200,000",
+     "4,960,000"
+    ],
+    [
+     "F.P. Journe Grande Sonnerie",
+     "800,000-1,600,000",
+     "4,960,000"
+    ],
+    [
+     "Patek Philippe ref. 1518, yellow gold",
+     "500,000-1,000,000",
+     "3,629,000"
+    ],
+    [
+     "Simon Brette Chronomètre Artisans",
+     "60,000-120,000",
+     "2,600,500"
+    ],
+    [
+     "Sale total, 196 lots",
+     "",
+     "110,110,445"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Phillips release, 6 December 2026, its 'Top Ten Lots' table in its order, read from the page image. Journe lots shortened to model and name.",
+   "plate": "CC/2026/388"
+  },
+  "sections": [
+   {
+    "h": "Journe took six top places.",
+    "p": [
+     {
+      "lead": "No. 13 led.",
+      "text": "The Journe Souscription Tourbillon No. 13 sold for $8,832,000 to an anonymous phone bidder, after a 10-minute bidding war, Phillips says."
+     },
+     {
+      "lead": "36/99T made $7m.",
+      "text": "The Tourbillon Souverain No. 36/99T made $7,017,000, nearly 12 times its $600,000 low estimate, the house says."
+     },
+     {
+      "lead": "22 lots passed $1m.",
+      "text": "That is Phillips' count. The six Journe lots in its top ten made $37,383,000 together, 34% of the total, on Carat Capital's sum."
+     }
+    ]
+   },
+   {
+    "h": "Akrivia and Patek set records.",
+    "p": [
+     {
+      "lead": "Akrivia made $7m.",
+      "text": "Rexhep Rexhepi's Akrivia AK-02 sold for $7,017,000 against a $500,000 to $1m estimate. Phillips calls it a world auction record for the brand."
+     },
+     {
+      "lead": "2499 made $5,565,000.",
+      "text": "The pink-gold Patek 2499 Second Series, previewed here in October, made $5,565,000 against an estimate in excess of $3m.",
+      "links": {
+       "previewed here in October": "a-patek-2499-leads-phillips-new-york.html"
+      }
+     },
+     {
+      "lead": "A 1518 record.",
+      "text": "A yellow-gold Patek 1518 made $3,629,000, which Phillips calls a world auction record for the reference in yellow gold."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "7 December 2026",
+    "what": "Sotheby's New York sale of 30 watches, which it expects to make more than $9m. The test: whether a second New York room sells every lot."
+   }
+  ],
+  "depth": {
+   "reverse": "If Phillips' next New York watch sale sells well under 100% by lot, this total rested on six Journe lots, not on the room.",
+   "built": {
+    "title": "Price achieved",
+    "text": "Phillips' prices achieved include the hammer price plus buyer's premium; its estimates do not. A lot that beat its high estimate did so with the premium added. The TimeForArt charity lots inside the sale gave all proceeds, premium included, to Swiss Institute."
+   },
+   "method": "Phillips release PDF, door.py 06:02 EST 7 December 2026, 200, 5,666,331 bytes, identical by cmp to the Bureau's 04:3x copy. Text by OCR (tools/ocr-pdf.swift, 10,533 bytes); the 'Top Ten Lots' table read from page 3 rendered as an image, because OCR splits its columns. Greps in the OCR text: '110,110,445' 1, 'Lots Sold: 196 | Lots Offered: 196' 1, '8,832,000' 1, '7,017,000' 2, '6,049,000' 1, '5,565,000' 2, '4,960,000' 2, '3,629,000' 1, '2,600,500' 1, '22 Watches Sold Above $1 Million' 1. The footnote says estimates exclude buyer's premium and prices achieved include it. Phillips' 'second watch auction in international history to surpass $100 million' and its 'third time in a year' for a US watch-auction record are the house's statements; no comparison list was traced by Carat Capital. Carat Capital's arithmetic: 8,832,000 + 7,017,000 + 6,049,000 + 5,565,000 + 4,960,000 + 4,960,000 = 37,383,000; 37,383,000/110,110,445 = 34.0%; 7,017,000/600,000 = 11.7, which Phillips calls nearly twelve times. The 2499's 'in excess of $3 million' estimate was reported here on 17 October. Sotheby's estimate is from its 20 October release (200, 6,040,002 bytes, fetched 06:1x EST 7 December 2026).",
+   "prior": [
+    {
+     "date": "2026-12-06",
+     "slug": "phillips-hong-kong-watch-sale-totals-hk-601-2m-all-325-lots-sold",
+     "claim": "Phillips Hong Kong sold all 325 lots for HK$601.2m."
+    },
+    {
+     "date": "2026-11-08",
+     "slug": "phillips-geneva-sells-a-journe-at-chf-8-68m",
+     "claim": "Phillips Geneva sold a Journe Résonance for CHF 8.68m."
+    },
+    {
+     "date": "2026-10-17",
+     "slug": "patek-2499-leads-phillips-new-york",
+     "claim": "The pink-gold 2499 led this sale's catalogue at over $3m."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Phillips in Association with Bacs & Russo, The New York Watch Auction: XV results (press release, PDF)",
+     "url": "https://dist.phillips.com/content/web/press/FOR-THE-THIRD-TIME-IN-A-YEAR--PHILLIPS-SHATTERS-US-WATCH-AUCTION-RECORD-WITH-HISTORIC-SALE-TOTAL-OF-110-MILLION-_z0rdrgq2.pdf",
+     "published": "2026-12-06"
+    },
+    {
+     "title": "Sotheby's, The Original Owner Collection, Important Watches, New York, 7 December (press release, PDF)",
+     "url": "https://www.sothebys.com/en/docs/pdf/263066265-rush-watches-press-release-v4-compressed.pdf",
+     "published": "2026-10-20"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "patek-2499-leads-phillips-new-york",
+   "why": "The October preview of this sale, when the 2499 was estimated at over $3m."
+  }
+ },
+ "botswanas-september-diamond-exports-fall-47-6-percent-from-august": {
+  "v": 3,
+  "kicker": "Producer trade",
+  "figures": {
+   "asof": "Statistics Botswana, International Merchandise Trade Statistics Monthly Digest, September 2026 · file dated 25 November 2026 · million pula, current values",
+   "cells": [
+    {
+     "n": "P2,683.8m",
+     "dir": "down",
+     "label": "Diamond exports",
+     "q": "September 2026",
+     "src": 0
+    },
+    {
+     "n": "−25.1%",
+     "dir": "down",
+     "label": "Against September 2025",
+     "q": "from P3,583.4m",
+     "src": 0
+    },
+    {
+     "n": "−24.4%",
+     "dir": "down",
+     "label": "Q1 to Q3",
+     "q": "January to September, against 2025",
+     "src": 0
+    },
+    {
+     "n": "56.6%",
+     "dir": "flat",
+     "label": "Diamonds' share",
+     "q": "of September exports",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A fall from a strong August.",
+   "text": "Botswana's diamond exports fell to P2,683.8m in September from a revised P5,125.2m in August, Statistics Botswana's digest shows. Against September 2025 they were 25.1% lower."
+  },
+  "means": [
+   {
+    "who": "If you buy Botswana goods via the UAE:",
+    "text": "the UAE took P1,372.3m of September's diamond exports, more than India and Belgium together."
+   },
+   {
+    "who": "If you track producer supply:",
+    "text": "the first three quarters ran 24.4% below 2025. One month's swing says less than that."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a carat or price series. The digest reports values in pula only."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Botswana's diamond exports, million pula",
+   "asof": "Statistics Botswana, September 2026 digest, principal exports table · August 2026 revised",
+   "cols": [
+    "Period",
+    "2025",
+    "2026",
+    "Change"
+   ],
+   "rows": [
+    [
+     "July",
+     "5,993.4",
+     "4,598.7",
+     "−23.3%"
+    ],
+    [
+     "August",
+     "3,683.0",
+     "5,125.2",
+     "+39.2%"
+    ],
+    [
+     "September",
+     "3,583.4",
+     "2,683.8",
+     "−25.1%"
+    ],
+    [
+     "Q3, July to September",
+     "13,259.8",
+     "12,407.8",
+     "−6.4%"
+    ],
+    [
+     "Q1 to Q3, January to September",
+     "41,520.5",
+     "31,376.4",
+     "−24.4%"
+    ]
+   ],
+   "hi": 2,
+   "note": "<b>Source</b> Statistics Botswana digest, monthly and quarterly diamond rows. Changes and the nine-month sums are Carat Capital's arithmetic on those rows.",
+   "plate": "CC/2026/390"
+  },
+  "sections": [
+   {
+    "h": "August ran above 2025.",
+    "p": [
+     {
+      "lead": "August ran 39.2% higher.",
+      "text": "August's revised P5,125.2m was 39.2% above August 2025, on Carat Capital's division. September's 47.6% fall starts from that height."
+     },
+     {
+      "lead": "Q3 fell 6.4%.",
+      "text": "July to September diamond exports were P12,407.8m, against P13,259.8m a year earlier, on the digest's quarterly rows."
+     }
+    ]
+   },
+   {
+    "h": "The UAE took half.",
+    "p": [
+     {
+      "lead": "UAE took 51.1%.",
+      "text": "Diamonds sent to the UAE were worth P1,372.3m, 51.1% of September's diamond exports on Carat Capital's division."
+     },
+     {
+      "lead": "India and Belgium followed.",
+      "text": "India took P495.0m of diamonds and Belgium P474.0m. Diamonds were the only goods sent to Belgium, the digest says."
+     }
+    ]
+   },
+   {
+    "h": "Diamonds still led exports.",
+    "p": [
+     {
+      "lead": "Copper was second.",
+      "text": "Diamonds made up 56.6% of September's P4,745.9m in exports and copper 27.5%, the digest says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "October 2026 digest",
+    "what": "Statistics Botswana's next month. The test: whether diamond exports recover from September's P2,683.8m."
+   }
+  ],
+  "depth": {
+   "reverse": "If the October and November digests both run above a year earlier, September was a timing gap between months, not a weaker year.",
+   "built": {
+    "title": "What the digest counts",
+    "text": "Statistics Botswana reports merchandise trade by month in million pula at current values. Diamonds are one commodity group; the digest's diamond table splits them by customs code. It does not report carats or prices per carat."
+   },
+   "method": "Digest PDF, door.py 06:02 EST 7 December 2026, 200, 5,993,408 bytes, identical by cmp to the Bureau's copy; HTTP Last-Modified 'Wed, 25 Nov 2026 14:26:54 GMT'; text by tools/pdf-text.swift, 75,317 bytes. Greps: '2,683.8' 4, '5,125.2' 2, '3,583.4' 2, '47.6' 3, '4,745.9' 6, '1,372.3' 1, '495.0' 2, '474.0' 5, '12,407.8' 2, '13,259.8' 2, 'carat' 0. The digest's sentence: diamond exports 'went down by 47.6 percent' from August. The September 2025 row sits under the Jan_2025 block of the principal exports table, and its quarter checks: 5,993.4 + 3,683.0 + 3,583.4 = 13,259.8, the table's Q3 2025. Carat Capital's arithmetic: 2,683.8/3,583.4 = 74.9%, so 25.1% lower; nine months 9,376.9 + 9,591.7 + 12,407.8 = 31,376.4 against 9,743.5 + 18,517.2 + 13,259.8 = 41,520.5, 75.6%, so 24.4% lower; 5,125.2/3,683.0 = 1.392; 1,372.3/2,683.8 = 51.1%; 4,598.7/5,993.4 = 76.7%; 12,407.8/13,259.8 = 93.6%.",
+   "prior": [
+    {
+     "date": "2026-09-29",
+     "slug": "zero-percent-into-america",
+     "claim": "Botswana's minister pushed jewellery exports to the US at a 0% tariff."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Statistics Botswana, International Merchandise Trade Statistics Monthly Digest, September 2026 (PDF)",
+     "url": "https://www.statsbots.org.bw/sites/default/files/International%20Merchandise%20Trade%20Statistics%20Monthly%20Digest-September%202026.pdf",
+     "published": "2026-11-25"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "zero-percent-into-america",
+   "why": "Botswana's own plan for selling more than rough: finished jewellery into the US."
+  }
+ },
+ "chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent": {
+  "v": 3,
+  "kicker": "Jewellery retail",
+  "figures": {
+   "asof": "Chow Tai Fook Jewellery Group (HKEX: 1929), interim results announcement, 24 November 2026 · six months to 30 September 2026 · unaudited · HK$",
+   "cells": [
+    {
+     "n": "HK$5,034m",
+     "dir": "up",
+     "label": "Attributable profit",
+     "q": "to shareholders, up 98.7%",
+     "src": 0
+    },
+    {
+     "n": "HK$5,579m",
+     "dir": "down",
+     "label": "Operating profit",
+     "q": "down 18.2% on the year; new measure",
+     "src": 0
+    },
+    {
+     "n": "25.6%",
+     "dir": "down",
+     "label": "Gross margin",
+     "q": "from 30.5% a year earlier",
+     "src": 0
+    },
+    {
+     "n": "+35.1%",
+     "dir": "up",
+     "label": "HK and Macao same-store sales",
+     "q": "Mainland +10.5%",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Profit and operations split.",
+   "text": "Chow Tai Fook's profit attributable to shareholders nearly doubled in the six months to 30 September. Operating profit fell on the year. A gold-loan revaluation turned from a loss to a gain."
+  },
+  "means": [
+   {
+    "who": "If you compete with Chow Tai Fook:",
+    "text": "its gross margin fell 4.9 points to 25.6% on a smaller gold-price benefit, it says."
+   },
+   {
+    "who": "If you sell in Hong Kong:",
+    "text": "same-store sales there and in Macao rose 35.1%, against 10.5% on the Mainland."
+   },
+   {
+    "who": "What this is not:",
+    "text": "an operating recovery. The filing puts the profit rise primarily down to the gold-loan gain."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The half to 30 September, HK$ million",
+   "asof": "Chow Tai Fook interim results, 24 November 2026 · unaudited · gold-loan revaluation outside operating profit in both halves",
+   "cols": [
+    "Line",
+    "2025",
+    "2026",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "38,986",
+     "44,263",
+     "+13.5%"
+    ],
+    [
+     "Gross profit",
+     "11,908",
+     "11,310",
+     "−5.0%"
+    ],
+    [
+     "Gross margin",
+     "30.5%",
+     "25.6%",
+     "−4.9 points"
+    ],
+    [
+     "Operating profit",
+     "6,823",
+     "5,579",
+     "−18.2%"
+    ],
+    [
+     "Gold-loan fair value",
+     "−3,143",
+     "+1,336",
+     "loss to gain"
+    ],
+    [
+     "Profit attributable to shareholders",
+     "2,534",
+     "5,034",
+     "+98.7%"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> Chow Tai Fook interim results, financial highlights and other gains and losses. Gross profit's change is Carat Capital's division; the others are the filing's.",
+   "plate": "CC/2026/389"
+  },
+  "sections": [
+   {
+    "h": "Gold loans led the profit rise.",
+    "p": [
+     {
+      "lead": "Gold loans turned positive.",
+      "text": "Revaluing its gold-loan contracts gave a HK$1,336m gain, against a HK$3,143m loss a year earlier. The filing ties the gain to lower gold prices in the half."
+     },
+     {
+      "lead": "Sales came second.",
+      "text": "The filing names improved sales in key markets as the second reason. Group revenue rose 13.5% on the year to HK$44,263m."
+     }
+    ]
+   },
+   {
+    "h": "Operating profit down 18.2% year-on-year.",
+    "p": [
+     {
+      "lead": "Less gold-price benefit.",
+      "text": "Gross margin fell to 25.6% from 30.5% as the realised gold-price benefit shrank, the filing says. A larger retail share partly offset it."
+     },
+     {
+      "lead": "Operating margin 12.6%.",
+      "text": "Operating profit was HK$5,579m against HK$6,823m. The measure leaves out the gold-loan revaluation, which moved out of cost of goods sold."
+     }
+    ]
+   },
+   {
+    "h": "Hong Kong outran the Mainland.",
+    "p": [
+     {
+      "lead": "Hong Kong up 29.1%.",
+      "text": "Same-store sales in Hong Kong and Macao rose 35.1%, with Hong Kong at 29.1%. The filing credits sentiment and customer traffic."
+     },
+     {
+      "lead": "Mainland up 10.5%.",
+      "text": "Mainland same-store sales rose 10.5% and its retail sales value 2.0%. The Mainland supplied almost 80% of operating profit, the filing says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "October to December quarter update",
+    "what": "Chow Tai Fook's next retail-value figures. The test: whether Hong Kong same-store sales still outrun the Mainland's."
+   }
+  ],
+  "depth": {
+   "reverse": "If gold prices rise in the second half, the gold-loan line can turn back to a loss, as it did a year earlier, and net profit would follow operating profit down.",
+   "built": {
+    "title": "Operating profit, redefined",
+    "text": "From this half the gold-loan fair-value gain or loss sits in other gains and losses, not cost of goods sold. Operating profit is gross profit and other income less selling, distribution, general and administrative costs. It replaces the old core operating profit, which partly included gold hedging."
+   },
+   "method": "HKEXnews PDF, door.py 06:02 EST 7 December 2026, 200, 7,733,906 bytes, identical by cmp to the Bureau's copy; text by tools/pdf-text.swift, 290,974 bytes, read in English with the Chinese beside it. Greps: '44,263' 15, '5,034' 7, '98.7%' 8, '5,579' 9, '6,823' 2, '18.2%' 6, '25.6%' 8, '30.5%' 5, '1,336' 6, '3,143' 5, '35.1%' 8, '10.5%' 9, '24 November 2026' 6. The five-year highlights table gives the 2025 half's revenue 38,986, gross profit 11,908 and net profit 2,534. The filing's own phrase for the redefinition: core operating profit 'is substituted by the analysis of operating profit'. Carat Capital's arithmetic: 11,310/11,908 = 95.0% of a year earlier, so 5.0% lower; 5,579/6,823 = 81.8%, the filing's 18.2% fall; 5,034/2,534 = 1.987, the filing's 98.7% rise; 30.5 minus 25.6 = 4.9 points. The announcement is unaudited and carries the full interim report.",
+   "prior": [
+    {
+     "date": "2026-10-23",
+     "slug": "chow-tai-fook-names-gold-loan-gains-first",
+     "claim": "Profit alert: half-year net profit to rise about 90-100%."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Chow Tai Fook Jewellery Group (HKEX: 1929), interim results announcement for the six months ended 30 September 2026 (HKEXnews, PDF)",
+     "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400276.pdf",
+     "published": "2026-11-24"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "chow-tai-fook-names-gold-loan-gains-first",
+   "why": "The October profit alert that named the gold-loan gain first."
   }
  }
 }
