@@ -212,6 +212,21 @@ if LAB.get("headline"):
 # "06:00 ET" and "05:00 bid" were literals, true only when the Editor printed at 06:00 on a 05:00 tape;
 # on 3 Nov the tape was a 13:51 EST read printed at 14:43. The tape clock is the gold mark's sourceDate
 # in the edition's own tape file; the print clock is this build's own clock in New York.
+# caratdesk 8 Dec (carateditor 7 Dec ruling 1, order 1; Standards 7 Dec item 1): Kitco's originalTime is
+# Eastern wall-clock carrying a false "Z". From 8 Dec the Wire writes true UTC and says so in the mark's
+# boardZone. A Kitco stamp with no boardZone is read as America/New_York, so an old tape cannot print a
+# time five hours early again.
+def _mark_dt(_m, _field):
+    _raw = (_m.get(_field) or "")
+    _dt = datetime.datetime.fromisoformat(_raw.replace("Z", "+00:00"))
+    if not _m.get("boardZone") and _raw.endswith("Z") and "kitco" in (_m.get("source") or "").lower():
+        try:
+            from zoneinfo import ZoneInfo as _ZI
+            _dt = _dt.replace(tzinfo=_ZI("America/New_York"))
+        except Exception:
+            pass
+    return _dt
+
 def _ny_clock(_dt):
     try:
         from zoneinfo import ZoneInfo as _ZI
@@ -227,7 +242,7 @@ def _tape_clock():
         _tp = ROOT / "content" / "tape" / ("%s.json" % _edd)
     try:
         _marks = {m.get("key"): m for m in json.loads(_tp.read_text()).get("marks", [])}
-        _sd = datetime.datetime.fromisoformat(_marks["gold_spot"]["sourceDate"].replace("Z", "+00:00"))
+        _sd = _mark_dt(_marks["gold_spot"], "sourceDate")
         _c = _ny_clock(_sd)
         # caratdesk 15 Nov (Standards 14 Nov item C): on a weekend tape the board's price time is
         # Friday's, so the clock alone read as a live bid. When the price time is not the edition's
@@ -353,7 +368,7 @@ def _lock_metal_qualifiers():
             _bits.append("Kitco day " + ("0.00" if _bp == 0 else ("\u2212" if _bp < 0 else "+") + "%.2f" % abs(_bp)) + "%")
         if _m.get("boardTime"):
             try:
-                _bt = _dtq.datetime.fromisoformat(_m["boardTime"].replace("Z", "+00:00"))
+                _bt = _mark_dt(_m, "boardTime")
                 _btc = _ny_clock(_bt)
                 try:
                     from zoneinfo import ZoneInfo as _ZI
@@ -1664,49 +1679,58 @@ def lx_swing(rows):
 
 
 def lx_range(rows):
-    """Four counters, one specification, three weights — the asking-price range."""
+    """The counters, one specification, three weights: the asking-price range as the source prints it.
+    caratdesk 8 Dec (carateditor 7 Dec order 3): the cells are Rings.com's total stone price, not per
+    carat; the counters and their names are read from the data file; an empty cell (Clean Origin at
+    1ct, under the source's listing minimum) draws no dot and is left out of the range."""
     W = 640
     L, R, T = 62, 58, 44
     rowh, gapy = 50, 16
     pw = W - L - R
     Hh = T + len(rows) * (rowh + gapy) + 6
-    mx = 3400.0
-    keys = [("ritani", "Ritani"), ("clean", "Grown Brilliance"), ("clarity", "With Clarity"), ("be", "Brilliant Earth")]
+    names = (LAB.get("dispersion") or {}).get("counters") or {
+        "ritani": "Ritani", "clean": "Grown Brilliance", "clarity": "With Clarity", "be": "Brilliant Earth"}
+    keys = [(k, v) for k, v in names.items() if any(isinstance(r.get(k), (int, float)) for r in rows)]
+    top = max(r[k] for r in rows for k, _ in keys if isinstance(r.get(k), (int, float)))
+    step = 500
+    mx = float(-(-top // step) * step)
 
     def x(v):
         return L + v / mx * pw
 
     grid = glab = ""
-    for g in (0, 1000, 2000, 3000):
+    for g in range(0, int(mx) + 1, step):
         gx = x(g)
         grid += f'<line x1="{gx:.1f}" y1="{T-14}" x2="{gx:.1f}" y2="{Hh-14}" stroke="{PX_SOFT}" stroke-width="1"/>'
-        lbl = "$0" if not g else f"${g//1000}k"
+        lbl = f"${g:,}"
         glab += (f'<text x="{gx:.1f}" y="{T-22}" text-anchor="middle" font-family="IBM Plex Mono,monospace" '
                  f'font-size="9.5" fill="{PX_DIM}">{lbl}</text>')
     glab += (f'<text x="{L}" y="{T-38}" font-family="IBM Plex Mono,monospace" font-size="8.5" '
-             f'letter-spacing="1.4" fill="{PX_INK}">ASKING PRICE PER CARAT</text>')
+             f'letter-spacing="1.4" fill="{PX_INK}">TOTAL STONE PRICE, MEDIAN PER COUNTER</text>')
 
     body = ""
     for i, r in enumerate(rows):
         yy = T + i * (rowh + gapy) + 20
-        vals = [r[k] for k, _ in keys]
+        live = [(k, r[k]) for k, _ in keys if isinstance(r.get(k), (int, float))]
+        vals = [v for _, v in live]
         a, b = min(vals), max(vals)
         body += (f'<text x="{L-12}" y="{yy+4.2:.1f}" text-anchor="end" font-family="Instrument Sans,sans-serif" '
                  f'font-size="12.5" fill="{PX_INK}">{r["w"].split()[0]}</text>')
         body += (f'<line x1="{x(a):.1f}" y1="{yy:.1f}" x2="{x(b):.1f}" y2="{yy:.1f}" stroke="{PX_SEAL}" '
                  f'stroke-width="5" opacity=".22" stroke-linecap="round"/>')
-        for k, _ in keys:
-            body += (f'<circle cx="{x(r[k]):.1f}" cy="{yy:.1f}" r="3.6" fill="var(--paper)" stroke="{PX_SEAL}" '
-                     f'stroke-width="2"/>')
+        for k, v in live:
+            body += (f'<circle cx="{x(v):.1f}" cy="{yy:.1f}" r="3.6" fill="var(--paper)" stroke="{PX_SEAL}" '
+                     f'stroke-width="2"><title>{names[k]} ${v:,}</title></circle>')
         body += (f'<text x="{x(a):.1f}" y="{yy-11:.1f}" text-anchor="middle" font-family="IBM Plex Mono,monospace" '
                  f'font-size="10" fill="{PX_DIM}">${a:,}</text>')
         body += (f'<text x="{x(b):.1f}" y="{yy-11:.1f}" text-anchor="middle" font-family="IBM Plex Mono,monospace" '
                  f'font-size="10" fill="{PX_SEAL}">${b:,}</text>')
+        _x = b / a
         body += (f'<text x="{L}" y="{yy+21:.1f}" font-family="IBM Plex Mono,monospace" font-size="9.5" '
-                 f'fill="{PX_DIM}">{r["x"]:g}× cheapest to dearest</text>')
+                 f'fill="{PX_DIM}">{_x:.2f}× cheapest to dearest, {len(live)} counters</text>')
 
-    return (f'<svg viewBox="0 0 {W} {Hh}" width="100%" role="img" aria-label="Retail asking price range '
-            f'across four counters, by weight" style="display:block">{grid}{glab}{body}</svg>')
+    return (f'<svg viewBox="0 0 {W} {Hh}" width="100%" role="img" aria-label="Retail total stone price range '
+            f'across {len(keys)} counters, by weight" style="display:block">{grid}{glab}{body}</svg>')
 
 
 def lab_prices_page():
@@ -1855,7 +1879,7 @@ def lab_prices_page():
 <section class="lgd burin"><div class="wrap">
   <div class="lx-duo">
     <div>
-      {lx_head("05", "The counters —", "same stone, four prices", "Fig. CC/2026/156")}
+      {lx_head("05", "The counters —", "same stone, " + {3: "three", 4: "four", 5: "five", 6: "six"}.get(len((LAB.get("dispersion") or {}).get("counters") or {}), "several") + " counters", "Fig. CC/2026/156")}
       {lx_lede(dp['note'])}
       <figure class="rv">{lx_range(dp['rows'])}</figure>
       <div class="lx-src">Held constant — {dp['spec']}</div>

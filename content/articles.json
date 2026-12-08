@@ -1,9 +1,99 @@
 [
  {
+  "slug": "china-gold-reserves-rise-640000-ounces-in-november",
+  "desk": "gold-metals",
+  "date": "2026-12-08",
+  "lead": true,
+  "kicker": "Central banks",
+  "title": "China's gold reserves rise 640,000 oz in November to 78.94m oz",
+  "dek": "SAFE's official reserve-assets table values the gold at US$288.4bn, 5.9% below October's US$306.4bn, though the ounces grew 0.8%. Foreign-exchange reserves fell 0.6% to US$3,384.1bn.",
+  "byline": "Carat Capital",
+  "tags": [
+   "China",
+   "SAFE",
+   "central banks",
+   "gold reserves"
+  ],
+  "sources": [
+   {
+    "title": "State Administration of Foreign Exchange, Official reserve assets, 2026 monthly table to November (PDF)",
+    "url": "https://www.safe.gov.cn/safe/file/file/20261207/71f73273dba2417b9a5006302505d1d1.pdf",
+    "published": "2026-12-07"
+   },
+   {
+    "title": "Yahoo Finance, COMEX gold futures (GC=F), daily chart data",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d",
+    "published": "2026-12-08"
+   }
+  ],
+  "body": [
+   "More ounces, lower value. China's official gold holdings rose 640,000 ounces in November, SAFE's reserve table shows. The same table values the gold 5.9% below October.",
+   "Holdings reached 78.94m ounces, about 2,455.3 tonnes on Carat Capital's conversion. The addition was smaller than October's 830,000 ounces, the largest of the ten additions SAFE's 2026 table shows. SAFE values the gold at US$288.4bn, about US$3,653 an ounce against US$3,913 at end-October. Front-month gold futures fell 6.0% over November. Gold was 7.7% of official reserve assets, from 8.1%.",
+   "The desk's view: If you model official demand: November's addition was smaller than October's. From March to October, each month's was larger than the one before. What this is not: a sale. The ounces rose; the value fell with the gold price."
+  ]
+ },
+ {
+  "slug": "kimberley-process-names-armenia-vice-chair-four-decisions-adopted",
+  "desk": "diamonds",
+  "date": "2026-12-08",
+  "lead": false,
+  "kicker": "Rough trade rules",
+  "title": "Kimberley Process names Armenia vice-chair; four decisions adopted",
+  "dek": "India's Press Information Bureau says 51 participants, two observers and two independent observers attended the New Delhi plenary. Ghana takes the 2027 chair; Armenia is vice-chair in 2027 and chair in 2028.",
+  "byline": "Carat Capital",
+  "tags": [
+   "Kimberley Process",
+   "India",
+   "Ghana",
+   "Armenia",
+   "rough diamonds"
+  ],
+  "sources": [
+   {
+    "title": "Press Information Bureau, Ministry of Commerce and Industry, 'Kimberley Process Plenary Adopts Four Administrative Decisions to Strengthen Secretariat and Ensure Continuity of Leadership' (release ID 2346033)",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346033&reg=48&lang=2",
+    "published": "2026-12-05"
+   }
+  ],
+  "body": [
+   "Ghana chairs, Armenia follows. The Kimberley Process plenary in New Delhi ended with four administrative decisions, India's Press Information Bureau says. Ghana takes the chair next year, with Armenia as vice-chair and then chair.",
+   "Two decisions cover the Secretariat: a funding mechanism for 2027 to 2029 and a budget for 2027. The release gives no amounts. A third covers leadership when there is no vice-chair. All participants met their 2025 reporting requirements, the release says, and 54 annual reports for 2025 were submitted, against 60 participants.",
+   "The desk's view: If you export rough under KP certificates: the decisions cover the Secretariat's funding and budget and the chair line, not certificate rules. What this is not: the full outcome, which the release says is in the Chair's Statement."
+  ]
+ },
+ {
+  "slug": "bonhams-sells-watch-made-for-king-james-vi-and-i-for-320500",
+  "desk": "watches",
+  "date": "2026-12-08",
+  "lead": false,
+  "kicker": "Auction result",
+  "title": "Bonhams sells watch made for King James VI and I for £320,500",
+  "dek": "The David Ramsay watch, circa 1613, sold in London on 3 December, a price that includes the buyer's premium. Its hammer price was £250,000, the low end of a £250,000 to £350,000 estimate.",
+  "byline": "Carat Capital",
+  "tags": [
+   "Bonhams",
+   "auction",
+   "watches",
+   "David Ramsay"
+  ],
+  "sources": [
+   {
+    "title": "Bonhams, Historical and Extraordinary Watches, London, 3 December 2026 (sale 33259), sale page and lot data",
+    "url": "https://www.bonhams.com/auction/33259/historical-and-extraordinary-watches/",
+    "published": "2026-12-03"
+   }
+  ],
+  "body": [
+   "Sold at the low estimate. A David Ramsay watch made for King James VI and I, circa 1613, sold at Bonhams London on 3 December. Its hammer price equalled the low estimate.",
+   "The watch hammered at £250,000 against a £250,000 to £350,000 estimate; the buyer's premium took it to £320,500, 28.2% more. In the same sale a Josiah Emery watch first owned by George IV as Prince of Wales hammered at £130,000, above its £120,000 high, and made £166,900 with premium.",
+   "The desk's view: If you consign early English watches: the royal lot hammered at its low estimate; a Georgian royal watch cleared its high. What this is not: a read on the whole sale; this page covers two lots."
+  ]
+ },
+ {
   "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
   "desk": "auctions",
   "date": "2026-12-07",
-  "lead": true,
+  "lead": false,
   "kicker": "Watch auction",
   "title": "Phillips New York watch sale totals $110.1m, all 196 lots sold",
   "dek": "Phillips says 22 watches sold above $1m on 5 and 6 December. F.P. Journe's Souscription No. 13 led at $8,832,000, after what the house calls a 10-minute bidding war.",
@@ -40,7 +130,7 @@
   "date": "2026-12-07",
   "lead": false,
   "kicker": "Jewellery retail",
-  "title": "Chow Tai Fook attributable profit rises 98.7%, operating profit falls 18.2%",
+  "title": "Chow Tai Fook half-year attributable profit up 98.7%, operating down 18.2%",
   "dek": "Its results for the six months to 30 September credit a HK$1,336m gold-loan gain, against a HK$3,143m loss a year earlier. Operating profit is a new measure, replacing core operating profit.",
   "byline": "Carat Capital",
   "tags": [
@@ -59,8 +149,8 @@
   ],
   "body": [
    "Profit and operations split. Chow Tai Fook's profit attributable to shareholders rose 98.7% to HK$5,034m in the six months to 30 September, its unaudited interim results of 24 November show. Operating profit fell 18.2% on the year to HK$5,579m.",
-   "The filing credits primarily a HK$1,336m fair-value gain on gold-loan contracts, against a HK$3,143m loss a year earlier, and improved sales second. Revenue rose 13.5% to HK$44,263m. Gross margin fell to 25.6% from 30.5% on a smaller gold-price benefit. Same-store sales rose 35.1% in Hong Kong and Macao and 10.5% on the Mainland.",
-   "The desk's view: What this is not: an operating recovery. The filing puts the profit rise primarily down to the gold-loan gain."
+   "The filing credits the rise primarily to a HK$1,336m fair-value gain on gold-loan contracts, against a HK$3,143m loss a year earlier, and to improved sales, naming the gain first. Revenue rose 13.5% to HK$44,263m. Gross margin fell to 25.6% from 30.5% on a smaller gold-price benefit. Same-store sales rose 35.1% in Hong Kong and Macao and 10.5% on the Mainland.",
+   "The desk's view: What this is not: an operating recovery. The filing names the gold-loan gain and improved sales, the gain first."
   ]
  },
  {
@@ -88,6 +178,7 @@
   "body": [
    "A fall from a strong August. Botswana's diamond exports fell to P2,683.8m in September from a revised P5,125.2m in August, Statistics Botswana's digest shows. Against September 2025 they were 25.1% lower.",
    "August had run 39.2% above a year earlier, and July to September fell 6.4% on the year, to P12,407.8m. The first three quarters ran 24.4% below 2025. The UAE took P1,372.3m of September's diamonds, India P495.0m and Belgium P474.0m.",
+   "Both months are provisional. The digest calls September's figures preliminary. Its revision table lifted August's total exports 28.1%, from P5,764.0m to P7,385.6m, so the base is itself revised.",
    "The desk's view: If you track producer supply: the first three quarters ran 24.4% below 2025. One month's swing says less than that. What this is not: a carat or price series. The digest reports values in pula only."
   ]
  },
@@ -17146,7 +17237,7 @@
     "published": "2026-09-28"
    },
    {
-    "title": "Precious metals live board, Kitco, board timestamp 2026-09-29T06:00:57Z",
+    "title": "Precious metals live board, Kitco, board timestamp 06:00:57 EDT 29 September 2026, printed by Kitco with a Z",
     "url": "https://www.kitco.com/price/precious-metals",
     "published": "2026-09-29"
    },

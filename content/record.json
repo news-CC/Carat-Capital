@@ -7,6 +7,36 @@
    "entries": [
     {
      "d": "gold-metals",
+     "h": "The homepage chips printed board times five hours early",
+     "t": "Corrected 8 December 2026: the homepage's gold, silver and platinum chips printed Kitco's board time five hours early on 15 November and in the first 5 December build (12:00 EST Fri 13 Nov; the board time was 17:00 EST), 5 and 6 December (12:00 EST Fri 4 Dec; it was 17:00 EST) and 7 December (23:58 EST Sun 6 Dec; it was 04:58 EST Mon 7 Dec). Kitco's stamp is Eastern time carrying a 'Z', and the builder converted it again. The builder now reads the stamp's zone. What was right as published: every price and every change.",
+     "s": "Carat Capital, homepage (index.html)"
+    },
+    {
+     "d": "retail-tech",
+     "h": "Chow Tai Fook's filing names two reasons, not one",
+     "t": "Corrected 8 December 2026: chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent.html (No. 116) gave the rise in attributable profit to the gold-loan gain alone and ranked sales second itself. The filing names the gain and improved sales, the gain first. One desk sentence said 'net profit'; it now says attributable profit. The headline now names the half-year. What was right as published: every figure.",
+     "s": "Carat Capital, a-chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent.html"
+    },
+    {
+     "d": "diamonds",
+     "h": "Botswana's September figures are preliminary",
+     "t": "Corrected 8 December 2026: botswanas-september-diamond-exports-fall-47-6-percent-from-august.html (No. 116) did not say the digest calls September preliminary, or that it lifted August's total exports 28.1%, from P5,764.0m to P7,385.6m. Both now printed. What was right as published: every figure.",
+     "s": "Carat Capital, a-botswanas-september-diamond-exports-fall-47-6-percent-from-august.html"
+    },
+    {
+     "d": "watches",
+     "h": "Phillips New York: the records are Phillips's claims",
+     "t": "Corrected 8 December 2026: phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold.html (No. 116) had a sub-head stating as fact two records Phillips claims, and the Patek record is for the 1518 in yellow gold only. The sub-head now attributes them. What was right as published: every figure.",
+     "s": "Carat Capital, a-phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold.html"
+    },
+    {
+     "d": "gold-metals",
+     "h": "A September board timestamp was Eastern time",
+     "t": "Corrected 8 December 2026: one-sixteen-fifty-off-the-fix.html (29 September) printed Kitco's board timestamp as 2026-09-29T06:00:57Z. It was 06:00:57 EDT; Kitco prints Eastern time with a 'Z'. What was right as published: every price.",
+     "s": "Carat Capital, a-one-sixteen-fifty-off-the-fix.html"
+    },
+    {
+     "d": "gold-metals",
      "h": "The Shanghai admission names a firm, not the jeweller",
      "t": "Corrected 7 December 2026: shanghai-gold-exchange-admits-goldman-sachs-international-and-luk-fook.html (No. 115) called the admitted Hong Kong firm Luk Fook, a jeweller. The exchange's notice names a company, 香港六福集团有限公司, and gives no business; no source ties it to the listed jeweller. Headline, sub-head and reader line rewritten. What was right as published: the names, decisions and date.",
      "s": "Carat Capital, a-shanghai-gold-exchange-admits-goldman-sachs-international-and-luk-fook.html"

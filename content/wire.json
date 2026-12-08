@@ -1,31 +1,31 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 116",
+ "edition": "Vol. I - No. 117",
  "items": [
   {
-   "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
-   "desk": "Auctions",
-   "title": "Phillips New York watch sale totals $110.1m, all 196 lots sold"
+   "slug": "china-gold-reserves-rise-640000-ounces-in-november",
+   "desk": "Gold & Metals",
+   "title": "China's gold reserves rise 640,000 oz in November to 78.94m oz"
   },
   {
-   "slug": "chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent",
-   "desk": "Retail & Technology",
-   "title": "Chow Tai Fook attributable profit rises 98.7%, operating profit falls 18.2%"
-  },
-  {
-   "slug": "botswanas-september-diamond-exports-fall-47-6-percent-from-august",
+   "slug": "kimberley-process-names-armenia-vice-chair-four-decisions-adopted",
    "desk": "Diamonds",
-   "title": "Botswana's September diamond exports fall 47.6% from August"
+   "title": "Kimberley Process names Armenia vice-chair; four decisions adopted"
+  },
+  {
+   "slug": "bonhams-sells-watch-made-for-king-james-vi-and-i-for-320500",
+   "desk": "Watches",
+   "title": "Bonhams sells watch made for King James VI and I for £320,500"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-07T04:58:59Z, tape's 05:00 ET opening mark 7 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-08T09:59:00Z, tape's 05:00 ET opening mark 8 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,775.10",
-   "chg": "-0.5008% vs 6 Dec mark",
-   "dir": "down",
+   "px": "3,778.60",
+   "chg": "+0.0927% vs 7 Dec mark",
+   "dir": "up",
    "pts": [
     5,
     6,
@@ -81,8 +81,8 @@
    "name": "Platinum / oz",
    "code": "XPT",
    "px": "1,385.00",
-   "chg": "+0.6541% vs 6 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 7 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -99,8 +99,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "45.775",
-   "chg": "-1.0099% vs 6 Dec mark",
+   "px": "45.603",
+   "chg": "-0.3758% vs 7 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -116,7 +116,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-07",
+ "editionDate": "2026-12-08",
  "printed": {
   "editionDate": "2026-12-06",
   "clock": "06:17 EST",

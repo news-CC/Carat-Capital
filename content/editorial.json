@@ -124446,7 +124446,7 @@
   "kicker": "Metals fixes",
   "seo_title": "London's gold PM fix fell $116.50 to $4,144.55 on 28 September 2026, its lowest since 4 August, with silver, platinum and palladium falling with it",
   "figures": {
-   "asof": "LBMA fixes for 25 and 28 September 2026, read direct from the prices.lbma.org.uk JSON feeds · spot from Kitco, board timestamp 2026-09-29T06:00:57Z",
+   "asof": "LBMA fixes for 25 and 28 September 2026, read direct from the prices.lbma.org.uk JSON feeds · spot from Kitco, board timestamp 06:00:57 EDT 29 September 2026, printed by Kitco with a Z",
    "cells": [
     {
      "n": "−$116.50",
@@ -124599,7 +124599,7 @@
     "title": "How the London fix differs from the screen",
     "text": "Spot is a continuous over-the-counter quote. It moves every second, it differs slightly between vendors, and it carries a bid and an ask that can sit far apart on a thin metal. The London fix is something else: an auction run twice a day for gold and once for the other metals, in which participants submit orders until supply and demand balance, and the balancing price is published as a single number. That number is what most refining, fabrication and supply contracts actually settle against, which is why a jeweller's cost base can move on a day the screen barely does. The fix also has a property the screen lacks this week. It is published only on London business days, so Friday 25 and Monday 28 September are consecutive prints with nothing between them. A spot reading taken on Tuesday against a Friday mark, by contrast, has a whole unrecorded session inside it."
    },
-   "method": "Four LBMA feeds were fetched direct with a browser user agent, each returning 200: gold_pm.json at 915,123 bytes, silver.json at 898,388, platinum_pm.json at 557,203 and palladium_pm.json at 554,146. Each feed was saved and parsed as JSON rather than read through a summariser, and each printed digit string was grepped in the saved file before it was written: '4144.55' 1 hit, '4261.05' 1, '61.33' 1, '65.015' 1, '1731.85' 1, '1768.8' 1, '1219.25' 1, '1256.75' 1. The lowest-since dates were established by iterating the whole 2026 series in each file, not by memory. Spot came from Kitco, fetched direct at 205,969 bytes, with the embedded page data parsed programmatically; the board's own timestamps read 2026-09-29T06:00:57Z and later, seconds apart across the four metals, and greps of the saved file return 2 hits each for '4144.1', '60.526', '1688' and '1203'. A second independent page was read for every metal, CNBC's quote endpoints, and compared against Kitco's own mid rather than its bid so the comparison is like with like: gold 4,145.10 against 4,144.39, a gap of 0.0171%; silver 60.651 against 60.7193, 0.1126%; platinum 1,693.00 against 1,696.21, 0.1895%; palladium 1,223.00 against 1,220.67, 0.1905%. All four agree within rounding, so there is no outside divergence to disclose. CNBC's own market-status field reads REG_MKT on all four quotes, which is how the session is established as live rather than inferred from the calendar. One limit is disclosed rather than smoothed. There is no spot mark for Monday 28 September, because the machine that files the morning tape lost its network from the afternoon of 27 September until the afternoon of 28 September. Every spot change printed here therefore runs from Friday's close to Tuesday's press time and contains two sessions, and the article says so in the strip, in What changed and in What it means. The fix series has no such hole, which is why the headline is built on it. Prior marks were taken from the dated file for 25 September rather than derived: 4,284.20, 64.169, 1,773.00 and 1,251.00. The $140.10 in What it means is this desk's own subtraction against that gold mark, 4,284.20 − 4,144.10 = 140.10, and it is the two-session figure rather than a session move; the equivalent spot falls are 3.643 on silver, 85.00 on platinum and 48.00 on palladium.",
+   "method": "Four LBMA feeds were fetched direct with a browser user agent, each returning 200: gold_pm.json at 915,123 bytes, silver.json at 898,388, platinum_pm.json at 557,203 and palladium_pm.json at 554,146. Each feed was saved and parsed as JSON rather than read through a summariser, and each printed digit string was grepped in the saved file before it was written: '4144.55' 1 hit, '4261.05' 1, '61.33' 1, '65.015' 1, '1731.85' 1, '1768.8' 1, '1219.25' 1, '1256.75' 1. The lowest-since dates were established by iterating the whole 2026 series in each file, not by memory. Spot came from Kitco, fetched direct at 205,969 bytes, with the embedded page data parsed programmatically; the board's own timestamps read 06:00:57 EDT and later (Kitco prints Eastern time with a Z), seconds apart across the four metals, and greps of the saved file return 2 hits each for '4144.1', '60.526', '1688' and '1203'. A second independent page was read for every metal, CNBC's quote endpoints, and compared against Kitco's own mid rather than its bid so the comparison is like with like: gold 4,145.10 against 4,144.39, a gap of 0.0171%; silver 60.651 against 60.7193, 0.1126%; platinum 1,693.00 against 1,696.21, 0.1895%; palladium 1,223.00 against 1,220.67, 0.1905%. All four agree within rounding, so there is no outside divergence to disclose. CNBC's own market-status field reads REG_MKT on all four quotes, which is how the session is established as live rather than inferred from the calendar. One limit is disclosed rather than smoothed. There is no spot mark for Monday 28 September, because the machine that files the morning tape lost its network from the afternoon of 27 September until the afternoon of 28 September. Every spot change printed here therefore runs from Friday's close to Tuesday's press time and contains two sessions, and the article says so in the strip, in What changed and in What it means. The fix series has no such hole, which is why the headline is built on it. Prior marks were taken from the dated file for 25 September rather than derived: 4,284.20, 64.169, 1,773.00 and 1,251.00. The $140.10 in What it means is this desk's own subtraction against that gold mark, 4,284.20 − 4,144.10 = 140.10, and it is the two-session figure rather than a session move; the equivalent spot falls are 3.643 on silver, 85.00 on platinum and 48.00 on palladium.",
    "prior": [
     {
      "date": "2026-09-24",
@@ -124644,7 +124644,7 @@
      "published": "2026-09-28"
     },
     {
-     "title": "Precious metals live board, Kitco, board timestamp 2026-09-29T06:00:57Z",
+     "title": "Precious metals live board, Kitco, board timestamp 06:00:57 EDT 29 September 2026, printed by Kitco with a Z",
      "url": "https://www.kitco.com/price/precious-metals",
      "published": "2026-09-29"
     },
@@ -124653,6 +124653,9 @@
      "url": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=XAU=",
      "published": "2026-09-29"
     }
+   ],
+   "corrections": [
+    "Corrected, 8 December 2026: this page printed Kitco's board timestamp as 2026-09-29T06:00:57Z, a UTC time. Kitco's stamp is Eastern wall-clock carrying a false Z; the read was at 06:00:57 EDT, which is how the page now prints it. Raised by Carat Capital's Standards desk on 7 December 2026. What was right as published: every price."
    ]
   },
   "next": {
@@ -160935,7 +160938,7 @@
     ]
    },
    {
-    "h": "Akrivia and Patek set records.",
+    "h": "Phillips cites Akrivia, 1518 records.",
     "p": [
      {
       "lead": "Akrivia made $7m.",
@@ -160997,7 +161000,9 @@
      "published": "2026-10-20"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 8 December 2026: a sub-head said 'Akrivia and Patek set records.' as fact. The records are Phillips's own claims, and the Patek one is for the 1518 in yellow gold only, not the 2499 that led the section. The sub-head now reads 'Phillips cites Akrivia, 1518 records.' Raised by Carat Capital's Standards desk on 7 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "patek-2499-leads-phillips-new-york",
@@ -161115,6 +161120,10 @@
      {
       "lead": "Q3 fell 6.4%.",
       "text": "July to September diamond exports were P12,407.8m, against P13,259.8m a year earlier, on the digest's quarterly rows."
+     },
+     {
+      "lead": "Both months are provisional.",
+      "text": "The digest calls September's figures preliminary. Its revision table lifted August's total exports 28.1%, from P5,764.0m to P7,385.6m, so the base is itself revised."
      }
     ]
    },
@@ -161148,12 +161157,12 @@
    }
   ],
   "depth": {
-   "reverse": "If the October and November digests both run above a year earlier, September was a timing gap between months, not a weaker year.",
+   "reverse": "If the October and November digests both run above a year earlier, September was a timing gap between months, not a weaker year. A revision to September, as August's total exports were lifted 28.1%, would also change the 47.6%.",
    "built": {
     "title": "What the digest counts",
     "text": "Statistics Botswana reports merchandise trade by month in million pula at current values. Diamonds are one commodity group; the digest's diamond table splits them by customs code. It does not report carats or prices per carat."
    },
-   "method": "Digest PDF, door.py 06:02 EST 7 December 2026, 200, 5,993,408 bytes, identical by cmp to the Bureau's copy; HTTP Last-Modified 'Wed, 25 Nov 2026 14:26:54 GMT'; text by tools/pdf-text.swift, 75,317 bytes. Greps: '2,683.8' 4, '5,125.2' 2, '3,583.4' 2, '47.6' 3, '4,745.9' 6, '1,372.3' 1, '495.0' 2, '474.0' 5, '12,407.8' 2, '13,259.8' 2, 'carat' 0. The digest's sentence: diamond exports 'went down by 47.6 percent' from August. The September 2025 row sits under the Jan_2025 block of the principal exports table, and its quarter checks: 5,993.4 + 3,683.0 + 3,583.4 = 13,259.8, the table's Q3 2025. Carat Capital's arithmetic: 2,683.8/3,583.4 = 74.9%, so 25.1% lower; nine months 9,376.9 + 9,591.7 + 12,407.8 = 31,376.4 against 9,743.5 + 18,517.2 + 13,259.8 = 41,520.5, 75.6%, so 24.4% lower; 5,125.2/3,683.0 = 1.392; 1,372.3/2,683.8 = 51.1%; 4,598.7/5,993.4 = 76.7%; 12,407.8/13,259.8 = 93.6%.",
+   "method": "Digest PDF, door.py 06:02 EST 7 December 2026, 200, 5,993,408 bytes, identical by cmp to the Bureau's copy; HTTP Last-Modified 'Wed, 25 Nov 2026 14:26:54 GMT'; text by tools/pdf-text.swift, 75,317 bytes. Greps: '2,683.8' 4, '5,125.2' 2, '3,583.4' 2, '47.6' 3, '4,745.9' 6, '1,372.3' 1, '495.0' 2, '474.0' 5, '12,407.8' 2, '13,259.8' 2, 'carat' 0. The digest's sentence: diamond exports 'went down by 47.6 percent' from August. The September 2025 row sits under the Jan_2025 block of the principal exports table, and its quarter checks: 5,993.4 + 3,683.0 + 3,583.4 = 13,259.8, the table's Q3 2025. Carat Capital's arithmetic: 2,683.8/3,583.4 = 74.9%, so 25.1% lower; nine months 9,376.9 + 9,591.7 + 12,407.8 = 31,376.4 against 9,743.5 + 18,517.2 + 13,259.8 = 41,520.5, 75.6%, so 24.4% lower; 5,125.2/3,683.0 = 1.392; 1,372.3/2,683.8 = 51.1%; 4,598.7/5,993.4 = 76.7%; 12,407.8/13,259.8 = 93.6%. The digest's own words: 'The September figures are preliminary.' Its Table A, Data Revision, gives August 2026 total exports as P5,764.0m in the August digest and P7,385.6m in this one, up P1,621.7m; 7,385.6/5,764.0 = 1.281, the table's 28.1%. The table does not split the revision by commodity, so diamonds' share of it is not shown.",
    "prior": [
     {
      "date": "2026-09-29",
@@ -161168,7 +161177,9 @@
      "published": "2026-11-25"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 8 December 2026: this page did not say that the digest calls September's figures preliminary, or that its revision table lifted August's total exports 28.1%, from P5,764.0m to P7,385.6m. Both are now printed, so a reader can see the 47.6% fall runs from a revised month to a provisional one. Raised by Carat Capital's Standards desk on 7 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "zero-percent-into-america",
@@ -161226,7 +161237,7 @@
    },
    {
     "who": "What this is not:",
-    "text": "an operating recovery. The filing puts the profit rise primarily down to the gold-loan gain."
+    "text": "an operating recovery. The filing names the gold-loan gain and improved sales, the gain first."
    }
   ],
   "visual": {
@@ -161283,15 +161294,19 @@
   },
   "sections": [
    {
-    "h": "Gold loans led the profit rise.",
+    "h": "The filing names gold loans first.",
     "p": [
      {
       "lead": "Gold loans turned positive.",
       "text": "Revaluing its gold-loan contracts gave a HK$1,336m gain, against a HK$3,143m loss a year earlier. The filing ties the gain to lower gold prices in the half."
      },
      {
-      "lead": "Sales came second.",
-      "text": "The filing names improved sales in key markets as the second reason. Group revenue rose 13.5% on the year to HK$44,263m."
+      "lead": "Sales named second.",
+      "text": "The filing names improved sales in key markets after the gain. Group revenue rose 13.5% on the year to HK$44,263m."
+     },
+     {
+      "lead": "Swing tops attributable rise.",
+      "text": "On the filing's table, the gold-loan swing is HK$4,479m on Carat Capital's sum, larger than the HK$2,500m rise in attributable profit. Those are pre-tax lines against an after-tax profit, so this compares size only."
      }
     ]
    },
@@ -161329,12 +161344,12 @@
    }
   ],
   "depth": {
-   "reverse": "If gold prices rise in the second half, the gold-loan line can turn back to a loss, as it did a year earlier, and net profit would follow operating profit down.",
+   "reverse": "If gold prices rise in the second half, the gold-loan line can turn back to a loss, as it did a year earlier, and attributable profit would follow operating profit down.",
    "built": {
     "title": "Operating profit, redefined",
     "text": "From this half the gold-loan fair-value gain or loss sits in other gains and losses, not cost of goods sold. Operating profit is gross profit and other income less selling, distribution, general and administrative costs. It replaces the old core operating profit, which partly included gold hedging."
    },
-   "method": "HKEXnews PDF, door.py 06:02 EST 7 December 2026, 200, 7,733,906 bytes, identical by cmp to the Bureau's copy; text by tools/pdf-text.swift, 290,974 bytes, read in English with the Chinese beside it. Greps: '44,263' 15, '5,034' 7, '98.7%' 8, '5,579' 9, '6,823' 2, '18.2%' 6, '25.6%' 8, '30.5%' 5, '1,336' 6, '3,143' 5, '35.1%' 8, '10.5%' 9, '24 November 2026' 6. The five-year highlights table gives the 2025 half's revenue 38,986, gross profit 11,908 and net profit 2,534. The filing's own phrase for the redefinition: core operating profit 'is substituted by the analysis of operating profit'. Carat Capital's arithmetic: 11,310/11,908 = 95.0% of a year earlier, so 5.0% lower; 5,579/6,823 = 81.8%, the filing's 18.2% fall; 5,034/2,534 = 1.987, the filing's 98.7% rise; 30.5 minus 25.6 = 4.9 points. The announcement is unaudited and carries the full interim report.",
+   "method": "HKEXnews PDF, door.py 06:02 EST 7 December 2026, 200, 7,733,906 bytes, identical by cmp to the Bureau's copy; text by tools/pdf-text.swift, 290,974 bytes, read in English with the Chinese beside it. Greps: '44,263' 15, '5,034' 7, '98.7%' 8, '5,579' 9, '6,823' 2, '18.2%' 6, '25.6%' 8, '30.5%' 5, '1,336' 6, '3,143' 5, '35.1%' 8, '10.5%' 9, '24 November 2026' 6. The five-year highlights table gives the 2025 half's revenue 38,986, gross profit 11,908 and net profit 2,534. The filing's own phrase for the redefinition: core operating profit 'is substituted by the analysis of operating profit'. Carat Capital's arithmetic: 11,310/11,908 = 95.0% of a year earlier, so 5.0% lower; 5,579/6,823 = 81.8%, the filing's 18.2% fall; 5,034/2,534 = 1.987, the filing's 98.7% rise; 30.5 minus 25.6 = 4.9 points. The announcement is unaudited and carries the full interim report. The filing's sentence on the rise names two causes, 'a fair value gain' on gold loans and 'improved sales across our key markets', in that order. Carat Capital's sums: 1,336 + 3,143 = 4,479 swing; 5,034 - 2,534 = 2,500 rise; 6,823 - 5,579 = 1,244 fall in operating profit.",
    "prior": [
     {
      "date": "2026-10-23",
@@ -161349,11 +161364,498 @@
      "published": "2026-11-24"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 8 December 2026: the filing gives two reasons for the rise in attributable profit, 'primarily attributable to' the gold-loan gain and improved sales. This page gave the rise to the gain alone and ranked the two itself (sub-heads 'Gold loans led the profit rise.' and 'Sales came second.'). It now says the filing names both, the gain first, and shows the sizes: the gold-loan swing, HK$4,479m on Carat Capital's sum, against a HK$2,500m rise. A desk sentence said 'net profit'; it now says attributable profit, the filing's measure. The headline now names the half-year. Raised by Carat Capital's Standards desk and the Managing Editor on 7 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "chow-tai-fook-names-gold-loan-gains-first",
    "why": "The October profit alert that named the gold-loan gain first."
+  }
+ },
+ "china-gold-reserves-rise-640000-ounces-in-november": {
+  "v": 3,
+  "kicker": "Central banks",
+  "figures": {
+   "asof": "State Administration of Foreign Exchange (SAFE), official reserve assets table, end-November 2026 · published 7 December 2026 · troy ounces and US$",
+   "cells": [
+    {
+     "n": "640,000 oz",
+     "dir": "up",
+     "label": "November addition",
+     "q": "October: 830,000 oz",
+     "src": 0
+    },
+    {
+     "n": "78.94m oz",
+     "dir": "up",
+     "label": "Holdings, end-November",
+     "q": "about 2,455.3 t, Carat Capital's conversion",
+     "src": 0
+    },
+    {
+     "n": "US$288.4bn",
+     "dir": "down",
+     "label": "SAFE's value of the gold",
+     "q": "5.9% below October",
+     "src": 0
+    },
+    {
+     "n": "7.7%",
+     "dir": "down",
+     "label": "Gold's share of reserve assets",
+     "q": "8.1% in October",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "More ounces, lower value.",
+   "text": "China's official gold holdings rose 640,000 ounces in November, SAFE's reserve table shows. The same table values the gold 5.9% below October."
+  },
+  "means": [
+   {
+    "who": "If you model official demand:",
+    "text": "November's addition was smaller than October's. From March to October, each month's was larger than the one before."
+   },
+   {
+    "who": "If you price gold into year-end:",
+    "text": "SAFE's value per ounce fell about 6.6%, near gold futures' 6.0% fall in November."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a sale. The ounces rose; the value fell with the gold price."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "China's official gold, month-end 2026",
+   "asof": "SAFE official reserve assets table, published 7 December 2026 · ounces as printed in 10,000-ounce units · value in US$, converted from SAFE's US$100m units",
+   "cols": [
+    "Month-end",
+    "Holdings (m oz)",
+    "Addition (oz)",
+    "SAFE value (US$bn)"
+   ],
+   "rows": [
+    [
+     "June",
+     "75.44",
+     "480,000",
+     "303.7"
+    ],
+    [
+     "July",
+     "76.08",
+     "640,000",
+     "306.4"
+    ],
+    [
+     "August",
+     "76.73",
+     "650,000",
+     "350.1"
+    ],
+    [
+     "September",
+     "77.47",
+     "740,000",
+     "323.5"
+    ],
+    [
+     "October",
+     "78.30",
+     "830,000",
+     "306.4"
+    ],
+    [
+     "November",
+     "78.94",
+     "640,000",
+     "288.4"
+    ]
+   ],
+   "hi": 5,
+   "note": "<b>Source</b> SAFE official reserve assets table, gold row. Additions are Carat Capital's subtraction of one month's holding from the next.",
+   "plate": "CC/2026/391"
+  },
+  "sections": [
+   {
+    "h": "The addition shrank in November.",
+    "p": [
+     {
+      "lead": "Smaller than October.",
+      "text": "November's 640,000 ounces compare with 830,000 in October and 740,000 in September. October's was the largest of the ten monthly additions SAFE's 2026 table shows."
+     },
+     {
+      "lead": "About 19.9 tonnes.",
+      "text": "At 32,150.7 troy ounces a tonne, November's addition is about 19.9 tonnes. The holding is about 2,455.3 tonnes, 0.8% more than in October, on Carat Capital's conversion."
+     }
+    ]
+   },
+   {
+    "h": "Value fell with the price.",
+    "p": [
+     {
+      "lead": "Down US$18.0bn.",
+      "text": "SAFE's table values the gold at US$288.4bn, against US$306.4bn at end-October. Value divided by ounces gives about US$3,653 an ounce, against US$3,913."
+     },
+     {
+      "lead": "Futures fell 6.0%.",
+      "text": "Front-month COMEX gold futures closed at US$3,665.80 on 30 November, against US$3,898.90 on 30 October, on Yahoo Finance's daily series. The table's own valuation fell 6.6%."
+     }
+    ]
+   },
+   {
+    "h": "Gold's share of reserves slipped.",
+    "p": [
+     {
+      "lead": "7.7% of reserves.",
+      "text": "Gold made up 7.7% of China's US$3,738.3bn in official reserve assets at end-November, against 8.1% a month earlier. Foreign-exchange reserves fell 0.6% to US$3,384.1bn."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Early January 2027",
+    "what": "SAFE's end-December reserve table. The test: whether the monthly gold addition shrinks again from 640,000 ounces."
+   }
+  ],
+  "depth": {
+   "reverse": "If December's addition is larger than November's, the smaller November figure was one month's variation, not a slowdown.",
+   "built": {
+    "title": "What SAFE's table counts",
+    "text": "SAFE publishes China's official reserve assets each month: foreign-exchange reserves, the IMF reserve position, SDRs, gold and other assets, in US dollars and SDRs. Gold appears twice, in ounces and as a dollar value. The table does not print the gold price it uses."
+   },
+   "method": "SAFE PDF, door.py 06:04 EST 8 December 2026, 200, 125,652 bytes, the same count as the Bureau's copy; text layer by tools/pdf-text.swift, 2,788 bytes. Gold ounce row as printed: '7544万盎司' (June), '7608万盎司', '7673万盎司', '7747万盎司', '7830万盎司', '7894万盎司' (November), 2 hits each. Gold value row, US$100m: 3037.24, 3063.54, 3500.80, 3235.17, 3064.11, 2883.98. Total row: 37775.61 (October), 37383.16 (November). Foreign currency reserves: 34051.78, 33841.31. Monthly additions from the ounce row, in 10,000 oz: February 3, March 16, April 26, May 32, June 48, July 64, August 65, September 74, October 83, November 64; January's addition cannot be read from this table. Carat Capital's arithmetic: 2883.98/3064.11 = 0.941, 5.9% lower; 7894/7830 = 1.008, 0.8% more ounces; 640,000/32,150.7 = 19.9 t; 78.94m x 31.1035 g = 2,455.3 t; 2883.98e8/78.94e6 = 3,653.4 and 3064.11e8/78.30e6 = 3,913.3 an ounce, 0.934, 6.6% lower; 2883.98/37383.16 = 7.7%; 3064.11/37775.61 = 8.1%; 33841.31/34051.78 = 0.994, 0.6% lower. Futures: Yahoo Finance chart API for GC=F, curl 200, 3,976 bytes, daily closes 3898.89990234375 (30 October) and 3665.800048828125 (30 November); 3665.8/3898.9 = 0.940, 6.0% lower. That is a futures contract, not the price SAFE uses. LBMA's gold_pm feed returned 403, 4,545 bytes, on door.py and curl at 06:0x EST, so the fix is not used. The '24th month' of additions to October is our 7 November page's count, taken from Sina and Eastmoney; it is not shown in SAFE's table and is not printed here.",
+   "prior": [
+    {
+     "date": "2026-11-07",
+     "slug": "china-gold-reserves-rise-830000-ounces-in-october",
+     "claim": "China's gold reserves rise 830,000 oz in October, a 24th month"
+    }
+   ],
+   "sources": [
+    {
+     "title": "State Administration of Foreign Exchange, Official reserve assets, 2026 monthly table to November (PDF)",
+     "url": "https://www.safe.gov.cn/safe/file/file/20261207/71f73273dba2417b9a5006302505d1d1.pdf",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "Yahoo Finance, COMEX gold futures (GC=F), daily chart data",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d",
+     "published": "2026-12-08"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "china-gold-reserves-rise-830000-ounces-in-october",
+   "why": "October's 830,000-ounce addition, the largest of the ten this year's table shows."
+  }
+ },
+ "kimberley-process-names-armenia-vice-chair-four-decisions-adopted": {
+  "v": 3,
+  "kicker": "Rough trade rules",
+  "figures": {
+   "asof": "Press Information Bureau, Government of India, release ID 2346033, posted 5 December 2026 · plenary 30 November to 4 December 2026, New Delhi",
+   "cells": [
+    {
+     "n": "51",
+     "dir": "flat",
+     "label": "Participants attending",
+     "q": "plus 2 observers, 2 independent",
+     "src": 0
+    },
+    {
+     "n": "60",
+     "dir": "flat",
+     "label": "Participants in the Process",
+     "q": "representing 86 countries",
+     "src": 0
+    },
+    {
+     "n": "2028",
+     "dir": "flat",
+     "label": "Armenia's year as chair",
+     "q": "vice-chair in 2027",
+     "src": 0
+    },
+    {
+     "n": "54",
+     "dir": "flat",
+     "label": "Annual reports for 2025",
+     "q": "submitted, the release says",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Ghana chairs, Armenia follows.",
+   "text": "The Kimberley Process plenary in New Delhi ended with four administrative decisions, India's Press Information Bureau says. Ghana takes the chair next year, with Armenia as vice-chair and then chair."
+  },
+  "means": [
+   {
+    "who": "If you export rough under KP certificates:",
+    "text": "the decisions cover the Secretariat's funding and budget and the chair line, not certificate rules."
+   },
+   {
+    "who": "If you deal with KP officials:",
+    "text": "Ghana chairs in 2027; Armenia chairs in 2028."
+   },
+   {
+    "who": "What this is not:",
+    "text": "the full outcome, which the release says is in the Chair's Statement."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The plenary in numbers",
+   "asof": "Press Information Bureau release, 5 December 2026",
+   "cols": [
+    "Measure",
+    "Figure"
+   ],
+   "rows": [
+    [
+     "Participants attending",
+     "51"
+    ],
+    [
+     "Observers attending",
+     "2"
+    ],
+    [
+     "Independent observers attending",
+     "2"
+    ],
+    [
+     "Participants in the Process",
+     "60, representing 86 countries"
+    ],
+    [
+     "Annual reports for 2025 submitted",
+     "54"
+    ],
+    [
+     "Review visit reports finalised",
+     "6"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Press Information Bureau, Ministry of Commerce and Industry. The EU and its member states count as one participant, the release says.",
+   "plate": "CC/2026/392"
+  },
+  "sections": [
+   {
+    "h": "Two decisions fund the Secretariat.",
+    "p": [
+     {
+      "lead": "Funding to 2029.",
+      "text": "The plenary adopted a Secretariat funding mechanism for 2027 to 2029 and a Secretariat budget for 2027, the release says. It gives no amounts."
+     },
+     {
+      "lead": "Botswana keeps the office.",
+      "text": "Botswana continues to provide office space for the Secretariat and the UAE hosts the KP website, the release says."
+     }
+    ]
+   },
+   {
+    "h": "The chair line runs to 2028.",
+    "p": [
+     {
+      "lead": "Ghana takes the gavel.",
+      "text": "India handed the gavel to Ghana, the incoming chair for 2027. Armenia was selected as vice-chair for 2027 and chair for 2028."
+     },
+     {
+      "lead": "A rule for gaps.",
+      "text": "A third decision covers continuity of leadership when there is no vice-chair. The release does not give its terms."
+     }
+    ]
+   },
+   {
+    "h": "All met 2025 annual reporting.",
+    "p": [
+     {
+      "lead": "All met requirements.",
+      "text": "The Working Group on Statistics told the plenary that all participants met their 2025 reporting requirements. The release also says 54 annual reports for 2025 were submitted, against 60 participants."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "By September 2027",
+    "what": "A new KP statistics website, scheduled by then, the release says. The test: whether it publishes 2026 trade data on time."
+   }
+  ],
+  "depth": {
+   "reverse": "If the Chair's Statement records decisions beyond the four the release lists, this account is incomplete.",
+   "built": {
+    "title": "What the plenary decides",
+    "text": "The Kimberley Process Certification Scheme is, in the release's words, a mechanism to keep conflict diamonds out of the legitimate trade. It has 60 participants representing 86 countries. The plenary is its annual meeting; India chaired in 2026."
+   },
+   "method": "PIB release page, door.py 06:04 EST 8 December 2026, 200, 96,755 bytes (the Bureau's identifying-header knock read 403, 402 bytes). Greps on the saved bytes: '51 Participants' 3, '2 Observers' 3, '2 Independent Observers' 3, '60 Participants' 3, '86 countries' 3, '54 Annual Reports' 3, 'six review visit' 3, 'Vice-Chair for 2027 and Chair for 2028' 3, 'incoming KP Chair for 2027' 3, '05 DEC 2026' 2, '30 November to 4 December 2026' 4. The page carries the release twice, so each count is about double the release's own. On the extracted text, 6,051 bytes: '$' 0, 'USD' 0, so no amount is printed for the funding mechanism or budget; 'communiqu' 0. Trade reports that the plenary agreed no communiqué were not opened and are not printed. The 54 reports and 60 participants are the release's figures; it does not reconcile them with its 'all Participants' line.",
+   "prior": [
+    {
+     "date": "2026-08-24",
+     "slug": "doha-signs-three-asian-bourses",
+     "claim": "Qatar joined the Kimberley Process as a full member in 2021."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Press Information Bureau, Ministry of Commerce and Industry, 'Kimberley Process Plenary Adopts Four Administrative Decisions to Strengthen Secretariat and Ensure Continuity of Leadership' (release ID 2346033)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346033&reg=48&lang=2",
+     "published": "2026-12-05"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "botswanas-september-diamond-exports-fall-47-6-percent-from-august",
+   "why": "The Secretariat's office host, and its September diamond exports."
+  }
+ },
+ "bonhams-sells-watch-made-for-king-james-vi-and-i-for-320500": {
+  "v": 3,
+  "kicker": "Auction result",
+  "figures": {
+   "asof": "Bonhams, Historical and Extraordinary Watches, London, New Bond Street, 3 December 2026 · sale page lot data · £, price with buyer's premium",
+   "cells": [
+    {
+     "n": "£320,500",
+     "dir": "flat",
+     "label": "Price with premium",
+     "q": "lot 3, circa 1613",
+     "src": 0
+    },
+    {
+     "n": "£250,000",
+     "dir": "flat",
+     "label": "Hammer price",
+     "q": "the low estimate",
+     "src": 0
+    },
+    {
+     "n": "£350,000",
+     "dir": "flat",
+     "label": "High estimate",
+     "q": "not reached",
+     "src": 0
+    },
+    {
+     "n": "£166,900",
+     "dir": "up",
+     "label": "Emery watch, lot 12",
+     "q": "hammer above £120,000 high estimate",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Sold at the low estimate.",
+   "text": "A David Ramsay watch made for King James VI and I, circa 1613, sold at Bonhams London on 3 December. Its hammer price equalled the low estimate."
+  },
+  "means": [
+   {
+    "who": "If you consign early English watches:",
+    "text": "the royal lot hammered at its low estimate; a Georgian royal watch cleared its high."
+   },
+   {
+    "who": "If you track buyer's premium:",
+    "text": "it added 28.2% to the hammer price, on Carat Capital's arithmetic."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a read on the whole sale; this page covers two lots."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Two royal watches, Bonhams London, 3 December",
+   "asof": "Bonhams sale page lot data, read 8 December 2026 · estimates and hammer exclude premium",
+   "cols": [
+    "Lot",
+    "Estimate (£)",
+    "Hammer (£)",
+    "With premium (£)"
+   ],
+   "rows": [
+    [
+     "3 · David Ramsay, made for King James VI and I, circa 1613",
+     "250,000–350,000",
+     "250,000",
+     "320,500"
+    ],
+    [
+     "12 · Josiah Emery, owned by George IV as Prince of Wales, circa 1785 to 1800",
+     "80,000–120,000",
+     "130,000",
+     "166,900"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Bonhams, Historical and Extraordinary Watches, sale 33259, lot data on the sale page.",
+   "plate": "CC/2026/393"
+  },
+  "sections": [
+   {
+    "h": "The hammer met the low estimate.",
+    "p": [
+     {
+      "lead": "£250,000 at the hammer.",
+      "text": "The Ramsay watch hammered at £250,000 against a £250,000 to £350,000 estimate, on Bonhams' lot data. The buyer's premium took it to £320,500."
+     },
+     {
+      "lead": "Premium added £70,500.",
+      "text": "That premium is 28.2% of the hammer price, on Carat Capital's arithmetic. Bonhams headlined the result on the sale page."
+     }
+    ]
+   },
+   {
+    "h": "Emery's royal watch beat estimate.",
+    "p": [
+     {
+      "lead": "Above the high.",
+      "text": "Lot 12, a Josiah Emery open-face watch first owned by George IV as Prince of Wales, hammered at £130,000. Its high estimate was £120,000; with premium it made £166,900."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "December 2026",
+    "what": "Bonhams' full results for the 3 December sale. The test: whether most lots hammered nearer their low estimates or their highs."
+   }
+  ],
+  "depth": {
+   "reverse": "If Bonhams' full results show most lots selling above estimate, the Ramsay watch's low-estimate hammer was the exception, not the sale's tone.",
+   "built": {
+    "title": "Hammer, premium and estimate",
+    "text": "An auction estimate is the house's range for the hammer price, before the buyer's premium. The price with premium is what the buyer pays the house. Comparing a premium price with an estimate overstates the result."
+   },
+   "method": "Sale page, door.py 06:04 EST 8 December 2026, 200, 338,187 bytes. Lot data greps: '\"estimateLow\":250000' 3, '\"estimateHigh\":350000' 3, '\"hammerPrice\":250000' 3, '\"hammerPremium\":320500' 3, '\"lotNumber\":\"3\"' 1; '320,500' 4, '166,900' 3, 'David Ramsay' 15; lot 12 reads estimateLow 80000, estimateHigh 120000, hammerPrice 130000, hammerPremium 166900. Sale date from the page's structured data, '\"startDate\":\"2026-12-03T16:00:00+00:00\"' 1, location 'London, New Bond Street'. Bonhams' news headline on the page: 'Royal Watch Made for King James VI ... Achieves £320,500'. Carat Capital's arithmetic: 320,500 - 250,000 = 70,500; 70,500/250,000 = 28.2%. Only these two lots carry hammer and estimate in the page's highlight data; no sale total or sell-through was read, so none is printed.",
+   "prior": [
+    {
+     "date": "2026-11-06",
+     "slug": "bonhams-estimates-fp-journe-souscription-at-700000",
+     "claim": "Bonhams estimates an F.P. Journe Souscription at €700,000 to €1.2m"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Bonhams, Historical and Extraordinary Watches, London, 3 December 2026 (sale 33259), sale page and lot data",
+     "url": "https://www.bonhams.com/auction/33259/historical-and-extraordinary-watches/",
+     "published": "2026-12-03"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
+   "why": "The same week's other watch sale, in New York, and its $110.1m total."
   }
  }
 }
