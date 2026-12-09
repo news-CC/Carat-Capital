@@ -161420,7 +161420,7 @@
    },
    {
     "who": "If you price gold into year-end:",
-    "text": "SAFE's value per ounce fell about 6.6%, near gold futures' 6.0% fall in November."
+    "text": "SAFE's table implies 6.6% less an ounce, on Carat Capital's division; futures fell 6.0%."
    },
    {
     "who": "What this is not:",
@@ -161502,7 +161502,7 @@
      },
      {
       "lead": "Futures fell 6.0%.",
-      "text": "Front-month COMEX gold futures closed at US$3,665.80 on 30 November, against US$3,898.90 on 30 October, on Yahoo Finance's daily series. The table's own valuation fell 6.6%."
+      "text": "COMEX gold futures, on Yahoo's GC=F continuous series, closed at US$3,665.80 on 30 November, against US$3,898.90 on 30 October, on Yahoo Finance's daily series. The table's implied value an ounce fell 6.6%, on Carat Capital's division."
      }
     ]
    },
@@ -161528,7 +161528,7 @@
     "title": "What SAFE's table counts",
     "text": "SAFE publishes China's official reserve assets each month: foreign-exchange reserves, the IMF reserve position, SDRs, gold and other assets, in US dollars and SDRs. Gold appears twice, in ounces and as a dollar value. The table does not print the gold price it uses."
    },
-   "method": "SAFE PDF, door.py 06:04 EST 8 December 2026, 200, 125,652 bytes, the same count as the Bureau's copy; text layer by tools/pdf-text.swift, 2,788 bytes. Gold ounce row as printed: '7544万盎司' (June), '7608万盎司', '7673万盎司', '7747万盎司', '7830万盎司', '7894万盎司' (November), 2 hits each. Gold value row, US$100m: 3037.24, 3063.54, 3500.80, 3235.17, 3064.11, 2883.98. Total row: 37775.61 (October), 37383.16 (November). Foreign currency reserves: 34051.78, 33841.31. Monthly additions from the ounce row, in 10,000 oz: February 3, March 16, April 26, May 32, June 48, July 64, August 65, September 74, October 83, November 64; January's addition cannot be read from this table. Carat Capital's arithmetic: 2883.98/3064.11 = 0.941, 5.9% lower; 7894/7830 = 1.008, 0.8% more ounces; 640,000/32,150.7 = 19.9 t; 78.94m x 31.1035 g = 2,455.3 t; 2883.98e8/78.94e6 = 3,653.4 and 3064.11e8/78.30e6 = 3,913.3 an ounce, 0.934, 6.6% lower; 2883.98/37383.16 = 7.7%; 3064.11/37775.61 = 8.1%; 33841.31/34051.78 = 0.994, 0.6% lower. Futures: Yahoo Finance chart API for GC=F, curl 200, 3,976 bytes, daily closes 3898.89990234375 (30 October) and 3665.800048828125 (30 November); 3665.8/3898.9 = 0.940, 6.0% lower. That is a futures contract, not the price SAFE uses. LBMA's gold_pm feed returned 403, 4,545 bytes, on door.py and curl at 06:0x EST, so the fix is not used. The '24th month' of additions to October is our 7 November page's count, taken from Sina and Eastmoney; it is not shown in SAFE's table and is not printed here.",
+   "method": "SAFE PDF, door.py 06:04 EST 8 December 2026, 200, 125,652 bytes, the same count as the Bureau's copy; text layer by tools/pdf-text.swift, 2,788 bytes. Gold ounce row as printed: '7544万盎司' (June), '7608万盎司', '7673万盎司', '7747万盎司', '7830万盎司', '7894万盎司' (November), 2 hits each. Gold value row, US$100m: 3037.24, 3063.54, 3500.80, 3235.17, 3064.11, 2883.98. Total row: 37775.61 (October), 37383.16 (November). Foreign currency reserves: 34051.78, 33841.31. Monthly additions from the ounce row, in 10,000 oz: February 3, March 16, April 26, May 32, June 48, July 64, August 65, September 74, October 83, November 64; January's addition cannot be read from this table. Carat Capital's arithmetic: 2883.98/3064.11 = 0.941, 5.9% lower; 7894/7830 = 1.008, 0.8% more ounces; 640,000/32,150.7 = 19.9 t; 78.94m x 31.1035 g = 2,455.3 t; 2883.98e8/78.94e6 = 3,653.4 and 3064.11e8/78.30e6 = 3,913.3 an ounce, 0.934, 6.6% lower; 2883.98/37383.16 = 7.7%; 3064.11/37775.61 = 8.1%; 33841.31/34051.78 = 0.994, 0.6% lower. Futures: Yahoo Finance chart API for GC=F, curl 200, 3,976 bytes on 8 December; re-read 06:1x EST 9 December 2026 at the two-month range now cited, curl 200, 5,215 bytes, the same two closes. The series is Yahoo's continuous GC=F, which names no contract and rolls, so the closes will not be reproducible from that URL after about February 2027; daily closes 3898.89990234375 (30 October) and 3665.800048828125 (30 November); 3665.8/3898.9 = 0.940, 6.0% lower. That is a futures contract, not the price SAFE uses. LBMA's gold_pm feed returned 403, 4,545 bytes, on door.py and curl at 06:0x EST, so the fix is not used. The '24th month' of additions to October is our 7 November page's count, taken from Sina and Eastmoney; it is not shown in SAFE's table and is not printed here.",
    "prior": [
     {
      "date": "2026-11-07",
@@ -161543,12 +161543,14 @@
      "published": "2026-12-07"
     },
     {
-     "title": "Yahoo Finance, COMEX gold futures (GC=F), daily chart data",
-     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d",
+     "title": "Yahoo Finance, COMEX gold futures (GC=F continuous series), daily chart data, two-month range",
+     "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d&range=2mo",
      "published": "2026-12-08"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 9 December 2026: two sentences gave SAFE a value per ounce. SAFE prints no per-ounce figure; US$3,653 and US$3,913 are Carat Capital's division of SAFE's values by its ounces, and the page now says so. The futures source address returned one day's bar, not the closes printed; it now carries the two-month range they were read from, and the series is named as Yahoo's continuous GC=F, not front-month. Raised by Carat Capital's Standards desk on 8 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "china-gold-reserves-rise-830000-ounces-in-october",
@@ -161675,10 +161677,10 @@
     ]
    },
    {
-    "h": "All met 2025 annual reporting.",
+    "h": "Statistics group: all met 2025 requirements.",
     "p": [
      {
-      "lead": "All met requirements.",
+      "lead": "Group says all complied.",
       "text": "The Working Group on Statistics told the plenary that all participants met their 2025 reporting requirements. The release also says 54 annual reports for 2025 were submitted, against 60 participants."
      }
     ]
@@ -161696,7 +161698,7 @@
     "title": "What the plenary decides",
     "text": "The Kimberley Process Certification Scheme is, in the release's words, a mechanism to keep conflict diamonds out of the legitimate trade. It has 60 participants representing 86 countries. The plenary is its annual meeting; India chaired in 2026."
    },
-   "method": "PIB release page, door.py 06:04 EST 8 December 2026, 200, 96,755 bytes (the Bureau's identifying-header knock read 403, 402 bytes). Greps on the saved bytes: '51 Participants' 3, '2 Observers' 3, '2 Independent Observers' 3, '60 Participants' 3, '86 countries' 3, '54 Annual Reports' 3, 'six review visit' 3, 'Vice-Chair for 2027 and Chair for 2028' 3, 'incoming KP Chair for 2027' 3, '05 DEC 2026' 2, '30 November to 4 December 2026' 4. The page carries the release twice, so each count is about double the release's own. On the extracted text, 6,051 bytes: '$' 0, 'USD' 0, so no amount is printed for the funding mechanism or budget; 'communiqu' 0. Trade reports that the plenary agreed no communiqué were not opened and are not printed. The 54 reports and 60 participants are the release's figures; it does not reconcile them with its 'all Participants' line.",
+   "method": "PIB release page, door.py 06:04 EST 8 December 2026, 200, 96,755 bytes (the Bureau's identifying-header knock read 403, 402 bytes). Greps on the saved bytes: '51 Participants' 3, '2 Observers' 3, '2 Independent Observers' 3, '60 Participants' 3, '86 countries' 3, '54 Annual Reports' 3, 'six review visit' 3, 'Vice-Chair for 2027 and Chair for 2028' 3, 'incoming KP Chair for 2027' 3, '05 DEC 2026' 2, '30 November to 4 December 2026' 4. The page carries the release twice, so each count is about double the release's own. On the extracted text, 6,051 bytes: '$' 0, 'USD' 0, so no amount is printed for the funding mechanism or budget; 'communiqu' 0. The 54 reports and 60 participants are the release's figures; it does not reconcile them with its 'all Participants' line.",
    "prior": [
     {
      "date": "2026-08-24",
@@ -161711,7 +161713,9 @@
      "published": "2026-12-05"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 9 December 2026: a sub-head read 'All met 2025 annual reporting.' in this paper's voice. The release attributes that to its Working Group on Statistics, and also says 54 annual reports for 2025 were submitted, against 60 participants. The sub-head, its lead-in and one summary sentence now attribute it. A Method line about trade reports of a communiqué, which named no report, is removed. Raised by Carat Capital's Standards desk on 8 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "botswanas-september-diamond-exports-fall-47-6-percent-from-august",
@@ -161748,8 +161752,8 @@
     {
      "n": "£166,900",
      "dir": "up",
-     "label": "Emery watch, lot 12",
-     "q": "hammer above £120,000 high estimate",
+     "label": "Emery watch, lot 12, with premium",
+     "q": "hammer £130,000, above £120,000 high",
      "src": 0
     }
    ]
@@ -161765,7 +161769,7 @@
    },
    {
     "who": "If you track buyer's premium:",
-    "text": "it added 28.2% to the hammer price, on Carat Capital's arithmetic."
+    "text": "it added 28.2% to this hammer, on Carat Capital's arithmetic; the tiered scale varies by lot."
    },
    {
     "who": "What this is not:",
@@ -161810,7 +161814,7 @@
      },
      {
       "lead": "Premium added £70,500.",
-      "text": "That premium is 28.2% of the hammer price, on Carat Capital's arithmetic. Bonhams headlined the result on the sale page."
+      "text": "That premium is 28.2% of the hammer price, on Carat Capital's arithmetic. The scale is tiered, so the share differs by lot. Bonhams headlined the result on the sale page."
      }
     ]
    },
@@ -161834,7 +161838,7 @@
    "reverse": "If Bonhams' full results show most lots selling above estimate, the Ramsay watch's low-estimate hammer was the exception, not the sale's tone.",
    "built": {
     "title": "Hammer, premium and estimate",
-    "text": "An auction estimate is the house's range for the hammer price, before the buyer's premium. The price with premium is what the buyer pays the house. Comparing a premium price with an estimate overstates the result."
+    "text": "An auction estimate is the house's range for the hammer price, before the buyer's premium. The price with premium is the hammer plus Bonhams' buyer's premium. VAT on the premium and any platform fee are added to the invoice. Comparing a premium price with an estimate overstates the result."
    },
    "method": "Sale page, door.py 06:04 EST 8 December 2026, 200, 338,187 bytes. Lot data greps: '\"estimateLow\":250000' 3, '\"estimateHigh\":350000' 3, '\"hammerPrice\":250000' 3, '\"hammerPremium\":320500' 3, '\"lotNumber\":\"3\"' 1; '320,500' 4, '166,900' 3, 'David Ramsay' 15; lot 12 reads estimateLow 80000, estimateHigh 120000, hammerPrice 130000, hammerPremium 166900. Sale date from the page's structured data, '\"startDate\":\"2026-12-03T16:00:00+00:00\"' 1, location 'London, New Bond Street'. Bonhams' news headline on the page: 'Royal Watch Made for King James VI ... Achieves £320,500'. Carat Capital's arithmetic: 320,500 - 250,000 = 70,500; 70,500/250,000 = 28.2%. Only these two lots carry hammer and estimate in the page's highlight data; no sale total or sell-through was read, so none is printed.",
    "prior": [
@@ -161851,11 +161855,720 @@
      "published": "2026-12-03"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 9 December 2026: a note said the price with premium is what the buyer pays the house. Bonhams' sale notice adds VAT at 20% on the premium, and a 4% fee for some bidding platforms, to the invoice; the note now says so. A key-figure cell paired £166,900 with 'hammer above £120,000 high estimate'. £166,900 is the price with premium; the cell now names the £130,000 hammer. Raised by Carat Capital's Standards desk on 8 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
    "why": "The same week's other watch sale, in New York, and its $110.1m total."
+  }
+ },
+ "hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027": {
+  "v": 3,
+  "kicker": "Gold markets",
+  "figures": {
+   "asof": "Hong Kong Exchanges and Clearing, news release, 7 December 2026 · a plan, subject to regulatory approval · no fees or margins published",
+   "cells": [
+    {
+     "n": "2027",
+     "dir": "flat",
+     "label": "Target start",
+     "q": "second half, subject to regulatory approval",
+     "src": 0
+    },
+    {
+     "n": "1 kg",
+     "dir": "flat",
+     "label": "Underlying gold bar",
+     "q": "not less than 0.9999 fine",
+     "src": 0
+    },
+    {
+     "n": "RMB",
+     "dir": "flat",
+     "label": "Currency",
+     "q": "physically settled",
+     "src": 0
+    },
+    {
+     "n": "HKCC",
+     "dir": "flat",
+     "label": "Clearing house",
+     "q": "plans to apply to join the SGE",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A plan, not a launch.",
+   "text": "HKEX said on 7 December it plans renminbi gold futures with the Shanghai Gold Exchange, settled in metal. Trading is targeted for the second half of 2027, subject to regulatory approval."
+  },
+  "means": [
+   {
+    "who": "If you hedge gold in renminbi:",
+    "text": "HKEX names bullion banks, refiners and other physical-gold firms among the intended users."
+   },
+   {
+    "who": "If you hold metal in Shanghai:",
+    "text": "delivery is expected through the Shanghai exchange's International Board vaults."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a contract you can trade. HKEX has published no fees or margins."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What the release sets, and what it leaves open",
+   "asof": "HKEX news release, 7 December 2026 · Carat Capital's summary of its terms",
+   "cols": [
+    "Term",
+    "What HKEX says"
+   ],
+   "rows": [
+    [
+     "Currency and settlement",
+     "RMB-denominated, physically settled"
+    ],
+    [
+     "Underlying",
+     "1-kilogram gold, not less than 0.9999 fineness"
+    ],
+    [
+     "Venue",
+     "would trade on the Hong Kong Futures Exchange, with after-hours and holiday trading"
+    ],
+    [
+     "Delivery",
+     "expected through the SGE's bullion account system and International Board vaults"
+    ],
+    [
+     "Clearing",
+     "HKCC plans to apply for SGE international membership"
+    ],
+    [
+     "Start",
+     "targeted for the second half of 2027, subject to regulatory approval"
+    ],
+    [
+     "Specifications and launch",
+     "to be announced in due course"
+    ]
+   ],
+   "hi": 5,
+   "note": "<b>Source</b> HKEX news release, 7 December 2026. The release publishes no fee, margin or price term.",
+   "plate": "CC/2026/394"
+  },
+  "sections": [
+   {
+    "h": "Delivery expected through Shanghai.",
+    "p": [
+     {
+      "lead": "Would trade in Hong Kong.",
+      "text": "The contract would trade on the Hong Kong Futures Exchange, including after-hours and holiday sessions. Delivery is expected through the Shanghai Gold Exchange's bullion accounts and International Board vaults."
+     },
+     {
+      "lead": "Clearing house to apply.",
+      "text": "HKEX's clearing house, HKCC, plans to apply for international membership of the Shanghai Gold Exchange. The exchange's 3 December notice named Goldman Sachs International a new international member.",
+      "links": {
+       "3 December notice": "a-shanghai-gold-exchange-admits-goldman-sachs-international-and-luk-fook.html"
+      }
+     }
+    ]
+   },
+   {
+    "h": "The terms are still open.",
+    "p": [
+     {
+      "lead": "No fees or margins.",
+      "text": "The release sets the currency, the bar and the venue. It publishes no fees or margins, and says specifications and launch arrangements will come in due course."
+     },
+     {
+      "lead": "September set this year.",
+      "text": "Hong Kong's September Policy Address said HKEX would detail renminbi-denominated, physically settled gold futures this year. The December release gives a target and a bar, not full specifications.",
+      "links": {
+       "September Policy Address": "a-q1-2027-for-hong-kong-gold.html"
+      }
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "First quarter of 2027",
+    "what": "Hong Kong's central gold clearing system, set for then in September's Policy Address. The test: whether HKEX's specifications arrive alongside it."
+   },
+   {
+    "when": "Second half of 2027",
+    "what": "The target for trading to start, subject to regulatory approval."
+   }
+  ],
+  "depth": {
+   "reverse": "The release makes trading subject to regulatory approval, and ties settlement and delivery to HKCC's planned membership of the Shanghai Gold Exchange.",
+   "built": {
+    "title": "Physically settled",
+    "text": "A physically settled future ends in delivery of metal, not a cash payment. Here delivery is expected through the Shanghai Gold Exchange's bullion account system and its International Board vaults, with HKCC clearing for the Hong Kong Futures Exchange."
+   },
+   "method": "HKEX release, door.py 06:01 EST 9 December 2026, 200, 241,666 bytes, the same count as the Bureau's 04:3x read. Greps on the bytes: '07 Dec 2026' 2, 'second half of 2027' 1, '1-kilogram' 1, '0.9999' 1, 'subject to regulatory approval' 1, 'international membership' 1, 'in due course' 1, 'International Board' 1, 'bullion banks, refiners' 1. On the release text alone (2,061 bytes, from 'is pleased to announce' to 'About HKEX'), case-insensitive: 'fee' 0, 'margin' 0, 'price' 0. The release names Gregory Yu, HKEX Head of Markets; his statement is not quoted here. The Policy Address sentence is pasted from the 17 September page's own dek. The 3 December SGE notice is the one reported on 6 December.",
+   "prior": [
+    {
+     "date": "2026-12-06",
+     "slug": "shanghai-gold-exchange-admits-goldman-sachs-international-and-luk-fook",
+     "claim": "SGE admits Goldman Sachs International and a firm named Luk Fook Group"
+    },
+    {
+     "date": "2026-09-17",
+     "slug": "q1-2027-for-hong-kong-gold",
+     "claim": "Hong Kong sets Q1 2027 for central gold clearing"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Hong Kong Exchanges and Clearing, 'HKEX to Launch RMB Gold Futures with Shanghai Gold Exchange' (news release)",
+     "url": "https://www.hkex.com.hk/News/News-Release/2026/261207news?sc_lang=en",
+     "published": "2026-12-07"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "q1-2027-for-hong-kong-gold",
+   "why": "September's Policy Address, which promised this contract's detail and set Hong Kong's gold-clearing date."
+  }
+ },
+ "1098-carat-botswana-star-could-yield-a-diamond-over-250-carats": {
+  "v": 3,
+  "kicker": "Rough diamonds",
+  "figures": {
+   "asof": "National Jeweler, 7 December 2026, interview with Christie's Max Fawcett · JCK, 2 December 2026, on Christie's statement · no price or estimate published",
+   "cells": [
+    {
+     "n": "1,098 ct",
+     "dir": "flat",
+     "label": "Rough weight",
+     "q": "found at Jwaneng, 1 June 2021",
+     "src": 0
+    },
+    {
+     "n": "250+ ct",
+     "dir": "up",
+     "label": "Largest stone, 7 Dec view",
+     "q": "Fawcett told National Jeweler",
+     "src": 0
+    },
+    {
+     "n": "200+ ct",
+     "dir": "flat",
+     "label": "Largest stone, 2 Dec view",
+     "q": "Christie's statement, per JCK",
+     "src": 1
+    },
+    {
+     "n": "Nov 2027",
+     "dir": "flat",
+     "label": "Geneva auction",
+     "q": "Christie's, after cutting by Diacore",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Over 200 carats, then over 250.",
+   "text": "Christie's 2 December statement put the largest stone from the rough above 200 carats, JCK reported. Its jewellery head, Max Fawcett, told National Jeweler on 7 December above 250."
+  },
+  "means": [
+   {
+    "who": "If you trade large rough:",
+    "text": "neither report gives a price or an estimate for the stone."
+   },
+   {
+    "who": "If you sell big polished:",
+    "text": "Christie's plans to tour the cut stones before a Geneva sale in November 2027."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a sale. The stone is uncut, and both reports call the analysis preliminary."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The largest gem-quality rough diamonds on record",
+   "asof": "National Jeweler, 7 December 2026 · carats as reported",
+   "cols": [
+    "Diamond",
+    "Country",
+    "Found",
+    "Carats"
+   ],
+   "rows": [
+    [
+     "Cullinan",
+     "South Africa",
+     "1905",
+     "3,106"
+    ],
+    [
+     "Motswedi",
+     "Botswana",
+     "2024",
+     "2,488"
+    ],
+    [
+     "Lesedi La Rona",
+     "Botswana",
+     "2017",
+     "1,109"
+    ],
+    [
+     "Botswana Star",
+     "Botswana",
+     "2021",
+     "1,098"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> National Jeweler's list, 7 December 2026. JCK, citing Christie's, calls the Botswana Star one of the five largest rough diamonds recovered.",
+   "plate": "CC/2026/395"
+  },
+  "sections": [
+   {
+    "h": "Two forecasts, five days apart.",
+    "p": [
+     {
+      "lead": "Could yield three stones.",
+      "text": "JCK reported Christie's 2 December statement: three significant polished diamonds, one above 200 carats. National Jeweler's 7 December interview gives one above 250 carats and two above 50 each."
+     },
+     {
+      "lead": "Possibly D flawless.",
+      "text": "Fawcett said the largest stone has the potential to be D flawless, National Jeweler reports. Both reports call the analysis preliminary."
+     }
+    ]
+   },
+   {
+    "h": "A year-long route to Geneva.",
+    "p": [
+     {
+      "lead": "Shown, then toured.",
+      "text": "The rough was on show at Christie's New York from 4 to 8 December, JCK says. Fawcett said it will tour America, the Middle East and potentially Europe."
+     },
+     {
+      "lead": "Cut in 2027.",
+      "text": "It returns to Diacore's New York facility in mid-2027, Fawcett said. The aim is to unveil the finished diamonds in September 2027, before the Geneva sale in November."
+     },
+     {
+      "lead": "Debswana's largest find.",
+      "text": "Two Jwaneng employees spotted it on 1 June 2021. National Jeweler calls it the largest recovered from a Debswana mine, a 50-50 venture of Botswana and De Beers."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Mid-2027",
+    "what": "The rough returns to Diacore in New York for cutting, Fawcett said. The test: whether the cutting plan holds the 250-carat view."
+   },
+   {
+    "when": "November 2027",
+    "what": "Christie's Geneva auction of the cut stones, after a preview tour."
+   }
+  ],
+  "depth": {
+   "reverse": "Both carat forecasts rest on preliminary analysis, as both reports say. JCK says the coming months will set the shapes and the cutting plan.",
+   "built": {
+    "title": "Rough to polished",
+    "text": "A rough diamond loses weight in cutting. The three stones National Jeweler describes total more than 350 carats, at least 31.9% of the rough's 1,098, on Carat Capital's arithmetic."
+   },
+   "method": "National Jeweler, door.py 06:05 EST 9 December 2026, 301 then 200, 98,135 bytes; JCK, door.py 06:05 EST, 301, 301 then 200, 108,995 bytes; both the same counts as the Bureau's reads. National Jeweler greps: '1,098' 12, 'more than 250 carats' 1, '50 carats each' 1, 'D flawless' 6, 'September 2027' 1, 'Geneva next November' 1, 'June 1, 2021' 1, '3,106' 1, '2,488' 4, '1,109' 1, 'middle of 2027' 1, 'Dec 07, 2026' 4. JCK greps: 'December 02, 2026' 1, 'more than 200 cts' 5, 'three significant polished diamonds' 1, 'Dec. 4' 1, 'November 2027' 2, '50-50 joint venture' 1. No price or estimate for the stone in either body: National Jeweler's one 'estimate' hit is a related-story teaser about a Patek watch, its one 'price' hit is about the market; JCK's 'price' hits are page styling. Christie's press room, door.py 06:03 EST, 302 then 200, 1,263,902 bytes: 'Botswana Star' 0, so Christie's statement is carried as JCK reports it. National Jeweler says the cut stones go to auction; JCK says the principal diamond does. Carat Capital's arithmetic: 250 + 50 + 50 = 350; 350/1,098 = 31.9%.",
+   "prior": [
+    {
+     "date": "2026-08-21",
+     "slug": "second-largest-and-no-price",
+     "claim": "Lucara sold the 2,488-carat Motswedi and published no price"
+    }
+   ],
+   "sources": [
+    {
+     "title": "National Jeweler, '1,098-Carat Diamond, One of Botswana's Biggest, Begins Its Journey' (Michelle Graff)",
+     "url": "https://nationaljeweler.com/articles/15566-1-098-carat-diamond-one-of-botswanas-biggest-begins-its-journey",
+     "published": "2026-12-07"
+    },
+    {
+     "title": "JCK, '1,098 Ct. Botswana Star Diamond Headed to Auction in 2027' (JCK News Desk)",
+     "url": "https://jckonline.com/editorial-article/botswana-star-diamond-auction",
+     "published": "2026-12-02"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "second-largest-and-no-price",
+   "why": "The 2,488-carat Motswedi, the largest Botswana stone, sold without a published price."
+  }
+ },
+ "christies-new-york-watch-sale-totals-29-4m-every-lot-sold": {
+  "v": 3,
+  "kicker": "Watch auction",
+  "figures": {
+   "asof": "Christie's, release, New York, 4 December 2026 · Important Watches, Rockefeller Center · prices as released; the release does not say whether they include buyer's premium",
+   "cells": [
+    {
+     "n": "$29,397,240",
+     "dir": "flat",
+     "label": "Sale total",
+     "q": "100% sold by lot and value",
+     "src": 0
+    },
+    {
+     "n": "$5,183,000",
+     "dir": "flat",
+     "label": "Top lot",
+     "q": "Patek 3452/1, low estimate $800,000",
+     "src": 0
+    },
+    {
+     "n": "$3,292,000",
+     "dir": "flat",
+     "label": "Voutilainen, Only Watch 2024",
+     "q": "a maker record, Christie's says",
+     "src": 0
+    },
+    {
+     "n": "59",
+     "dir": "flat",
+     "label": "Countries bidding",
+     "q": "Christie's count",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Every lot sold.",
+   "text": "Christie's Important Watches sale in New York on 4 December made $29,397,240, with 100% sold by lot and value. Christie's calls it its highest New York watch total."
+  },
+  "means": [
+   {
+    "who": "If you price vintage Patek:",
+    "text": "the 3452/1 made 6.5 times its low estimate after 65 years with one family, Christie's says."
+   },
+   {
+    "who": "If you collect independents:",
+    "text": "Voutilainen, Journe and Berthoud lots made 3.6 to 5.5 times their low estimates."
+   },
+   {
+    "who": "What this is not:",
+    "text": "the week's largest New York watch total. Phillips made $110.1m on 5 and 6 December."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Seven lots the release prices",
+   "asof": "Christie's release, 4 December 2026 · multiples are Carat Capital's division of price by low estimate",
+   "cols": [
+    "Lot",
+    "Low estimate ($)",
+    "Price ($)",
+    "Times low"
+   ],
+   "rows": [
+    [
+     "Patek Philippe Dual-Time 3452/1 by Louis Cottier, circa 1961",
+     "800,000",
+     "5,183,000",
+     "6.5"
+    ],
+    [
+     "Voutilainen CSW World Time, Only Watch 2024",
+     "600,000",
+     "3,292,000",
+     "5.5"
+    ],
+    [
+     "Richard Mille RM 19-02 Tourbillon Fleur, unique",
+     "600,000",
+     "2,048,000",
+     "3.4"
+    ],
+    [
+     "F.P. Journe Chronomètre à Résonance, circa 2001",
+     "500,000",
+     "1,792,000",
+     "3.6"
+    ],
+    [
+     "Patek Philippe 5207/700P, circa 2016",
+     "not given",
+     "1,400,000",
+     ""
+    ],
+    [
+     "Ferdinand Berthoud FB 2RE.2",
+     "120,000",
+     "512,000",
+     "4.3"
+    ],
+    [
+     "Rolex Daytona 6264 'Cherry Logo', circa 1971",
+     "200,000",
+     "486,400",
+     "2.4"
+    ],
+    [
+     "Sale total",
+     "",
+     "29,397,240",
+     ""
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Christie's release, 4 December 2026. Christie's sale page gives the total as $29,413,880, $16,640 more; the release figure is printed.",
+   "plate": "CC/2026/396"
+  },
+  "sections": [
+   {
+    "h": "A unique Patek led.",
+    "p": [
+     {
+      "lead": "Patek made $5,183,000.",
+      "text": "The Dual-Time 3452/1 by Louis Cottier, circa 1961, is one of seven unique examples across references 3452 and 3452/1, Christie's says. Its low estimate was $800,000."
+     },
+     {
+      "lead": "Two house claims.",
+      "text": "Christie's calls $5,183,000 its highest price for a watch in New York. It calls the total its highest for a New York watch auction. Bidders came from 59 countries, it says."
+     }
+    ]
+   },
+   {
+    "h": "Independents beat their low estimates.",
+    "p": [
+     {
+      "lead": "Voutilainen made $3,292,000.",
+      "text": "The unique titanium world-time watch made for Only Watch 2024 sold for 5.5 times its $600,000 low estimate. Christie's calls it a world auction record for Voutilainen."
+     },
+     {
+      "lead": "Journe made $1,792,000.",
+      "text": "An early F.P. Journe Résonance, circa 2001, made 3.6 times its $500,000 low. A Ferdinand Berthoud FB 2RE.2, one of ten made, sold for $512,000."
+     }
+    ]
+   },
+   {
+    "h": "Christie's puts three regions above $163m.",
+    "p": [
+     {
+      "lead": "Hong Kong made $75m.",
+      "text": "Christie's says its Hong Kong watch sales of 25 and 26 November made a combined $75m. Its Geneva Rare Watches sale of 9 November made $58.7m.",
+      "links": {
+       "Geneva Rare Watches sale": "a-christies-says-geneva-watch-sale-made-chf-47-8m-100-percent-sold.html"
+      }
+     },
+     {
+      "lead": "Above $163m together.",
+      "text": "Christie's puts the three regions above $163m. The three sale totals sum to $163.1m, on Carat Capital's arithmetic."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "11 December 2026",
+    "what": "Christie's online New York watch sale closes, with 127 more lots. The test: whether it also sells every lot."
+   }
+  ],
+  "depth": {
+   "reverse": "The records are Christie's own claims, read in its release. A later Christie's New York watch sale above $29,397,240 would end the first of them.",
+   "built": {
+    "title": "Times the low estimate",
+    "text": "A multiple of the low estimate divides the price by the house's lower bound. The release does not say whether its prices include buyer's premium. If they do and the estimates do not, a multiple overstates the hammer's beat."
+   },
+   "method": "Christie's release, door.py 06:05 EST 9 December 2026, 301 then 200, 171,430 bytes, the same count as the Bureau's read; page metadata 'datePublished' 2026-12-03T22:00:00+00:00, sidebar '4 December 2026'. Greps: '29,397,240' 5, '5,183,000' 4, '800,000' 2, '3,292,000' 4, '600,000' 4, '2,048,000' 2, '1,792,000' 2, '500,000' 2, '1,400,000' 2, '512,000' 2, '120,000' 2, '486,400' 2, '200,000' 2, '58.7 million' 2, '75 million' 2, '163 million' 2, '59 countries' 2, '100% sold by lot' 5, '65 years' 2, '127 lots' 2, 'premium' 0. Sale page, door.py 06:07 EST, 200, 299,903 bytes: 'startDate' 2026-12-04T15:00Z, auction_total 'USD 29,413,880'. Carat Capital's arithmetic: 5,183,000/800,000 = 6.48; 3,292,000/600,000 = 5.49; 2,048,000/600,000 = 3.41; 1,792,000/500,000 = 3.58; 512,000/120,000 = 4.27; 486,400/200,000 = 2.43; 58.7 + 75 + 29.4 = 163.1. The Geneva sale's CHF 47.8m total was reported on 10 November; the release gives it in dollars.",
+   "prior": [
+    {
+     "date": "2026-12-07",
+     "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
+     "claim": "Phillips New York watch sale totals $110.1m, all 196 lots sold"
+    },
+    {
+     "date": "2026-11-10",
+     "slug": "christies-says-geneva-watch-sale-made-chf-47-8m-100-percent-sold",
+     "claim": "Christie's says Geneva watch sale made CHF 47.8m, 100% sold"
+    },
+    {
+     "date": "2026-10-22",
+     "slug": "christies-puts-twenty-six-million-on-a-sky-moon",
+     "claim": "Christie's puts HK$26.5m–43m on a Patek Sky Moon in Hong Kong"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Christie's, 'Christie's New York Achieves Highest-Ever Watch Auction Total' (press release)",
+     "url": "https://press.christies.com/christies-new-york-achieves-highest-ever-watch-auction-total-record-293-million/",
+     "published": "2026-12-04"
+    },
+    {
+     "title": "Christie's, Important Watches, New York, 4 December 2026 (sale page)",
+     "url": "https://www.christies.com/en/auction/auction-31155",
+     "published": "2026-12-04"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
+   "why": "The same week's other New York watch sale, which sold all 196 lots."
+  }
+ },
+ "rapi-0-30-carat-falls-4-4-percent-in-november-a-second-straight-drop": {
+  "v": 3,
+  "kicker": "Diamond prices",
+  "figures": {
+   "asof": "Rapaport release via GlobeNewswire, 3 December 2026 (MENAFN copy) · RAPI, asking prices, round, D-H, IF-VS2 · change in November",
+   "cells": [
+    {
+     "n": "−4.4%",
+     "dir": "down",
+     "label": "0.30-carat, November",
+     "q": "second straight monthly fall",
+     "src": 0
+    },
+    {
+     "n": "−0.7%",
+     "dir": "down",
+     "label": "0.50-carat, November",
+     "q": "Rapaport's figure",
+     "src": 0
+    },
+    {
+     "n": "−0.4%",
+     "dir": "down",
+     "label": "1-carat, November",
+     "q": "Rapaport's figure",
+     "src": 0
+    },
+    {
+     "n": "+4%",
+     "dir": "up",
+     "label": "0.30-carat, year to date",
+     "q": "Rapaport's rounding",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "The smallest size fell most.",
+   "text": "Rapaport's RAPI for 0.30-carat diamonds fell 4.4% in November, its second straight monthly fall. The 1-carat index slipped 0.4%."
+  },
+  "means": [
+   {
+    "who": "If you buy small rounds:",
+    "text": "Rapaport says 0.30-carat listings on Rapaport Trade tripled from 1 June to 1 December, mostly in India."
+   },
+   {
+    "who": "If you hold 1-carat stock:",
+    "text": "that index moved least of the four."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a dealing price. RAPI tracks asking prices."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "RAPI by size, November 2026",
+   "asof": "Rapaport release, 3 December 2026 · asking prices, round, D-H, IF-VS2",
+   "cols": [
+    "Size",
+    "November change",
+    "Rapaport's note"
+   ],
+   "rows": [
+    [
+     "0.30 carat",
+     "−4.4%",
+     "second straight monthly fall; up 4% for the year to date"
+    ],
+    [
+     "0.50 carat",
+     "−0.7%",
+     ""
+    ],
+    [
+     "1 carat",
+     "−0.4%",
+     ""
+    ],
+    [
+     "3 carats",
+     "−2%",
+     "'dipped 2%', a bigger drop than in recent months"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Rapaport release, 3 December 2026, as carried by MENAFN. The 3-carat figure is given to a whole percent.",
+   "plate": "CC/2026/397"
+  },
+  "sections": [
+   {
+    "h": "Listings grew from June.",
+    "p": [
+     {
+      "lead": "Listings tripled since June.",
+      "text": "The number of 0.30-carat rounds in RAPI qualities on Rapaport Trade tripled between 1 June and 1 December, Rapaport says. The weakness spread to higher qualities."
+     },
+     {
+      "lead": "Factories raised output.",
+      "text": "A recovery from April through September reversed in October and November, Rapaport says. Factories increased output and more certified goods reached the market."
+     },
+     {
+      "lead": "More small rough.",
+      "text": "De Beers and Alrosa released larger volumes of smaller rough in July and August, pressuring polished prices, the release says."
+     }
+    ]
+   },
+   {
+    "h": "The year-to-date gain narrowed.",
+    "p": [
+     {
+      "lead": "Year to date, 4%.",
+      "text": "At end-September the 0.30-carat index was up 15.1% for the year, in the September print. By end-November Rapaport put the gain at 4%.",
+      "links": {
+       "the September print": "a-rapi-point-three-oh-adds-three-point-two.html"
+      }
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Early January 2027",
+    "what": "Rapaport's December RAPI. The test: whether the 0.30-carat index falls a third month."
+   }
+  ],
+  "depth": {
+   "reverse": "Rapaport puts the fall down to supply: factory output, certified goods and smaller rough. It says India's Diwali shutdown, 15 to 30 days, may have slowed the inventory build.",
+   "built": {
+    "title": "What RAPI measures",
+    "text": "RAPI is Rapaport's index of asking prices for round diamonds, D to H in colour and IF to VS2 in clarity, by size. The release gives monthly changes, not levels."
+   },
+   "method": "MENAFN copy of the GlobeNewswire release, door.py 06:05 EST 9 December 2026, 200, 49,233 bytes, the same count as the Bureau's read; Rapaport's own pages were not opened for this page. Greps: 'Dec. 03, 2026' 5, '4.4%' 6, '0.7%' 1, '0.4%' 1, 'dipped 2%' 1, 'up 4% for the year' 1, 'second straight monthly decrease' 1, 'tripled between June 1 and December 1' 1, 'mostly in India' 1, '15 to 30 days' 1, 'July and August' 1, 'April through September' 1. The 15.1% is pasted from the 6 October page's dek, which reads it as the year-to-date column for the smallest of the four sizes. The October print was not read and no October figure is printed. The tape's natural 1-carat proxy stays carried at its 25 October level; a monthly change gives no level to update it with.",
+   "prior": [
+    {
+     "date": "2026-10-06",
+     "slug": "rapi-point-three-oh-adds-three-point-two",
+     "claim": "RAPI's 0.30-carat gains 3.2% in September, the 1-carat 0.3%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Rapaport, 'Small Diamond Prices Fall Further as Inventories Rise' (GlobeNewswire release, MENAFN copy)",
+     "url": "https://menafn.com/1112062136/Small-Diamond-Prices-Fall-Further-As-Inventories-Rise",
+     "published": "2026-12-03"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "rapi-point-three-oh-adds-three-point-two",
+   "why": "September's print, when the 0.30-carat index was still rising."
   }
  }
 }

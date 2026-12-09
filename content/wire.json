@@ -1,30 +1,35 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 117",
+ "edition": "Vol. I - No. 118",
  "items": [
   {
-   "slug": "china-gold-reserves-rise-640000-ounces-in-november",
+   "slug": "hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027",
    "desk": "Gold & Metals",
-   "title": "China's gold reserves rise 640,000 oz in November to 78.94m oz"
+   "title": "HKEX plans 1-kg RMB gold futures, targets second half of 2027"
   },
   {
-   "slug": "kimberley-process-names-armenia-vice-chair-four-decisions-adopted",
+   "slug": "1098-carat-botswana-star-could-yield-a-diamond-over-250-carats",
    "desk": "Diamonds",
-   "title": "Kimberley Process names Armenia vice-chair; four decisions adopted"
+   "title": "1,098-carat Botswana Star could yield a diamond over 250 carats"
   },
   {
-   "slug": "bonhams-sells-watch-made-for-king-james-vi-and-i-for-320500",
-   "desk": "Watches",
-   "title": "Bonhams sells watch made for King James VI and I for £320,500"
+   "slug": "christies-new-york-watch-sale-totals-29-4m-every-lot-sold",
+   "desk": "Auctions",
+   "title": "Christie's New York watch sale totals $29.4m, every lot sold"
+  },
+  {
+   "slug": "rapi-0-30-carat-falls-4-4-percent-in-november-a-second-straight-drop",
+   "desk": "Diamonds",
+   "title": "0.30-carat RAPI falls 4.4% in November, a second straight drop"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-08T09:59:00Z, tape's 05:00 ET opening mark 8 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-09T09:59:00Z, tape's 05:00 ET opening mark 9 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,778.60",
-   "chg": "+0.0927% vs 7 Dec mark",
+   "px": "3,782.10",
+   "chg": "+0.0926% vs 8 Dec mark",
    "dir": "up",
    "pts": [
     5,
@@ -80,9 +85,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,385.00",
-   "chg": "+0.0000% vs 7 Dec mark",
-   "dir": "flat",
+   "px": "1,351.00",
+   "chg": "-2.4549% vs 8 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -99,8 +104,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "45.603",
-   "chg": "-0.3758% vs 7 Dec mark",
+   "px": "45.157",
+   "chg": "-0.9780% vs 8 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -116,7 +121,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-08",
+ "editionDate": "2026-12-09",
  "printed": {
   "editionDate": "2026-12-06",
   "clock": "06:17 EST",

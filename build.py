@@ -333,6 +333,11 @@ def _lock_metal_qualifiers():
     # field is left untouched.
     for _t in WIRE.get("tape", []):
         _m = _marks.get(_map.get(_t.get("code"), ""))
+        # chief 8 Dec standing order: a contradicted hold (value null, status "unreachable") prints
+        # no price, no change and no board bits on its chip.
+        if _m and _m.get("value") is None and (_m.get("status") or "") == "unreachable":
+            _t["px"], _t["chg"], _t["dir"], _t["held"] = "\u2014", "not verified", "flat", True
+            continue
         if not _m or _m.get("changePct") is None or _m.get("value") is None:
             continue
         _cp = round(float(_m["changePct"]), 1)
@@ -380,10 +385,15 @@ def _lock_metal_qualifiers():
                 _bits.append("board time " + _btc)
             except ValueError:
                 pass
-        if _bits and _t.get("held") and _m.get("boardTime"):
-            _t["chg"] = "held"
+        # caratdesk 9 Dec (caratcheck 8 Dec item 1, carateditor 8 Dec orders 2-3): the board's day
+        # change runs against Kitco's prior close, ours against our own mark, so one line could carry
+        # two signs. The chip prints ours; the board's day change and time move to the tooltip. A held
+        # chip prints no board bits at all, because they belong to a reading it does not carry.
+        if _t.get("held"):
+            _t.pop("tip", None)
+            continue
         if _bits:
-            _t["chg"] = ((_t.get("chg") or "") + " · " + " · ".join(_bits)).lstrip(" ·")
+            _t["tip"] = "Kitco's own figures: " + " · ".join(_bits) + " (Kitco's day change is against its own prior close)"
 _lock_metal_qualifiers()
 
 def _edition_tape_marks():
@@ -3113,7 +3123,7 @@ def tape_block():
     cells = ""
     for t in WIRE.get("tape", []):
         color = "#69D08A" if t["dir"] == "up" else "#E8705F"
-        inner = f"""<div class="sym"><span>{t['name']}</span><span class="code">{t['code']}</span></div><div class="px">{t['px']}</div><div class="d {t['dir']}">{t['chg']}</div>{spark(t['pts'], color)}"""
+        inner = f"""<div class="sym"><span>{t['name']}</span><span class="code">{t['code']}</span></div><div class="px">{t['px']}</div><div class="d {t['dir']}"{(' title="%s"' % H.escape(t['tip'], quote=True)) if t.get('tip') else ''}>{t['chg']}</div>{spark(t['pts'], color)}"""
         if t["code"] == "NAT1":
             cells += f"""<a class="cell cell--cta" href="natural-diamond-prices.html">{inner}<span class="cell-cta">See all natural prices →</span></a>"""
         elif t["code"] == "LGD1":
@@ -3746,7 +3756,7 @@ def index_page():
     ed_short = edition.split("—")[-1].strip() if "—" in edition else edition
 
     # ── the running tape ──
-    tape_rows = [[t["name"].upper(), t["px"], _dircls(t.get("dir")), t.get("chg","")] for t in tape[:6]]
+    tape_rows = [[t["name"].upper(), t["px"], _dircls(t.get("dir")), t.get("chg",""), t.get("tip","")] for t in tape[:6]]
     tape_rows.append(["EDITION", ed_short or "—", "up", "● PRINTED " + _print_clock()])
     # Dated correction notes owed by the running tape itself are data (content/home-notes.json),
     # never literals here (caratdesk 10 Nov, the 9 Nov platinum chip).

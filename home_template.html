@@ -1287,7 +1287,7 @@ const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ══ tape ══ */
 (function(){const rows=__TAPE_JSON__;
- const mk=()=>rows.map(r=>`<span class="tk"><span class="d"></span><b>${r[0]}</b> ${r[1]} <span class="${r[2]}">${r[3]}</span></span>`).join('');
+ const mk=()=>rows.map(r=>`<span class="tk"><span class="d"></span><b>${r[0]}</b> ${r[1]} <span class="${r[2]}"${r[4]?` title="${r[4].replace(/"/g,'&quot;')}"`:''}>${r[3]}</span></span>`).join('');
  document.getElementById('tkrun').innerHTML=mk()+mk();})();
 
 /* ══ THE BENCH — melt value at your own purity and weight ══
