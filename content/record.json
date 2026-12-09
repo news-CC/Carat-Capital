@@ -7,6 +7,30 @@
    "entries": [
     {
      "d": "gold-metals",
+     "h": "The platinum chip called a 05:00 bid a close",
+     "t": "Corrected 9 December 2026: the homepage platinum chip printed '−2.5% vs Mon 7 Dec close'. The change was measured against 1,385, the Kitco bid of the 7 December 05:00 read, not a close. The label now reads 'vs Mon 7 Dec mark', and a held mark is called a close only when its own tape note says so. What was right as published: the price, 1,351.00, and the arithmetic.",
+     "s": "Carat Capital, homepage (index.html)"
+    },
+    {
+     "d": "diamonds",
+     "h": "Botswana Star: the ranking is National Jeweler's",
+     "t": "Corrected 9 December 2026: 1098-carat-botswana-star-could-yield-a-diamond-over-250-carats.html (No. 118) headed its table 'The largest gem-quality rough diamonds on record' in this paper's voice, with a 'Found' column giving Lesedi La Rona as 2017, the year Graff bought it. The ranking and years are National Jeweler's; the table now says so. What was right as published: every figure.",
+     "s": "Carat Capital, a-1098-carat-botswana-star-could-yield-a-diamond-over-250-carats.html"
+    },
+    {
+     "d": "diamonds",
+     "h": "RAPI: the cheapest tenth of listings",
+     "t": "Corrected 9 December 2026: rapi-0-30-carat-falls-4-4-percent-in-november-a-second-straight-drop.html (No. 118) left out what RAPI averages: the 10% lowest-priced listings in each of the top 25 quality categories on Rapaport Trade, per Rapaport's release. The page now says so. What was right as published: every figure.",
+     "s": "Carat Capital, a-rapi-0-30-carat-falls-4-4-percent-in-november-a-second-straight-drop.html"
+    },
+    {
+     "d": "gold-metals",
+     "h": "HKEX: the release's words for gold and vaults",
+     "t": "Corrected 9 December 2026: hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027.html (No. 118) called the underlying a gold bar and dropped 'designated' from the vaults. HKEX's release says 1-kilogram gold of not less than 0.9999 fineness and designated vaults of the SGE's International Board; the page now uses its words. What was right as published: every figure.",
+     "s": "Carat Capital, a-hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027.html"
+    },
+    {
+     "d": "gold-metals",
      "h": "The held platinum chip printed another reading's time",
      "t": "Corrected 9 December 2026: on 8 December the homepage platinum chip printed the 7 December mark of 1,385.00 beside Kitco's 04:59 EST board time and day change (+0.07%), which belonged to a bid of 1,366. A held chip now prints no board time or day change. On the gold and silver chips, Kitco's day change, measured against its own prior close, sat beside ours and could carry the other sign; it now sits in the chip's tooltip. What was right as published: every price.",
      "s": "Carat Capital, homepage (index.html)"

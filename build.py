@@ -323,7 +323,11 @@ def _lock_metal_qualifiers():
         if _pm and (_pm.get("status") or "fresh") != "fresh":
             try:
                 _hd = _dtq.datetime.fromisoformat((_pm.get("sourceDate") or "").replace("Z", "+00:00")).date()
-                _t["chg"] = _req.sub(r"vs .*? mark", "vs %s %d %s close" % (_hd.strftime("%a"), _hd.day, _hd.strftime("%b")), _t["chg"], count=1)
+                # caratdesk 9 Dec (Standards 9 Dec item 1): a held mark is this tape's 05:00 bid, not a
+                # close. Call it a close only when its own note says close and names no bid.
+                _pn = (_pm.get("note") or "").lower()
+                _word = "close" if ("close" in _pn and "bid" not in _pn) else "mark"
+                _t["chg"] = _req.sub(r"vs .*? mark", "vs %s %d %s %s" % (_hd.strftime("%a"), _hd.day, _hd.strftime("%b"), _word), _t["chg"], count=1)
                 continue
             except ValueError:
                 pass

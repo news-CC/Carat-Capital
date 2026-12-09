@@ -161880,7 +161880,7 @@
     {
      "n": "1 kg",
      "dir": "flat",
-     "label": "Underlying gold bar",
+     "label": "Underlying gold",
      "q": "not less than 0.9999 fine",
      "src": 0
     },
@@ -161911,7 +161911,7 @@
    },
    {
     "who": "If you hold metal in Shanghai:",
-    "text": "delivery is expected through the Shanghai exchange's International Board vaults."
+    "text": "delivery is expected through the Shanghai exchange's designated International Board vaults."
    },
    {
     "who": "What this is not:",
@@ -161941,7 +161941,7 @@
     ],
     [
      "Delivery",
-     "expected through the SGE's bullion account system and International Board vaults"
+     "expected through the SGE's bullion account system and designated International Board vaults"
     ],
     [
      "Clearing",
@@ -161966,7 +161966,7 @@
     "p": [
      {
       "lead": "Would trade in Hong Kong.",
-      "text": "The contract would trade on the Hong Kong Futures Exchange, including after-hours and holiday sessions. Delivery is expected through the Shanghai Gold Exchange's bullion accounts and International Board vaults."
+      "text": "The contract would trade on the Hong Kong Futures Exchange, including after-hours and holiday sessions. Delivery is expected through the Shanghai Gold Exchange's bullion account system and designated International Board vaults."
      },
      {
       "lead": "Clearing house to apply.",
@@ -161982,11 +161982,11 @@
     "p": [
      {
       "lead": "No fees or margins.",
-      "text": "The release sets the currency, the bar and the venue. It publishes no fees or margins, and says specifications and launch arrangements will come in due course."
+      "text": "The release sets the currency, the underlying and the venue. It publishes no fees or margins, and says specifications and launch arrangements will come in due course."
      },
      {
       "lead": "September set this year.",
-      "text": "Hong Kong's September Policy Address said HKEX would detail renminbi-denominated, physically settled gold futures this year. The December release gives a target and a bar, not full specifications.",
+      "text": "Hong Kong's September Policy Address said HKEX would detail renminbi-denominated, physically settled gold futures this year. The December release gives a target and a 1-kilogram underlying, not full specifications.",
       "links": {
        "September Policy Address": "a-q1-2027-for-hong-kong-gold.html"
       }
@@ -162008,9 +162008,9 @@
    "reverse": "The release makes trading subject to regulatory approval, and ties settlement and delivery to HKCC's planned membership of the Shanghai Gold Exchange.",
    "built": {
     "title": "Physically settled",
-    "text": "A physically settled future ends in delivery of metal, not a cash payment. Here delivery is expected through the Shanghai Gold Exchange's bullion account system and its International Board vaults, with HKCC clearing for the Hong Kong Futures Exchange."
+    "text": "A physically settled future ends in delivery of metal, not a cash payment. Here delivery is expected through the Shanghai Gold Exchange's bullion account system and the designated vaults of its International Board, with HKCC clearing for the Hong Kong Futures Exchange."
    },
-   "method": "HKEX release, door.py 06:01 EST 9 December 2026, 200, 241,666 bytes, the same count as the Bureau's 04:3x read. Greps on the bytes: '07 Dec 2026' 2, 'second half of 2027' 1, '1-kilogram' 1, '0.9999' 1, 'subject to regulatory approval' 1, 'international membership' 1, 'in due course' 1, 'International Board' 1, 'bullion banks, refiners' 1. On the release text alone (2,061 bytes, from 'is pleased to announce' to 'About HKEX'), case-insensitive: 'fee' 0, 'margin' 0, 'price' 0. The release names Gregory Yu, HKEX Head of Markets; his statement is not quoted here. The Policy Address sentence is pasted from the 17 September page's own dek. The 3 December SGE notice is the one reported on 6 December.",
+   "method": "HKEX release, door.py 06:01 EST 9 December 2026, 200, 241,666 bytes, the same count as the Bureau's 04:3x read. Greps on the bytes: '07 Dec 2026' 2, 'second half of 2027' 1, '1-kilogram' 1, '0.9999' 1, 'subject to regulatory approval' 1, 'international membership' 1, 'in due course' 1, 'International Board' 1, 'bullion banks, refiners' 1. On the release text alone (2,061 bytes, from 'is pleased to announce' to 'About HKEX'), case-insensitive: 'fee' 0, 'margin' 0, 'price' 0. The release names Gregory Yu, HKEX Head of Markets; his statement is not quoted here. The Policy Address sentence is pasted from the 17 September page's own dek. The 3 December SGE notice is the one reported on 6 December. Re-fetched for the 9 December correction at 13:58 EST: 200, 367,768 bytes (page furniture); the release text still gives 'fee' 0, 'margin' 0, 'price' 0.",
    "prior": [
     {
      "date": "2026-12-06",
@@ -162030,7 +162030,9 @@
      "published": "2026-12-07"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 9 December 2026: a key-figure label and two sentences called the underlying a gold bar, and three lines said International Board vaults. HKEX's release says '1-kilogram gold of not less than 0.9999 fineness' and 'designated vaults of its International Board'; the page now uses its words. Raised by Carat Capital's Standards desk on 9 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "q1-2027-for-hong-kong-gold",
@@ -162093,12 +162095,12 @@
   ],
   "visual": {
    "type": "table",
-   "cap": "The largest gem-quality rough diamonds on record",
+   "cap": "National Jeweler's ranking of gem-quality rough",
    "asof": "National Jeweler, 7 December 2026 · carats as reported",
    "cols": [
     "Diamond",
     "Country",
-    "Found",
+    "Year (as National Jeweler gives it)",
     "Carats"
    ],
    "rows": [
@@ -162128,7 +162130,7 @@
     ]
    ],
    "hi": 3,
-   "note": "<b>Source</b> National Jeweler's list, 7 December 2026. JCK, citing Christie's, calls the Botswana Star one of the five largest rough diamonds recovered.",
+   "note": "<b>Source</b> National Jeweler's list, 7 December 2026; the ranking and the years in its brackets are its own. Graff bought Lesedi La Rona for $53 million in 2017, Carat Capital reported. JCK, citing Christie's, calls the Botswana Star one of the five largest rough diamonds recovered.",
    "plate": "CC/2026/395"
   },
   "sections": [
@@ -162199,7 +162201,9 @@
      "published": "2026-12-02"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 9 December 2026: the table was headed 'The largest gem-quality rough diamonds on record' in this paper's voice, and its 'Found' column gave Lesedi La Rona as 2017, the year Graff bought it. The ranking and years are National Jeweler's; the table now says so and the column is labelled as its year. Raised by Carat Capital's Standards desk on 9 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "second-largest-and-no-price",
@@ -162468,7 +162472,7 @@
    },
    {
     "who": "What this is not:",
-    "text": "a dealing price. RAPI tracks asking prices."
+    "text": "a dealing price. RAPI is the average asking price of the cheapest tenth of listings."
    }
   ],
   "visual": {
@@ -162547,9 +162551,9 @@
    "reverse": "Rapaport puts the fall down to supply: factory output, certified goods and smaller rough. It says India's Diwali shutdown, 15 to 30 days, may have slowed the inventory build.",
    "built": {
     "title": "What RAPI measures",
-    "text": "RAPI is Rapaport's index of asking prices for round diamonds, D to H in colour and IF to VS2 in clarity, by size. The release gives monthly changes, not levels."
+    "text": "RAPI is the average asking price of the 10% lowest-priced round diamonds in each of the top 25 quality categories (D to H, IF to VS2) on Rapaport Trade, by size. The release gives monthly changes, not levels."
    },
-   "method": "MENAFN copy of the GlobeNewswire release, door.py 06:05 EST 9 December 2026, 200, 49,233 bytes, the same count as the Bureau's read; Rapaport's own pages were not opened for this page. Greps: 'Dec. 03, 2026' 5, '4.4%' 6, '0.7%' 1, '0.4%' 1, 'dipped 2%' 1, 'up 4% for the year' 1, 'second straight monthly decrease' 1, 'tripled between June 1 and December 1' 1, 'mostly in India' 1, '15 to 30 days' 1, 'July and August' 1, 'April through September' 1. The 15.1% is pasted from the 6 October page's dek, which reads it as the year-to-date column for the smallest of the four sizes. The October print was not read and no October figure is printed. The tape's natural 1-carat proxy stays carried at its 25 October level; a monthly change gives no level to update it with.",
+   "method": "MENAFN copy of the GlobeNewswire release, door.py 06:05 EST 9 December 2026, 200, 49,233 bytes, the same count as the Bureau's read; Rapaport's own pages were not opened for this page. Greps: 'Dec. 03, 2026' 5, '4.4%' 6, '0.7%' 1, '0.4%' 1, 'dipped 2%' 1, 'up 4% for the year' 1, 'second straight monthly decrease' 1, 'tripled between June 1 and December 1' 1, 'mostly in India' 1, '15 to 30 days' 1, 'July and August' 1, 'April through September' 1. The 15.1% is pasted from the 6 October page's dek, which reads it as the year-to-date column for the smallest of the four sizes. The October print was not read and no October figure is printed. The tape's natural 1-carat proxy stays carried at its 25 October level; a monthly change gives no level to update it with. Re-fetched for the 9 December correction at 13:58 EST: 200, 48,673 bytes; 'level' 0 in the release text, so the release still gives changes, not levels.",
    "prior": [
     {
      "date": "2026-10-06",
@@ -162564,7 +162568,9 @@
      "published": "2026-12-03"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 9 December 2026: the page described RAPI as an index of asking prices for D-H, IF-VS2 rounds and left out what Rapaport's release says it averages: the 10% lowest-priced listings in each of the top 25 quality categories on Rapaport Trade. The dek, Go deeper and the 'What this is not' line now say so. Raised by Carat Capital's Standards desk on 9 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "rapi-point-three-oh-adds-three-point-two",
