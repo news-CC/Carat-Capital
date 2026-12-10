@@ -1,36 +1,31 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 118",
+ "edition": "Vol. I - No. 119",
  "items": [
   {
-   "slug": "hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027",
+   "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
+   "desk": "Gemstones",
+   "title": "Christie's New York jewels make $43.5m; ruby leads at $1.86m"
+  },
+  {
+   "slug": "chinas-gold-jewellery-price-index-falls-8-5-percent-on-year-nbs-says",
    "desk": "Gold & Metals",
-   "title": "HKEX plans 1-kg RMB gold futures, targets second half of 2027"
+   "title": "China's gold jewellery price index falls 8.5% on year, NBS says"
   },
   {
-   "slug": "1098-carat-botswana-star-could-yield-a-diamond-over-250-carats",
+   "slug": "alrosa-presents-1-37-carat-blue-diamond-cut-from-2-74-carat-rough",
    "desk": "Diamonds",
-   "title": "1,098-carat Botswana Star could yield a diamond over 250 carats"
-  },
-  {
-   "slug": "christies-new-york-watch-sale-totals-29-4m-every-lot-sold",
-   "desk": "Auctions",
-   "title": "Christie's New York watch sale totals $29.4m, every lot sold"
-  },
-  {
-   "slug": "rapi-0-30-carat-falls-4-4-percent-in-november-a-second-straight-drop",
-   "desk": "Diamonds",
-   "title": "0.30-carat RAPI falls 4.4% in November, a second straight drop"
+   "title": "Alrosa presents 1.37-carat blue diamond cut from 2.74-carat rough"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-09T09:59:00Z, tape's 05:00 ET opening mark 9 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-10T09:58:00Z, tape's 05:00 ET opening mark 10 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,782.10",
-   "chg": "+0.0926% vs 8 Dec mark",
-   "dir": "up",
+   "px": "3,762.90",
+   "chg": "-0.5077% vs 9 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -85,8 +80,8 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,351.00",
-   "chg": "-2.4549% vs 8 Dec mark",
+   "px": "1,342.00",
+   "chg": "-0.6662% vs 9 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -104,8 +99,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "45.157",
-   "chg": "-0.9780% vs 8 Dec mark",
+   "px": "45.033",
+   "chg": "-0.2746% vs 9 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -121,7 +116,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-09",
+ "editionDate": "2026-12-10",
  "printed": {
   "editionDate": "2026-12-06",
   "clock": "06:17 EST",
