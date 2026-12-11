@@ -162685,7 +162685,7 @@
   },
   "sections": [
    {
-    "h": "Coloured stones topped the sale.",
+    "h": "Coloured stones took the top two.",
     "p": [
      {
       "lead": "Ruby made $1,856,000.",
@@ -162778,7 +162778,9 @@
      "published": "2026-12-08"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Clarified, 11 December 2026: a sub-head read 'Coloured stones topped the sale.' The ruby and the Paraíba took the top two prices; the third, a Van Cleef & Arpels D-colour diamond ring at $1,510,400 per Christie's release, is a colourless diamond. The sub-head now reads 'Coloured stones took the top two.' Raised by Carat Capital's Standards desk on 10 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "christies-geneva-magnificent-jewels-sale-totals-chf-41481200",
@@ -162836,7 +162838,7 @@
    },
    {
     "who": "What this is not:",
-    "text": "a per-gram counter price, or a fall in the gold price."
+    "text": "a per-gram counter price or the spot gold price, though NBS ties the fall to international price moves."
    }
   ],
   "visual": {
@@ -162885,7 +162887,7 @@
     "p": [
      {
       "lead": "From rise to fall.",
-      "text": "The year-on-year reading went from a 4.5% rise in October to an 8.5% fall in November, wrote Dong Lijuan, NBS chief statistician for urban prices."
+      "text": "The year-on-year reading went from a 4.5% rise in October to an 8.5% fall in November, wrote Dong Lijuan, chief statistician of NBS's Urban Department."
      },
      {
       "lead": "Small pull on CPI.",
@@ -162947,7 +162949,9 @@
      "published": "2026-12-09"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 11 December 2026: the 'What this is not' line said the index was not 'a fall in the gold price'. NBS's commentary ties the fall to international price moves, as the line above it said, so the line set the page against itself. It now reads 'a per-gram counter price or the spot gold price, though NBS ties the fall to international price moves'. Dong Lijuan's title now follows the commentary, chief statistician of the Urban Department. Raised by Carat Capital's Standards desk on 10 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "nine-months-and-twenty-seven-point-four",
@@ -163120,6 +163124,620 @@
   "next": {
    "slug": "eight-percent-deferred-to-march",
    "why": "The export duty that starts on 1 March 2027, alongside the decree that ends Russia's open rough market."
+  }
+ },
+ "wgc-says-gold-may-stay-rangebound-in-2027-after-a-16-4-percent-fall": {
+  "v": 3,
+  "kicker": "Gold outlook",
+  "figures": {
+   "asof": "World Gold Council, Gold Outlook 2027, by Juan Carlos Artigas, 10 December 2026 · price data as of 30 November 2026, LBMA Gold Price PM in dollars",
+   "cells": [
+    {
+     "n": "−16.4%",
+     "dir": "dn",
+     "label": "Gold in dollars",
+     "q": "year to 30 November",
+     "src": 0
+    },
+    {
+     "n": "±5%",
+     "dir": "flat",
+     "label": "Base case",
+     "q": "may stay around current levels",
+     "src": 0
+    },
+    {
+     "n": "−10% to −15%",
+     "dir": "dn",
+     "label": "Downside case",
+     "q": "could, on rates and dollar",
+     "src": 0
+    },
+    {
+     "n": "+10% to +20%",
+     "dir": "up",
+     "label": "Upside case",
+     "q": "could, on a weaker economy",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A range, if unchanged.",
+   "text": "Gold fell 16.4% in dollars this year to 30 November, the World Gold Council says. Its outlook, published 10 December, expects gold to stay within 5% of current levels in 2027 if conditions hold."
+  },
+  "means": [
+   {
+    "who": "If you budget stock off gold:",
+    "text": "WGC's base case is that gold may stay around current levels, within 5%."
+   },
+   {
+    "who": "If you sell in rupees or euros:",
+    "text": "the year's fall was smaller, 6.0% in rupees and 9.6% in euros, in WGC's table."
+   },
+   {
+    "who": "What this is not:",
+    "text": "the fall from January's peak, which WGC puts at nearly 35%."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Gold's year to 30 November, by currency",
+   "asof": "World Gold Council, Table 2, data as of 30 November 2026",
+   "cols": [
+    "Currency and unit",
+    "Price, 30 November",
+    "Change"
+   ],
+   "rows": [
+    [
+     "US dollar, per ounce",
+     "3,653 per ounce",
+     "−16.4% year to date"
+    ],
+    [
+     "Euro, per ounce",
+     "3,359 per ounce",
+     "−9.6% year to date"
+    ],
+    [
+     "Sterling, per ounce",
+     "2,803 per ounce",
+     "−13.5% year to date"
+    ],
+    [
+     "Swiss franc, per ounce",
+     "3,077 per ounce",
+     "−11.0% year to date"
+    ],
+    [
+     "Indian rupee, per 10 grams",
+     "124,630 per 10 grams",
+     "−6.0% year to date"
+    ],
+    [
+     "Chinese yuan, per gram",
+     "784 per gram",
+     "−19.5% year to date"
+    ],
+    [
+     "Japanese yen, per gram",
+     "18,754 per gram",
+     "−14.6% year to date"
+    ],
+    [
+     "Canadian dollar, per ounce",
+     "5,215 per ounce",
+     "−12.8% year to date"
+    ],
+    [
+     "Australian dollar, per ounce",
+     "5,526 per ounce",
+     "−15.2% year to date"
+    ],
+    [
+     "Turkish lira, per ounce",
+     "185,625 per ounce",
+     "−1.0% year to date"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> World Gold Council, Gold Outlook 2027, Table 2. WGC computes the dollar row from the LBMA Gold Price PM and converts it to each currency; India uses the MCX Gold Spot Price (PM) and China the Shanghai Gold Benchmark PM.",
+   "plate": "CC/2026/400"
+  },
+  "sections": [
+   {
+    "h": "WGC blames rates and the dollar.",
+    "p": [
+     {
+      "lead": "After January's high.",
+      "text": "Gold passed $5,500 an ounce intraday in late January and briefly fell below $3,500 in late November, WGC says. It puts the pull-back from the January peak at nearly 35%."
+     },
+     {
+      "lead": "Headwinds, WGC says.",
+      "text": "WGC names a stronger dollar, higher interest rates and shifting investor sentiment. It says the DXY dollar index rose 6.5% this year and the US 10-year Treasury yield gained nearly 1 point."
+     },
+     {
+      "lead": "Buyers cushioned it.",
+      "text": "Central banks added 675 tonnes through the third quarter, WGC says. Gold ETFs took in nearly $40bn this year, split almost evenly between Europe and Asia.",
+      "links": {
+       "Central banks added 675 tonnes": "a-central-banks-buy-321-tonnes-of-gold-in-q3.html"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Gold may stay around current levels.",
+    "p": [
+     {
+      "lead": "Relatively rangebound, if unchanged.",
+      "text": "WGC says gold may stay within 5% of current levels in 2027, if there is no gold-market shock and macroeconomic conditions do not materially change."
+     },
+     {
+      "lead": "Could lose 10–15%.",
+      "text": "Persistently higher rates and a stronger dollar could push gold down 10% to 15%, WGC says. It calls a fall of more than 15% unlikely, barring a structural shock."
+     },
+     {
+      "lead": "Could gain 10–20%.",
+      "text": "Economic deterioration, lower yields and market uncertainty could support a rebound of 10% to 20%, WGC says, and more under pronounced stress."
+     }
+    ]
+   },
+   {
+    "h": "Jewellery: China tax, India curbs.",
+    "p": [
+     {
+      "lead": "China's tax weighs.",
+      "text": "Higher taxation continues to challenge jewellery demand in China, WGC says. China's jewellery, technology and investment demand averages more than 1,000 tonnes a year, it adds.",
+      "links": {
+       "jewellery demand in China": "a-chinas-gold-jewellery-price-index-falls-8-5-percent-on-year-nbs-says.html"
+      }
+     },
+     {
+      "lead": "India's curbs likely stay.",
+      "text": "India's 2026 measures to curb imports and moderate buying are likely to remain an influence in 2027, WGC says. It puts India's net demand at about 800 tonnes a year."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "31 December 2026",
+    "what": "The year's last trading day. The test: WGC's 16.4% runs only to 30 November, and the full-year figure can differ."
+   },
+   {
+    "when": "Early 2027",
+    "what": "WGC's full-year central-bank demand figures, date not yet announced. The test: whether 2026 buying at least matches 2025, if not exceeds it, as WGC expects."
+   }
+  ],
+  "depth": {
+   "reverse": "WGC's base case holds only if conditions remain unchanged. It names persistently higher rates and a stronger dollar as the path down, and economic deterioration, lower yields and market stress as the path up.",
+   "built": {
+    "title": "How WGC's table is built",
+    "text": "Year-to-date returns use the LBMA Gold Price PM in dollars, converted into each currency. India's row uses the MCX Gold Spot Price (PM) and China's the Shanghai Gold Benchmark PM. The data run to 30 November 2026."
+   },
+   "method": "World Gold Council page, door.py 06:2x EST 11 December 2026, 200, 114,137 bytes, the same count as the Bureau's read. Greps on the raw bytes: '10 December, 2026' 1; '-16.4%' 1 (Table 2, USD row); 'Down 16% through November' 1 (the text rounds the table's 16.4%); '(±5%)' 1; '10%–15%' 1; '10%–20%' 1; 'nearly 35%' 1; '6.5%' 1; 'nearly 1%' 1; '675t' 1; 'nearly US$40bn' 1; 'split almost evenly' 1; '1,000t' 2; '800t' 1; 'higher taxation' 1; 'Measures introduced in 2026' 1; 'Data as of 30 November 2026' 5. Table 2 cells, one hit each: 3,653, 3,359, 2,803, 3,077, 124,630, 784, 18,754, 5,215, 5,526, 185,625 and -16.4%, -9.6%, -13.5%, -11.0%, -6.0%, -19.5%, -14.6%, -12.8%, -15.2%, -1.0%. The page prints the 10%–15% two ways: a summary line, 'could push gold down by 10%–15%', and a body line, 'an additional 10%', with a drop of more than 15% called unlikely; the page carries both. WGC calls 2026 gold's 'worst return in more than a decade' (1 hit); no series was traced, so it is not printed above. Table 2's record high in dollars is 5,405 (LBMA PM); the $5,500 is WGC's intraday figure. WGC does not state the base of its 'nearly 35%'. The tape's gold mark, a Kitco bid of 3,726.70 at 04:58 EST on 11 December, is 2.0% above WGC's 30 November LBMA PM of 3,653 (3726.7 / 3653 = 1.020); the two are different instruments on different dates, so the page compares neither with WGC's range. Every scenario is WGC's. No forecast is Carat Capital's.",
+   "prior": [
+    {
+     "date": "2026-12-10",
+     "slug": "chinas-gold-jewellery-price-index-falls-8-5-percent-on-year-nbs-says",
+     "claim": "China's gold jewellery price index falls 8.5% on year, NBS says"
+    },
+    {
+     "date": "2026-12-08",
+     "slug": "china-gold-reserves-rise-640000-ounces-in-november",
+     "claim": "China's gold reserves rise 640,000 oz in November to 78.94m oz"
+    },
+    {
+     "date": "2026-11-03",
+     "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
+     "claim": "Central banks buy 321.2t of gold in Q3; jewellery down 17% on year"
+    }
+   ],
+   "sources": [
+    {
+     "title": "World Gold Council, 'Gold Outlook 2027: Navigating the bends', by Juan Carlos Artigas (research, 10 December 2026; price data as of 30 November 2026)",
+     "url": "https://www.gold.org/goldhub/research/gold-outlook-2027",
+     "published": "2026-12-10"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
+   "why": "The central-bank buying WGC counts on: 321.2 tonnes in the third quarter, and jewellery down 17% on the year."
+  }
+ },
+ "rbi-sets-sgb-2019-20-series-i-redemption-at-12894-per-unit": {
+  "v": 3,
+  "kicker": "Gold bonds",
+  "figures": {
+   "asof": "Reserve Bank of India, press release 2026-2027/1696, 10 December 2026 · issue price from RBI's 31 May 2019 release · a unit is 1 gram, per the 2019 scheme terms",
+   "cells": [
+    {
+     "n": "₹12,894",
+     "dir": "flat",
+     "label": "Redemption price",
+     "q": "per unit, 11 December",
+     "src": 0
+    },
+    {
+     "n": "₹3,196",
+     "dir": "flat",
+     "label": "Issue price",
+     "q": "nominal, per gram, 2019",
+     "src": 1
+    },
+    {
+     "n": "4.03 times",
+     "dir": "up",
+     "label": "Price multiple",
+     "q": "Carat Capital's division",
+     "src": 1
+    },
+    {
+     "n": "2.50%",
+     "dir": "flat",
+     "label": "Interest",
+     "q": "a year, on nominal value",
+     "src": 2
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Four times the issue.",
+   "text": "Holders of SGB 2019-20 Series I can redeem early on 11 December at ₹12,894 a unit, the Reserve Bank of India says. The bond was issued in June 2019 at a nominal ₹3,196 a gram."
+  },
+  "means": [
+   {
+    "who": "If you hold this tranche:",
+    "text": "the early exit pays 4.03 times the 2019 nominal price. Interest was paid separately."
+   },
+   {
+    "who": "If you price gold in rupees:",
+    "text": "the ₹12,894 is a three-day average of IBJA's 999-purity closes, not a spot price."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a return figure. It leaves out interest, tax and the ₹50-a-gram online discount."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "SGB 2019-20 Series I, issue to early exit",
+   "asof": "RBI releases of 31 May 2019 and 10 December 2026",
+   "cols": [
+    "Item",
+    "Figure"
+   ],
+   "rows": [
+    [
+     "Nominal issue price, June 2019",
+     "₹3,196 a gram"
+    ],
+    [
+     "Issue price for online buyers, June 2019",
+     "₹3,146 a gram"
+    ],
+    [
+     "Premature redemption price, 11 December 2026",
+     "₹12,894 a unit of 1 gram"
+    ],
+    [
+     "Redemption against nominal issue price",
+     "4.03 times, Carat Capital's division"
+    ],
+    [
+     "Redemption against online issue price",
+     "4.10 times, Carat Capital's division"
+    ],
+    [
+     "Interest",
+     "2.50% a year on nominal value, paid half-yearly"
+    ]
+   ],
+   "hi": 2,
+   "note": "<b>Source</b> RBI press releases of 30 and 31 May 2019 and 10 December 2026. The two multiples are Carat Capital's division of the redemption price by each issue price. They exclude interest and tax.",
+   "plate": "CC/2026/402"
+  },
+  "sections": [
+   {
+    "h": "An average of IBJA closes.",
+    "p": [
+     {
+      "lead": "A three-day average.",
+      "text": "RBI says the price is the simple average of closing prices for 999-purity gold on 8, 9 and 10 December. The closes are those of the India Bullion and Jewellers Association."
+     },
+     {
+      "lead": "May exit after year-five.",
+      "text": "Early redemption may be permitted after the fifth year, on interest dates, the scheme says. The tranche was issued on 11 June 2019, runs eight years and pays 2.50% a year."
+     }
+    ]
+   },
+   {
+    "h": "Issued at ₹3,196 a gram.",
+    "p": [
+     {
+      "lead": "Priced in May 2019.",
+      "text": "RBI set the nominal price at ₹3,196 a gram from IBJA closes of 29 to 31 May 2019. Online buyers paying digitally paid ₹50 a gram less."
+     },
+     {
+      "lead": "Four times over.",
+      "text": "₹12,894 is 4.03 times the nominal price and 4.10 times the online price, by Carat Capital's division."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "11 June 2027",
+    "what": "Eight years from issue, the tranche's full term under the 2019 scheme. The test: the final price against ₹12,894."
+   }
+  ],
+  "depth": {
+   "reverse": "Nothing in the release moves the ₹12,894 once set. A holder who does not redeem on 11 December stays in the bond under the 2019 terms.",
+   "built": {
+    "title": "How the bond is built",
+    "text": "Sovereign Gold Bonds are issued by RBI for the Government of India in units of 1 gram of gold. They pay 2.50% a year on the nominal value, half-yearly, and run eight years with an exit after the fifth."
+   },
+   "method": "RBI release 2026-2027/1696, door.py 06:2x EST 11 December 2026, 200, 113,858 bytes (the Bureau read 113,852; '12,894' is 1 hit in both). Greps: '12,894' 1; 'Dec 10, 2026' 1; 'December 08, December 09, and December 10, 2026' 1; '999 purity' 1; 'IBJA' 1; 'after fifth year' 1; 'June 11, 2019' 1. The release says 'per unit of SGB' and does not say gram. RBI's 31 May 2019 release, door.py 200, 113,710 bytes: '3,196' 1; '3,146' 1; 'May 29 - May 31, 2019' 1; '₹50' 1. RBI's 30 May 2019 scheme release, door.py 200, 121,313 bytes: 'basic unit of 1 gram' 1; '2.50 per cent' 1; 'semi-annually' 1; '8 years' 1; 'after 5th year' 1. Arithmetic: 12894 / 3196 = 4.034, printed 4.03 times; 12894 / 3146 = 4.099, printed 4.10 times. Neither includes interest or tax, and no return is computed. ARCHIVE: Sovereign Gold Bond, 0 hits in the archive for 'Sovereign Gold' and 'SGB'. NEW.",
+   "prior": [
+    {
+     "date": "2026-09-22",
+     "slug": "india-imports-fall-forty-five",
+     "claim": "India's gold imports fall 45% to US$2.3bn as ETFs reach 121.3t"
+    },
+    {
+     "date": "2026-08-22",
+     "slug": "four-point-one-six-billion-in-july",
+     "claim": "India's July gold imports more than double to $4.16 billion"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reserve Bank of India, 'Premature redemption under Sovereign Gold Bond (SGB) Scheme: Redemption Price for premature redemption of SGB 2019-20 Series I due on December 11, 2026' (press release 2026-2027/1696)",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Reserve Bank of India, 'Sovereign Gold Bond Scheme 2019-20 Series-I: Issue Price' (press release, 31 May 2019)",
+     "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=47188",
+     "published": "2019-05-31"
+    },
+    {
+     "title": "Reserve Bank of India, 'Sovereign Gold Bond Scheme 2019-20' (press release with the scheme terms, 30 May 2019)",
+     "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=47170",
+     "published": "2019-05-30"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "india-imports-fall-forty-five",
+   "why": "India's other gold channel: imports fell 45% to US$2.3bn as ETF holdings reached 121.3 tonnes."
+  }
+ },
+ "watches-of-switzerland-half-year-pretax-profit-rises-42-percent-to-86-3m": {
+  "v": 3,
+  "kicker": "Retail results",
+  "figures": {
+   "asof": "Watches of Switzerland Group, H1 FY27 results (RNS), 10 December 2026 · 26 weeks to 1 November 2026 against 26 weeks to 26 October 2025",
+   "cells": [
+    {
+     "n": "£90.6m",
+     "dir": "up",
+     "label": "Adjusted EBIT",
+     "q": "from £68.5m a year earlier",
+     "src": 0
+    },
+    {
+     "n": "£86.3m",
+     "dir": "up",
+     "label": "Profit before tax",
+     "q": "statutory, from £60.9m",
+     "src": 0
+    },
+    {
+     "n": "+19%",
+     "dir": "up",
+     "label": "Luxury jewellery",
+     "q": "sales, constant currency",
+     "src": 0
+    },
+    {
+     "n": "£24.5m",
+     "dir": "dn",
+     "label": "Net debt",
+     "q": "from £112.4m a year earlier",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Profit outran sales.",
+   "text": "Watches of Switzerland's adjusted EBIT rose 32% in the half to 1 November, while revenue rose 15%, the group says. It credits operating leverage and lower UK showroom costs."
+  },
+  "means": [
+   {
+    "who": "If you sell jewellery beside watches:",
+    "text": "the group's luxury jewellery grew 19% at constant currency, ahead of watches at 15%."
+   },
+   {
+    "who": "If you supply the group:",
+    "text": "it reiterates FY27 revenue growth of 7% to 10% at constant currency."
+   },
+   {
+    "who": "What this is not:",
+    "text": "growth from the same estate. The half includes Deutsch & Deutsch, bought in January 2026."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Watches of Switzerland, first half against first half",
+   "asof": "Group RNS, 10 December 2026 · £ millions unless stated",
+   "cols": [
+    "Measure",
+    "H1 FY27, to 1 Nov 2026",
+    "H1 FY26, to 26 Oct 2025",
+    "Change, group's figure"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "£974.0m",
+     "£845.1m",
+     "+15% reported"
+    ],
+    [
+     "Adjusted EBIT",
+     "£90.6m",
+     "£68.5m",
+     "+32%"
+    ],
+    [
+     "Adjusted EBIT margin",
+     "9.3% of revenue",
+     "8.1% of revenue",
+     "+120bps"
+    ],
+    [
+     "Statutory profit before tax",
+     "£86.3m",
+     "£60.9m",
+     "+42%"
+    ],
+    [
+     "Free cash flow",
+     "£66.2m",
+     "£48.4m",
+     "+37%"
+    ],
+    [
+     "Luxury jewellery revenue",
+     "£123m",
+     "£103m",
+     "+20% reported, +19% constant currency"
+    ],
+    [
+     "Luxury watch revenue",
+     "£812m",
+     "£706m",
+     "+15% reported and constant currency"
+    ],
+    [
+     "Net debt at period end",
+     "£24.5m",
+     "£112.4m",
+     "−78%, group's table"
+    ]
+   ],
+   "hi": 1,
+   "note": "<b>Source</b> Watches of Switzerland Group RNS, 10 December 2026. Adjusted measures are before exceptional items and IFRS 16. Category revenue is given to the nearest £1m. The revenue figure was first reported in the group's 10 November trading update.",
+   "plate": "CC/2026/401"
+  },
+  "sections": [
+   {
+    "h": "US and UK both grew.",
+    "p": [
+     {
+      "lead": "The US led.",
+      "text": "US revenue rose 22% at constant currency, the group says, and US adjusted EBIT rose 31% to £53.2m."
+     },
+     {
+      "lead": "UK margins widened.",
+      "text": "UK revenue rose 9% and UK adjusted EBIT rose 34% to £41.7m, the group says. It credits savings from consolidating UK showrooms."
+     },
+     {
+      "lead": "Including an acquisition.",
+      "text": "The half includes Deutsch & Deutsch, whose four US showrooms the group bought on 22 January 2026. The group says US retail growth of 24% includes its contribution."
+     }
+    ]
+   },
+   {
+    "h": "Jewellery grew faster than watches.",
+    "p": [
+     {
+      "lead": "Jewellery up 19%.",
+      "text": "Luxury jewellery sales rose 19% at constant currency to £123m, against 15% for luxury watches, the group says.",
+      "links": {
+       "Luxury jewellery sales": "a-watches-of-switzerland-half-year-revenue-rises-15-percent-to-974m.html"
+      }
+     },
+     {
+      "lead": "Roberto Coin led.",
+      "text": "US jewellery revenue rose 56% at constant currency, with Roberto Coin the largest contributor, the group says."
+     },
+     {
+      "lead": "Lab-grown in the UK.",
+      "text": "UK jewellery revenue rose 17%, and the group says lab-grown diamond jewellery made a significant contribution."
+     }
+    ]
+   },
+   {
+    "h": "Cash cut net debt.",
+    "p": [
+     {
+      "lead": "Cash flow rose.",
+      "text": "Free cash flow rose 37% to £66.2m in the half, the group says."
+     },
+     {
+      "lead": "Net debt fell.",
+      "text": "Net debt was £24.5m on 1 November, against £57.0m on 3 May and £112.4m a year earlier."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Christmas to New Year",
+    "what": "Holiday trading, which the group calls important. The test: the second half carries one fewer trading week and less help from pricing, the group says."
+   },
+   {
+    "when": "22 January 2027",
+    "what": "A year since the Deutsch & Deutsch purchase. The test: US growth once the acquisition is in both halves."
+   }
+  ],
+  "depth": {
+   "reverse": "The group lists what slows its second half: one fewer trading week, the Deutsch & Deutsch purchase annualising in January, and a lower contribution from pricing.",
+   "built": {
+    "title": "What adjusted EBIT is",
+    "text": "Operating profit before exceptional items and the IFRS 16 lease adjustments, the group's glossary says. It is the group's segment profit and its main profit measure."
+   },
+   "method": "Group RNS as carried by Investegate, door.py 06:2x EST 11 December 2026, 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). ARCHIVE: Watches of Switzerland, ours 10 November covers the same 26 weeks, revenue £974m only; this page covers the profit lines of that half. Revenue is carried as a repeat figure and labelled so in the table note.",
+   "prior": [
+    {
+     "date": "2026-11-10",
+     "slug": "watches-of-switzerland-half-year-revenue-rises-15-percent-to-974m",
+     "claim": "Watches of Switzerland Group half-year revenue rises 15% to £974m"
+    },
+    {
+     "date": "2026-10-06",
+     "slug": "watches-of-switzerland-opens-a-dual-brand-store",
+     "claim": "Watches of Switzerland opens a 4,500-sq-ft dual-brand store"
+    },
+    {
+     "date": "2026-09-04",
+     "slug": "seventeen-weeks-into-the-year",
+     "claim": "17 weeks in, Watches of Switzerland holds 5-10% guidance"
+    },
+    {
+     "date": "2026-07-21",
+     "slug": "wos-133-million-answer",
+     "claim": "£133 million, up 76%: Watches of Switzerland answers its doubters"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Watches of Switzerland Group PLC, 'H1 FY27 Results' for the 26 weeks to 1 November 2026 (RNS, 10 December 2026, as carried by Investegate)",
+     "url": "https://www.investegate.co.uk/announcement/rns/watches-of-switzerland-group--wosg/h1-fy27-results/9917776",
+     "published": "2026-12-10"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "watches-of-switzerland-half-year-revenue-rises-15-percent-to-974m",
+   "why": "The same half's revenue, first reported in the 10 November trading update."
   }
  }
 }

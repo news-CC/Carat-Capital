@@ -7,6 +7,18 @@
    "entries": [
     {
      "d": "gold-metals",
+     "h": "NBS gold jewellery: the index follows the gold price",
+     "t": "Corrected 11 December 2026: chinas-gold-jewellery-price-index-falls-8-5-percent-on-year-nbs-says.html (No. 119) said the index was not 'a fall in the gold price', while NBS ties the fall to international price moves. The line now reads 'a per-gram counter price or the spot gold price, though NBS ties the fall to international price moves'. What was right as published: every figure.",
+     "s": "Carat Capital, chinas-gold-jewellery-price-index-falls-8-5-percent-on-year-nbs-says.html"
+    },
+    {
+     "d": "gemstones",
+     "h": "Christie's New York: coloured stones took the top two",
+     "t": "Clarified 11 December 2026: christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m.html (No. 119) had a sub-head 'Coloured stones topped the sale.' The ruby and the Paraíba took the top two prices; the third, a $1,510,400 Van Cleef & Arpels D-colour diamond ring per Christie's release, is colourless. The sub-head now says so. What was right as published: every figure.",
+     "s": "Carat Capital, christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m.html"
+    },
+    {
+     "d": "gold-metals",
      "h": "The platinum chip called a 05:00 bid a close",
      "t": "Corrected 9 December 2026: the homepage platinum chip printed '−2.5% vs Mon 7 Dec close'. The change was measured against 1,385, the Kitco bid of the 7 December 05:00 read, not a close. The label now reads 'vs Mon 7 Dec mark', and a held mark is called a close only when its own tape note says so. What was right as published: the price, 1,351.00, and the arithmetic.",
      "s": "Carat Capital, homepage (index.html)"

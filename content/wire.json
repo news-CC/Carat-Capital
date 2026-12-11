@@ -1,30 +1,30 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 119",
+ "edition": "Vol. I - No. 120",
  "items": [
   {
-   "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
-   "desk": "Gemstones",
-   "title": "Christie's New York jewels make $43.5m; ruby leads at $1.86m"
-  },
-  {
-   "slug": "chinas-gold-jewellery-price-index-falls-8-5-percent-on-year-nbs-says",
+   "slug": "wgc-says-gold-may-stay-rangebound-in-2027-after-a-16-4-percent-fall",
    "desk": "Gold & Metals",
-   "title": "China's gold jewellery price index falls 8.5% on year, NBS says"
+   "title": "WGC says gold may stay rangebound in 2027 after a 16.4% fall"
   },
   {
-   "slug": "alrosa-presents-1-37-carat-blue-diamond-cut-from-2-74-carat-rough",
-   "desk": "Diamonds",
-   "title": "Alrosa presents 1.37-carat blue diamond cut from 2.74-carat rough"
+   "slug": "watches-of-switzerland-half-year-pretax-profit-rises-42-percent-to-86-3m",
+   "desk": "Retail & Technology",
+   "title": "Watches of Switzerland half-year pretax profit rises 42% to £86.3m"
+  },
+  {
+   "slug": "rbi-sets-sgb-2019-20-series-i-redemption-at-12894-per-unit",
+   "desk": "Gold & Metals",
+   "title": "RBI sets SGB 2019-20 Series I redemption at ₹12,894 per unit"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-10T09:58:00Z, tape's 05:00 ET opening mark 10 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-11T09:58:00Z, tape's 05:00 ET opening mark 11 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,762.90",
-   "chg": "-0.5077% vs 9 Dec mark",
+   "px": "3,726.70",
+   "chg": "-0.9620% vs 10 Dec mark",
    "dir": "down",
    "pts": [
     5,
@@ -80,8 +80,8 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,342.00",
-   "chg": "-0.6662% vs 9 Dec mark",
+   "px": "1,307.00",
+   "chg": "-2.6080% vs 10 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -99,8 +99,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "45.033",
-   "chg": "-0.2746% vs 9 Dec mark",
+   "px": "43.798",
+   "chg": "-2.7424% vs 10 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -116,10 +116,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-10",
+ "editionDate": "2026-12-11",
  "printed": {
-  "editionDate": "2026-12-06",
-  "clock": "06:17 EST",
+  "editionDate": "2026-12-11",
+  "clock": "06:11 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }
