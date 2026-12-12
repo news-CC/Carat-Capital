@@ -155665,8 +155665,8 @@
       "text": "The group expects slower growth in the second half. It has one fewer trading week than a year earlier, and Deutsch & Deutsch annualises in January."
      },
      {
-      "lead": "Net debt fell.",
-      "text": "Net debt was £24 million at 1 November, against £112 million a year earlier."
+      "lead": "Before leases, it fell.",
+      "text": "Net debt before lease liabilities was £24 million at 1 November, against £112 million a year earlier. The group's 10 December results put total net debt, leases included, at £430.2 million."
      }
     ]
    }
@@ -155706,6 +155706,9 @@
      "url": "https://www.investegate.co.uk/announcement/rns/watches-of-switzerland-group--wosg/h1-fy27-trading-update/9866387",
      "published": "2026-11-10"
     }
+   ],
+   "corrections": [
+    "Corrected, 12 December 2026: the page gave net debt as £24 million, as the group's 10 November trading update did, without saying it excludes lease liabilities. The group's 10 December results show it is the pre-IFRS 16 measure; including £406.9 million of leases, total net debt at 1 November was £430.2 million. The sub-head and sentence now say so. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -162043,7 +162046,7 @@
   "v": 3,
   "kicker": "Rough diamonds",
   "figures": {
-   "asof": "National Jeweler, 7 December 2026, interview with Christie's Max Fawcett · JCK, 2 December 2026, on Christie's statement · no price or estimate published",
+   "asof": "National Jeweler, 7 December 2026, interview with Christie's Max Fawcett · JCK, 2 December 2026, in its own words · no price or estimate published",
    "cells": [
     {
      "n": "1,098 ct",
@@ -162062,8 +162065,8 @@
     {
      "n": "200+ ct",
      "dir": "flat",
-     "label": "Largest stone, 2 Dec view",
-     "q": "Christie's statement, per JCK",
+     "label": "One of three stones, per JCK, 2 Dec",
+     "q": "could be, preliminary analysis suggests",
      "src": 1
     },
     {
@@ -162076,8 +162079,8 @@
    ]
   },
   "changed": {
-   "lead": "Over 200 carats, then over 250.",
-   "text": "Christie's 2 December statement put the largest stone from the rough above 200 carats, JCK reported. Its jewellery head, Max Fawcett, told National Jeweler on 7 December above 250."
+   "lead": "More than 200, more than 250.",
+   "text": "JCK reported on 2 December that preliminary analysis suggests the rough could yield a stone above 200 carats, without saying whose. Christie's jewellery head, Max Fawcett, told National Jeweler on 7 December above 250."
   },
   "means": [
    {
@@ -162135,11 +162138,11 @@
   },
   "sections": [
    {
-    "h": "Two forecasts, five days apart.",
+    "h": "Two reports, five days apart.",
     "p": [
      {
       "lead": "Could yield three stones.",
-      "text": "JCK reported Christie's 2 December statement: three significant polished diamonds, one above 200 carats. National Jeweler's 7 December interview gives one above 250 carats and two above 50 each."
+      "text": "JCK wrote on 2 December that preliminary analysis suggests the rough could produce three significant polished diamonds, including one above 200 carats. National Jeweler's 7 December interview gives one above 250 carats and two above 50 each."
      },
      {
       "lead": "Possibly D flawless.",
@@ -162176,12 +162179,12 @@
    }
   ],
   "depth": {
-   "reverse": "Both carat forecasts rest on preliminary analysis, as both reports say. JCK says the coming months will set the shapes and the cutting plan.",
+   "reverse": "Both carat forecasts rest on preliminary analysis, as both reports say. JCK says the coming months will set the shapes and the cutting plan. Both figures are floors: a stone above 250 carats is also above 200, so the two reports need not differ.",
    "built": {
     "title": "Rough to polished",
     "text": "A rough diamond loses weight in cutting. The three stones National Jeweler describes total more than 350 carats, at least 31.9% of the rough's 1,098, on Carat Capital's arithmetic."
    },
-   "method": "National Jeweler, door.py 06:05 EST 9 December 2026, 301 then 200, 98,135 bytes; JCK, door.py 06:05 EST, 301, 301 then 200, 108,995 bytes; both the same counts as the Bureau's reads. National Jeweler greps: '1,098' 12, 'more than 250 carats' 1, '50 carats each' 1, 'D flawless' 6, 'September 2027' 1, 'Geneva next November' 1, 'June 1, 2021' 1, '3,106' 1, '2,488' 4, '1,109' 1, 'middle of 2027' 1, 'Dec 07, 2026' 4. JCK greps: 'December 02, 2026' 1, 'more than 200 cts' 5, 'three significant polished diamonds' 1, 'Dec. 4' 1, 'November 2027' 2, '50-50 joint venture' 1. No price or estimate for the stone in either body: National Jeweler's one 'estimate' hit is a related-story teaser about a Patek watch, its one 'price' hit is about the market; JCK's 'price' hits are page styling. Christie's press room, door.py 06:03 EST, 302 then 200, 1,263,902 bytes: 'Botswana Star' 0, so Christie's statement is carried as JCK reports it. National Jeweler says the cut stones go to auction; JCK says the principal diamond does. Carat Capital's arithmetic: 250 + 50 + 50 = 350; 350/1,098 = 31.9%.",
+   "method": "National Jeweler, door.py 06:05 EST 9 December 2026, 301 then 200, 98,135 bytes; JCK, door.py 06:05 EST, 301, 301 then 200, 108,995 bytes; both the same counts as the Bureau's reads. National Jeweler greps: '1,098' 12, 'more than 250 carats' 1, '50 carats each' 1, 'D flawless' 6, 'September 2027' 1, 'Geneva next November' 1, 'June 1, 2021' 1, '3,106' 1, '2,488' 4, '1,109' 1, 'middle of 2027' 1, 'Dec 07, 2026' 4. JCK greps: 'December 02, 2026' 1, 'more than 200 cts' 5, 'three significant polished diamonds' 1, 'Dec. 4' 1, 'November 2027' 2, '50-50 joint venture' 1. No price or estimate for the stone in either body: National Jeweler's one 'estimate' hit is a related-story teaser about a Patek watch, its one 'price' hit is about the market; JCK's 'price' hits are page styling. Christie's press room, door.py 06:03 EST, 302 then 200, 1,263,902 bytes: 'Botswana Star' 0, so Christie's statement is carried as JCK reports it. National Jeweler says the cut stones go to auction; JCK says the principal diamond does. Carat Capital's arithmetic: 250 + 50 + 50 = 350; 350/1,098 = 31.9%. JCK ties to Christie's 2 December statement only Fawcett's sentence on the transformation; the 200-carat line is in JCK's own voice (re-read 11 December, 109,015 bytes).",
    "prior": [
     {
      "date": "2026-08-21",
@@ -162202,7 +162205,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 9 December 2026: the table was headed 'The largest gem-quality rough diamonds on record' in this paper's voice, and its 'Found' column gave Lesedi La Rona as 2017, the year Graff bought it. The ranking and years are National Jeweler's; the table now says so and the column is labelled as its year. Raised by Carat Capital's Standards desk on 9 December 2026. What was right as published: every figure."
+    "Corrected, 9 December 2026: the table was headed 'The largest gem-quality rough diamonds on record' in this paper's voice, and its 'Found' column gave Lesedi La Rona as 2017, the year Graff bought it. The ranking and years are National Jeweler's; the table now says so and the column is labelled as its year. Raised by Carat Capital's Standards desk on 9 December 2026. What was right as published: every figure.",
+    "Corrected, 12 December 2026: the page said Christie's 2 December statement put the largest stone above 200 carats, as JCK reported. JCK gives the 200-carat line in its own words and ties only Fawcett's remark on the transformation to that statement. The lines now attribute it to JCK, and the page notes that both figures are floors. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -162844,7 +162848,7 @@
   "visual": {
    "type": "table",
    "cap": "China's CPI lines in the NBS commentary, October and November 2026",
-   "asof": "NBS commentary, 9 December 2026 · October figures are NBS's own prior-month references",
+   "asof": "NBS commentary, 9 December 2026 · most October figures are NBS's own prior-month references; the note explains two",
    "cols": [
     "Line",
     "October",
@@ -162950,7 +162954,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 11 December 2026: the 'What this is not' line said the index was not 'a fall in the gold price'. NBS's commentary ties the fall to international price moves, as the line above it said, so the line set the page against itself. It now reads 'a per-gram counter price or the spot gold price, though NBS ties the fall to international price moves'. Dong Lijuan's title now follows the commentary, chief statistician of the Urban Department. Raised by Carat Capital's Standards desk on 10 December 2026. What was right as published: every figure."
+    "Corrected, 11 December 2026: the 'What this is not' line said the index was not 'a fall in the gold price'. NBS's commentary ties the fall to international price moves, as the line above it said, so the line set the page against itself. It now reads 'a per-gram counter price or the spot gold price, though NBS ties the fall to international price moves'. Dong Lijuan's title now follows the commentary, chief statistician of the Urban Department. Raised by Carat Capital's Standards desk on 10 December 2026. What was right as published: every figure.",
+    "Clarified, 12 December 2026: the table caption said the October figures were NBS's own prior-month references. Two come from NBS's wording or Carat Capital's arithmetic, as the note beneath says; the caption now says 'most' and points to the note. Raised by Carat Capital's Standards desk on 10 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -163005,7 +163010,7 @@
    },
    {
     "who": "If you buy for Western counters:",
-    "text": "G7 sanctions still bar Alrosa's stones from them."
+    "text": "G7 sanctions barred Alrosa's stones from them as of 20 July."
    },
    {
     "who": "What this is not:",
@@ -163119,7 +163124,9 @@
      "published": "2026-12-08"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Clarified, 12 December 2026: the line 'G7 sanctions still bar Alrosa's stones from them' rested only on Carat Capital's 20 July report, and the page named no current source. It now says 'as of 20 July'. Raised by Carat Capital's Standards desk on 10 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "eight-percent-deferred-to-march",
@@ -163247,7 +163254,7 @@
   },
   "sections": [
    {
-    "h": "WGC blames rates and the dollar.",
+    "h": "WGC names three headwinds.",
     "p": [
      {
       "lead": "After January's high.",
@@ -163255,7 +163262,7 @@
      },
      {
       "lead": "Headwinds, WGC says.",
-      "text": "WGC names a stronger dollar, higher interest rates and shifting investor sentiment. It says the DXY dollar index rose 6.5% this year and the US 10-year Treasury yield gained nearly 1 point."
+      "text": "WGC names a stronger dollar, higher interest rates and shifting investor sentiment. It says the DXY dollar index rose 6.5% this year and the US 10-year Treasury yield gained nearly 1% year to date."
      },
      {
       "lead": "Buyers cushioned it.",
@@ -163307,7 +163314,7 @@
    },
    {
     "when": "Early 2027",
-    "what": "WGC's full-year central-bank demand figures, date not yet announced. The test: whether 2026 buying at least matches 2025, if not exceeds it, as WGC expects."
+    "what": "WGC's full-year central-bank demand figures, date not given in the outlook. The test: whether 2026 buying at least matches 2025, if not exceeds it, as WGC expects."
    }
   ],
   "depth": {
@@ -163341,7 +163348,9 @@
      "published": "2026-12-10"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 12 December 2026: a sub-head said 'WGC blames rates and the dollar.' WGC lists three headwinds, a stronger dollar, higher interest rates and shifting investor sentiment, and the sub-head now says so. The page said the US 10-year Treasury yield 'gained nearly 1 point'; WGC wrote 'nearly 1%', which need not mean a percentage point, and the line now carries WGC's wording. A watch line said a date was 'not yet announced'; it now says the outlook does not give one. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
@@ -163391,7 +163400,7 @@
   "means": [
    {
     "who": "If you hold this tranche:",
-    "text": "the early exit pays 4.03 times the 2019 nominal price. Interest was paid separately."
+    "text": "the early exit pays 4.03 times the 2019 nominal price. Interest is paid half-yearly on the nominal value under the scheme."
    },
    {
     "who": "If you price gold in rupees:",
@@ -163510,7 +163519,9 @@
      "published": "2019-05-30"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Clarified, 12 December 2026: the holders' line said 'Interest was paid separately', a past-tense statement about this tranche that the 10 December release does not make. It now gives the 2019 scheme's terms: interest is paid half-yearly on the nominal value. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "india-imports-fall-forty-five",
@@ -163547,8 +163558,8 @@
     {
      "n": "£24.5m",
      "dir": "dn",
-     "label": "Net debt",
-     "q": "from £112.4m a year earlier",
+     "label": "Net debt before leases",
+     "q": "pre-IFRS 16, from £112.4m a year earlier",
      "src": 0
     }
    ]
@@ -163625,14 +163636,14 @@
      "+15% reported and constant currency"
     ],
     [
-     "Net debt at period end",
+     "Net debt before leases (pre-IFRS 16)",
      "£24.5m",
      "£112.4m",
      "−78%, group's table"
     ]
    ],
    "hi": 1,
-   "note": "<b>Source</b> Watches of Switzerland Group RNS, 10 December 2026. Adjusted measures are before exceptional items and IFRS 16. Category revenue is given to the nearest £1m. The revenue figure was first reported in the group's 10 November trading update.",
+   "note": "<b>Source</b> Watches of Switzerland Group RNS, 10 December 2026. Adjusted measures are before exceptional items and IFRS 16. Category revenue is given to the nearest £1m. The revenue figure was first reported in the group's 10 November trading update. Net debt is before lease liabilities. Lease liabilities of £406.9m are outside this measure; the group's total net debt including them was £430.2m.",
    "plate": "CC/2026/401"
   },
   "sections": [
@@ -163640,7 +163651,7 @@
     "h": "US and UK both grew.",
     "p": [
      {
-      "lead": "The US led.",
+      "lead": "US revenue grew faster.",
       "text": "US revenue rose 22% at constant currency, the group says, and US adjusted EBIT rose 31% to £53.2m."
      },
      {
@@ -163674,15 +163685,15 @@
     ]
    },
    {
-    "h": "Cash cut net debt.",
+    "h": "Cash cut debt before leases.",
     "p": [
      {
       "lead": "Cash flow rose.",
       "text": "Free cash flow rose 37% to £66.2m in the half, the group says."
      },
      {
-      "lead": "Net debt fell.",
-      "text": "Net debt was £24.5m on 1 November, against £57.0m on 3 May and £112.4m a year earlier."
+      "lead": "Before leases, it fell.",
+      "text": "Net debt before lease liabilities was £24.5m on 1 November, against £112.4m a year earlier. Including leases, the group puts it at £430.2m."
      }
     ]
    }
@@ -163703,7 +163714,7 @@
     "title": "What adjusted EBIT is",
     "text": "Operating profit before exceptional items and the IFRS 16 lease adjustments, the group's glossary says. It is the group's segment profit and its main profit measure."
    },
-   "method": "Group RNS as carried by Investegate, door.py 06:2x EST 11 December 2026, 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). ARCHIVE: Watches of Switzerland, ours 10 November covers the same 26 weeks, revenue £974m only; this page covers the profit lines of that half. Revenue is carried as a repeat figure and labelled so in the table note.",
+   "method": "Group RNS as carried by Investegate, door.py 06:2x EST 11 December 2026, 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt before leases down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). ARCHIVE: Watches of Switzerland, ours 10 November covers the same 26 weeks, revenue £974m only; this page covers the profit lines of that half. Revenue is carried as a repeat figure and labelled so in the table note. Net debt on this page is the group's pre-IFRS 16 measure. Its RNS reads 'Net debt post-IFRS 16 was £430.2 million', made up of the £24.5 million and a £406.9 million lease liability, less capitalised transaction costs ('430.2' 2, '406.9' 9, 'Pre-IFRS 16' 15 in the saved text, 123,993 bytes, re-read 12 December 2026).",
    "prior": [
     {
      "date": "2026-11-10",
@@ -163733,11 +163744,561 @@
      "published": "2026-12-10"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 12 December 2026: the key figure, table row, sub-head and body gave net debt as £24.5m without saying it is the group's measure before lease liabilities (pre-IFRS 16). Including £406.9m of lease liabilities, the group's total net debt at 1 November was £430.2m. Each line now says 'before leases'. A lead-in, 'The US led.', is now 'US revenue grew faster.', because UK adjusted EBIT grew faster than US adjusted EBIT. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "watches-of-switzerland-half-year-revenue-rises-15-percent-to-974m",
    "why": "The same half's revenue, first reported in the 10 November trading update."
+  }
+ },
+ "texas-takes-delivery-of-133000-oz-of-gold-nearly-500m": {
+  "v": 3,
+  "kicker": "Official gold",
+  "figures": {
+   "asof": "Texas Comptroller release and Texas Treasury Safekeeping Trust Company fact sheet, 11 December 2026 · no purchase date or price per ounce given",
+   "cells": [
+    {
+     "n": "133,000 oz",
+     "dir": "up",
+     "label": "Gold delivered",
+     "q": "approximately, troy ounces",
+     "src": 0
+    },
+    {
+     "n": "$500m",
+     "dir": "flat",
+     "label": "Value",
+     "q": "nearly, per the release",
+     "src": 0
+    },
+    {
+     "n": "334",
+     "dir": "flat",
+     "label": "Bars of 400 ounces",
+     "q": "at least 99.5% pure",
+     "src": 0
+    },
+    {
+     "n": "<2%",
+     "dir": "flat",
+     "label": "Share of the fund",
+     "q": "less than 2% of the Rainy Day Fund portfolio",
+     "src": 1
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Bars, not fund shares.",
+   "text": "Texas has taken delivery of about 133,000 troy ounces of gold, worth nearly $500m, Comptroller Don Huffines said on 11 December. The state's trust company says it already held gold through an ETF."
+  },
+  "means": [
+   {
+    "who": "If you track official buying:",
+    "text": "the trust calls this a change from an ETF, not a new asset class. Its ETF holding is unstated."
+   },
+   {
+    "who": "If you store bullion:",
+    "text": "the trust says it pays no storage fee at the depository."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a priced purchase. Neither document gives a date or a price per ounce."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What Texas says it bought",
+   "asof": "Comptroller release and trust fact sheet, 11 December 2026",
+   "cols": [
+    "Item",
+    "Figure",
+    "Document"
+   ],
+   "rows": [
+    [
+     "Gold delivered",
+     "about 133,000 troy ounces",
+     "Release"
+    ],
+    [
+     "Value",
+     "nearly $500m",
+     "Release"
+    ],
+    [
+     "Bars",
+     "334 standard 400-ounce bars, at least 99.5% pure",
+     "Release"
+    ],
+    [
+     "Shipments",
+     "5 armoured shipments",
+     "Release"
+    ],
+    [
+     "Share of the Economic Stabilization Fund portfolio",
+     "less than 2%",
+     "Release and fact sheet"
+    ],
+    [
+     "Storage fee at the depository",
+     "$0",
+     "Fact sheet"
+    ],
+    [
+     "Gold exposure before",
+     "through an exchange-traded fund",
+     "Fact sheet"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Texas Comptroller release and Texas Treasury Safekeeping Trust Company fact sheet, 11 December 2026. Neither gives a purchase date, a price per ounce or the size of the earlier ETF holding.",
+   "plate": "CC/2026/403"
+  },
+  "sections": [
+   {
+    "h": "Held in the state's name.",
+    "p": [
+     {
+      "lead": "Stored in Leander.",
+      "text": "The bars sit in an account in the state's name at the Texas Bullion Depository in Leander, the release says. They arrived in five armoured shipments."
+     },
+     {
+      "lead": "400-ounce bars.",
+      "text": "The delivery was 334 standard 400-ounce bars refined to at least 99.5% purity."
+     },
+     {
+      "lead": "The Comptroller's claim.",
+      "text": "Huffines calls it the first time in modern history that Texas has owned gold in the state's name. His office had reported for years that the state owned no bullion."
+     }
+    ]
+   },
+   {
+    "h": "A switch from an ETF.",
+    "p": [
+     {
+      "lead": "Same asset, new form.",
+      "text": "The trust says it has kept gold exposure through an exchange-traded fund. It calls the purchase a change in implementation rather than a new asset class."
+     },
+     {
+      "lead": "Cheaper, it says.",
+      "text": "Holding bars at the depository will cost less over time than an ETF, the trust says. It has a $0 storage fee there."
+     },
+     {
+      "lead": "Rainy Day money.",
+      "text": "The trust bought the gold at Huffines' direction with assets of the Economic Stabilization Fund, known as the Rainy Day Fund. It puts the gold at less than 2% of that portfolio."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Next trust disclosure, date not given",
+    "what": "The trust's ETF gold holding before and after the delivery. The test: whether the bars added gold to the fund or moved it."
+   }
+  ],
+  "depth": {
+   "reverse": "The fact sheet calls the purchase a change in implementation from an ETF. A disclosure of the ETF holding before and after would show how much gold was added rather than moved.",
+   "built": {
+    "title": "What the depository is",
+    "text": "The Texas Bullion Depository opened in 2018 and operates as a state agency under the Comptroller's oversight, the release says. Until this delivery it stored metal for citizens, businesses and institutions."
+   },
+   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:0x EST, 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is the Comptroller's and is attributed to him. ARCHIVE: archive-hits.py 'Huffines' 0, 'Bullion Depository' 0, 'Texas' 1 (10 October, a Texas jeweller, unrelated); PERIOD ours none | new = delivery announced 11 December 2026 -> NEW. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-12-08",
+     "slug": "china-gold-reserves-rise-640000-ounces-in-november",
+     "claim": "China's gold reserves rise 640,000 oz in November to 78.94m oz"
+    },
+    {
+     "date": "2026-11-03",
+     "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
+     "claim": "Central banks buy 321.2t of gold in Q3; jewellery down 17% on year"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Texas Comptroller of Public Accounts, 'Comptroller Don Huffines Takes Delivery of Nearly Half a Billion Dollars in Gold, the First Gold Owned by the State in Modern History' (news release, 11 December 2026)",
+     "url": "https://comptroller.texas.gov/about/media-center/news/20261211-comptroller-don-huffines-takes-delivery-of-nearly-half-a-billion-dollars-in-gold-the-first-gold-owned-by-the-state-in-modern-history-1796934664310",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Texas Treasury Safekeeping Trust Company, 'Gold Investment Fact Sheet' (PDF linked from the Comptroller's release, 11 December 2026)",
+     "url": "https://assets.comptroller.texas.gov/press-release/12/12-11-26%20TRUST_GoldFS_12-10-26%20Handout_Proof2.pdf",
+     "published": "2026-12-11"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "china-gold-reserves-rise-640000-ounces-in-november",
+   "why": "Another official holder: China's central bank added 640,000 oz in November."
+  }
+ },
+ "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold": {
+  "v": 3,
+  "kicker": "Jewellery auctions",
+  "figures": {
+   "asof": "Sotheby's post-sale release, New York, 8 December 2026 · prices include buyer's premium, estimates do not",
+   "cells": [
+    {
+     "n": "$25m",
+     "dir": "up",
+     "label": "Sale total",
+     "q": "68 lots, 100% sold",
+     "src": 0
+    },
+    {
+     "n": "$5m",
+     "dir": "up",
+     "label": "Top lot, a JAR ring",
+     "q": "estimate $2.5m to $3.5m",
+     "src": 0
+    },
+    {
+     "n": "$12.6m",
+     "dir": "up",
+     "label": "JAR lots combined",
+     "q": "about half the total",
+     "src": 0
+    },
+    {
+     "n": "$501,089",
+     "dir": "up",
+     "label": "Per carat, the ring's diamond",
+     "q": "a record for the grade, Sotheby's says",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Every lot sold.",
+   "text": "Sotheby's sold all 68 Karpidas jewels for $25m in New York on 8 December, against a pre-sale estimate near $10m, the house says. Nine in ten beat their high estimates."
+  },
+  "means": [
+   {
+    "who": "If you price signed jewels:",
+    "text": "JAR lots made $12.6m of the $25m, about half, the house says."
+   },
+   {
+    "who": "If you consign coloured diamonds:",
+    "text": "Sotheby's calls $501,089 a carat a record for a Fancy Intense Orangy Pink diamond."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a like-for-like beat of estimates. Prices include buyer's premium; estimates do not."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The highest prices Sotheby's names",
+   "asof": "Sotheby's post-sale release, 8 December 2026 · prices with premium, estimates without",
+   "cols": [
+    "Lot",
+    "Price",
+    "Estimate"
+   ],
+   "rows": [
+    [
+     "JAR chalcedony, orangy-pink diamond and diamond ring",
+     "$5m",
+     "$2.5m to $3.5m"
+    ],
+    [
+     "JAR gold, garnet, black diamond and enamel pendant-necklace",
+     "$1.5m",
+     "$250,000 to $350,000"
+    ],
+    [
+     "Gold and emerald ring",
+     "$1.3m",
+     "$450,000 to $650,000"
+    ],
+    [
+     "Gold and ruby ring",
+     "$1.2m",
+     "$75,000 to $100,000"
+    ],
+    [
+     "JAR sapphire ring, 24.64-carat sapphire",
+     "$953,600",
+     "$300,000 to $500,000"
+    ],
+    [
+     "JAR ruby, coloured diamond, lacquer and diamond ring",
+     "$870,400",
+     "$200,000 to $300,000"
+    ],
+    [
+     "Cartier Tutti Frutti clip-brooch, circa 1930",
+     "$691,200",
+     "$150,000 to $250,000"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Sotheby's post-sale release, 8 December 2026. The house says five lots made over $1m; its list prices four of them above $1m. Estimates exclude buyer's premium and prices include it.",
+   "plate": "CC/2026/404"
+  },
+  "sections": [
+   {
+    "h": "JAR carried the evening.",
+    "p": [
+     {
+      "lead": "Half the total.",
+      "text": "Works by JAR made $12.6m, the house says, or 50.4% of the $25m on Carat Capital's division."
+     },
+     {
+      "lead": "A grade record.",
+      "text": "The JAR ring's orangy-pink diamond made $501,089 a carat, which Sotheby's calls a record for a Fancy Intense Orangy Pink diamond. The ring drew three bidders."
+     }
+    ]
+   },
+   {
+    "h": "90% of lots exceeded high estimates.",
+    "p": [
+     {
+      "lead": "90% of lots exceeded.",
+      "text": "Sotheby's says 90% of lots beat their high estimates, some by ten times. A gold and ruby ring made $1.2m against a high estimate of $100,000."
+     },
+     {
+      "lead": "Estimates exclude premium.",
+      "text": "Those comparisons set prices that include buyer's premium against estimates that do not, as the release's footnote says."
+     },
+     {
+      "lead": "Bidders from 34 countries.",
+      "text": "Bidders from 34 countries took part, and 20 lots drew five or more bidders, the house says."
+     }
+    ]
+   },
+   {
+    "h": "The third Karpidas sale.",
+    "p": [
+     {
+      "lead": "A $200m collection.",
+      "text": "Sotheby's says the sale brings the Karpidas collection's total to $200m. The earlier sales were her Hydra house contents in 2023 and her London collection in 2025."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Phillips' results, 10 December sale",
+    "what": "Phillips' New York Jewels results, not yet published by the house. The test: whether a second December New York jewels sale also beat its estimates."
+   }
+  ],
+  "depth": {
+   "reverse": "The release names 26 of the 68 lots. A full lot list would show which tenth did not beat its high estimate, and the fifth lot over $1m.",
+   "built": {
+    "title": "Hammer plus premium",
+    "text": "Sotheby's prices include the hammer price plus buyer's premium. Its estimates exclude the premium, so a price above the high estimate overstates the margin at the hammer."
+   },
+   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 = 50.4%; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. ARCHIVE: archive-hits.py 'Karpidas' 0, 'Belperron' 0, 'Orangy' 0; PERIOD ours none | new = the 8 December 2026 New York sale -> NEW. The release has been public since 8 December; trade reports carried the $25m on 9 December. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-12-10",
+     "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
+     "claim": "Christie's New York jewels make $43.5m; ruby leads at $1.86m"
+    },
+    {
+     "date": "2026-11-07",
+     "slug": "197-80-carat-romanov-sapphire-leads-sothebys-geneva-sale",
+     "claim": "197.80-carat Romanov sapphire leads Sotheby's Geneva royal sale"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sotheby's, 'White-Glove Sales Continue for Collection of Pauline Karpidas: As The Jewelry Collection Achieves $25M at Sotheby's New York' (post-sale release, PDF, New York, 8 December 2026)",
+     "url": "https://www.sothebys.com/en/docs/pdf/karpidas-post-sale.pdf",
+     "published": "2026-12-08"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
+   "why": "The same New York week at Christie's: its Magnificent Jewels sale made $43.5m."
+  }
+ },
+ "cartier-london-drivers-watch-makes-896000-at-sothebys-abu-dhabi": {
+  "v": 3,
+  "kicker": "Watch auctions",
+  "figures": {
+   "asof": "Sotheby's Collectors' Week results release, 10 December 2026, and its sale page · sale held 9 December · no watch-sale total published",
+   "cells": [
+    {
+     "n": "$896,000",
+     "dir": "up",
+     "label": "Driver's Twin Strap",
+     "q": "lot 55, yellow gold, 1970-71",
+     "src": 0
+    },
+    {
+     "n": "$128,000",
+     "dir": "up",
+     "label": "Wood Oval",
+     "q": "lot 56, yellow gold, 1970",
+     "src": 0
+    },
+    {
+     "n": "58 of 58",
+     "dir": "flat",
+     "label": "References sold",
+     "q": "the collection's last",
+     "src": 0
+    },
+    {
+     "n": "$1m",
+     "dir": "up",
+     "label": "F.P. Journe Vagabondage",
+     "q": "lot 405, a separate sale",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Final sale cleared.",
+   "text": "Sotheby's sold all of the last 58 references in its Shapes of Cartier collection in Abu Dhabi on 9 December, the house says. A Cartier London Driver's watch made $896,000."
+  },
+  "means": [
+   {
+    "who": "If you collect vintage Cartier:",
+    "text": "Sotheby's puts the Driver's watch at over six times its high estimate, and prints no estimate."
+   },
+   {
+    "who": "If you consign to Gulf sales:",
+    "text": "over 20% of the week's participants came from the UAE, Sotheby's says."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a watch-sale total. Seven auctions made over $58m together."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Watch and jewellery lots Sotheby's prices",
+   "asof": "Sotheby's results release, 10 December 2026 · prices with premium",
+   "cols": [
+    "Lot",
+    "Sale",
+    "Price",
+    "What the house says"
+   ],
+   "rows": [
+    [
+     "55, Cartier London Driver's Twin Strap, yellow gold, 1970-71",
+     "Shapes of Cartier",
+     "$896,000",
+     "more than 6 times its high estimate"
+    ],
+    [
+     "56, Cartier yellow gold and Wood Oval, 1970",
+     "Shapes of Cartier",
+     "$128,000",
+     "16 times its high estimate"
+    ],
+    [
+     "405, F.P. Journe Vagabondage, pink gold, limited edition",
+     "Mechanical Masterpieces",
+     "$1m",
+     "led the sale"
+    ],
+    [
+     "316, Van Cleef & Arpels pear diamond ring, near 17 carats",
+     "Jewellery",
+     "$1.1m",
+     "white diamonds led"
+    ],
+    [
+     "312, Van Cleef & Arpels diamond ring, no reserve",
+     "Jewellery",
+     "$704,000",
+     "bought online"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Sotheby's Collectors' Week results release, 10 December 2026. It says the Cartier sale beat three world records and names two lots. Estimates for lots 55 and 56 are not in the release, and the sale page shows no prices.",
+   "plate": "CC/2026/405"
+  },
+  "sections": [
+   {
+    "h": "The last 58 references.",
+    "p": [
+     {
+      "lead": "Fifth sale, all sold.",
+      "text": "Sotheby's calls it the collection's fifth consecutive 100% sold sale, closing a 300-reference run across 2026."
+     },
+     {
+      "lead": "Two lots priced.",
+      "text": "A Cartier London yellow gold Driver's Twin Strap from 1970-71 made $896,000. A 1970 yellow gold and Wood Oval made $128,000, the house says."
+     },
+     {
+      "lead": "Multiples, not checked.",
+      "text": "Sotheby's puts the two at more than six and 16 times their high estimates. The release prints neither estimate, and the two lots are not among the 48 the sale page loads."
+     }
+    ]
+   },
+   {
+    "h": "Seven sales made over $58m.",
+    "p": [
+     {
+      "lead": "Not the watches alone.",
+      "text": "Sotheby's says its seven Collectors' Week auctions made over $58m, with cars, art and jewellery included. Its only Cartier prices are for two lots."
+     },
+     {
+      "lead": "A Journe at $1m.",
+      "text": "In a separate sale of contemporary watches, an F.P. Journe Vagabondage in pink gold made $1m, the house says."
+     },
+     {
+      "lead": "UAE bidders active.",
+      "text": "Participants came from over 50 countries across the week, over 20% of them from the UAE, Sotheby's says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Sotheby's sale page, date not given",
+    "what": "Lot-level results for the 58 references. The test: a Cartier sale total and the two estimates behind the house's multiples."
+   }
+  ],
+  "depth": {
+   "reverse": "A published lot-by-lot result would test the house's multiples and give the Cartier sale its own total. Neither is in the release.",
+   "built": {
+    "title": "What a reference is",
+    "text": "Sotheby's counts the collection in references, 300 in all, sold across 2026. The release does not say whether each reference was a single watch."
+   },
+   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:0x EST, 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, without 24), each 'ResultHidden' (48 hits), so the page shows no prices, and lots 55 and 56 are not among them. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. ARCHIVE: archive-hits.py 'Shapes of Cartier' 0, 'Collectors' Week' 0, 'Abu Dhabi' 1 (28 July, an Indian trade show, unrelated), 'Vagabondage' 3 (8 and 10 November Geneva sales, 18 July, other sales); PERIOD ours none | new = the 9 December 2026 Abu Dhabi sale -> NEW. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-12-09",
+     "slug": "christies-new-york-watch-sale-totals-29-4m-every-lot-sold",
+     "claim": "Christie's New York watch sale totals $29.4m, every lot sold"
+    },
+    {
+     "date": "2026-11-09",
+     "slug": "cartier-portico-no-4-sells-for-chf-4-8m-22-5-percent-above-no-3",
+     "claim": "Cartier Portico No. 4 sells for CHF 4.8m, 22.5% above No. 3"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sotheby's, 'Sotheby's Collectors' Week in Abu Dhabi: Seven Auctions Together Realise Over $58 Million' (results release, PDF, 10 December 2026)",
+     "url": "https://www.sothebys.com/en/docs/pdf/sothebys-collectors-week-2026-results.pdf",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "Sotheby's, 'Shapes of Cartier: Watches' sale page, Abu Dhabi (auction AD2602, live 9 December 2026)",
+     "url": "https://www.sothebys.com/en/buy/auction/2026/shapes-of-cartier-watches-ad2602",
+     "published": "2026-12-09"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "christies-new-york-watch-sale-totals-29-4m-every-lot-sold",
+   "why": "Another December watch sale that sold every lot: Christie's New York made $29.4m."
   }
  }
 }

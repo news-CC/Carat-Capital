@@ -1,31 +1,31 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 120",
+ "edition": "Vol. I - No. 121",
  "items": [
   {
-   "slug": "wgc-says-gold-may-stay-rangebound-in-2027-after-a-16-4-percent-fall",
+   "slug": "texas-takes-delivery-of-133000-oz-of-gold-nearly-500m",
    "desk": "Gold & Metals",
-   "title": "WGC says gold may stay rangebound in 2027 after a 16.4% fall"
+   "title": "Texas takes delivery of 133,000 oz of gold, nearly $500m"
   },
   {
-   "slug": "watches-of-switzerland-half-year-pretax-profit-rises-42-percent-to-86-3m",
-   "desk": "Retail & Technology",
-   "title": "Watches of Switzerland half-year pretax profit rises 42% to £86.3m"
+   "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
+   "desk": "Auctions",
+   "title": "Sotheby's sells 68 Karpidas jewels for $25m, every lot sold"
   },
   {
-   "slug": "rbi-sets-sgb-2019-20-series-i-redemption-at-12894-per-unit",
-   "desk": "Gold & Metals",
-   "title": "RBI sets SGB 2019-20 Series I redemption at ₹12,894 per unit"
+   "slug": "cartier-london-drivers-watch-makes-896000-at-sothebys-abu-dhabi",
+   "desk": "Watches",
+   "title": "Cartier London Driver's watch makes $896,000 at Sotheby's Abu Dhabi"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-11T09:58:00Z, tape's 05:00 ET opening mark 11 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-11T22:00:00Z, tape's 05:00 ET opening mark 12 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,726.70",
-   "chg": "-0.9620% vs 10 Dec mark",
-   "dir": "down",
+   "px": "3,729.80",
+   "chg": "+0.0832% vs 11 Dec mark",
+   "dir": "up",
    "pts": [
     5,
     6,
@@ -80,8 +80,8 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,307.00",
-   "chg": "-2.6080% vs 10 Dec mark",
+   "px": "1,304.00",
+   "chg": "-0.2295% vs 11 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -99,8 +99,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "43.798",
-   "chg": "-2.7424% vs 10 Dec mark",
+   "px": "43.687",
+   "chg": "-0.2534% vs 11 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -116,7 +116,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-11",
+ "editionDate": "2026-12-12",
  "printed": {
   "editionDate": "2026-12-11",
   "clock": "06:11 EST",
