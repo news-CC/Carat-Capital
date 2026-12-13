@@ -163790,7 +163790,7 @@
    ]
   },
   "changed": {
-   "lead": "Bars, not fund shares.",
+   "lead": "Bars delivered.",
    "text": "Texas has taken delivery of about 133,000 troy ounces of gold, worth nearly $500m, Comptroller Don Huffines said on 11 December. The state's trust company says it already held gold through an ETF."
   },
   "means": [
@@ -163804,7 +163804,7 @@
    },
    {
     "who": "What this is not:",
-    "text": "a priced purchase. Neither document gives a date or a price per ounce."
+    "text": "a purchase priced per ounce. Neither document gives a date or a price per ounce."
    }
   ],
   "visual": {
@@ -163871,7 +163871,7 @@
      },
      {
       "lead": "The Comptroller's claim.",
-      "text": "Huffines calls it the first time in modern history that Texas has owned gold in the state's name. His office had reported for years that the state owned no bullion."
+      "text": "The Comptroller's release calls it the first time in modern history that Texas has owned gold in the state's name. His office had reported for years that the state owned no bullion."
      }
     ]
    },
@@ -163905,7 +163905,7 @@
     "title": "What the depository is",
     "text": "The Texas Bullion Depository opened in 2018 and operates as a state agency under the Comptroller's oversight, the release says. Until this delivery it stored metal for citizens, businesses and institutions."
    },
-   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:0x EST, 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is the Comptroller's and is attributed to him. ARCHIVE: archive-hits.py 'Huffines' 0, 'Bullion Depository' 0, 'Texas' 1 (10 October, a Texas jeweller, unrelated); PERIOD ours none | new = delivery announced 11 December 2026 -> NEW. Quotes on the page: 0.",
+   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:0x EST, 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is in the release's own voice and is attributed to the Comptroller's release; the same release says gold once held in New York for Texas university systems was later sold. ARCHIVE: archive-hits.py 'Huffines' 0, 'Bullion Depository' 0, 'Texas' 1 (10 October, a Texas jeweller, unrelated); PERIOD ours none | new = delivery announced 11 December 2026 -> NEW. Quotes on the page: 0.",
    "prior": [
     {
      "date": "2026-12-08",
@@ -163930,7 +163930,9 @@
      "published": "2026-12-11"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 13 December 2026: the opening lead-in said 'Bars, not fund shares.' The trust's fact sheet calls the purchase a change from ETF exposure and does not say whether, or how much, ETF gold was sold, so the lead-in now reads 'Bars delivered.' 'A priced purchase' now reads 'a purchase priced per ounce', because the release gives a total of nearly $500m. The 'first time in modern history' line is the release's own wording, not a statement by Huffines, and is now attributed to the release. Raised by Carat Capital's Standards desk on 12 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "china-gold-reserves-rise-640000-ounces-in-november",
@@ -164032,9 +164034,9 @@
      "$200,000 to $300,000"
     ],
     [
-     "Cartier Tutti Frutti clip-brooch, circa 1930",
-     "$691,200",
-     "$150,000 to $250,000"
+     "JAR sapphire and diamond necklace, padlock pendants",
+     "$755,200",
+     "$200,000 to $300,000"
     ]
    ],
    "hi": 0,
@@ -164047,7 +164049,7 @@
     "p": [
      {
       "lead": "Half the total.",
-      "text": "Works by JAR made $12.6m, the house says, or 50.4% of the $25m on Carat Capital's division."
+      "text": "Works by JAR made $12.6m of the $25m total, about half, the house says."
      },
      {
       "lead": "A grade record.",
@@ -164059,7 +164061,7 @@
     "h": "90% of lots exceeded high estimates.",
     "p": [
      {
-      "lead": "90% of lots exceeded.",
+      "lead": "90% beat high estimates.",
       "text": "Sotheby's says 90% of lots beat their high estimates, some by ten times. A gold and ruby ring made $1.2m against a high estimate of $100,000."
      },
      {
@@ -164085,16 +164087,16 @@
   "watch": [
    {
     "when": "Phillips' results, 10 December sale",
-    "what": "Phillips' New York Jewels results, not yet published by the house. The test: whether a second December New York jewels sale also beat its estimates."
+    "what": "Phillips' New York Jewels results: no house total on its press list as read on 13 December. The test: whether a second December New York jewels sale also beat its estimates."
    }
   ],
   "depth": {
    "reverse": "The release names 26 of the 68 lots. A full lot list would show which tenth did not beat its high estimate, and the fifth lot over $1m.",
    "built": {
     "title": "Hammer plus premium",
-    "text": "Sotheby's prices include the hammer price plus buyer's premium. Its estimates exclude the premium, so a price above the high estimate overstates the margin at the hammer."
+    "text": "Sotheby's prices include the hammer price plus buyer's premium, net of any fees paid to a buyer who gave an irrevocable bid, the release's footnote says. Its estimates exclude the premium, so a price above the high estimate overstates the margin at the hammer."
    },
-   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 = 50.4%; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. ARCHIVE: archive-hits.py 'Karpidas' 0, 'Belperron' 0, 'Orangy' 0; PERIOD ours none | new = the 8 December 2026 New York sale -> NEW. The release has been public since 8 December; trade reports carried the $25m on 9 December. Quotes on the page: 0.",
+   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 is about half; no decimal is printed, because the $25m is the house's rounded total; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. ARCHIVE: archive-hits.py 'Karpidas' 0, 'Belperron' 0, 'Orangy' 0; PERIOD ours none | new = the 8 December 2026 New York sale -> NEW. The release has been public since 8 December; trade reports carried the $25m on 9 December. Quotes on the page: 0. Phillips: the press list https://www.phillips.com/press was read by the Bureau at 04:3x EST on 13 December, 200, 890,826 bytes, newest release id 1903, a 10 December watch release, with no jewels result; the Bureau found the results PDF 404 on 12 December; this desk's own door.py at 06:1x EST read 403, 6,154 bytes.",
    "prior": [
     {
      "date": "2026-12-10",
@@ -164114,7 +164116,9 @@
      "published": "2026-12-08"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 13 December 2026: the table 'The highest prices Sotheby's names' gave a Cartier Tutti Frutti clip-brooch at $691,200 as its seventh row and left out a JAR sapphire and diamond necklace with padlock pendants, which the release prices at $755,200 against $200,000 to $300,000. The necklace is now the seventh row. The lead-in '90% of lots exceeded.' now reads '90% beat high estimates.'; a share of '50.4%' for the JAR lots is now 'about half', because the $25m is the house's rounded total; the premium line now carries the release's footnote on irrevocable bids; and the Phillips line says what was read and when. Raised by Carat Capital's Standards desk on 12 December 2026. What was right as published: every price printed."
+   ]
   },
   "next": {
    "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
@@ -164264,12 +164268,12 @@
    }
   ],
   "depth": {
-   "reverse": "A published lot-by-lot result would test the house's multiples and give the Cartier sale its own total. Neither is in the release.",
+   "reverse": "A published lot-by-lot result would test the house's multiples and give the Cartier sale its own total. Neither is in the release. JCK's preview put a circa 1970-71 Cartier London Driver's watch at $100,000 to $150,000. If that is lot 55, $896,000 is 5.97 times the high estimate; the release does not say it is the same watch.",
    "built": {
     "title": "What a reference is",
     "text": "Sotheby's counts the collection in references, 300 in all, sold across 2026. The release does not say whether each reference was a single watch."
    },
-   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:0x EST, 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, without 24), each 'ResultHidden' (48 hits), so the page shows no prices, and lots 55 and 56 are not among them. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. ARCHIVE: archive-hits.py 'Shapes of Cartier' 0, 'Collectors' Week' 0, 'Abu Dhabi' 1 (28 July, an Indian trade show, unrelated), 'Vagabondage' 3 (8 and 10 November Geneva sales, 18 July, other sales); PERIOD ours none | new = the 9 December 2026 Abu Dhabi sale -> NEW. Quotes on the page: 0.",
+   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:0x EST, 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, all present), each 'ResultHidden' (48 hits), so the page shows no prices; the same data gives 'totalCount':58 with a next page, so lots 55 and 56 sit on a page that did not load. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. ARCHIVE: archive-hits.py 'Shapes of Cartier' 0, 'Collectors' Week' 0, 'Abu Dhabi' 1 (28 July, an Indian trade show, unrelated), 'Vagabondage' 3 (8 and 10 November Geneva sales, 18 July, other sales); PERIOD ours none | new = the 9 December 2026 Abu Dhabi sale -> NEW. Quotes on the page: 0. JCK preview https://www.jckonline.com/editorial-article/cartier-watch-sothebys-abu-dhabi/, door.py 06:1x EST 13 December 2026, 200, 110,828 bytes: 'estimated at $100,000 to $150,000' 1, for 'a circa 1970–1971 Cartier London Driver's watch'. Arithmetic, Carat Capital's: 896,000 / 150,000 = 5.97. Not established as lot 55.",
    "prior": [
     {
      "date": "2026-12-09",
@@ -164294,11 +164298,360 @@
      "published": "2026-12-09"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Clarified, 13 December 2026: Method said the sale page loads lot display numbers 1 to 48 'without 24'; all 48 are present, and the page data counts 58 lots, so lots 55 and 56 sit on a page that did not load. The reverse now adds JCK's preview estimate for a 1970-71 Driver's watch, $100,000 to $150,000, which would make $896,000 5.97 times the high estimate if it is the same watch; that is not established. Raised by Carat Capital's Standards desk on 12 December 2026. What was right as published: every price."
+   ]
   },
   "next": {
    "slug": "christies-new-york-watch-sale-totals-29-4m-every-lot-sold",
    "why": "Another December watch sale that sold every lot: Christie's New York made $29.4m."
+  }
+ },
+ "pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip": {
+  "v": 3,
+  "kicker": "Listed jewellers",
+  "figures": {
+   "asof": "PC Jeweller letters to BSE and NSE, 30 November, 9 and 10 December 2026 · full issue size not given",
+   "cells": [
+    {
+     "n": "₹520.30 crore",
+     "dir": "up",
+     "label": "Raised in this allotment",
+     "q": "₹520,29,99,874.80 in the letter",
+     "src": 0
+    },
+    {
+     "n": "₹13.65",
+     "dir": "flat",
+     "label": "Issue price a share",
+     "q": "face value ₹1",
+     "src": 0
+    },
+    {
+     "n": "4.75%",
+     "dir": "down",
+     "label": "Below the floor price",
+     "q": "floor ₹14.33; up to 5% allowed",
+     "src": 0
+    },
+    {
+     "n": "36.52%",
+     "dir": "flat",
+     "label": "Largest allottee's share",
+     "q": "Maybank Securities ODI, of shares allotted",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "More tranches to come.",
+   "text": "PC Jeweller allotted 38.1 crore new shares to institutions on 10 December, raising ₹520.30 crore. It says it will raise the balance of the issue in later tranches."
+  },
+  "means": [
+   {
+    "who": "If you hold PC Jeweller:",
+    "text": "the share count rose 3.9% on this allotment alone."
+   },
+   {
+    "who": "If you price Indian jewellers:",
+    "text": "the issue went 4.75% below the floor, inside the 5% limit shareholders approved."
+   },
+   {
+    "who": "What this is not:",
+    "text": "the whole raise. The letters give neither the issue's full size nor a use of proceeds."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What PC Jeweller's letters say",
+   "asof": "Letters to BSE and NSE, 30 November to 10 December 2026",
+   "cols": [
+    "Item",
+    "Figure",
+    "Letter"
+   ],
+   "rows": [
+    [
+     "Shares allotted",
+     "38,11,72,152, about 38.1 crore",
+     "10 December"
+    ],
+    [
+     "Issue price",
+     "₹13.65, including a ₹12.65 premium",
+     "10 December"
+    ],
+    [
+     "Floor price",
+     "₹14.33, by SEBI's pricing formula",
+     "30 November"
+    ],
+    [
+     "Discount to floor",
+     "₹0.68, or 4.75%",
+     "9 and 10 December"
+    ],
+    [
+     "Discount the company may offer",
+     "not more than 5% below the floor",
+     "30 November"
+    ],
+    [
+     "Amount",
+     "₹520,29,99,874.80",
+     "10 December"
+    ],
+    [
+     "Paid-up shares",
+     "9,80,77,57,077 before, 10,18,89,29,229 after",
+     "10 December"
+    ]
+   ],
+   "hi": 5,
+   "note": "<b>Source</b> PC Jeweller letters to BSE and NSE. The issue opened on 30 November and closed on 9 December. The company says the balance comes in later tranches; no letter gives the full size.",
+   "plate": "CC/2026/406"
+  },
+  "sections": [
+   {
+    "h": "Seventeen buyers, one large.",
+    "p": [
+     {
+      "lead": "Maybank's ODI largest.",
+      "text": "Maybank Securities Pte Ltd, through an offshore derivative instrument, took 13.9 crore shares, or 36.52% of the shares allotted, the allottee list shows. The letter names no holder behind the instrument."
+     },
+     {
+      "lead": "Two more above 13%.",
+      "text": "Authum Investment and Infrastructure took 14.41% and a North Star Opportunities Fund sub-fund 13.45%. The top three hold 64.4% of the allotment, on Carat Capital's sum."
+     }
+    ]
+   },
+   {
+    "h": "Priced near the limit.",
+    "p": [
+     {
+      "lead": "Floor by formula.",
+      "text": "The ₹14.33 floor came from the pricing formula in SEBI's rules, fixed on 30 November, the committee's letter says. Shareholders allowed a discount of up to 5%."
+     },
+     {
+      "lead": "Priced at ₹13.65.",
+      "text": "On 9 December the committee set the price at ₹13.65, a discount of ₹0.68, or 4.75% on the floor price."
+     },
+     {
+      "lead": "No use stated.",
+      "text": "None of the three letters says what the money is for or how large the whole issue is."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Next tranche, date not given",
+    "what": "The size and price of the balance of the issue. The test: whether the next tranche prices above or below ₹13.65."
+   }
+  ],
+  "depth": {
+   "reverse": "A placement document with the full issue size and the use of proceeds would show how much of the raise this allotment is. The 30 November letter says that document goes to both exchanges and the company's website.",
+   "built": {
+    "title": "What a QIP is",
+    "text": "A qualified institutions placement sells new shares only to qualified institutional buyers, under Chapter VI of SEBI's issue rules. The floor price comes from a set formula, and a company may offer up to 5% below it with its shareholders' approval."
+   },
+   "method": "Allotment letter (PDF), door.py 06:1x EST 13 December 2026, 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. ARCHIVE: archive-hits.py 'PC Jeweller' 0, 'QIP' 0; PERIOD ours none | new = allotment of 10 December 2026 -> NEW. What is new: the allotment letter is dated 10 December; it is three days old. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-11-14",
+     "slug": "senco-gold-q2-revenue-rises-34-percent-as-release-gives-two-profit-figures",
+     "claim": "Senco Gold quarterly revenue up 34%; release gives two profit figures"
+    },
+    {
+     "date": "2026-11-06",
+     "slug": "titan-q2-pre-tax-profit-rises-53-percent",
+     "claim": "Titan's Q2 pre-tax profit rises 53%, 18% excluding customs gains"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Jeweller Limited, 'Intimation of allotment of 38,11,72,152 equity shares & consequential changes in the paid-up equity share capital' (letter to BSE and NSE, 10 December 2026)",
+     "url": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_10122026093454_AllotmentIntimation.pdf",
+     "published": "2026-12-10"
+    },
+    {
+     "title": "PC Jeweller Limited, 'Outcome of the meeting of Qualified Institutions Placement Committee' (letter to BSE and NSE, 9 December 2026)",
+     "url": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_09122026234631_QIPCommitteeOutcome.pdf",
+     "published": "2026-12-09"
+    },
+    {
+     "title": "PC Jeweller Limited, 'Outcome of the meeting of Qualified Institutions Placement Committee' (letter to BSE and NSE, 30 November 2026)",
+     "url": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_30112026222353_QIPCommitteeOutcome.pdf",
+     "published": "2026-11-30"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "senco-gold-q2-revenue-rises-34-percent-as-release-gives-two-profit-figures",
+   "why": "Another listed Indian jeweller: Senco Gold's quarterly revenue rose 34%."
+  }
+ },
+ "lbma-licenses-good-delivery-list-to-hong-kong-clearing-venue": {
+  "v": 3,
+  "kicker": "Bullion market",
+  "figures": {
+   "asof": "LBMA article, 11 December 2026, and Hong Kong Government remarks, 12 December 2026 · agreement terms not published",
+   "cells": [
+    {
+     "n": "10 December",
+     "dir": "flat",
+     "label": "Licence signed",
+     "q": "LBMA and HKPMCCC Ltd, per the LBMA",
+     "src": 0
+    },
+    {
+     "n": "Q1 2027",
+     "dir": "flat",
+     "label": "Clearing launch target",
+     "q": "'Q1 next year', the Secretary, 12 Dec",
+     "src": 1
+    },
+    {
+     "n": "19-20 April",
+     "dir": "flat",
+     "label": "LBMA Asia Forum, Hong Kong",
+     "q": "2027, per the LBMA",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Licence signed.",
+   "text": "The LBMA and HKPMCCC Ltd signed a Good Delivery List licensing agreement on 10 December for Hong Kong's new gold clearing venue, the LBMA says."
+  },
+  "means": [
+   {
+    "who": "If you ship bars to Hong Kong:",
+    "text": "the government says the LBMA has licensed its list, and its system will refer to it for gold going in."
+   },
+   {
+    "who": "If you plan for 2027:",
+    "text": "the launch target is the first quarter, after system tests."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a launch. Neither source gives a launch day or the agreement's terms."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What each side said",
+   "asof": "LBMA, 11 December 2026; Hong Kong Government, 12 December 2026",
+   "cols": [
+    "Source",
+    "Date",
+    "What it says"
+   ],
+   "rows": [
+    [
+     "LBMA",
+     "10 December",
+     "Licence signed with HKPMCCC Ltd; it underpins the venue's use of LBMA intellectual property"
+    ],
+    [
+     "LBMA page summary",
+     "11 December",
+     "The licence also covers a vault Bank of China is due to run for HKPMCCC Ltd"
+    ],
+    [
+     "Christopher Hui, Hong Kong",
+     "12 December",
+     "The LBMA has licensed its delivery list; launch in Q1 next year"
+    ],
+    [
+     "LBMA",
+     "19-20 April 2027",
+     "Asia Forum in Hong Kong"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> LBMA article and Hong Kong Government remarks. The LBMA writes HKPMCCC Ltd; a reporter's question at the Secretary's session named HKPMCC. Neither source says they are one company.",
+   "plate": "CC/2026/407"
+  },
+  "sections": [
+   {
+    "h": "What the LBMA signed.",
+    "p": [
+     {
+      "lead": "Intellectual property licensed.",
+      "text": "The agreement underpins the use of LBMA intellectual property for the new Hong Kong clearing venue, the LBMA says. It calls it a further step with the Asian market."
+     },
+     {
+      "lead": "A vault, LBMA says.",
+      "text": "The LBMA's page summary says the licence also covers a vault that Bank of China is due to operate for HKPMCCC Ltd. The article's body does not repeat it."
+     }
+    ]
+   },
+   {
+    "h": "Tests come before launch.",
+    "p": [
+     {
+      "lead": "The list as reference.",
+      "text": "Christopher Hui, Secretary for Financial Services and the Treasury, said on 12 December that the LBMA has licensed its delivery list to Hong Kong. The system will refer to it for gold going in."
+     },
+     {
+      "lead": "First quarter target.",
+      "text": "Hui said the objective is to launch the central clearing system in the first quarter of 2027. Tests come first, with a link to the RTGS money system for delivery versus payment."
+     },
+     {
+      "lead": "Two names printed.",
+      "text": "The LBMA writes HKPMCCC Ltd. A reporter's question to Hui named HKPMCC, Hong Kong Precious Metals Central Clearing Company Limited. Neither source says they are one company."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "First quarter of 2027",
+    "what": "The launch of Hong Kong's central gold clearing system. The test: whether its rules name the LBMA list for gold entering it."
+   },
+   {
+    "when": "19-20 April 2027",
+    "what": "The LBMA's Asia Forum in Hong Kong. The test: what the LBMA says there about the venue."
+   }
+  ],
+  "depth": {
+   "reverse": "A published agreement or a venue rulebook would show what the licence covers beyond the delivery list. Neither source prints the terms.",
+   "built": {
+    "title": "What the Good Delivery List is",
+    "text": "The LBMA owns and manages the Good Delivery Lists for gold and silver, its site says. It calls Good Delivery the standard that guarantees metal quality in the market."
+   },
+   "method": "LBMA article, door.py 06:2x EST 13 December 2026, 200, 273,533 bytes, the Bureau's 12 December count; 'datePublished' 1; page date 'December 11, 2026' 1; body: 'jointly signed a new Good Delivery List (GDL) Licensing Agreement yesterday (Thursday, 10 December)'; 'underpins the use of LBMA intellectual property'; 'Asia Forum in Hong Kong on 19-20 April 2027'. The Bank of China sentence is in the page's meta description, og:description and structured data ('Bank of China' 5, all there), not in the visible body, so it is attributed to the LBMA's page summary. Hong Kong Government remarks, door.py 06:2x EST, 200, 13,707 bytes: 'licensed their delivery list to us'; 'launched in Q1 next year'; 'Delivery versus Payment'; 'Real Time Gross Settlement system'; 'Christopher Hui'. Names, side by side and not equated: the LBMA writes 'HKPMCCC' (7 hits in its page) and never expands it; the government page carries 'HKPMCC (Hong Kong Precious Metals Central Clearing Company Limited)' in a reporter's question, and the Secretary's answer names neither ('HKPMCCC' 0 hits on the government page). Q1 2027 is the Secretary's 'Q1 next year', said on 12 December 2026, and the date the 16 September Policy Address gave. Neither page prints the agreement's terms, fees or a launch day ('fee' 0 in the LBMA body). ARCHIVE: archive-hits.py 'HKPMCC' 0, 'Hong Kong Precious Metals' 2 (17 September Q1 2027 target; 12 October Valcambi venture), 'Good Delivery List' 2 (15 November Fujian refinery; 22 August), none a licence to Hong Kong; PERIOD ours = 17 September launch target | new = licence signed 10 December 2026 -> ADVANCED. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-09-17",
+     "slug": "q1-2027-for-hong-kong-gold",
+     "claim": "Hong Kong sets Q1 2027 for central gold clearing"
+    },
+    {
+     "date": "2026-10-12",
+     "slug": "swiss-refining-comes-to-tuen-mun",
+     "claim": "Valcambi signs a Hong Kong refining venture with Shiu Wing"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LBMA, 'LBMA and HKPMCCC Ltd sign GDL Licensing Agreement for new Hong Kong (SAR) Clearing Venue' (11 December 2026)",
+     "url": "https://www.lbma.org.uk/articles/lbma-and-hkpmccc-ltd-sign-gdl-licensing-agreement-for-new-hong-kong-sar-clearing-venue",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "Hong Kong Government, 'Remarks by SFST on gold market development' (press release, 12 December 2026)",
+     "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121200244.htm",
+     "published": "2026-12-12"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "q1-2027-for-hong-kong-gold",
+   "why": "Where the launch date came from: Hong Kong's Policy Address set Q1 2027."
   }
  }
 }

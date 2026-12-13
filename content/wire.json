@@ -1,31 +1,26 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 121",
+ "edition": "Vol. I - No. 122",
  "items": [
   {
-   "slug": "texas-takes-delivery-of-133000-oz-of-gold-nearly-500m",
+   "slug": "pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip",
+   "desk": "Retail & Technology",
+   "title": "PC Jeweller allots 38.1 crore shares at ₹13.65 in ₹520.30 crore QIP"
+  },
+  {
+   "slug": "lbma-licenses-good-delivery-list-to-hong-kong-clearing-venue",
    "desk": "Gold & Metals",
-   "title": "Texas takes delivery of 133,000 oz of gold, nearly $500m"
-  },
-  {
-   "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
-   "desk": "Auctions",
-   "title": "Sotheby's sells 68 Karpidas jewels for $25m, every lot sold"
-  },
-  {
-   "slug": "cartier-london-drivers-watch-makes-896000-at-sothebys-abu-dhabi",
-   "desk": "Watches",
-   "title": "Cartier London Driver's watch makes $896,000 at Sotheby's Abu Dhabi"
+   "title": "LBMA licenses Good Delivery List to Hong Kong clearing venue"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-11T22:00:00Z, tape's 05:00 ET opening mark 12 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-11T22:00:00Z, tape's 05:00 ET opening mark 13 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
    "px": "3,729.80",
-   "chg": "+0.0832% vs 11 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 12 Dec mark",
+   "dir": "flat",
    "pts": [
     5,
     6,
@@ -81,8 +76,8 @@
    "name": "Platinum / oz",
    "code": "XPT",
    "px": "1,304.00",
-   "chg": "-0.2295% vs 11 Dec mark",
-   "dir": "down",
+   "chg": "+0.0000% vs 12 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -100,8 +95,8 @@
    "name": "Silver / oz",
    "code": "XAG",
    "px": "43.687",
-   "chg": "-0.2534% vs 11 Dec mark",
-   "dir": "down",
+   "chg": "+0.0000% vs 12 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -116,7 +111,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-12",
+ "editionDate": "2026-12-13",
  "printed": {
   "editionDate": "2026-12-11",
   "clock": "06:11 EST",
