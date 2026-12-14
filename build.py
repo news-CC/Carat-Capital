@@ -422,6 +422,11 @@ if _lm.get("status") == "fresh" and _lm.get("value") is not None:
         _ld = _dtg.date.fromisoformat((_lm.get("sourceDate") or "")[:10])
         LAB_TAPE = {"px": f'{float(_lm["value"]):,.0f}', "src": _lm.get("source") or "the tape",
                     "date": "%d %s" % (_ld.day, _ld.strftime("%b"))}
+        # caratdesk 14 Dec (Standards 13 Dec item 2): the mark's own basis (shape, a restated
+        # series) travels into every cell that prints it, read from the tape label, never typed.
+        import re as _re_lab
+        _lb = _re_lab.sub(r"^\s*Lab-grown 1ct( average)?[,:]?\s*", "", _lm.get("label") or "").strip()
+        LAB_TAPE["basis"] = _lb
     except ValueError:
         LAB_TAPE = None
 if LAB_TAPE:
@@ -429,7 +434,8 @@ if LAB_TAPE:
         if _t.get("code") == "LGD1":
             _t["name"] = "Lab-grown 1ct average"
             _t["px"] = LAB_TAPE["px"]
-            _t["chg"] = "%s asking average, read %s" % (LAB_TAPE["src"], LAB_TAPE["date"])
+            _t["chg"] = ("%s, asking average, read %s" % (LAB_TAPE["basis"], LAB_TAPE["date"]) if LAB_TAPE.get("basis")
+                         else "%s asking average, read %s" % (LAB_TAPE["src"], LAB_TAPE["date"]))
             _t["dir"] = "flat"
 # The natural : lab ratio is printed only when the RAPI leg was read fresh for this edition
 # (carateditor 9 Nov order 3: a ratio built on a carried index is not worth printing).
@@ -707,7 +713,8 @@ def _lock_desk_stats():
         by["retail-tech"]["stats"][0] = ("$%s" % f'{_lh["trade_mid"]:,}', lab)
         if LAB_TAPE:
             by["retail-tech"]["stats"][0] = ("$%s" % LAB_TAPE["px"],
-                "Lab-grown 1ct, %s asking average, read %s" % (LAB_TAPE["src"], LAB_TAPE["date"]))
+                ("Lab-grown 1ct, %s, asking average, read %s" % (LAB_TAPE["basis"], LAB_TAPE["date"]) if LAB_TAPE.get("basis")
+                 else "Lab-grown 1ct, %s asking average, read %s" % (LAB_TAPE["src"], LAB_TAPE["date"])))
 
 MOTIFS = dict(
  diamond="""<g stroke="#0D0D0F" fill="none"><path d="M210 40 L300 96 L210 186 L120 96 Z" stroke-width="1.6" stroke-linejoin="round"/><path d="M120 96 H300 M210 40 L168 96 L210 186 L252 96 Z" stroke-width=".8"/><g stroke-width=".4" opacity=".6"><path d="M135 86 L168 52 M147 92 L186 46 M192 44 L150 96"/><path d="M285 86 L252 52 M273 92 L234 46 M228 44 L270 96"/></g><circle cx="210" cy="96" r="3" fill="#BE3319" stroke="none"/></g>""",
@@ -3800,7 +3807,8 @@ def index_page():
         _ph, _lh = PRICES.get("headline", {}), LAB.get("headline", {})
         _px_src = {}
         if LAB_TAPE:
-            _px_src["LGD1"] = "%s asking average · read %s" % (LAB_TAPE["src"], LAB_TAPE["date"])
+            _px_src["LGD1"] = ("%s, asking average · read %s" % (LAB_TAPE["basis"], LAB_TAPE["date"]) if LAB_TAPE.get("basis")
+                               else "%s asking average · read %s" % (LAB_TAPE["src"], LAB_TAPE["date"]))
         elif _lh:
             _px_src["LGD1"] = "CVD wholesale band midpoint · %s" % (LAB.get("as_of") or "published list")
         if _ph:

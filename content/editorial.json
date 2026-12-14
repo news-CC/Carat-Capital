@@ -163804,7 +163804,7 @@
    },
    {
     "who": "What this is not:",
-    "text": "a purchase priced per ounce. Neither document gives a date or a price per ounce."
+    "text": "a disclosed price. Neither document gives a date or a price per ounce."
    }
   ],
   "visual": {
@@ -163931,7 +163931,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 13 December 2026: the opening lead-in said 'Bars, not fund shares.' The trust's fact sheet calls the purchase a change from ETF exposure and does not say whether, or how much, ETF gold was sold, so the lead-in now reads 'Bars delivered.' 'A priced purchase' now reads 'a purchase priced per ounce', because the release gives a total of nearly $500m. The 'first time in modern history' line is the release's own wording, not a statement by Huffines, and is now attributed to the release. Raised by Carat Capital's Standards desk on 12 December 2026. What was right as published: every figure."
+    "Corrected, 13 December 2026: the opening lead-in said 'Bars, not fund shares.' The trust's fact sheet calls the purchase a change from ETF exposure and does not say whether, or how much, ETF gold was sold, so the lead-in now reads 'Bars delivered.' 'A priced purchase' was changed that day and again on 14 December; see the note below. The 'first time in modern history' line is the release's own wording, not a statement by Huffines, and is now attributed to the release. Raised by Carat Capital's Standards desk on 12 December 2026. What was right as published: every figure.",
+    "Corrected, 14 December 2026: the 13 December fix made the 'What this is not' line read 'a purchase priced per ounce'. Neither the release nor the fact sheet says how the purchase was priced; they give no price per ounce, so the line denied something no source states. It now reads 'a disclosed price'. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -164413,11 +164414,11 @@
   },
   "sections": [
    {
-    "h": "Seventeen buyers, one large.",
+    "h": "Seventeen buyers, three took 64.4%.",
     "p": [
      {
       "lead": "Maybank's ODI largest.",
-      "text": "Maybank Securities Pte Ltd, through an offshore derivative instrument, took 13.9 crore shares, or 36.52% of the shares allotted, the allottee list shows. The letter names no holder behind the instrument."
+      "text": "The allottee list shows Maybank Securities Pte Ltd took 13.9 crore shares, 36.52% of those allotted, through an 'ODI', an offshore derivative instrument. The letter names no holder behind the instrument."
      },
      {
       "lead": "Two more above 13%.",
@@ -164450,12 +164451,12 @@
    }
   ],
   "depth": {
-   "reverse": "A placement document with the full issue size and the use of proceeds would show how much of the raise this allotment is. The 30 November letter says that document goes to both exchanges and the company's website.",
+   "reverse": "The full issue size and a use of proceeds would show how much of the raise this allotment is. The 30 November letter says a preliminary placement document of that date would go to both exchanges and the company's website. Neither letter says what it holds.",
    "built": {
     "title": "What a QIP is",
     "text": "A qualified institutions placement sells new shares only to qualified institutional buyers, under Chapter VI of SEBI's issue rules. The floor price comes from a set formula, and a company may offer up to 5% below it with its shareholders' approval."
    },
-   "method": "Allotment letter (PDF), door.py 06:1x EST 13 December 2026, 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. ARCHIVE: archive-hits.py 'PC Jeweller' 0, 'QIP' 0; PERIOD ours none | new = allotment of 10 December 2026 -> NEW. What is new: the allotment letter is dated 10 December; it is three days old. Quotes on the page: 0.",
+   "method": "Allotment letter (PDF), door.py 06:1x EST 13 December 2026, 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. ARCHIVE: archive-hits.py 'PC Jeweller' 0, 'QIP' 0; PERIOD ours none | new = allotment of 10 December 2026 -> NEW. What is new: the allotment letter is dated 10 December; it is three days old. Quotes on the page: 0. PLACEMENT DOCUMENTS: the 30 November letter says the company 'shall file the preliminary placement document dated November 30, 2026' with BSE and NSE that day and put a copy on its website; the 9 December letter says the committee 'adopted the placement document dated December 09, 2026' and does not say where it goes. Neither document was opened for this page. Searched by Carat Capital's Standards desk on 13 December: NSE's PC Jeweller announcements list as saved (875 rows) 0 rows titled 'placement document'; the 29 November newspaper filing (text 48,095 characters) and the 8 October update (752,244 bytes) 0 hits for 'placement'; www.pcjeweller.com home page (381,023 bytes) 0 hits for 'placement'. Whether either document gives the issue size is not established.",
    "prior": [
     {
      "date": "2026-11-14",
@@ -164485,7 +164486,9 @@
      "published": "2026-11-30"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 14 December 2026: 'What would change this call' said the placement document with the full issue size 'goes to both exchanges and the company's website'. The 30 November letter says that of the preliminary placement document dated 30 November, and neither letter says what that document or the 9 December placement document holds; the line now says so. The sub-head 'Seventeen buyers, one large.' now reads 'Seventeen buyers, three took 64.4%.', and 'ODI', the letter's own label, is now printed beside its expansion. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "senco-gold-q2-revenue-rises-34-percent-as-release-gives-two-profit-figures",
@@ -164527,7 +164530,7 @@
   },
   "means": [
    {
-    "who": "If you ship bars to Hong Kong:",
+    "who": "If you plan to deliver gold into Hong Kong's new clearing system:",
     "text": "the government says the LBMA has licensed its list, and its system will refer to it for gold going in."
    },
    {
@@ -164557,7 +164560,7 @@
     [
      "LBMA page summary",
      "11 December",
-     "The licence also covers a vault Bank of China is due to run for HKPMCCC Ltd"
+     "The licence also covers the operation of a vault Bank of China is due to run for HKPMCCC Ltd"
     ],
     [
      "Christopher Hui, Hong Kong",
@@ -164584,7 +164587,7 @@
      },
      {
       "lead": "A vault, LBMA says.",
-      "text": "The LBMA's page summary says the licence also covers a vault that Bank of China is due to operate for HKPMCCC Ltd. The article's body does not repeat it."
+      "text": "The LBMA's page summary says the licence also covers the operation of a vault, which Bank of China is due to operate for HKPMCCC Ltd. The article's body does not repeat it."
      }
     ]
    },
@@ -164647,11 +164650,435 @@
      "published": "2026-12-12"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 14 December 2026: a reader line opened 'If you ship bars to Hong Kong:'. The Secretary's words cover gold going into the new clearing system, not every bar shipped to the city; it now reads 'If you plan to deliver gold into Hong Kong's new clearing system:'. The page said the licence 'covers a vault'; the LBMA's page summary says it covers 'the operation of a vault', and the page now says so. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every date and figure."
+   ]
   },
   "next": {
    "slug": "q1-2027-for-hong-kong-gold",
    "why": "Where the launch date came from: Hong Kong's Policy Address set Q1 2027."
+  }
+ },
+ "christies-projects-2026-sales-of-8-5bn-up-38-percent-on-2025": {
+  "v": 3,
+  "kicker": "Auction year",
+  "figures": {
+   "asof": "Christie's release, 11 December 2026 · table headed 'Projected Global Figures 2026', sales continuing to year end",
+   "cells": [
+    {
+     "n": "$8.5bn",
+     "dir": "up",
+     "label": "Projected 2026 sales",
+     "q": "+38%, hammer plus premium",
+     "src": 0
+    },
+    {
+     "n": "$6.5bn",
+     "dir": "up",
+     "label": "Auction sales",
+     "q": "+40%; last year $4.7bn",
+     "src": 0
+    },
+    {
+     "n": "$1.9bn",
+     "dir": "up",
+     "label": "Private sales",
+     "q": "+32%; last year $1.5bn",
+     "src": 0
+    },
+    {
+     "n": "73%",
+     "dir": "up",
+     "label": "Watch growth",
+     "q": "the release's word, measure unstated",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A projected year.",
+   "text": "Christie's put its 2026 sales at $8.5bn, up 38% on 2025, in a release of 11 December. Its table marks the figures as projected, with sales continuing to the end of the year."
+  },
+  "means": [
+   {
+    "who": "If you consign jewellery or watches:",
+    "text": "Christie's says it sold 8 of the year's top 10 jewellery lots, and its watches grew 73%."
+   },
+   {
+    "who": "If you compare auction houses:",
+    "text": "the $8.5bn counts private sales and buyer's premium."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a closed year. The release says the figures may change."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Christie's 2026, projected, against last year",
+   "asof": "Release of 11 December 2026 · totals are hammer price plus buyer's premium",
+   "cols": [
+    "Measure",
+    "2026, projected",
+    "Last year",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Total sales, projected",
+     "$8.5bn",
+     "not stated",
+     "+38%"
+    ],
+    [
+     "Auction sales",
+     "$6.5bn",
+     "$4.7bn",
+     "+40%"
+    ],
+    [
+     "Private sales",
+     "$1.9bn",
+     "$1.5bn",
+     "+32%"
+    ],
+    [
+     "Sell-through rate",
+     "90%",
+     "87%",
+     "not stated"
+    ],
+    [
+     "Hammer to low estimate",
+     "118%",
+     "112%",
+     "not stated"
+    ],
+    [
+     "Luxury auctions, including Gooding cars",
+     "$1,251m",
+     "not stated",
+     "+22%"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Christie's release, 11 December 2026. The release notes that all figures are subject to minor changes and adjustments as sales continue through the end of the year. Changes are Christie's own.",
+   "plate": "CC/2026/407"
+  },
+  "sections": [
+   {
+    "h": "Luxury, including cars, up 22%.",
+    "p": [
+     {
+      "lead": "Luxury includes cars.",
+      "text": "Luxury auction sales, including Gooding Christie's cars, reached $1,251m, up 22%, by the release's cluster table. Cars alone made $359m."
+     },
+     {
+      "lead": "Eight of ten jewels.",
+      "text": "Christie's says it sold 8 of the top 10 jewellery lots of 2026. A jadeite bead necklace led them, sold in Hong Kong for $25.5m."
+     },
+     {
+      "lead": "Watches, its best year.",
+      "text": "Christie's watches had their best year on record, with growth at 73%, the release says. A $75m Hong Kong watch auction was the category's highest-value sale at Christie's."
+     }
+    ]
+   },
+   {
+    "h": "Sell-through 90%, private sales $1.9bn.",
+    "p": [
+     {
+      "lead": "Higher sell-through.",
+      "text": "The sell-through rate was 90%, against 87% last year."
+     },
+     {
+      "lead": "Low estimates beaten.",
+      "text": "Lots made 118% of their low estimates at hammer, against 112% last year."
+     },
+     {
+      "lead": "Private sales up 32%.",
+      "text": "Private sales reached $1.9bn, up 32% and 23% of the total, Christie's says. It calls that its strongest private-sales total."
+     }
+    ]
+   },
+   {
+    "h": "Asia-Pacific grew slowest.",
+    "p": [
+     {
+      "lead": "Asia trailed.",
+      "text": "Asia-Pacific auction sales rose 22% to $833m, against 43% in the Americas and in Europe, the Middle East and Africa."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "After 31 Dec",
+    "what": "Any final 2026 figure from Christie's. The test: whether it moves from the projected $8.5bn."
+   },
+   {
+    "when": "Nov 2027, Geneva",
+    "what": "The Botswana Star, cut and polished, in Christie's Luxury Week. The test: what the finished stone weighs."
+   }
+  ],
+  "depth": {
+   "reverse": "A final 2026 figure from Christie's below the projected $8.5bn would shrink the gain. The release gives no date for a final figure and does not print a 2025 total.",
+   "built": {
+    "title": "How Christie's counts sales",
+    "text": "Sales totals are hammer price plus buyer's premium, the release says, and the $8.5bn includes private sales. Sterling and dollar totals use a sales-weighted average rate: £1 to $1.339 in 2026, against $1.318 in 2025."
+   },
+   "method": "Release fetched 06:02 EST 14 December 2026: door.py https://press.christies.com/?p=235242, 301 then 200, 170,524 bytes (the Bureau's 04:30 save, 170,254 bytes, was used for the text; the two differ by 270 bytes, and every figure below was grepped in the Bureau's text, christies_235242.txt, 21,253 bytes). Greps: '8.5 Billion' 1 in the text; '$6.5B' 1; 'LY $4.7B' 1; '$1.9B' 1; 'LY $1.5B' 1; 'Projected Global Figures 2026' 1; 'subject to minor changes' 1; 'hammer price plus buyer' 1; '$1,251' 1; '$359' 1; '8 of the top ten jewellery lots' 1; '$25.5 million' 1; 'growth at 73%' 1; '$75 million watch auction' 1; '$833M' 1; '1.339' 1. The release's page title says 'Record $8.5 Billion'; this page attributes 'best year' to Christie's and calls the figures projected, as the table does. Arithmetic, Carat Capital's, not printed above: $6.529bn auction (cluster total) + $1.9bn private = $8.43bn, against the $8.5bn total; the release does not reconcile them. 8.5 / 1.38 = 6.16, a 2025 total the release does not state, so none is printed. 1.9 / 1.5 = 1.27, against the stated +32%: the billions are rounded, so the release's percentages are printed. The cluster table's rows other than Cars sum to $6,528m against its $6,529m total (4,102 + 1,251 + 462 + 399 + 314), so the $359m of cars sits inside Luxury, as the Luxury label says. '73%' is 'growth' in the release, with no measure named; it is not printed as sales. The jadeite necklace was sold in May 2026 (Bureau, search result, not opened); the release does not give the date. ARCHIVE: archive-hits.py 'Christie' 'best year' 0; 'Christie' 'full-year' 0; 'Christie' '8.5' 0; 'Christie' 26 hits, all single-sale results (newest 10 December, New York jewels). PERIOD ours = single 2026 sales | new = calendar 2026, projected -> NEW. What is new: the release is dated 11 December; it is three days old. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-12-10",
+     "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
+     "claim": "Christie's New York jewels make $43.5m; a ruby leads at $1.86m"
+    },
+    {
+     "date": "2026-12-09",
+     "slug": "christies-new-york-watch-sale-totals-29-4m-every-lot-sold",
+     "claim": "Christie's New York watch sale totals $29.4m, every lot sold"
+    },
+    {
+     "date": "2026-12-09",
+     "slug": "1098-carat-botswana-star-could-yield-a-diamond-over-250-carats",
+     "claim": "The 1,098-carat Botswana Star could yield a polished diamond over 250 carats"
+    },
+    {
+     "date": "2026-11-14",
+     "slug": "christies-geneva-magnificent-jewels-sale-totals-chf-41481200",
+     "claim": "Christie's Geneva Magnificent Jewels sale totals CHF 41,481,200"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Christie's, 'Christie's Reports 2026 as Best Year in its History with $8.5 Billion in Global Sales' (press release, 11 December 2026)",
+     "url": "https://press.christies.com/?p=235242",
+     "published": "2026-12-11"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "christies-new-york-jewels-make-43-5m-ruby-leads-at-1-86m",
+   "why": "One of the December sales inside the year's projected total."
+  }
+ },
+ "luk-fook-revenue-rises-19-8-percent-as-gross-margin-falls-10-4-points": {
+  "v": 3,
+  "kicker": "Listed jewellers",
+  "figures": {
+   "asof": "Luk Fook interim results, six months to 30 September 2026, unaudited · filed to HKEX 26 November 2026",
+   "cells": [
+    {
+     "n": "HK$8,195m",
+     "dir": "up",
+     "label": "Half-year revenue",
+     "q": "+19.8% on the year",
+     "src": 0
+    },
+    {
+     "n": "24.3%",
+     "dir": "down",
+     "label": "Gross margin",
+     "q": "from 34.7% a year earlier",
+     "src": 0
+    },
+    {
+     "n": "HK$290m",
+     "dir": "up",
+     "label": "Gold hedging gains",
+     "q": "against a HK$409m loss",
+     "src": 0
+    },
+    {
+     "n": "HK$716m",
+     "dir": "up",
+     "label": "Period profit",
+     "q": "+19.1% on HK$601m",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Hedging gains lifted profit.",
+   "text": "Luk Fook's gross profit fell 16.0% in the six months to 30 September, on lower gold prices and more weight-based sales. Gold hedging gains of HK$290m lifted operating profit 14.4%, the company says."
+  },
+  "means": [
+   {
+    "who": "If you supply Hong Kong gold counters:",
+    "text": "gold sold by weight rose 40.0% and is now 72.7% of Luk Fook's sales."
+   },
+   {
+    "who": "If you price Hong Kong jewellers:",
+    "text": "set the HK$290m hedging gain against a HK$379m fall in gross profit."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a margin recovery. Gross margins fell on gold and on fixed-price pieces."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Luk Fook, six months to 30 September",
+   "asof": "Interim results, unaudited, filed 26 November 2026 · HK$, rounded from thousands",
+   "cols": [
+    "Measure",
+    "2026",
+    "2025",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "HK$8,195m",
+     "HK$6,843m",
+     "+19.8%"
+    ],
+    [
+     "Gross profit",
+     "HK$1,995m",
+     "HK$2,373m",
+     "-16.0%"
+    ],
+    [
+     "Gross margin",
+     "24.3%",
+     "34.7%",
+     "-10.4 points"
+    ],
+    [
+     "Gold hedging",
+     "HK$290m gain",
+     "HK$409m loss",
+     "not stated"
+    ],
+    [
+     "Operating profit",
+     "HK$892m",
+     "HK$780m",
+     "+14.4%"
+    ],
+    [
+     "Profit for the period",
+     "HK$716m",
+     "HK$601m",
+     "+19.1%"
+    ],
+    [
+     "Same-store sales, self-operated",
+     "+24.8%",
+     "+7.7%",
+     "not stated"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> Luk Fook's interim results, filed to HKEX on 26 November 2026. Changes are the filing's own. Hedging gains are the filing's sum of gains on gold loans and gold futures.",
+   "plate": "CC/2026/408"
+  },
+  "sections": [
+   {
+    "h": "Weight-based gold took over.",
+    "p": [
+     {
+      "lead": "Gold by weight up.",
+      "text": "Gold and platinum sold by weight rose 40.0% to HK$5.73bn, 72.7% of sales. Falling prices led consumers to favour them, the filing says."
+     },
+     {
+      "lead": "Its gross margin fell.",
+      "text": "The gross margin on those products fell 9.7 points to 20.6%, as gold prices declined."
+     },
+     {
+      "lead": "Fixed-price pieces slipped.",
+      "text": "Fixed-price jewellery sales fell 5.3%, and their gross margin fell to 32.4% from 36.8%."
+     },
+     {
+      "lead": "The mix reversed.",
+      "text": "In the year to 31 March, those fixed-price sales had risen 50.5%.",
+      "links": {
+       "risen 50.5%": "a-luk-fook-fixed-price.html"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Hedges turned to gains.",
+    "p": [
+     {
+      "lead": "Losses became gains.",
+      "text": "Gains on gold loans and gold futures came to HK$290m, against a HK$409m loss a year earlier. Gross profit fell HK$379m, on Carat Capital's subtraction."
+     },
+     {
+      "lead": "Profit rose 19.1%.",
+      "text": "Profit for the period reached HK$716m on revenue of HK$8,195m. The interim dividend held at HK$0.55 a share."
+     }
+    ]
+   },
+   {
+    "h": "Own shops sold more.",
+    "p": [
+     {
+      "lead": "Own shops up 24.8%.",
+      "text": "Sales at self-operated shops open in both periods rose 24.8%, against 7.7% a year earlier. On gold and platinum, the rise was 34.7%."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Date not given",
+    "what": "Luk Fook's further notice on the possible leak of customer records it reported on 30 November. The test: whether records were taken."
+   },
+   {
+    "when": "Year to 31 Mar 2027",
+    "what": "Full-year results. The test: the size of the hedging line against operating profit."
+   }
+  ],
+  "depth": {
+   "reverse": "The filing ties both the margin fall and the hedging gains to lower gold prices. Without the hedging line, operating profit was HK$602m against HK$1,189m, on Carat Capital's subtraction; the filing does not print that measure.",
+   "built": {
+    "title": "What the hedging line holds",
+    "text": "The HK$290m is the filing's 'gold hedging gains': realised and unrealised gains on gold loans and on derivatives, mainly gold futures. The futures do not qualify for hedge accounting, the filing says, so the gains and losses sit in 'other gains' above operating profit."
+   },
+   "method": "Interim results PDF: door.py 06:03 EST 14 December 2026, https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112601244.pdf, 200, 1,010,652 bytes, the same count as the Bureau's 04:32 save (luk_interim.pdf); text luk_interim.txt, 68,292 bytes. Greps on the text: '8,195,353' 5; '6,843,384' 2 or more; '1,994,613' and '2,373,233' in the table row; '24.3%' 3; '34.7%' in the margin row; '289,523,000' 1; '409,172,000' 1; '891,963' and '779,648' in the table row; '716,058' 6; '601,190' in the table row; 'HK$0.55' in the dividend row; '5,733,829,000' 1; '72.7%' 1; '20.6%' 1; '2,155,166,000' 1; '32.4%' 1; '+24.8%' 1; '+34.7%' 1. Hedging, the filing's own sum checked: 19,430 + 30,779 + 175,575 + 63,739 = 289,523 (2026) and 69,589 + 112,285 + 81,145 + 146,153 = 409,172 (2025), the realised and unrealised lines on derivatives and gold loans in note 8. Arithmetic, Carat Capital's: gross profit 2,373,233 - 1,994,613 = 378,620, printed as HK$379m; operating profit less hedging 891,963 - 289,523 = 602,440 (HK$602m) against 779,648 + 409,172 = 1,188,820 (HK$1,189m). The filing's results paragraph says the hedging gains arose from the decline in gold prices and that 'the operating profit therefore increased by 14.4%'. Headline measures that move against 'margin falls': revenue +19.8%, operating profit +14.4%, profit +19.1%, profit attributable +15.0% (HK$712m), adjusted EBITDA +13.4% (HK$998m); all but the last two are printed. The prior year's 50.5% fixed-price rise is copied from this paper's 5 August page dek ('Fixed-price jewellery sales rose 50.5% against 22% for gold and platinum by weight') and covers the year to 31 March 2026. Data notice: door.py on the 30 November PDF, 06:10 EST, 199,573 bytes; 'not certain whether there has been any leakage' 1; it gives no record count. Same-store sales cover self-operated shops with full-day operations in both periods and exclude licensed shops and Mainland e-commerce, the filing's footnote says. ARCHIVE: archive-hits.py 'Luk Fook' 16 hits, read by title and dek; 'Luk Fook' 'gross margin' 2 (5 August, the year to 31 March 2026; 7 August, Brilliant Earth); 'Luk Fook' 'interim' 2, neither Luk Fook's results. PERIOD ours = year to 31 March 2026 (5 Aug) and April to June 2026 operating data (22 Jul) | new = six months to 30 September 2026 -> NEW. What is new: the filing is 18 days old; this paper had not printed it. Quotes on the page: 0.",
+   "prior": [
+    {
+     "date": "2026-12-07",
+     "slug": "chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent",
+     "claim": "Chow Tai Fook's half to 30 September credits a HK$1,336m gold-loan gain"
+    },
+    {
+     "date": "2026-10-24",
+     "slug": "luk-fooks-self-run-mainland-shops-post-39-percent",
+     "claim": "Luk Fook's self-run Mainland shops post +39% for 1 to 7 October"
+    },
+    {
+     "date": "2026-08-05",
+     "slug": "luk-fook-fixed-price",
+     "claim": "Luk Fook's year to 31 March: fixed-price jewellery sales rose 50.5%"
+    },
+    {
+     "date": "2026-07-22",
+     "slug": "gold-up-fifty-diamonds-down",
+     "claim": "Luk Fook's April to June quarter: gold same-store sales up 50%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Luk Fook Holdings (International) Limited, 'Interim results announcement for the six months ended 30 September 2026' (HKEX, 26 November 2026)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112601244.pdf",
+     "published": "2026-11-26T11:20:00Z"
+    },
+    {
+     "title": "Luk Fook Holdings (International) Limited, 'Inside information announcement: potential data security incident' (HKEX, 30 November 2026)",
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1130/2026113001047.pdf",
+     "published": "2026-11-30T10:07:00Z"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent",
+   "why": "The larger Hong Kong counter's results for the same six months."
   }
  }
 }

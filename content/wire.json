@@ -1,7 +1,17 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 122",
+ "edition": "Vol. I - No. 123",
  "items": [
+  {
+   "slug": "christies-projects-2026-sales-of-8-5bn-up-38-percent-on-2025",
+   "desk": "Auctions",
+   "title": "Christie's projects 2026 sales of $8.5bn, up 38% on 2025"
+  },
+  {
+   "slug": "luk-fook-revenue-rises-19-8-percent-as-gross-margin-falls-10-4-points",
+   "desk": "Retail & Technology",
+   "title": "Luk Fook revenue rises 19.8% as gross margin falls 10.4 points"
+  },
   {
    "slug": "pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip",
    "desk": "Retail & Technology",
@@ -13,14 +23,14 @@
    "title": "LBMA licenses Good Delivery List to Hong Kong clearing venue"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-11T22:00:00Z, tape's 05:00 ET opening mark 13 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-14T09:58:56Z, tape's 05:00 ET opening mark 14 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,729.80",
-   "chg": "+0.0000% vs 12 Dec mark",
-   "dir": "flat",
+   "px": "3,689.50",
+   "chg": "-1.0805% vs 13 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -75,9 +85,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,304.00",
-   "chg": "+0.0000% vs 12 Dec mark",
-   "dir": "flat",
+   "px": "1,280.00",
+   "chg": "-1.8405% vs 13 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -94,9 +104,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "43.687",
-   "chg": "+0.0000% vs 12 Dec mark",
-   "dir": "flat",
+   "px": "42.69",
+   "chg": "-2.2821% vs 13 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -111,7 +121,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-13",
+ "editionDate": "2026-12-14",
  "printed": {
   "editionDate": "2026-12-11",
   "clock": "06:11 EST",
