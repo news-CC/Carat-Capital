@@ -1,36 +1,31 @@
 {
  "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 123",
+ "edition": "Vol. I - No. 124",
  "items": [
   {
-   "slug": "christies-projects-2026-sales-of-8-5bn-up-38-percent-on-2025",
-   "desk": "Auctions",
-   "title": "Christie's projects 2026 sales of $8.5bn, up 38% on 2025"
+   "slug": "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november",
+   "desk": "Diamonds",
+   "title": "India's gross cut diamond exports fall 20.05% to $735.36m in November"
   },
   {
-   "slug": "luk-fook-revenue-rises-19-8-percent-as-gross-margin-falls-10-4-points",
-   "desk": "Retail & Technology",
-   "title": "Luk Fook revenue rises 19.8% as gross margin falls 10.4 points"
+   "slug": "gemfields-sells-94-percent-of-trade-select-carats-at-87-16-a-carat",
+   "desk": "Gemstones",
+   "title": "Gemfields sells 94% of Trade Select carats at $87.16 a carat"
   },
   {
-   "slug": "pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip",
-   "desk": "Retail & Technology",
-   "title": "PC Jeweller allots 38.1 crore shares at ₹13.65 in ₹520.30 crore QIP"
-  },
-  {
-   "slug": "lbma-licenses-good-delivery-list-to-hong-kong-clearing-venue",
+   "slug": "reserve-bank-of-australia-sells-about-36-of-its-80-tonnes-of-gold",
    "desk": "Gold & Metals",
-   "title": "LBMA licenses Good Delivery List to Hong Kong clearing venue"
+   "title": "Reserve Bank of Australia sells about 36 tonnes, under half its gold"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-14T09:58:56Z, tape's 05:00 ET opening mark 14 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-15T09:58:59Z, tape's 05:00 ET opening mark 15 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,689.50",
-   "chg": "-1.0805% vs 13 Dec mark",
-   "dir": "down",
+   "px": "3,703.50",
+   "chg": "+0.3795% vs 14 Dec mark",
+   "dir": "up",
    "pts": [
     5,
     6,
@@ -85,9 +80,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,280.00",
-   "chg": "-1.8405% vs 13 Dec mark",
-   "dir": "down",
+   "px": "1,308.00",
+   "chg": "+2.1875% vs 14 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -104,9 +99,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.69",
-   "chg": "-2.2821% vs 13 Dec mark",
-   "dir": "down",
+   "px": "42.754",
+   "chg": "+0.1499% vs 14 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -121,10 +116,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-14",
+ "editionDate": "2026-12-15",
  "printed": {
-  "editionDate": "2026-12-11",
-  "clock": "06:11 EST",
+  "editionDate": "2026-12-15",
+  "clock": "06:10 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }

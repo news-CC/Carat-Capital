@@ -163804,7 +163804,7 @@
    },
    {
     "who": "What this is not:",
-    "text": "a disclosed price. Neither document gives a date or a price per ounce."
+    "text": "a priced deal. The release gives a value of nearly $500m, not a purchase date or a price per ounce."
    }
   ],
   "visual": {
@@ -163905,7 +163905,7 @@
     "title": "What the depository is",
     "text": "The Texas Bullion Depository opened in 2018 and operates as a state agency under the Comptroller's oversight, the release says. Until this delivery it stored metal for citizens, businesses and institutions."
    },
-   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:0x EST, 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is in the release's own voice and is attributed to the Comptroller's release; the same release says gold once held in New York for Texas university systems was later sold. ARCHIVE: archive-hits.py 'Huffines' 0, 'Bullion Depository' 0, 'Texas' 1 (10 October, a Texas jeweller, unrelated); PERIOD ours none | new = delivery announced 11 December 2026 -> NEW. Quotes on the page: 0.",
+   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:0x EST, 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is in the release's own voice and is attributed to the Comptroller's release; the same release says gold once held in New York for Texas university systems was later sold.",
    "prior": [
     {
      "date": "2026-12-08",
@@ -163932,7 +163932,8 @@
    ],
    "corrections": [
     "Corrected, 13 December 2026: the opening lead-in said 'Bars, not fund shares.' The trust's fact sheet calls the purchase a change from ETF exposure and does not say whether, or how much, ETF gold was sold, so the lead-in now reads 'Bars delivered.' 'A priced purchase' was changed that day and again on 14 December; see the note below. The 'first time in modern history' line is the release's own wording, not a statement by Huffines, and is now attributed to the release. Raised by Carat Capital's Standards desk on 12 December 2026. What was right as published: every figure.",
-    "Corrected, 14 December 2026: the 13 December fix made the 'What this is not' line read 'a purchase priced per ounce'. Neither the release nor the fact sheet says how the purchase was priced; they give no price per ounce, so the line denied something no source states. It now reads 'a disclosed price'. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every figure."
+    "Corrected, 14 December 2026: the 13 December fix made the 'What this is not' line read 'a purchase priced per ounce'. Neither the release nor the fact sheet says how the purchase was priced; they give no price per ounce, so the line denied something no source states. It now reads 'a disclosed price'. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every figure.",
+    "Clarified, 15 December 2026: the 'What this is not' line read 'a disclosed price', two lines above a key figure of nearly $500m. The release calls the gold worth nearly $500m, a value; it does not say what Texas paid, when, or at what price per ounce. The line now reads 'a priced deal. The release gives a value of nearly $500m, not a purchase date or a price per ounce.' Raised by Carat Capital's Standards desk on 14 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -164097,7 +164098,7 @@
     "title": "Hammer plus premium",
     "text": "Sotheby's prices include the hammer price plus buyer's premium, net of any fees paid to a buyer who gave an irrevocable bid, the release's footnote says. Its estimates exclude the premium, so a price above the high estimate overstates the margin at the hammer."
    },
-   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 is about half; no decimal is printed, because the $25m is the house's rounded total; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. ARCHIVE: archive-hits.py 'Karpidas' 0, 'Belperron' 0, 'Orangy' 0; PERIOD ours none | new = the 8 December 2026 New York sale -> NEW. The release has been public since 8 December; trade reports carried the $25m on 9 December. Quotes on the page: 0. Phillips: the press list https://www.phillips.com/press was read by the Bureau at 04:3x EST on 13 December, 200, 890,826 bytes, newest release id 1903, a 10 December watch release, with no jewels result; the Bureau found the results PDF 404 on 12 December; this desk's own door.py at 06:1x EST read 403, 6,154 bytes.",
+   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 is about half; no decimal is printed, because the $25m is the house's rounded total; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. The release has been public since 8 December; trade reports carried the $25m on 9 December. Phillips: the press list https://www.phillips.com/press was read by the Bureau at 04:3x EST on 13 December, 200, 890,826 bytes, newest release id 1903, a 10 December watch release, with no jewels result; the Bureau found the results PDF 404 on 12 December; this desk's own door.py at 06:1x EST read 403, 6,154 bytes.",
    "prior": [
     {
      "date": "2026-12-10",
@@ -164274,7 +164275,7 @@
     "title": "What a reference is",
     "text": "Sotheby's counts the collection in references, 300 in all, sold across 2026. The release does not say whether each reference was a single watch."
    },
-   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:0x EST, 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, all present), each 'ResultHidden' (48 hits), so the page shows no prices; the same data gives 'totalCount':58 with a next page, so lots 55 and 56 sit on a page that did not load. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. ARCHIVE: archive-hits.py 'Shapes of Cartier' 0, 'Collectors' Week' 0, 'Abu Dhabi' 1 (28 July, an Indian trade show, unrelated), 'Vagabondage' 3 (8 and 10 November Geneva sales, 18 July, other sales); PERIOD ours none | new = the 9 December 2026 Abu Dhabi sale -> NEW. Quotes on the page: 0. JCK preview https://www.jckonline.com/editorial-article/cartier-watch-sothebys-abu-dhabi/, door.py 06:1x EST 13 December 2026, 200, 110,828 bytes: 'estimated at $100,000 to $150,000' 1, for 'a circa 1970–1971 Cartier London Driver's watch'. Arithmetic, Carat Capital's: 896,000 / 150,000 = 5.97. Not established as lot 55.",
+   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:0x EST, 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, all present), each 'ResultHidden' (48 hits), so the page shows no prices; the same data gives 'totalCount':58 with a next page, so lots 55 and 56 sit on a page that did not load. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. JCK preview https://www.jckonline.com/editorial-article/cartier-watch-sothebys-abu-dhabi/, door.py 06:1x EST 13 December 2026, 200, 110,828 bytes: 'estimated at $100,000 to $150,000' 1, for 'a circa 1970–1971 Cartier London Driver's watch'. Arithmetic, Carat Capital's: 896,000 / 150,000 = 5.97. Not established as lot 55.",
    "prior": [
     {
      "date": "2026-12-09",
@@ -164456,7 +164457,7 @@
     "title": "What a QIP is",
     "text": "A qualified institutions placement sells new shares only to qualified institutional buyers, under Chapter VI of SEBI's issue rules. The floor price comes from a set formula, and a company may offer up to 5% below it with its shareholders' approval."
    },
-   "method": "Allotment letter (PDF), door.py 06:1x EST 13 December 2026, 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. ARCHIVE: archive-hits.py 'PC Jeweller' 0, 'QIP' 0; PERIOD ours none | new = allotment of 10 December 2026 -> NEW. What is new: the allotment letter is dated 10 December; it is three days old. Quotes on the page: 0. PLACEMENT DOCUMENTS: the 30 November letter says the company 'shall file the preliminary placement document dated November 30, 2026' with BSE and NSE that day and put a copy on its website; the 9 December letter says the committee 'adopted the placement document dated December 09, 2026' and does not say where it goes. Neither document was opened for this page. Searched by Carat Capital's Standards desk on 13 December: NSE's PC Jeweller announcements list as saved (875 rows) 0 rows titled 'placement document'; the 29 November newspaper filing (text 48,095 characters) and the 8 October update (752,244 bytes) 0 hits for 'placement'; www.pcjeweller.com home page (381,023 bytes) 0 hits for 'placement'. Whether either document gives the issue size is not established.",
+   "method": "Allotment letter (PDF), door.py 06:1x EST 13 December 2026, 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. What is new: the allotment letter is dated 10 December; it is three days old. PLACEMENT DOCUMENTS: the 30 November letter says the company 'shall file the preliminary placement document dated November 30, 2026' with BSE and NSE that day and put a copy on its website; the 9 December letter says the committee 'adopted the placement document dated December 09, 2026' and does not say where it goes. Neither document was opened for this page. Searched by Carat Capital's Standards desk on 13 December: NSE's PC Jeweller announcements list as saved (875 rows) 0 rows titled 'placement document'; the 29 November newspaper filing (text 48,095 characters) and the 8 October update (752,244 bytes) 0 hits for 'placement'; www.pcjeweller.com home page (381,023 bytes) 0 hits for 'placement'. Whether either document gives the issue size is not established.",
    "prior": [
     {
      "date": "2026-11-14",
@@ -164625,7 +164626,7 @@
     "title": "What the Good Delivery List is",
     "text": "The LBMA owns and manages the Good Delivery Lists for gold and silver, its site says. It calls Good Delivery the standard that guarantees metal quality in the market."
    },
-   "method": "LBMA article, door.py 06:2x EST 13 December 2026, 200, 273,533 bytes, the Bureau's 12 December count; 'datePublished' 1; page date 'December 11, 2026' 1; body: 'jointly signed a new Good Delivery List (GDL) Licensing Agreement yesterday (Thursday, 10 December)'; 'underpins the use of LBMA intellectual property'; 'Asia Forum in Hong Kong on 19-20 April 2027'. The Bank of China sentence is in the page's meta description, og:description and structured data ('Bank of China' 5, all there), not in the visible body, so it is attributed to the LBMA's page summary. Hong Kong Government remarks, door.py 06:2x EST, 200, 13,707 bytes: 'licensed their delivery list to us'; 'launched in Q1 next year'; 'Delivery versus Payment'; 'Real Time Gross Settlement system'; 'Christopher Hui'. Names, side by side and not equated: the LBMA writes 'HKPMCCC' (7 hits in its page) and never expands it; the government page carries 'HKPMCC (Hong Kong Precious Metals Central Clearing Company Limited)' in a reporter's question, and the Secretary's answer names neither ('HKPMCCC' 0 hits on the government page). Q1 2027 is the Secretary's 'Q1 next year', said on 12 December 2026, and the date the 16 September Policy Address gave. Neither page prints the agreement's terms, fees or a launch day ('fee' 0 in the LBMA body). ARCHIVE: archive-hits.py 'HKPMCC' 0, 'Hong Kong Precious Metals' 2 (17 September Q1 2027 target; 12 October Valcambi venture), 'Good Delivery List' 2 (15 November Fujian refinery; 22 August), none a licence to Hong Kong; PERIOD ours = 17 September launch target | new = licence signed 10 December 2026 -> ADVANCED. Quotes on the page: 0.",
+   "method": "LBMA article, door.py 06:2x EST 13 December 2026, 200, 273,533 bytes, the Bureau's 12 December count; 'datePublished' 1; page date 'December 11, 2026' 1; body: 'jointly signed a new Good Delivery List (GDL) Licensing Agreement yesterday (Thursday, 10 December)'; 'underpins the use of LBMA intellectual property'; 'Asia Forum in Hong Kong on 19-20 April 2027'. The Bank of China sentence is in the page's meta description, og:description and structured data ('Bank of China' 5, all there), not in the visible body, so it is attributed to the LBMA's page summary. Hong Kong Government remarks, door.py 06:2x EST, 200, 13,707 bytes: 'licensed their delivery list to us'; 'launched in Q1 next year'; 'Delivery versus Payment'; 'Real Time Gross Settlement system'; 'Christopher Hui'. Names, side by side and not equated: the LBMA writes 'HKPMCCC' (7 hits in its page) and never expands it; the government page carries 'HKPMCC (Hong Kong Precious Metals Central Clearing Company Limited)' in a reporter's question, and the Secretary's answer names neither ('HKPMCCC' 0 hits on the government page). Q1 2027 is the Secretary's 'Q1 next year', said on 12 December 2026, and the date the 16 September Policy Address gave. Neither page prints the agreement's terms, fees or a launch day ('fee' 0 in the LBMA body).",
    "prior": [
     {
      "date": "2026-09-17",
@@ -164826,7 +164827,7 @@
     "title": "How Christie's counts sales",
     "text": "Sales totals are hammer price plus buyer's premium, the release says, and the $8.5bn includes private sales. Sterling and dollar totals use a sales-weighted average rate: £1 to $1.339 in 2026, against $1.318 in 2025."
    },
-   "method": "Release fetched 06:02 EST 14 December 2026: door.py https://press.christies.com/?p=235242, 301 then 200, 170,524 bytes (the Bureau's 04:30 save, 170,254 bytes, was used for the text; the two differ by 270 bytes, and every figure below was grepped in the Bureau's text, christies_235242.txt, 21,253 bytes). Greps: '8.5 Billion' 1 in the text; '$6.5B' 1; 'LY $4.7B' 1; '$1.9B' 1; 'LY $1.5B' 1; 'Projected Global Figures 2026' 1; 'subject to minor changes' 1; 'hammer price plus buyer' 1; '$1,251' 1; '$359' 1; '8 of the top ten jewellery lots' 1; '$25.5 million' 1; 'growth at 73%' 1; '$75 million watch auction' 1; '$833M' 1; '1.339' 1. The release's page title says 'Record $8.5 Billion'; this page attributes 'best year' to Christie's and calls the figures projected, as the table does. Arithmetic, Carat Capital's, not printed above: $6.529bn auction (cluster total) + $1.9bn private = $8.43bn, against the $8.5bn total; the release does not reconcile them. 8.5 / 1.38 = 6.16, a 2025 total the release does not state, so none is printed. 1.9 / 1.5 = 1.27, against the stated +32%: the billions are rounded, so the release's percentages are printed. The cluster table's rows other than Cars sum to $6,528m against its $6,529m total (4,102 + 1,251 + 462 + 399 + 314), so the $359m of cars sits inside Luxury, as the Luxury label says. '73%' is 'growth' in the release, with no measure named; it is not printed as sales. The jadeite necklace was sold in May 2026 (Bureau, search result, not opened); the release does not give the date. ARCHIVE: archive-hits.py 'Christie' 'best year' 0; 'Christie' 'full-year' 0; 'Christie' '8.5' 0; 'Christie' 26 hits, all single-sale results (newest 10 December, New York jewels). PERIOD ours = single 2026 sales | new = calendar 2026, projected -> NEW. What is new: the release is dated 11 December; it is three days old. Quotes on the page: 0.",
+   "method": "Release fetched 06:02 EST 14 December 2026: door.py https://press.christies.com/?p=235242, 301 then 200, 170,524 bytes (the Bureau's 04:30 save, 170,254 bytes, was used for the text; the two differ by 270 bytes, and every figure below was grepped in the Bureau's text, christies_235242.txt, 21,253 bytes). Greps: '8.5 Billion' 1 in the text; '$6.5B' 1; 'LY $4.7B' 1; '$1.9B' 1; 'LY $1.5B' 1; 'Projected Global Figures 2026' 1; 'subject to minor changes' 1; 'hammer price plus buyer' 1; '$1,251' 1; '$359' 1; '8 of the top ten jewellery lots' 1; '$25.5 million' 1; 'growth at 73%' 1; '$75 million watch auction' 1; '$833M' 1; '1.339' 1. The release's page title says 'Record $8.5 Billion'; this page attributes 'best year' to Christie's and calls the figures projected, as the table does. Arithmetic, Carat Capital's, not printed above: $6.529bn auction (cluster total) + $1.9bn private = $8.43bn, against the $8.5bn total; the release does not reconcile them. 8.5 / 1.38 = 6.16, a 2025 total the release does not state, so none is printed. 1.9 / 1.5 = 1.27, against the stated +32%: the billions are rounded, so the release's percentages are printed. The cluster table's rows other than Cars sum to $6,528m against its $6,529m total (4,102 + 1,251 + 462 + 399 + 314), so the $359m of cars sits inside Luxury, as the Luxury label says. '73%' is 'growth' in the release, with no measure named; it is not printed as sales. The jadeite necklace was sold in May 2026 (Bureau, search result, not opened); the release does not give the date. What is new: the release is dated 11 December; it is three days old.",
    "prior": [
     {
      "date": "2026-12-10",
@@ -164906,7 +164907,7 @@
   "means": [
    {
     "who": "If you supply Hong Kong gold counters:",
-    "text": "gold sold by weight rose 40.0% and is now 72.7% of Luk Fook's sales."
+    "text": "gold and platinum sold by weight rose 40.0% and is now 72.7% of sales excluding licensing income, the filing says."
    },
    {
     "who": "If you price Hong Kong jewellers:",
@@ -164981,7 +164982,7 @@
     "p": [
      {
       "lead": "Gold by weight up.",
-      "text": "Gold and platinum sold by weight rose 40.0% to HK$5.73bn, 72.7% of sales. Falling prices led consumers to favour them, the filing says."
+      "text": "Gold and platinum sold by weight rose 40.0% to HK$5.73bn, 72.7% of sales excluding licensing income, the filing says. Falling prices led consumers to favour them, the filing says."
      },
      {
       "lead": "Its gross margin fell.",
@@ -165039,7 +165040,7 @@
     "title": "What the hedging line holds",
     "text": "The HK$290m is the filing's 'gold hedging gains': realised and unrealised gains on gold loans and on derivatives, mainly gold futures. The futures do not qualify for hedge accounting, the filing says, so the gains and losses sit in 'other gains' above operating profit."
    },
-   "method": "Interim results PDF: door.py 06:03 EST 14 December 2026, https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112601244.pdf, 200, 1,010,652 bytes, the same count as the Bureau's 04:32 save (luk_interim.pdf); text luk_interim.txt, 68,292 bytes. Greps on the text: '8,195,353' 5; '6,843,384' 2 or more; '1,994,613' and '2,373,233' in the table row; '24.3%' 3; '34.7%' in the margin row; '289,523,000' 1; '409,172,000' 1; '891,963' and '779,648' in the table row; '716,058' 6; '601,190' in the table row; 'HK$0.55' in the dividend row; '5,733,829,000' 1; '72.7%' 1; '20.6%' 1; '2,155,166,000' 1; '32.4%' 1; '+24.8%' 1; '+34.7%' 1. Hedging, the filing's own sum checked: 19,430 + 30,779 + 175,575 + 63,739 = 289,523 (2026) and 69,589 + 112,285 + 81,145 + 146,153 = 409,172 (2025), the realised and unrealised lines on derivatives and gold loans in note 8. Arithmetic, Carat Capital's: gross profit 2,373,233 - 1,994,613 = 378,620, printed as HK$379m; operating profit less hedging 891,963 - 289,523 = 602,440 (HK$602m) against 779,648 + 409,172 = 1,188,820 (HK$1,189m). The filing's results paragraph says the hedging gains arose from the decline in gold prices and that 'the operating profit therefore increased by 14.4%'. Headline measures that move against 'margin falls': revenue +19.8%, operating profit +14.4%, profit +19.1%, profit attributable +15.0% (HK$712m), adjusted EBITDA +13.4% (HK$998m); all but the last two are printed. The prior year's 50.5% fixed-price rise is copied from this paper's 5 August page dek ('Fixed-price jewellery sales rose 50.5% against 22% for gold and platinum by weight') and covers the year to 31 March 2026. Data notice: door.py on the 30 November PDF, 06:10 EST, 199,573 bytes; 'not certain whether there has been any leakage' 1; it gives no record count. Same-store sales cover self-operated shops with full-day operations in both periods and exclude licensed shops and Mainland e-commerce, the filing's footnote says. ARCHIVE: archive-hits.py 'Luk Fook' 16 hits, read by title and dek; 'Luk Fook' 'gross margin' 2 (5 August, the year to 31 March 2026; 7 August, Brilliant Earth); 'Luk Fook' 'interim' 2, neither Luk Fook's results. PERIOD ours = year to 31 March 2026 (5 Aug) and April to June 2026 operating data (22 Jul) | new = six months to 30 September 2026 -> NEW. What is new: the filing is 18 days old; this paper had not printed it. Quotes on the page: 0.",
+   "method": "Interim results PDF: door.py 06:03 EST 14 December 2026, https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1126/2026112601244.pdf, 200, 1,010,652 bytes, the same count as the Bureau's 04:32 save (luk_interim.pdf); text luk_interim.txt, 68,292 bytes. Greps on the text: '8,195,353' 5; '6,843,384' 2 or more; '1,994,613' and '2,373,233' in the table row; '24.3%' 3; '34.7%' in the margin row; '289,523,000' 1; '409,172,000' 1; '891,963' and '779,648' in the table row; '716,058' 6; '601,190' in the table row; 'HK$0.55' in the dividend row; '5,733,829,000' 1; '72.7%' 1; '20.6%' 1; '2,155,166,000' 1; '32.4%' 1; '+24.8%' 1; '+34.7%' 1. Hedging, the filing's own sum checked: 19,430 + 30,779 + 175,575 + 63,739 = 289,523 (2026) and 69,589 + 112,285 + 81,145 + 146,153 = 409,172 (2025), the realised and unrealised lines on derivatives and gold loans in note 8. Arithmetic, Carat Capital's: gross profit 2,373,233 - 1,994,613 = 378,620, printed as HK$379m; operating profit less hedging 891,963 - 289,523 = 602,440 (HK$602m) against 779,648 + 409,172 = 1,188,820 (HK$1,189m). The filing's results paragraph says the hedging gains arose from the decline in gold prices and that 'the operating profit therefore increased by 14.4%'. Headline measures that move against 'margin falls': revenue +19.8%, operating profit +14.4%, profit +19.1%, profit attributable +15.0% (HK$712m), adjusted EBITDA +13.4% (HK$998m); all but the last two are printed. The prior year's 50.5% fixed-price rise is copied from this paper's 5 August page dek ('Fixed-price jewellery sales rose 50.5% against 22% for gold and platinum by weight') and covers the year to 31 March 2026. Data notice: door.py on the 30 November PDF, 06:10 EST, 199,573 bytes; 'not certain whether there has been any leakage' 1; it gives no record count. Same-store sales cover self-operated shops with full-day operations in both periods and exclude licensed shops and Mainland e-commerce, the filing's footnote says. What is new: the filing is 18 days old; this paper had not printed it. The 72.7% share is of 'the overall sales amount (revenue of the Group minus licensing income)', the filing's words ('revenue of the Group minus licensing income' 1 in luk_interim.txt, 68,292 bytes); licensing income was HK$306m. Arithmetic, Carat Capital's: 5,733,829 / (8,195,353 - 306,358) = 72.68%; against total revenue, 5,733,829 / 8,195,353 = 69.96%.",
    "prior": [
     {
      "date": "2026-12-07",
@@ -165074,11 +165075,586 @@
      "published": "2026-11-30T10:07:00Z"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 15 December 2026: the page said gold sold by weight was '72.7% of Luk Fook's sales' and, in a lead-in, '72.7% of sales', beside a table that prints revenue of HK$8,195m. The filing's 72.7% is a share of sales excluding licensing income; against total revenue the share is 70.0%. Both lines now say 'excluding licensing income' and name gold and platinum. The dek said 'the margin fell to 24.3%' after operating profit; 24.3% is the gross margin, and the dek now says so. Raised by Carat Capital's Standards desk on 14 December 2026. What was right as published: every figure, including 72.7% and 24.3%, which are the filing's."
+   ]
   },
   "next": {
    "slug": "chow-tai-fook-attributable-profit-rises-98-7-percent-operating-profit-falls-18-2-percent",
    "why": "The larger Hong Kong counter's results for the same six months."
+  }
+ },
+ "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november": {
+  "v": 3,
+  "kicker": "India trade figures",
+  "figures": {
+   "asof": "GJEPC provisional statistics, letter dated 11 December 2026 · to be reconciled with DGCI&S data",
+   "cells": [
+    {
+     "n": "$735.36m",
+     "dir": "down",
+     "label": "Gross cut and polished exports, November",
+     "q": "-20.05% on $919.74m",
+     "src": 0
+    },
+    {
+     "n": "$537.31m",
+     "dir": "down",
+     "label": "Gross rough imports, November",
+     "q": "-41.51%; carats -45.49%",
+     "src": 0
+    },
+    {
+     "n": "$95.12m",
+     "dir": "up",
+     "label": "Gross lab-grown exports, November",
+     "q": "+27.03% on $74.88m",
+     "src": 0
+    },
+    {
+     "n": "-6.24%",
+     "dir": "down",
+     "label": "Gross cut and polished value, April to November",
+     "q": "carats +5.51%",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Gross polished exports fell.",
+   "text": "India's gross cut and polished diamond exports fell 20.05% on the year in November, to $735.36m, provisional council figures show. Gross rough imports fell 41.51%."
+  },
+  "means": [
+   {
+    "who": "If you sell rough into India:",
+    "text": "November's gross rough carats fell 45.49%, but carats since April are up 12.84%."
+   },
+   {
+    "who": "If you export polished:",
+    "text": "since April, gross carats are up 5.51% and value down 6.24%."
+   },
+   {
+    "who": "What this is not:",
+    "text": "final data. The figures are provisional, to be reconciled with official DGCI&S data."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "India's diamond trade, November",
+   "asof": "GJEPC provisional figures, US$ million unless stated · letter dated 11 December 2026",
+   "cols": [
+    "Line",
+    "Nov 2025",
+    "Nov 2026",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Gross gem and jewellery exports",
+     "2,527.40",
+     "2,247.53",
+     "-11.07%"
+    ],
+    [
+     "Gross cut and polished exports",
+     "919.74",
+     "735.36",
+     "-20.05%"
+    ],
+    [
+     "Gross polished lab-grown exports",
+     "74.88",
+     "95.12",
+     "+27.03%"
+    ],
+    [
+     "Gross cut and polished imports",
+     "189.69",
+     "104.10",
+     "-45.12%"
+    ],
+    [
+     "Gross rough diamond imports",
+     "918.66",
+     "537.31",
+     "-41.51%"
+    ],
+    [
+     "Gross rough imports, lakh carats",
+     "102.12",
+     "55.66",
+     "-45.49%"
+    ]
+   ],
+   "hi": 1,
+   "note": "<b>Source</b> GJEPC provisional statistics. One lakh is 100,000 carats. Changes are the council's own.",
+   "plate": "CC/2026/409"
+  },
+  "sections": [
+   {
+    "h": "Gross rough buying fell hardest.",
+    "p": [
+     {
+      "lead": "Gross rough down 41.51%.",
+      "text": "Gross rough diamond imports fell to $537.31m in November from $918.66m a year earlier, the council says."
+     },
+     {
+      "lead": "Gross carats fell further.",
+      "text": "By weight, gross rough imports fell 45.49% to 55.66 lakh carats. A lakh is 100,000."
+     },
+     {
+      "lead": "Gross polished imports fell.",
+      "text": "Gross imports of cut and polished diamonds fell 45.12% to $104.10m."
+     }
+    ]
+   },
+   {
+    "h": "Since April, gross carats rose.",
+    "p": [
+     {
+      "lead": "Gross carats up.",
+      "text": "From April to November, gross cut and polished exports rose 5.51% by weight but fell 6.24% by value, to $7,684.52m."
+     },
+     {
+      "lead": "Down from October.",
+      "text": "To October, value since April was down 4.50%, the council said a month ago. It said then that Diwali fell in November this year, after October last year. The November letter gives no reason for the fall.",
+      "links": {
+       "down 4.50%": "a-india-cut-and-polished-exports-rise-10-5-percent-in-october.html"
+      }
+     },
+     {
+      "lead": "Gross rough carats up.",
+      "text": "Gross rough imports from April to November rose 12.84% by weight, to 727.92 lakh carats, and fell 13.67% by value."
+     }
+    ]
+   },
+   {
+    "h": "Gross lab-grown exports kept rising.",
+    "p": [
+     {
+      "lead": "Gross lab-grown up 27.03%.",
+      "text": "Gross polished lab-grown exports rose to $95.12m in November from $74.88m, the council says."
+     },
+     {
+      "lead": "Gross exports up 26.07%.",
+      "text": "From April to November they reached $950.89m. By weight, worked lab-grown exports were 143.16 lakh carats, at $66.42 a carat."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "December figures, date not given",
+    "what": "GJEPC's December statement; November's letter was dated 11 December. The test: whether gross rough imports recover from 55.66 lakh carats."
+   },
+   {
+    "when": "AWDC November figures, date not given",
+    "what": "Antwerp's November trade. The test: whether Antwerp's rough exports fell with India's imports."
+   }
+  ],
+  "depth": {
+   "reverse": "Official DGCI&S figures that differ from the council's would change the size of the fall. A December rebound in rough imports would make November a one-month gap rather than a turn.",
+   "built": {
+    "title": "How the council counts",
+    "text": "The Gem & Jewellery Export Promotion Council compiles provisional monthly export and import figures and sends them to India's Commerce Ministry. They are later reconciled with DGCI&S, the official trade statistics office. A lakh is 100,000 carats."
+   },
+   "method": "GJEPC November report (PDF), door.py 06:01 EST 15 December 2026, 200, 579,385 bytes, byte-identical (cmp) to the Bureau's 04:3x save; text by tools/pdf-text.swift, 13,098 bytes, 13 pages, of which pages 9 to 13 (the annexure tables) carry no text layer and were not read. Linked from the council's statistics page (Bureau, 200, 608,155 bytes). The letter is dated 'Date: 11/12/2026' (day/month/year); the date the council posted it is not established. Greps on the text, exact strings: '735.36' 1; '919.74' 1; '20.05' 1; '537.31' 1; '918.66' 1; '41.51' 1; '55.66' 1; '102.12' 1; '45.49' 1; '95.12' 1; '74.88' 1; '27.03' 1; '2247.53' 2; '2527.4' 2; '11.07' 2; '104.10' 1; '45.12' 1; '7684.52' 1; '6.24' 2; '111.03' 1; '5.51' 1; '692.11' 1; '727.92' 1; '12.84' 1; '6309.44' 1; '13.67' 1; '950.89' 2; '26.07' 2; '143.16' 1; '66.42' 1; 'Provisional' 13 (the footer). Absences, case-insensitive on the same text: 'due to' 0, 'because' 0, 'reason' 0, 'Diwali' 0, 'festiv' 0; the November letter gives no reason for the fall. The council's own volume line names 'Worked Lab Grown diamonds' for carats and 'Polished Lab Grown Diamonds' for value; both are printed with the council's label. The April-to-October decline of 4.50% and the Diwali dates are copied from Carat Capital's 14 November page, which reported the council's October statement ('down 4.50% since April'; 'Diwali fell in October last year and in November this year'). Arithmetic, Carat Capital's: 735.36 / 919.74 = 79.95% of a year earlier, 20.05% below, the council's figure; 537.31 / 918.66 = 58.49%, 41.51% below.",
+   "prior": [
+    {
+     "date": "2026-11-14",
+     "slug": "india-cut-and-polished-exports-rise-10-5-percent-in-october",
+     "claim": "India's polished exports up 10.50% in October, down 4.50% since April"
+    },
+    {
+     "date": "2026-10-19",
+     "slug": "india-rough-imports-rise-in-carats",
+     "claim": "India's rough imports rise 65.65% in carats, 15.14% in value"
+    },
+    {
+     "date": "2026-09-20",
+     "slug": "polished-value-down-carats-up",
+     "claim": "India's polished exports fall 4.93% in value, rise 3.23% in carats"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Gem & Jewellery Export Promotion Council, 'Gem and Jewellery Exports-Imports Master Report for the Month of November 2026' (provisional, letter to the Department of Commerce dated 11 December 2026)",
+     "url": "https://www.gjepc.org/admin/StatisticsExport/379888866_Gem_and_Jewellery_Exports-Imports_--Master_Report_for_the_Month_of_November_2026_exp.pdf",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "The Gem & Jewellery Export Promotion Council, statistics page",
+     "url": "https://www.gjepc.org/statistics.php",
+     "published": "2026-12-15"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "india-cut-and-polished-exports-rise-10-5-percent-in-october",
+   "why": "The month before: October's polished exports rose 10.50%."
+  }
+ },
+ "gemfields-sells-94-percent-of-trade-select-carats-at-87-16-a-carat": {
+  "v": 3,
+  "kicker": "Coloured gemstones",
+  "figures": {
+   "asof": "Gemfields RNS, 14 December 2026 · auction held 2 to 11 December 2026",
+   "cells": [
+    {
+     "n": "$23.9m",
+     "dir": "up",
+     "label": "Auction revenue",
+     "q": "76 of 78 lots sold",
+     "src": 0
+    },
+    {
+     "n": "$87.16",
+     "dir": "up",
+     "label": "Average a carat",
+     "q": "$66.30 at July's first Trade Select",
+     "src": 0
+    },
+    {
+     "n": "273,947",
+     "dir": "flat",
+     "label": "Carats sold",
+     "q": "of 291,901 offered, 94%",
+     "src": 0
+    },
+    {
+     "n": "33%",
+     "dir": "down",
+     "label": "Less 2027 plant feed, about",
+     "q": "than previously projected, Gemfields says",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Higher average a carat.",
+   "text": "Gemfields' second Trade Select auction of mixed-quality ruby and sapphire raised $23.9m at an average $87.16 a carat. The first, in July, averaged $66.30."
+  },
+  "means": [
+   {
+    "who": "If you buy commercial ruby:",
+    "text": "the average carat cost 31.5% more than in July, on Carat Capital's division."
+   },
+   {
+    "who": "If you track Mozambique supply:",
+    "text": "Montepuez moves its second plant to day shifts only in 2027."
+   },
+   {
+    "who": "What this is not:",
+    "text": "an output forecast. The cut of about 33% is plant feed, not carats."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Gemfields' two Trade Select auctions",
+   "asof": "Gemfields RNS, 14 December 2026; July from Carat Capital's 20 July report",
+   "cols": [
+    "Measure",
+    "July 2026",
+    "December 2026"
+   ],
+   "rows": [
+    [
+     "Revenue",
+     "$23.1m",
+     "$23.9m"
+    ],
+    [
+     "Carats offered",
+     "374,008",
+     "291,901"
+    ],
+    [
+     "Carats sold",
+     "348,409",
+     "273,947"
+    ],
+    [
+     "Share of carats sold",
+     "93.2%",
+     "94%"
+    ],
+    [
+     "Average a carat",
+     "$66.30",
+     "$87.16"
+    ]
+   ],
+   "hi": 4,
+   "note": "<b>Source</b> Gemfields' 14 December RNS; July figures as reported by Carat Capital on 20 July. Gemfields does not compare the two sales.",
+   "plate": "CC/2026/410"
+  },
+  "sections": [
+   {
+    "h": "Second sale's average was higher.",
+    "p": [
+     {
+      "lead": "All but two lots.",
+      "text": "Gemfields sold 76 of the 78 lots offered between 2 and 11 December, after viewings in Bangkok and a sealed-bid online auction."
+     },
+     {
+      "lead": "94% of carats.",
+      "text": "Buyers took 273,947 of the 291,901 carats offered, the company says."
+     },
+     {
+      "lead": "Average up 31.5%.",
+      "text": "The $87.16 average compares with $66.30 at July's first Trade Select, 31.5% higher on Carat Capital's division."
+     },
+     {
+      "lead": "Year at $152m.",
+      "text": "The sale took Montepuez's 2026 auction revenue to $152m and the group's emerald and ruby total to $244m, Gemfields says. It calls that its second-highest year."
+     }
+    ]
+   },
+   {
+    "h": "About 33% less feed projected.",
+    "p": [
+     {
+      "lead": "Day shifts only.",
+      "text": "Montepuez will run its second processing plant, PP2, on day shifts only in 2027, to cut spending on costly yellow goods, Gemfields says."
+     },
+     {
+      "lead": "About 33% less projected.",
+      "text": "The mine will process circa 33% less feed in 2027 than previously projected. Gemfields says its forecasts allow for the offsetting effect of steadier expected grades."
+     },
+     {
+      "lead": "VAT still owed.",
+      "text": "Montepuez was owed $32.1m in historic VAT claims at 31 October and has received only $0.8m in refunds this year, the company says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "First quarter of 2027",
+    "what": "Final commissioning of PP2, Montepuez's second plant, Gemfields says. The test: whether the 2027 feed plan changes again."
+   }
+  ],
+  "depth": {
+   "reverse": "A third Trade Select with a stated grade mix would show whether $87.16 reflects a higher price or a different mix of qualities. Neither release sets out the mix by grade.",
+   "built": {
+    "title": "What Trade Select is",
+    "text": "Trade Select is Gemfields' auction of mixed-quality rough ruby, now with sapphire categories, run apart from its higher-quality ruby sales. Customers view the lots in Bangkok and bid in a sealed online auction."
+   },
+   "method": "Gemfields RNS on Investegate, door.py 06:01 EST 15 December 2026, 200, 88,041 bytes (the Bureau read 88,015 and the gems desk 88,013 at 03:2x and 04:3x; page furniture); text from the Bureau's tag-stripped save, 12,767 bytes. Greps: 'USD 23.9 million' 1; '76 of the 78' 1; '291,901' 1; '273,947' 1; '(94%)' 1; 'USD 87.16' 1; 'USD 152 million' 1; 'USD 244 million' 1; 'second-highest annual total' 1; 'circa 33% less feed' 1; 'day shifts only' 1; 'yellow goods' 2; 'USD 0.8 million' 1; 'USD 32.1 million' 1; '2 to 11 December 2026' 1; 'Bangkok' 1; 'sealed-bid' 1; 'first quarter of 2027' 1. The release does not compare this sale with the July one ('July' 1 hit, about production trends) and gives no 2027 carat or revenue figure ('carats' 2 hits, both auction lines). The July figures (348,409 of 374,008 carats, 93.2%, $23.1 million, $66.30) are copied from Carat Capital's 20 July page dek and body, which cited Mines to Market. Arithmetic, Carat Capital's: 87.16 / 66.30 = 1.3146, 31.5% higher; 23.9 / 23.1 = 1.035; 273,947 / 291,901 = 93.85%, the release's 94%; 23.9m / 273,947 = $87.24, 8 cents off the release's average, which is printed as the company's.",
+   "prior": [
+    {
+     "date": "2026-07-20",
+     "slug": "sixty-six-dollars-a-carat",
+     "claim": "Sixty-six dollars a carat: Gemfields invents the ruby middle market"
+    },
+    {
+     "date": "2026-10-20",
+     "slug": "gemfields-ruby-auction-raises-fifty-two-million",
+     "claim": "Gemfields ruby auction raises $52.0m at $564.54 a carat"
+    },
+    {
+     "date": "2026-12-05",
+     "slug": "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat",
+     "claim": "Gemfields sells all 45 emerald lots at an average $160.47 a carat"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Gemfields Group Limited, 'Auction Results - Trade Select Ruby Auction and MRM Update' (RNS, 14 December 2026)",
+     "url": "https://www.investegate.co.uk/announcement/rns/gemfields-group-limited--gem/trade-select-ruby-auction-and-mrm-update/9922649",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "Mines to Market, 'Gemfields announces the results of an auction of mixed-quality rough ruby' (July 2026, the first Trade Select)",
+     "url": "https://minestomarket.news/gemfields-announces-the-results-of-an-auction-of-mixed-quality-rough-ruby/",
+     "published": "2026-07-20"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "gemfields-ruby-auction-raises-fifty-two-million",
+   "why": "Gemfields' October ruby auction, a different format: $52.0m at $564.54 a carat."
+  }
+ },
+ "reserve-bank-of-australia-sells-about-36-of-its-80-tonnes-of-gold": {
+  "v": 3,
+  "kicker": "Central banks",
+  "figures": {
+   "asof": "RBA speech by Christopher Kent, Sydney, 15 December 2026 · no US dollar total given",
+   "cells": [
+    {
+     "n": "36 tonnes",
+     "dir": "down",
+     "label": "Gold sold, about",
+     "q": "a little under half of 80 tonnes",
+     "src": 0
+    },
+    {
+     "n": "US$4,140",
+     "dir": "flat",
+     "label": "Average price an ounce",
+     "q": "sold from late September",
+     "src": 0
+    },
+    {
+     "n": "A$7.2bn",
+     "dir": "flat",
+     "label": "Proceeds, about",
+     "q": "kept as foreign currency",
+     "src": 0
+    },
+    {
+     "n": "10%",
+     "dir": "flat",
+     "label": "Gold's new benchmark share",
+     "q": "of the unhedged portfolio",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Just under half sold.",
+   "text": "The Reserve Bank of Australia sold around 36 tonnes of gold, a little under half its holdings, Assistant Governor Christopher Kent said on 15 December. It had held 80 tonnes since 1997."
+  },
+  "means": [
+   {
+    "who": "If you trade bullion:",
+    "text": "the bank will now buy and sell gold to hold it near 10% of its unhedged portfolio."
+   },
+   {
+    "who": "If you hold gold:",
+    "text": "the sales' average was US$4,140 an ounce, above the 15 December tape."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a call on price, Kent said. The speech names no buyer."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What the Reserve Bank of Australia did",
+   "asof": "RBA speech, 15 December 2026; tables dated 31 July 2026",
+   "cols": [
+    "Item",
+    "Figure",
+    "When"
+   ],
+   "rows": [
+    [
+     "Gold held",
+     "80 tonnes",
+     "constant since 1997"
+    ],
+    [
+     "Gold sold",
+     "around 36 tonnes, a little under half",
+     "late September to before mid-November"
+    ],
+    [
+     "Average sale price",
+     "US$4,140 an ounce",
+     "deliveries in early December"
+    ],
+    [
+     "Proceeds",
+     "about A$7.2bn, kept as foreign currency",
+     "December"
+    ],
+    [
+     "Gold's benchmark share",
+     "10% of the unhedged portfolio",
+     "new"
+    ],
+    [
+     "Canadian dollar's benchmark share",
+     "5.0% to 0.0%",
+     "new"
+    ],
+    [
+     "Foreign currency liquidity, with gold",
+     "A$93.5bn to A$97.9bn",
+     "31 July to 30 November"
+    ]
+   ],
+   "hi": 1,
+   "note": "<b>Source</b> Reserve Bank of Australia, speech by Christopher Kent. The bank gives no US dollar total and names no buyer.",
+   "plate": "CC/2026/411"
+  },
+  "sections": [
+   {
+    "h": "Sold before November's swings.",
+    "p": [
+     {
+      "lead": "Sales from September.",
+      "text": "The bank sold from late September, Kent said, and finished before the rise in market volatility in mid-November. Deliveries took place in early December."
+     },
+     {
+      "lead": "Average above the tape.",
+      "text": "The average sale price was US$4,140 an ounce. The tape's 05:00 ET gold bid on 15 December, $3,703.50, sits 10.5% below it, on Carat Capital's division."
+     },
+     {
+      "lead": "Liquidity, Kent said.",
+      "text": "Kent said the bank sold to keep reserves liquid and diversified, after higher prices had raised gold's share of the portfolio and its market risk."
+     }
+    ]
+   },
+   {
+    "h": "Gold: 10% of unhedged reserves.",
+    "p": [
+     {
+      "lead": "10% of unhedged portfolio.",
+      "text": "Gold now has a 10% share in the benchmark for the unhedged reserves and will be rebalanced like a currency. Large price moves may prompt sales or purchases, Kent said."
+     },
+     {
+      "lead": "Canadian dollars sold.",
+      "text": "The bank also cut the Canadian dollar's benchmark share to zero from 5.0%. Proceeds of both sales went to its other currencies, the US dollar the largest."
+     },
+     {
+      "lead": "Reserves at A$97.9bn.",
+      "text": "Foreign currency liquidity, gold included, was A$97.9bn at 30 November, against A$93.5bn at 31 July, the speech shows."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Monthly reserve data, date not given",
+    "what": "The RBA's official reserve assets figures. The test: whether gold's value stays near 10% of the unhedged portfolio."
+   }
+  ],
+  "depth": {
+   "reverse": "A named buyer, or a US dollar total from the bank, would show where the gold went and what it fetched in dollars. The speech gives neither.",
+   "built": {
+    "title": "How the bank held its gold",
+    "text": "At 31 July the RBA held A$14.7bn of gold in an unhedged position of A$69.9bn in foreign currency and gold, the speech's first table shows. Until this change, gold sat outside the benchmark and was not rebalanced when prices moved."
+   },
+   "method": "RBA speech page, door.py 06:01 EST 15 December 2026, 200, 66,911 bytes, byte-identical (cmp) to the Bureau's save; text 25,521 bytes. Greps: 'around 36 tonnes' 2; 'a little under half' 1; 'US$4,140/oz' 1; 'A$7.2 billion' 1 and '$7.2 billion worth of gold' 1; 'constant at 80 tonnes' 1; '10 per cent' 4; 'late September' 1; 'earlier this month' 1; 'mid-November' 1; '97.9 billion' 1; Table 1 at 31 July: Gold 14.7, Unhedged position (FX + Gold) 69.9, Foreign currency liquidity (FX + Gold) 93.5; Table 3: CAD 5.0 previous, 0.0 current, Gold 10.0. Absence: 'buyer' 0, 'purchaser' 0, 'who bought' 0; the one 'counterparty' hit is about gold's credit risk. The speech names no buyer. No US dollar total is printed: the bank gives none, and 36 tonnes at 32,150.7 ounces a tonne and US$4,140 gives about US$4.79bn on an 'around' figure, which this page does not print. The gold bid is the paper's 05:00 ET tape mark for 15 December, $3,703.50 (Kitco bid, board stamp 04:59 EST). Arithmetic, Carat Capital's: 3,703.50 / 4,140 = 89.46%, 10.5% below the bank's average; 36 / 80 = 45%, the speech's 'a little under half'.",
+   "prior": [
+    {
+     "date": "2026-11-03",
+     "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
+     "claim": "Central banks buy 321.2t of gold in Q3; jewellery down 17% on year"
+    },
+    {
+     "date": "2026-11-07",
+     "slug": "china-gold-reserves-rise-830000-ounces-in-october",
+     "claim": "China's gold reserves rise 830,000 oz in October, a 24th month"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Reserve Bank of Australia, Christopher Kent, Assistant Governor (Financial Markets), 'Managing Australia's Official Reserve Assets' (speech, Sydney, 15 December 2026)",
+     "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+     "published": "2026-12-15"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
+   "why": "What central banks bought in the third quarter, per the World Gold Council."
   }
  }
 }
