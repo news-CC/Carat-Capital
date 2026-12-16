@@ -1,31 +1,30 @@
 {
- "date_line": "Sunday, October 18, 2026 | Vol. I - No. 090",
- "edition": "Vol. I - No. 124",
+ "edition": "Vol. I - No. 125",
  "items": [
   {
-   "slug": "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november",
+   "slug": "china-sets-one-5-percent-jewellery-tax-rate-collected-at-retail",
+   "desk": "Retail & Tech",
+   "title": "China sets one 5% jewellery tax rate, collected at retail"
+  },
+  {
+   "slug": "india-says-us-trade-deal-gives-diamonds-preferential-access",
    "desk": "Diamonds",
-   "title": "India's gross cut diamond exports fall 20.05% to $735.36m in November"
+   "title": "India says US trade deal gives diamonds preferential access"
   },
   {
-   "slug": "gemfields-sells-94-percent-of-trade-select-carats-at-87-16-a-carat",
-   "desk": "Gemstones",
-   "title": "Gemfields sells 94% of Trade Select carats at $87.16 a carat"
-  },
-  {
-   "slug": "reserve-bank-of-australia-sells-about-36-of-its-80-tonnes-of-gold",
-   "desk": "Gold & Metals",
-   "title": "Reserve Bank of Australia sells about 36 tonnes, under half its gold"
+   "slug": "sothebys-new-york-watch-sale-makes-33-5m-95-percent-of-lots-sold",
+   "desk": "Watches",
+   "title": "Sotheby's New York watch sale makes $33.5m, 95% of lots sold"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-15T09:58:59Z, tape's 05:00 ET opening mark 15 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-16T09:58:56Z, tape's 05:00 ET opening mark 16 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,703.50",
-   "chg": "+0.3795% vs 14 Dec mark",
-   "dir": "up",
+   "px": "3,660.00",
+   "chg": "-1.1746% vs 15 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -42,8 +41,8 @@
   {
    "name": "Natural 1ct (RAPI proxy)",
    "code": "NAT1",
-   "px": "3,915.00",
-   "chg": "−5.1% YTD",
+   "px": "",
+   "chg": "",
    "dir": "down",
    "pts": [
     13,
@@ -61,7 +60,7 @@
   {
    "name": "Lab-grown 1ct reference",
    "code": "LGD1",
-   "px": "475.00",
+   "px": "",
    "chg": "",
    "dir": "flat",
    "pts": [
@@ -80,9 +79,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,308.00",
-   "chg": "+2.1875% vs 14 Dec mark",
-   "dir": "up",
+   "px": "1,278.00",
+   "chg": "-2.2936% vs 15 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -99,9 +98,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.754",
-   "chg": "+0.1499% vs 14 Dec mark",
-   "dir": "up",
+   "px": "41.87",
+   "chg": "-2.0676% vs 15 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -116,7 +115,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-15",
+ "editionDate": "2026-12-16",
  "printed": {
   "editionDate": "2026-12-15",
   "clock": "06:10 EST",

@@ -115503,7 +115503,7 @@
     "title": "How a price-over-estimate multiple reads",
     "text": "A high estimate is the house's public ceiling on what it expects, set by its specialists before the room bids. Dividing the hammer-inclusive sale price by that ceiling gives a single number: above 1 the room outbid the house, below 1 it did not. The multiple is most informative at the small end, where a modest band leaves room for a result many times it, and least informative at the top, where a wide band absorbs almost any outcome. A ratio of 9.29 on an HK$850,000 band and a ratio of 0.64 on an HK$20 million band can sit in the same sale without contradicting each other."
    },
-   "method": "Rapaport's report of 17 September 2026 is the source for the total, the lot descriptions, the estimates and the prices. Its own attribution for the top lot is the Sotheby's website. Sotheby's own High Jewelry results page was fetched directly for a second reading and returned 860,277 bytes of served HTML carrying no sale total, no lot price and no occurrence of the word Mauboussin; the figures are rendered by script after load, so this page is single-sourced on Rapaport and says so. The lot pairing was taken from the article's markup, not its flattened text: each block runs estimate, then sale price, then description, and two separate lots sold at HK$12.8 million, so a text-order read can attach the wrong band to the wrong stone. The last column of Table I is Carat Capital's own division, printed beside the figures it comes from. ARCHIVE: Sotheby's Hong Kong High Jewelry sale - ours of 2026-09-06 covers the PREVIEW period, the published estimates before the sale, and names the HK$20 million earrings, the 5.06 and 6.05 carat rings and the Mauboussin necklace; this item covers the RESULT period, the session of 17 September and its prices. DIFFERENT PERIOD, so ADVANCED, not a repeat. Searches for 267.5, Mauboussin, tutti frutti and Paraiba were each opened and read rather than counted.",
+   "method": "Rapaport's report of 17 September 2026 is the source for the total, the lot descriptions, the estimates and the prices. Its own attribution for the top lot is the Sotheby's website. Sotheby's own High Jewelry results page was fetched directly for a second reading and returned 860,277 bytes of served HTML carrying no sale total, no lot price and no occurrence of the word Mauboussin; the figures are rendered by script after load, so this page is single-sourced on Rapaport and says so. The lot pairing was taken from the article's markup, not its flattened text: each block runs estimate, then sale price, then description, and two separate lots sold at HK$12.8 million, so a text-order read can attach the wrong band to the wrong stone. The last column of Table I is Carat Capital's own division, printed beside the figures it comes from. Carat Capital's 6 September page covered the sale's published estimates; this page covers the 17 September results.",
    "prior": [
     {
      "date": "2026-09-06",
@@ -115904,7 +115904,7 @@
     "title": "How a Phillips estimate is read",
     "text": "Phillips publishes a band, a low and a high, for most lots, and a floor (\"in excess of\") for a few. Estimates exclude buyer's premium; the Sold For price includes it. Rapaport's 16 September report gave the upper figures, which is why this page first printed four of five lots as upper only."
    },
-   "method": "Rapaport's report of 16 September 2026 is the source for the lots, the estimates and the dates, and it attributes them to Phillips' own announcement of Tuesday 15 September. The dollar figures are Rapaport's conversion and are printed at its own precision rather than recomputed at a rate this desk cannot date. The $96.3 million comparison for the previous Geneva sale comes from this paper's own coverage of 9 July 2026 and is linked where it is used. ARCHIVE: Phillips Geneva Watch Auction - ours of 2026-07-09 covers the SPRING 2026 season, including Geneva Watch Auction XXIII in May at $96.3 million; this item covers the AUTUMN 2026 season and the separate XXIV sale of 7 and 8 November. DIFFERENT SALE AND DIFFERENT PERIOD, so NEW. Three archive hits for the phrase Geneva Watch Auction were opened and read rather than counted; the third, of 19 July 2026, concerns the F.P. Journe Resonance serial 022, which Phillips offered as lot 125 of this same XXIV sale. Re-read 8 November 2026: Phillips' sale page for Geneva Watch Auction XXIV (2,487,676 bytes, 04:5x EST) and the lot pages for lots 95, 20, 129, 7 and 161. House tiles, verbatim: lot 95 'Ref. 1436 | Estimate | CHF2,000,000–4,000,000'; lot 20 'Cosmograph Daytona \"John Player Special\" | CHF800,000–1,600,000', described on its lot page as 14K yellow gold with a black \"Paul Newman John Player Special\" dial; lot 129 '\"Time Capsule Stelline\" | In Excess of CHF600,000', circa 1952; lot 7 'Chronomètre à Resonance \"Régence\" | In Excess of CHF1,000,000', with a 'hand engraved shiny pink gold dial'; lot 161 'Chronomètre à Resonance \"Tokyo Boutique\" | CHF400,000–800,000', 2007. The matching of Rapaport's five descriptions to these lot numbers is Carat Capital's, by maker, model, metal, dial and year. Where Rapaport and the house differ (lots 129 and 7), both are printed and labelled.",
+   "method": "Rapaport's report of 16 September 2026 is the source for the lots, the estimates and the dates, and it attributes them to Phillips' own announcement of Tuesday 15 September. The dollar figures are Rapaport's conversion and are printed at its own precision rather than recomputed at a rate this desk cannot date. The $96.3 million comparison for the previous Geneva sale comes from this paper's own coverage of 9 July 2026 and is linked where it is used. Carat Capital's 9 July page covered the spring season, including Geneva Watch Auction XXIII in May at $96.3 million; this page covers the separate XXIV sale of 7 and 8 November. Re-read 8 November 2026: Phillips' sale page for Geneva Watch Auction XXIV (2,487,676 bytes, 04:5x EST) and the lot pages for lots 95, 20, 129, 7 and 161. House tiles, verbatim: lot 95 'Ref. 1436 | Estimate | CHF2,000,000–4,000,000'; lot 20 'Cosmograph Daytona \"John Player Special\" | CHF800,000–1,600,000', described on its lot page as 14K yellow gold with a black \"Paul Newman John Player Special\" dial; lot 129 '\"Time Capsule Stelline\" | In Excess of CHF600,000', circa 1952; lot 7 'Chronomètre à Resonance \"Régence\" | In Excess of CHF1,000,000', with a 'hand engraved shiny pink gold dial'; lot 161 'Chronomètre à Resonance \"Tokyo Boutique\" | CHF400,000–800,000', 2007. The matching of Rapaport's five descriptions to these lot numbers is Carat Capital's, by maker, model, metal, dial and year. Where Rapaport and the house differ (lots 129 and 7), both are printed and labelled.",
    "prior": [
     {
      "date": "2026-07-09",
@@ -116097,7 +116097,7 @@
     "title": "Why doors and dollars are different counts",
     "text": "A door is one selling location. A dollar share is revenue. The two diverge whenever a category's average ticket differs from the market it sits inside, which is why a jewellery store with one location can carry the revenue of several general-merchandise doors. The useful version of this comparison names its universe: all US retail doors, all doors selling jewellery, or a panel of them. Without that, a gap between 26% and 48% is a direction and not a measurement, and it cannot be compared with any other year's figure."
    },
-   "method": "Rapaport's report of 17 September 2026, filed from the conference by Jennifer Heebner, is the source for every figure here. Its own automated summary block heads the article as the 2024 Conclave; the reported body says the seminar series ran from 14 to 18 September in Orlando and names this year's award and speakers, so the body is used and the summary is disregarded. The two Stuller shares are printed as Dupuy said them, with the source's own hedge on the second one kept: 26% of national doors, about 48% of the dollars. Neither figure carries a period or a denominator in the report and neither is recomputed here. The Deloitte forecast in Table I and in what to watch is a separate Rapaport item of 16 September 2026 and carries no jewellery-specific breakout, which is stated where it is used. ARCHIVE: AGS Conclave - zero hits across the 389-article archive for Conclave, AirTag and Stuller, each searched separately; no prior period of this event exists in the record, so NEW rather than advanced.",
+   "method": "Rapaport's report of 17 September 2026, filed from the conference by Jennifer Heebner, is the source for every figure here. Its own automated summary block heads the article as the 2024 Conclave; the reported body says the seminar series ran from 14 to 18 September in Orlando and names this year's award and speakers, so the body is used and the summary is disregarded. The two Stuller shares are printed as Dupuy said them, with the source's own hedge on the second one kept: 26% of national doors, about 48% of the dollars. Neither figure carries a period or a denominator in the report and neither is recomputed here. The Deloitte forecast in Table I and in what to watch is a separate Rapaport item of 16 September 2026 and carries no jewellery-specific breakout, which is stated where it is used.",
    "prior": [
     {
      "date": "2026-09-17",
@@ -116285,7 +116285,7 @@
     "title": "What a pavilion figure is and is not",
     "text": "A national pavilion is floor space a trade council buys in bulk and allots to member exporters, usually at a subsidy. Its two published numbers, companies and square metres, measure the council's commitment and the average stand size, which is a real signal about who is being sent: 13.8 square metres is a two-table booth for showing parcels, not a brand installation. What it cannot measure is demand. Attendance, order value and repeat buyers are counted afterwards if they are counted at all, and no fair organiser is obliged to publish any of them."
    },
-   "method": "GJEPC's own news page was fetched directly on 18 September 2026 and returned 32,796 bytes; the sentence carrying both figures reads that the India Pavilion features 89 Indian companies across 1,228 sq. m. of exhibition space. The 14 and 16 September opening dates, the 44 exhibiting countries and the 141 expected visitor countries are in the same release. The page is dated 17 September 2026 and its event dates agree with its page date, so no dateline gap arises. The 13.8 square metre average is Carat Capital's division and is labelled as such in the key figures and in Table I. ARCHIVE: Jewellery & Gem World Hong Kong and the India Pavilion - zero hits across the 389-article archive for Jewellery & Gem World, AsiaWorld and 1,228, each searched separately and each returning either nothing or coincidental numeric matches that were opened and read. No prior period of this fair exists in the record, so NEW. The Western trade press carried no version of this pavilion figure at the time of writing, which is a lead rather than an exclusive and is claimed as nothing more.",
+   "method": "GJEPC's own news page was fetched directly on 18 September 2026 and returned 32,796 bytes; the sentence carrying both figures reads that the India Pavilion features 89 Indian companies across 1,228 sq. m. of exhibition space. The 14 and 16 September opening dates, the 44 exhibiting countries and the 141 expected visitor countries are in the same release. The page is dated 17 September 2026 and its event dates agree with its page date, so no dateline gap arises. The 13.8 square metre average is Carat Capital's division and is labelled as such in the key figures and in Table I.",
    "prior": [
     {
      "date": "2026-09-15",
@@ -117067,7 +117067,7 @@
     "title": "How Botswana and De Beers are joined",
     "text": "Two links exist and they are separate. The government holds 15% of De Beers itself, alongside Anglo American's 85%. It also holds half of Debswana, the mining joint venture that digs the country's stones, with De Beers holding the other half. A change in the first does not automatically change the second, which is why an ownership question and a sales agreement are argued about separately in Gaborone."
    },
-   "method": "JCK's report of 18 September 2026 was read from the publisher's own feed. It carries the event dateline inside its text, 17 September at Chatham House, separately from its own publication date, so the two are not conflated here: the article is dated to the remarks. The 85% and 15% holdings, the Boko position and the Bloomberg line about Botswana settling for a larger stake are JCK's; the count of six growth sectors is Carat Capital's, taken from Gaolathe's own list and labelled as such. The quotation is nine words and attributed. No valuation or bid is printed because none was given. This item is single-sourced on JCK and says so. ARCHIVE: Ndaba Gaolathe - ours: no prior period, zero hits for Gaolathe across the archive. Botswana returned 28 hits, each opened rather than counted; they cover the Anglo sale process and the Debswana relationship, and none reports this appearance or this argument. NEW ENTITY AND NEW EVENT, so NEW.",
+   "method": "JCK's report of 18 September 2026 was read from the publisher's own feed. It carries the event dateline inside its text, 17 September at Chatham House, separately from its own publication date, so the two are not conflated here: the article is dated to the remarks. The 85% and 15% holdings, the Boko position and the Bloomberg line about Botswana settling for a larger stake are JCK's; the count of six growth sectors is Carat Capital's, taken from Gaolathe's own list and labelled as such. The quotation is nine words and attributed. No valuation or bid is printed because none was given. This item is single-sourced on JCK and says so.",
    "prior": [
     {
      "date": "2026-07-26",
@@ -117289,7 +117289,7 @@
     "title": "What an exhibitor announcement commits to",
     "text": "A salon announces exhibitors in tranches, usually from the previous summer, because stand allocation and floor plans are agreed brand by brand. An announced brand has a contract and a stand, not necessarily a launch. The count that matters commercially is stands, not names, and it is rarely published: a single group can hold one large stand for several maisons, so a roster of names and a floor plan are different documents."
    },
-   "method": "The organiser's own site was read on 19 September 2026 and is the source for the thirteen new brands, the nine names announced on 18 September, the four dated to June 2026 and the 5 to 11 April 2027 dates. Time and Tide's write-up of the same announcement was read as an independent second reading and carries the identical nine names. No total roster figure is printed: Worn & Wound reports 75 brands for 2027 and the organiser's announcement carries no total, and a count this paper cannot settle between two outside sources is disclosed rather than chosen. The seven-of-nine independents figure is Carat Capital's classification of the named brands and is stated as such in the text. ARCHIVE: Watches and Wonders 2027 - ours of 2026-07-17, chronomat-on-a-diet, covers BREITLING'S OWN 2027 DEBUT as a footnote to a product story; this item covers the 18 SEPTEMBER 2026 ROSTER ANNOUNCEMENT of nine further brands and a thirteen-brand total. SAME SUBJECT, DIFFERENT DOCUMENT AND DIFFERENT PERIOD, so ADVANCED, not a repeat. The Bureau slate dated our prior coverage to 4 August; articles.json dates it 17 July 2026, and the earlier date is the one used here.",
+   "method": "The organiser's own site was read on 19 September 2026 and is the source for the thirteen new brands, the nine names announced on 18 September, the four dated to June 2026 and the 5 to 11 April 2027 dates. Time and Tide's write-up of the same announcement was read as an independent second reading and carries the identical nine names. No total roster figure is printed: Worn & Wound reports 75 brands for 2027 and the organiser's announcement carries no total, and a count this paper cannot settle between two outside sources is disclosed rather than chosen. The seven-of-nine independents figure is Carat Capital's classification of the named brands and is stated as such in the text. Carat Capital's 17 July page noted Breitling's own 2027 debut; this page covers the 18 September roster of nine further brands.",
    "prior": [
     {
      "date": "2026-07-17",
@@ -120850,7 +120850,7 @@
       "text": "LBMA's newest published fixes are all dated 23 September: gold $4,284.45, silver $65.185. No 24 September fix exists yet."
      },
      {
-      "lead": "Platinum fell most there.",
+      "lead": "Platinum and palladium fell.",
       "text": "London's platinum PM fix dropped to $1,768.10 from $1,814.10. Palladium's PM fix fell 3.45%, the largest of the four London moves."
      }
     ]
@@ -120934,7 +120934,9 @@
      "published": "2026-09-23"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 16 December 2026: a lead-in said platinum 'fell most' in London. The paragraph beneath it gives palladium's 3.45% as the largest of the four London moves; platinum's fix fell $46.00, 2.54% on Carat Capital's division of 46.00 by 1,814.10. The lead-in now reads 'Platinum and palladium fell.' Found by Carat Capital's own search of its pages for sub-heads and lead-ins of this shape. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "twenty-eight-eighty-off-gold",
@@ -165192,7 +165194,7 @@
   },
   "sections": [
    {
-    "h": "Gross rough buying fell hardest.",
+    "h": "Gross imports fell, rough and polished.",
     "p": [
      {
       "lead": "Gross rough down 41.51%.",
@@ -165288,7 +165290,9 @@
      "published": "2026-12-15"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 16 December 2026: a sub-head said 'Gross rough buying fell hardest.' The page's own table shows gross cut and polished imports fell further by value, 45.12% against rough's 41.51%. The sub-head now reads 'Gross imports fell, rough and polished.' Raised by Carat Capital's Standards desk on 15 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "india-cut-and-polished-exports-rise-10-5-percent-in-october",
@@ -165338,7 +165342,7 @@
   "means": [
    {
     "who": "If you buy commercial ruby:",
-    "text": "the average carat cost 31.5% more than in July, on Carat Capital's division."
+    "text": "the average per carat was 31.5% above July's, on Carat Capital's division; neither sale's grade mix is given."
    },
    {
     "who": "If you track Mozambique supply:",
@@ -165471,7 +165475,9 @@
      "published": "2026-07-20"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Clarified, 16 December 2026: What it means said the average carat 'cost 31.5% more than in July'. The 31.5% compares two auction averages whose grade mix neither release gives; the line now says the average per carat was 31.5% above July's and that the mix is not given. Raised by Carat Capital's Standards desk on 15 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "gemfields-ruby-auction-raises-fifty-two-million",
@@ -165555,7 +165561,7 @@
     [
      "Average sale price",
      "US$4,140 an ounce",
-     "deliveries in early December"
+     "deliveries earlier in December"
     ],
     [
      "Proceeds",
@@ -165588,7 +165594,7 @@
     "p": [
      {
       "lead": "Sales from September.",
-      "text": "The bank sold from late September, Kent said, and finished before the rise in market volatility in mid-November. Deliveries took place in early December."
+      "text": "The bank sold from late September, Kent said, and finished before the rise in market volatility in mid-November. Deliveries occurred earlier in December, before the speech."
      },
      {
       "lead": "Average above the tape.",
@@ -165630,7 +165636,7 @@
     "title": "How the bank held its gold",
     "text": "At 31 July the RBA held A$14.7bn of gold in an unhedged position of A$69.9bn in foreign currency and gold, the speech's first table shows. Until this change, gold sat outside the benchmark and was not rebalanced when prices moved."
    },
-   "method": "RBA speech page, door.py 06:01 EST 15 December 2026, 200, 66,911 bytes, byte-identical (cmp) to the Bureau's save; text 25,521 bytes. Greps: 'around 36 tonnes' 2; 'a little under half' 1; 'US$4,140/oz' 1; 'A$7.2 billion' 1 and '$7.2 billion worth of gold' 1; 'constant at 80 tonnes' 1; '10 per cent' 4; 'late September' 1; 'earlier this month' 1; 'mid-November' 1; '97.9 billion' 1; Table 1 at 31 July: Gold 14.7, Unhedged position (FX + Gold) 69.9, Foreign currency liquidity (FX + Gold) 93.5; Table 3: CAD 5.0 previous, 0.0 current, Gold 10.0. Absence: 'buyer' 0, 'purchaser' 0, 'who bought' 0; the one 'counterparty' hit is about gold's credit risk. The speech names no buyer. No US dollar total is printed: the bank gives none, and 36 tonnes at 32,150.7 ounces a tonne and US$4,140 gives about US$4.79bn on an 'around' figure, which this page does not print. The gold bid is the paper's 05:00 ET tape mark for 15 December, $3,703.50 (Kitco bid, board stamp 04:59 EST). Arithmetic, Carat Capital's: 3,703.50 / 4,140 = 89.46%, 10.5% below the bank's average; 36 / 80 = 45%, the speech's 'a little under half'.",
+   "method": "RBA speech page, door.py 06:01 EST 15 December 2026, 200, 66,911 bytes, byte-identical (cmp) to the Bureau's save; text 25,521 bytes. Greps: 'around 36 tonnes' 2; 'a little under half' 1; 'US$4,140/oz' 1; 'A$7.2 billion' 1 and '$7.2 billion worth of gold' 1; 'constant at 80 tonnes' 1; '10 per cent' 4; 'late September' 1; 'earlier this month' 1; 'mid-November' 1; '97.9 billion' 1; Table 1 at 31 July: Gold 14.7, Unhedged position (FX + Gold) 69.9, Foreign currency liquidity (FX + Gold) 93.5; Table 3: CAD 5.0 previous, 0.0 current, Gold 10.0. Absence: 'buyer' 0, 'purchaser' 0, 'who bought' 0; the one 'counterparty' hit is about gold's credit risk. The speech names no buyer. The bank gives no US dollar total, and none is computed here from 'around 36 tonnes'. The gold bid is the paper's 05:00 ET tape mark for 15 December, $3,703.50 (Kitco bid, board stamp 04:59 EST). Arithmetic, Carat Capital's: 3,703.50 / 4,140 = 89.46%, 10.5% below the bank's average; 36 / 80 = 45%, the speech's 'a little under half'.",
    "prior": [
     {
      "date": "2026-11-03",
@@ -165650,11 +165656,585 @@
      "published": "2026-12-15"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 16 December 2026: Method said the page printed no US dollar total, then printed one, computed by Carat Capital from the bank's 'around 36 tonnes'. That total is removed; the bank gives none. The dek, a paragraph and the table said deliveries were in 'early December'; the 15 December speech says 'earlier this month', and they now say earlier in December. Raised by Carat Capital's Standards desk on 15 December 2026. What was right as published: every figure the bank gave."
+   ]
   },
   "next": {
    "slug": "central-banks-buy-321-tonnes-of-gold-in-q3",
    "why": "What central banks bought in the third quarter, per the World Gold Council."
+  }
+ },
+ "china-sets-one-5-percent-jewellery-tax-rate-collected-at-retail": {
+  "v": 3,
+  "kicker": "China tax rules",
+  "figures": {
+   "asof": "Announcement 2026 No. 31, Ministry of Finance, Customs and State Taxation Administration · signed 13 December, published 14 December 2026",
+   "cells": [
+    {
+     "n": "5%",
+     "dir": "flat",
+     "label": "Single rate",
+     "q": "all precious jewellery, at retail",
+     "src": 0
+    },
+    {
+     "n": "10% to 5%",
+     "dir": "down",
+     "label": "Other gems and jewellery",
+     "q": "moves from the factory or import gate",
+     "src": 0
+    },
+    {
+     "n": "1 Jan 2027",
+     "dir": "flat",
+     "label": "In force",
+     "q": "signed 13 December 2026",
+     "src": 0
+    },
+    {
+     "n": "1 Mar 2027",
+     "dir": "flat",
+     "label": "Full cut-over",
+     "q": "stock taxed before 2027 exempt to 28 February",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "One rate, at the counter.",
+   "text": "From 1 January 2027, China collects consumption tax on all precious jewellery and gemstones at retail, at one 5% rate. Other precious jewellery and gemstones, taxed at 10% at the factory or import gate, move to 5%."
+  },
+  "means": [
+   {
+    "who": "If you sell gold or diamond jewellery in China:",
+    "text": "the rate stays 5% at the counter, the ministries say."
+   },
+   {
+    "who": "If you ship rubies, emeralds or jadeite to China:",
+    "text": "the 10% import levy ends on 1 January, and retailers pay 5%."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a tax cut for gold or diamonds, or a measured fall in shelf prices."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "China's consumption tax on jewellery, before and after 1 January 2027",
+   "asof": "Announcement 2026 No. 31, its Annexes 1 and 2, and the ministries' questions and answers, 14 December 2026",
+   "cols": [
+    "Item",
+    "Before 2027",
+    "From 1 January 2027"
+   ],
+   "rows": [
+    [
+     "Gold, silver and platinum jewellery",
+     "5% at retail",
+     "5% at retail"
+    ],
+    [
+     "Diamonds and diamond jewellery",
+     "5% at retail",
+     "5% at retail"
+    ],
+    [
+     "Other precious jewellery and gemstones",
+     "10% at production or import",
+     "5% at retail"
+    ],
+    [
+     "Cultured pearls, imported",
+     "taxed at import",
+     "import levy cancelled"
+    ],
+    [
+     "Synthetic stones and glass imitations",
+     "taxed",
+     "no longer taxed"
+    ],
+    [
+     "Second-hand pieces, not reworked",
+     "not stated",
+     "not taxed"
+    ]
+   ],
+   "hi": 2,
+   "note": "<b>Source</b> Announcement No. 31 sets the rate and the stage; Annex 2 lists the import lines whose levy is cancelled; the questions and answers give the earlier rates. Translations are Carat Capital's.",
+   "plate": "CC/2026/412"
+  },
+  "sections": [
+   {
+    "h": "The counter collects from January.",
+    "p": [
+     {
+      "lead": "Sales to consumers count.",
+      "text": "A sale counts as retail when the buyer is not itself a jewellery business, says Announcement No. 31, signed 13 December. A shop selling stock to another shop for resale pays nothing at that step."
+     },
+     {
+      "lead": "Pre-2027 stock: two months.",
+      "text": "Until 28 February 2027, retailers pay no tax on other precious jewellery and gemstones already taxed at the factory or import gate. From 1 March 2027, every retail sale pays the new rate."
+     },
+     {
+      "lead": "Second-hand pieces exempt.",
+      "text": "Second-hand jewellery and gemstones resold without substantial reworking are not taxed. Exports stay exempt."
+     }
+    ]
+   },
+   {
+    "h": "Pearls and synthetics leave the tax.",
+    "p": [
+     {
+      "lead": "Scope includes natural stones.",
+      "text": "The scope note covers gold, silver and platinum jewellery and natural gems, from diamond and corundum to jadeite, natural pearl and amber."
+     },
+     {
+      "lead": "Import levy cancelled.",
+      "text": "Customs' table cancels the import levy on cultured pearls and on synthetic or reconstructed stones. Synthetic gemstones and glass imitations are no longer taxed as luxury goods, the ministries say."
+     }
+    ]
+   },
+   {
+    "h": "Revenue stays central for now.",
+    "p": [
+     {
+      "lead": "Burden broadly unchanged.",
+      "text": "Across the items changed, rates are broadly the same and the effect on the industry's tax burden is small, the ministries say. They warn businesses not to use the change to raise prices."
+     },
+     {
+      "lead": "Central revenue first.",
+      "text": "The tax stays central government revenue at first. Passing it to local governments will be studied once collection data settle, the ministries say."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "1 January 2027",
+    "what": "Announcement No. 31 takes effect. The test: whether January price lists for coloured stones and jadeite move."
+   },
+   {
+    "when": "28 February 2027",
+    "what": "The transition for stock taxed before 2027 ends. The test: whether listed chains name the change in their next results."
+   }
+  ],
+  "depth": {
+   "reverse": "A further notice changing the 5% rate, or listed chains reporting a larger tax line after 1 March 2027, would change this reading. The 'small' effect is the ministries' own view, not a measured one.",
+   "built": {
+    "title": "How the consumption tax is collected",
+    "text": "China levies consumption tax on 15 categories, from tobacco and alcohol to cars, the ministries say, most at production or import. Gold, silver, platinum and diamond jewellery were already taxed at retail. The announcement moves the rest of the jewellery item there and sets one rate."
+   },
+   "method": "Doors, tools/door.py, 06:03 EST 16 December 2026: Beijing Daily reprint of the announcement (source line 'Ministry of Finance'), 200, 69,687 bytes (the Bureau's 04:30 save, 69,649 bytes, differs in page furniture); Beijing Daily reprint of the questions and answers, 200, 82,788 bytes; Annex 1, Ministry of Finance PDF linked from the reprint, 200, 120,946 bytes, 3 pages; Annex 2, 200, 106,486 bytes, text of page 1 and 2 read. The finance ministry's own HTML page for the announcement was not opened; the annexes were read on its server. Greps on the saved bytes, exact strings: '税率为5%' 8 in the announcement page (the jewellery clause is 三(四) '贵重首饰及珠宝玉石。税率为5%'); '2027年1月1日' 2; '2027年2月28日' 2; '2027年3月1日' 2; '2026年12月13日' 2 (the signature line); '不征收消费税' 2 (second-hand); '由10%降为5%' 2 in the questions page, in the sentence that gold, silver, platinum and diamond jewellery 'stay at 5%' and other precious jewellery and gemstones fall from 10%; '合成刚玉、合成宝石、玻璃仿制品' 2; '影响不大' 2; '恶意调价' 2; '仍为中央收入' 2. Annex 2 rows 11 to 14 and 30 (cultured pearls, '养殖珍珠', 5 hits) and 22 to 25 and 32 (synthetic or reconstructed stones) read '取消征收', levy cancelled; rows 16 and 17 (ruby, sapphire, emerald; jadeite, '翡翠') read '后移征收环节', collection moved later. Annex 1 lists natural stones only ('天然' 12 hits), including diamond, corundum, jadeite, natural pearl and amber. Lab-grown diamonds: '培育' 0 and '实验室' 0 in the announcement, the questions page and both annexes, and '钻石' 0 in Annex 2; none of the four documents names them, and this page draws no conclusion for them. Dates: the announcement is signed 13 December; the reprint is stamped 2026-12-14T17:17:14+08:00 and the questions page says the three agencies issued it on 14 December. Translations of every Chinese string are Carat Capital's. The questions page carries no figure for the tax collected.",
+   "prior": [
+    {
+     "date": "2026-12-14",
+     "slug": "luk-fook-revenue-rises-19-8-percent-as-gross-margin-falls-10-4-points",
+     "claim": "Luk Fook revenue rises 19.8% as gross margin falls 10.4 points"
+    },
+    {
+     "date": "2026-08-14",
+     "slug": "nine-forty-and-thirteen-twelve",
+     "claim": "China's jewellery counter charges 39.5% over the exchange price"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ministry of Finance, General Administration of Customs and State Taxation Administration, Announcement 2026 No. 31 (text as published by the Ministry of Finance, Beijing Daily reprint)",
+     "url": "https://news.bjd.com.cn/2026/12/14/12067240.shtml",
+     "published": "2026-12-14T17:17:14+08:00"
+    },
+    {
+     "title": "Ministry of Finance, Annex 1 to Announcement No. 31, scope notes (PDF)",
+     "url": "https://szs.mof.gov.cn/zhengcefabu/202612/P020261214549666923997.pdf",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "Ministry of Finance, Annex 2 to Announcement No. 31, import-stage adjustment table (PDF)",
+     "url": "https://szs.mof.gov.cn/zhengcefabu/202612/P020261214549667137242.pdf",
+     "published": "2026-12-14"
+    },
+    {
+     "title": "The three agencies' department heads, questions and answers on Announcement No. 31 (Beijing Daily reprint)",
+     "url": "https://news.bjd.com.cn/2026/12/15/12067672.shtml",
+     "published": "2026-12-15T00:02:09+08:00"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "luk-fook-revenue-rises-19-8-percent-as-gross-margin-falls-10-4-points",
+   "why": "One of the mainland chains that collects the tax: Luk Fook's half-year, two days earlier."
+  }
+ },
+ "india-says-us-trade-deal-gives-diamonds-preferential-access": {
+  "v": 3,
+  "kicker": "India-US trade",
+  "figures": {
+   "asof": "Ministry of Commerce & Industry release, PIB, posted 02:52 IST 15 December 2026 · joint statement, 14 December 2026",
+   "cells": [
+    {
+     "n": "$44bn",
+     "dir": "flat",
+     "label": "US import market",
+     "q": "about, India's figure",
+     "src": 0
+    },
+    {
+     "n": "$30bn",
+     "dir": "flat",
+     "label": "Labour-intensive exports",
+     "q": "about, including gems and jewellery",
+     "src": 0
+    },
+    {
+     "n": "$149bn",
+     "dir": "flat",
+     "label": "Goods trade, 2025",
+     "q": "India-US, India's figure",
+     "src": 0
+    },
+    {
+     "n": "14 December",
+     "dir": "flat",
+     "label": "Talks concluded",
+     "q": "not yet signed",
+     "src": 1
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Diamonds named, no rate.",
+   "text": "India's release says the interim deal gives diamonds, lab-grown diamonds, precious stones and jewellery preferential access to a US market worth about $44bn. It gives no rate. The deal takes effect only once signed."
+  },
+  "means": [
+   {
+    "who": "If you export polished from India:",
+    "text": "do not price in a cut until a signed text gives a rate."
+   },
+   {
+    "who": "If you import into the US:",
+    "text": "no tariff schedule or start date is public."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a signed agreement or a published tariff rate."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What each document says on gems and jewellery",
+   "asof": "India's release, 15 December 2026; joint statement, 14 December 2026",
+   "cols": [
+    "Point",
+    "India's release",
+    "Joint statement"
+   ],
+   "rows": [
+    [
+     "Diamonds named",
+     "diamonds, lab-grown diamonds, precious stones, jewellery",
+     "no product named"
+    ],
+    [
+     "Market size",
+     "US imports of about $44bn",
+     "not given"
+    ],
+    [
+     "Tariff rate",
+     "not given",
+     "not given"
+    ],
+    [
+     "Labour-intensive exports",
+     "about $30bn, including gems and jewellery, advantageous tariffs",
+     "not given"
+    ],
+    [
+     "Entry into force",
+     "after signing and domestic legal procedures",
+     "after internal processes for signature"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Ministry of Commerce & Industry release on PIB, and the one-page joint statement published by the US Trade Representative.",
+   "plate": "CC/2026/413"
+  },
+  "sections": [
+   {
+    "h": "India's release names the trade.",
+    "p": [
+     {
+      "lead": "Gems get preferential access.",
+      "text": "The Commerce Ministry lists preferential access for diamonds, lab-grown diamonds, precious stones and jewellery in a US import market worth about $44bn."
+     },
+     {
+      "lead": "About $30bn, including gems.",
+      "text": "It says labour-intensive sectors with about $30bn of exports, gems and jewellery among them, will receive advantageous tariffs. It puts India-US goods trade at $149bn in 2025."
+     }
+    ]
+   },
+   {
+    "h": "The joint statement stays general.",
+    "p": [
+     {
+      "lead": "Talks concluded, unsigned.",
+      "text": "The leaders confirmed a 'substantial conclusion' of talks on 14 December in Doral, Florida, the joint statement says. It names no product."
+     },
+     {
+      "lead": "Signing comes first.",
+      "text": "Both sides now begin internal processes to prepare the agreement for signature and entry into force. India's release says it takes effect only after signing and domestic legal procedures."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Signature, date not given",
+    "what": "The signed interim agreement. The test: whether its text gives a tariff rate for Indian diamonds and jewellery."
+   },
+   {
+    "when": "GJEPC's December statement, date not given",
+    "what": "India's December exports. The test: whether shipments to the US move before any rate is published."
+   }
+  ],
+  "depth": {
+   "reverse": "A signed text or a US tariff notice giving a rate for Indian diamonds would replace this reading. Rates reported without a document do not.",
+   "built": {
+    "title": "What an interim agreement is",
+    "text": "The joint statement calls it the first component of broader US-India trade talks launched on 13 February 2025. It must pass each side's internal processes and be signed before it takes effect."
+   },
+   "method": "Doors, tools/door.py, 06:03 EST 16 December 2026: PIB release 2349658, 301 to 302 to 200, 106,867 bytes (the Bureau's 04:31 save was 108,133 bytes; the release text is the same, posted '15 DEC 2026 2:52AM by PIB Delhi'); joint statement PDF, 200, 74,221 bytes, byte-identical (cmp) to the Bureau's save, one page, text by tools/pdf-text.swift. Greps on the PIB text: 'USD 44 billion' 3 (the release text appears three times in the page), 'Preferential access for diamonds, lab-grown diamonds, precious stones and jewellery' 3, 'approximately USD 30 billion' 3, 'USD 149 billion' 3, 'Entry into force of the Agreement will take effect only upon signing' 1. On the joint statement text, case-insensitive: 'diamond' 0, 'jewel' 0, 'gem' 0, 'percent' 0, '%' 0, 'effective' 0; 'substantial conclusion' 1; 'internal processes' 1. Neither document gives a tariff rate or an effective date. Rates reported elsewhere (a general rate cited by JCK from Reuters; an Israel Diamond Exchange statement in Hebrew press) were not traced to either document and are not printed. Prior coverage holds Carat Capital's 25 October report of GJEPC's US export figure.",
+   "prior": [
+    {
+     "date": "2026-10-25",
+     "slug": "india-us-gem-and-jewellery-exports-near-three-billion",
+     "claim": "India's US gem and jewellery exports near $3 billion, GJEPC says"
+    },
+    {
+     "date": "2026-07-25",
+     "slug": "tariff-wall-returns",
+     "claim": "A Section 301 regime puts 10% duties on jewelry from India, effective July 24"
+    },
+    {
+     "date": "2026-07-08",
+     "slug": "tariff-arithmetic-zero-and-eighteen",
+     "claim": "Tariff arithmetic: zero for natural, eighteen for grown"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ministry of Commerce & Industry, 'India–United States Interim Bilateral Trade Agreement' (PIB release 2349658, posted 15 December 2026, 02:52 IST)",
+     "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349658",
+     "published": "2026-12-15T02:52:00+05:30"
+    },
+    {
+     "title": "US Trade Representative, joint statement on an interim bilateral trade agreement between the United States and India (PDF, 14 December 2026)",
+     "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf",
+     "published": "2026-12-14"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november",
+   "why": "India's November cut and polished exports, from the council's own figures, a day earlier."
+  }
+ },
+ "sothebys-new-york-watch-sale-makes-33-5m-95-percent-of-lots-sold": {
+  "v": 3,
+  "kicker": "Watch auctions",
+  "figures": {
+   "asof": "Sotheby's release, New York, 7 December 2026, 20:11 UTC · premium basis not stated",
+   "cells": [
+    {
+     "n": "$33.5m",
+     "dir": "up",
+     "label": "Sale total",
+     "q": "estimate $19.6m to $38m",
+     "src": 0
+    },
+    {
+     "n": "95%",
+     "dir": "flat",
+     "label": "Lots sold",
+     "q": "of the lots, the house's figure",
+     "src": 0
+    },
+    {
+     "n": "$12.8m",
+     "dir": "flat",
+     "label": "Original Owner Pateks",
+     "q": "the group, 100% sold",
+     "src": 0
+    },
+    {
+     "n": "$3.2m",
+     "dir": "flat",
+     "label": "Top lot",
+     "q": "Patek 5374, estimate $2.5m to $5m",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "The sale made $33.5m.",
+   "text": "Sotheby's Important Watches sale in New York made $33.5m on 7 December, with 95% of lots sold, the house said. It calls the total its second highest for a watch sale in New York."
+  },
+  "means": [
+   {
+    "who": "If you consign independents:",
+    "text": "Andersen Genève's unique Worldtimer made $409,600 against a $60,000 to $120,000 estimate."
+   },
+   {
+    "who": "If you price Breguet:",
+    "text": "two Classique Tourbillons each made at least double their high estimates."
+   },
+   {
+    "who": "What this is not:",
+    "text": "a like-for-like test of estimates. The release does not say whether prices include the buyer's premium."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What Sotheby's priced in its release",
+   "asof": "Sotheby's, New York, 7 December 2026 · records are the house's claims",
+   "cols": [
+    "Lot",
+    "Result",
+    "Estimate or note"
+   ],
+   "rows": [
+    [
+     "Whole sale, 95% of lots sold",
+     "$33.5m",
+     "estimate $19.6m to $38m"
+    ],
+    [
+     "Patek Philippe 5374/300P-001",
+     "$3.2m",
+     "estimate $2.5m to $5m; world record for the reference, Sotheby's says"
+    ],
+    [
+     "Patek Philippe Aquanaut Luce 'Rainbow' 5260/355R-001",
+     "$1.8m",
+     "record for the reference, Sotheby's says"
+    ],
+    [
+     "Andersen Genève No. 431 Worldtimer, unique",
+     "$409,600",
+     "estimate $60,000 to $120,000"
+    ],
+    [
+     "Breguet 3450PR Classique Tourbillon",
+     "$320,000",
+     "more than five times the high estimate"
+    ],
+    [
+     "Cartier 3248 Baignoire S",
+     "$281,600",
+     "more than three times the $80,000 high estimate"
+    ],
+    [
+     "Breguet 3350BA Classique Tourbillon",
+     "$153,600",
+     "high estimate $60,000"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Sotheby's release of 7 December 2026. The release gives no premium basis and no estimate for the Original Owner group.",
+   "plate": "CC/2026/414"
+  },
+  "sections": [
+   {
+    "h": "Original Owner Patek group all sold.",
+    "p": [
+     {
+      "lead": "The group made $12.8m.",
+      "text": "A group of Patek Philippe watches from The Original Owner Collection all sold, for a combined $12.8m. Sotheby's says the group far surpassed its estimate."
+     },
+     {
+      "lead": "A Grand Complications led.",
+      "text": "A Patek Grand Complications from the group made $3.2m against a $2.5m to $5m estimate, the sale's top lot. Sotheby's calls it a record for the reference.",
+      "links": {
+       "Patek Grand Complications": "a-sothebys-expects-nine-million-for-thirty-watches.html"
+      }
+     }
+    ]
+   },
+   {
+    "h": "Andersen and Breguet ran over estimates.",
+    "p": [
+     {
+      "lead": "Andersen beat its range.",
+      "text": "Andersen Genève's unique Worldtimer made $409,600 against a $60,000 to $120,000 estimate. Sotheby's calls it a record for the maker at auction."
+     },
+     {
+      "lead": "Over double high estimates.",
+      "text": "A Breguet Classique Tourbillon made $320,000, more than five times its high estimate, Sotheby's said. A second made $153,600, more than double its $60,000 high estimate."
+     }
+    ]
+   },
+   {
+    "h": "Other totals the houses reported.",
+    "p": [
+     {
+      "lead": "Two totals, as reported.",
+      "text": "Sotheby's says its Geneva Important Watches sale made $32m in November. Phillips' New York watch sale on 5 and 6 December totalled $110.1m.",
+      "links": {
+       "$110.1m": "a-phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold.html"
+      }
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "17 December",
+    "what": "Swiss watch exports for November, from the federation. The test: whether shipments to the US rise with auction demand."
+   },
+   {
+    "when": "Lot pages, date not given",
+    "what": "Sotheby's lot-by-lot results. The test: whether the totals include the buyer's premium."
+   }
+  ],
+  "depth": {
+   "reverse": "Lot results showing the totals exclude the buyer's premium would change how they compare with estimates and with Carat Capital's October preview of the sale.",
+   "built": {
+    "title": "How the totals are reported",
+    "text": "The release gives a sale total, a sell-through rate and six lot prices. It does not say whether those prices include the buyer's premium or give the Original Owner group's estimate, so comparisons with estimates here are Sotheby's own."
+   },
+   "method": "Door, tools/door.py, 06:03 EST 16 December 2026: Sotheby's release, 200, 138,272 bytes (the same count as the Bureau's 04:30 save; the bytes differ in a page token). Dateline 'NEW YORK, 7 December 2026'; datePublished 2026-12-07T20:11:00Z. Greps on the tag-stripped text, exact strings: '33.5 million' 3; '19.6-38 million' 1; '95% of all lots sold' 1; '12.8 million' 1; '5374/300P-001' 2; '3.2 million' 2; '2.5-5 million' 1; '1.8 million' 1; '409,600' 1; '60-120,000' 1; '320,000' 1; 'more than five times its high estimate' 1; '281,600' 1; '80,000 high estimate' 1; '153,600' 1; '60,000 high estimate' 1; '32 million' 1; 'premium' 0 (case-insensitive). 'Second highest total' and every 'record' are Sotheby's own words and are attributed. Carat Capital's 21 October preview printed the 5374/300P-001's estimate as $2.5 million to $5 million, which the release repeats; its $9m-plus for the Original Owner watches is not set against the $12.8m here because the release gives no premium basis. The sale is nine days old; the house release is the first primary total in hand.",
+   "prior": [
+    {
+     "date": "2026-12-12",
+     "slug": "cartier-london-drivers-watch-makes-896000-at-sothebys-abu-dhabi",
+     "claim": "Cartier London Driver's watch makes $896,000 at Sotheby's Abu Dhabi"
+    },
+    {
+     "date": "2026-12-07",
+     "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
+     "claim": "Phillips New York watch sale totals $110.1m, all 196 lots sold"
+    },
+    {
+     "date": "2026-10-21",
+     "slug": "sothebys-expects-nine-million-for-thirty-watches",
+     "claim": "Sotheby's expects $9m-plus for 30 watches, nearly all first-owner"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sotheby's, 'Sotheby's Important Watches auction achieves $33.5m, second highest total for a watches sale at Sotheby's New York' (release, New York, 7 December 2026)",
+     "url": "https://www.sothebys.com/articles/sothebys-important-watches-auction-achieves-33-5m-second-highest-total-for-a-watches-sale-at-sothebys-new-york",
+     "published": "2026-12-07T20:11:00Z"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "phillips-new-york-watch-sale-totals-110-1m-all-196-lots-sold",
+   "why": "The same week's other New York watch sale: Phillips, $110.1m, every lot sold."
   }
  }
 }
