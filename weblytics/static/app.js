@@ -609,25 +609,38 @@ function gate() {
   const r = S.route, st = S.status || {}, first = st.firstRun
   const mode = first ? "signup" : r.kind
   const code = r.code || ""
-  const home = $('meta[name="wl-home"]'), back = home && home.content ? `<a class="gate__back" href="${esc(home.content)}">← ${esc(home.dataset.label || "Back")}</a>` : ""
-  const head = `${back}<div class="gate__brand"><img src="static/mark.svg" alt="" width="54" height="54"><div><b>Weblytics</b><small>Live, private analytics for your website</small></div></div>`
-  let body
-  if (mode === "signup") body = `<h1>${first ? "Set up Weblytics" : "Make an account"}</h1><p class="sub">${first ? "This first account runs Weblytics: it can invite people and see every site." : st.signup === "open" ? "Free. Add your website once you are in." : "You need an invite code. Ask the person who invited you."}</p>
-    <form class="form" data-form="signup"><label><span>Your name</span><input name="name" autocomplete="name"></label><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
-    <label><span>Password <small>(at least 10 characters)</small></span><input name="password" type="password" autocomplete="new-password" minlength="10" required></label>
-    ${first ? `<label><span>Setup code <small>(in data/setup-code.txt on the Mac that runs Weblytics)</small></span><input name="code" required autocomplete="off" spellcheck="false"></label>` : ""}
-    ${first ? "" : `<label><span>Invite code${st.signup === "open" ? " <small>(if you have one)</small>" : ""}</span><input name="code" value="${esc(code)}" ${st.signup === "open" ? "" : "required"} autocomplete="off"></label>`}
-    <div class="actions"><button class="btn key wide" type="submit">${first ? "Create the account" : "Make my account"}</button></div></form>${first ? "" : `<p class="switch">Have an account? <a href="#/signin">Sign in</a></p>`}`
-  else if (mode === "reset") body = `<h1>Choose a new password</h1><p class="sub">The link you were given lets you set a new password once.</p>
-    <form class="form" data-form="reset"><label><span>New password <small>(at least 10 characters)</small></span><input name="password" type="password" autocomplete="new-password" minlength="10" required></label>
-    <input type="hidden" name="code" value="${esc(code)}"><div class="actions"><button class="btn key wide" type="submit">Save and sign in</button></div></form><p class="switch"><a href="#/signin">Back to sign in</a></p>`
-  else body = `<h1>Sign in</h1><p class="sub">See your websites' visitors as they arrive.</p>
-    <form class="form" data-form="signin"><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+  // the sign-in pages wear Carat Capital's identity (The Point, edition 1.1): Pearl White, Black, the red point
+  const home = $('meta[name="wl-home"]'), homeUrl = home && home.content ? home.content : ""
+  const logo = `<img class="cc-lk" src="static/brand/lockup.svg" alt="Carat Capital" width="214" height="34"><img class="cc-lk rev" src="static/brand/lockup-reverse.svg" alt="" width="214" height="34">`
+  const top = `<header class="cc-top">${homeUrl ? `<a class="cc-logo" href="${esc(homeUrl)}" aria-label="Carat Capital, front page">${logo}</a>` : `<span class="cc-logo">${logo}</span>`}
+    <span class="cc-tag">Weblytics</span>${homeUrl ? `<a class="cc-home" href="${esc(homeUrl)}">Back to the paper</a>` : ""}</header>`
+  let title, dek, body
+  if (mode === "signup") {
+    title = first ? "Set up Weblytics" : "Make an account"
+    dek = first ? "This first account runs Weblytics. It can invite people and see every site." : st.signup === "open" ? "Free. Add your website once you are in." : "You need an invite code. Ask the person who invited you."
+    body = `<form class="form" data-form="signup"><label><span>Your name</span><input name="name" autocomplete="name"></label><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+    <label><span>Password <small>at least 10 characters</small></span><input name="password" type="password" autocomplete="new-password" minlength="10" required></label>
+    ${first ? `<label><span>Setup code <small>in data/setup-code.txt on the Mac that runs Weblytics</small></span><input name="code" required autocomplete="off" spellcheck="false"></label>` : ""}
+    ${first ? "" : `<label><span>Invite code${st.signup === "open" ? " <small>if you have one</small>" : ""}</span><input name="code" value="${esc(code)}" ${st.signup === "open" ? "" : "required"} autocomplete="off"></label>`}
+    <button class="cc-btn" type="submit">${first ? "Create the account" : "Make my account"}</button></form>${first ? "" : `<p class="switch">Have an account? <a href="#/signin">Sign in</a></p>`}`
+  } else if (mode === "reset") {
+    title = "Choose a new password"
+    dek = "The link you were given lets you set a new password once."
+    body = `<form class="form" data-form="reset"><label><span>New password <small>at least 10 characters</small></span><input name="password" type="password" autocomplete="new-password" minlength="10" required></label>
+    <input type="hidden" name="code" value="${esc(code)}"><button class="cc-btn" type="submit">Save and sign in</button></form><p class="switch"><a href="#/signin">Back to sign in</a></p>`
+  } else {
+    title = "Sign in"
+    dek = "Your websites' visitors, as they arrive."
+    body = `<form class="form" data-form="signin"><label><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
     <label><span>Password</span><input name="password" type="password" autocomplete="current-password" required></label>
-    <div class="actions"><button class="btn key wide" type="submit">Sign in</button></div></form>
+    <button class="cc-btn" type="submit">Sign in</button></form>
     <p class="switch">No account? <a href="#/signup">Make one</a>${st.signup === "open" ? "" : " with an invite code"}. Forgot your password? Ask your Weblytics administrator for a reset link.</p>`
-  return `<section class="gate__card glass">${head}${body}<p class="err" id="gateerr" role="alert"></p></section>
-    <ul class="gate__points"><li>${ICON.live}<span><b>Live</b> See who is on your site right now and what they do.</span></li><li>${ICON.goals}<span><b>Goals and funnels</b> Know which pages and clicks turn into sales.</span></li><li>${ICON.speed}<span><b>Speed</b> Core Web Vitals from real visitors.</span></li><li>${ICON.admin}<span><b>Private</b> No cookies, no IP addresses kept.</span></li></ul>`
+  }
+  const points = [["Live", "Who is on your site right now, and what they do."], ["Goals and funnels", "Which pages and clicks turn into sales."],
+    ["Where they come from", "Search, social, email, campaigns and AI assistants."], ["Speed", "Core Web Vitals from real visitors."], ["Private", "No cookies. No IP addresses kept."]]
+  return `${top}<div class="cc-body"><section class="cc-form"><p class="cc-kick">Weblytics<i class="pt" aria-hidden="true"></i> Live analytics</p><h1>${title}</h1><p class="cc-dek">${dek}</p>${body}<p class="err" id="gateerr" role="alert"></p></section>
+    <aside class="cc-list" aria-label="What Weblytics shows"><h2>What it shows you</h2>${points.map(([t, d], i) => `<div class="cc-item"><span class="n">W&ndash;0${i + 1}</span><div><b>${t}</b><span>${d}</span></div></div>`).join("")}</aside></div>
+    <footer class="cc-foot"><span>Carat Capital</span><span>The trade paper of the jewelry world</span><span>Weblytics</span></footer>`
 }
 
 // ---------------------------------------------------------------- trend chart

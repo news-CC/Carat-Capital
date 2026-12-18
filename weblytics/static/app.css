@@ -498,3 +498,55 @@ button.fl:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
 /* phones: the period bar scrolls away instead of covering a third of the screen */
 @media (max-width:700px){.bar{position:static}}
 .gate__back{display:inline-block;margin:0 0 18px;font-size:13px;color:var(--ink3);text-decoration:none}.gate__back:hover{color:var(--key)}
+
+/* ---------------------------------------------------------------- sign-in pages in Carat Capital's identity
+   The Point, edition 1.1: Black #0D0D0F, Pearl White #F3F1EC, Point Red #BE3319 for the point only.
+   Instrument Sans for names and headings, Lora for reading, IBM Plex Mono for labels: the faces caratcapital.org uses. */
+.gate.cc{--cc-bg:#F3F1EC;--cc-low:#E6E3DD;--cc-ink:#0D0D0F;--cc-ink2:#3A3A3F;--cc-ink3:#6E6D74;--cc-line:rgba(13,13,15,.13);--cc-field:rgba(13,13,15,.28);--cc-seal:#BE3319;
+  --cc-disp:'Instrument Sans',-apple-system,BlinkMacSystemFont,Arial,sans-serif;--cc-text:'Lora',Georgia,serif;--cc-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:0;min-height:100vh;min-height:100dvh;background:var(--cc-bg);color:var(--cc-ink);font-family:var(--cc-text);-webkit-font-smoothing:antialiased}
+[data-theme=dark] .gate.cc{--cc-bg:#0D0D0F;--cc-low:#18181B;--cc-ink:#F3F1EC;--cc-ink2:#D9D5CF;--cc-ink3:#9C99A3;--cc-line:rgba(243,241,236,.14);--cc-field:rgba(243,241,236,.3)}
+body.gated{background:#F3F1EC}[data-theme=dark] body.gated{background:#0D0D0F}
+.gated .ambient{display:none}
+.gate.cc a{color:inherit}
+.cc-top{display:flex;align-items:center;gap:16px;padding:18px clamp(20px,4vw,48px);border-bottom:1px solid var(--cc-line)}
+.cc-logo{display:block;line-height:0;text-decoration:none}
+.cc-lk{display:block;height:27px;width:auto}.cc-lk.rev{display:none}
+[data-theme=dark] .cc-lk{display:none}[data-theme=dark] .cc-lk.rev{display:block}
+.cc-tag{padding-left:16px;border-left:1px solid var(--cc-line);font:500 11px/27px var(--cc-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cc-ink3)}
+.cc-home{margin-left:auto;font:500 14px/1 var(--cc-disp);color:var(--cc-ink2)!important;text-decoration:none;white-space:nowrap}
+.cc-home:hover{text-decoration:underline;text-underline-offset:4px}
+.cc-body{flex:1;display:grid;grid-template-columns:minmax(0,440px) minmax(0,340px);justify-content:center;align-items:center;gap:clamp(48px,9vw,128px);padding:clamp(36px,8vh,88px) clamp(20px,4vw,48px)}
+.cc-kick{display:flex;align-items:center;gap:8px;margin:0 0 20px;font:500 11px/1 var(--cc-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cc-ink3)}
+.gate.cc .pt{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--cc-seal);margin-left:-6px;transform:translateY(.5px)}
+.gate.cc h1{margin:0;font:700 clamp(40px,4.6vw,56px)/1 var(--cc-disp);letter-spacing:-.03em;color:var(--cc-ink)}
+.cc-dek{margin:16px 0 34px;font:italic 400 19px/1.45 var(--cc-text);color:var(--cc-ink2)}
+.gate.cc .form{gap:18px;margin:0}
+.gate.cc .form label{gap:8px}
+.gate.cc .form label>span{font:500 10.5px/1.3 var(--cc-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cc-ink3)}
+.gate.cc .form label small{margin-left:6px;font:italic 400 13px/1 var(--cc-text);letter-spacing:0;text-transform:none;color:var(--cc-ink3)}
+.gate.cc .form input{height:48px;padding:0 14px;border:1px solid var(--cc-field);border-radius:2px;background:transparent;font:400 16px/20px var(--cc-disp);color:var(--cc-ink);box-shadow:none}
+.gate.cc .form input:hover{border-color:var(--cc-ink3)}
+.gate.cc .form input:focus{outline:0;border-color:var(--cc-ink);box-shadow:0 0 0 1px var(--cc-ink)}
+.gate.cc .form input:-webkit-autofill{-webkit-box-shadow:0 0 0 48px var(--cc-bg) inset;-webkit-text-fill-color:var(--cc-ink);caret-color:var(--cc-ink)}
+.cc-btn{height:52px;margin-top:10px;border:0;border-radius:2px;background:var(--cc-ink);color:var(--cc-bg);font:600 13px/1 var(--cc-disp);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:background .15s,transform .2s ease-out}
+.cc-btn:hover{background:var(--cc-ink2)}.cc-btn:active{transform:scale(.985)}
+.cc-btn:focus-visible{outline:2px solid var(--cc-ink);outline-offset:3px}
+.cc-btn:disabled{opacity:.5;cursor:progress}
+.gate.cc .switch{margin:22px 0 0;font:400 15px/1.55 var(--cc-text);color:var(--cc-ink3)}
+.gate.cc .switch a{font-weight:500;color:var(--cc-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.gate.cc .err{display:flex;gap:9px;align-items:baseline;min-height:0;margin:16px 0 0;font:500 14px/1.45 var(--cc-disp);color:var(--cc-ink)}
+.gate.cc .err:empty{display:none}
+.gate.cc .err::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--cc-seal);transform:translateY(-1px)}
+.cc-list h2{margin:0;padding-bottom:14px;border-bottom:1px solid var(--cc-line);font:500 11px/1 var(--cc-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cc-ink3)}
+.cc-item{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:17px 0;border-bottom:1px solid var(--cc-line)}
+.cc-item .n{font:500 10.5px/22px var(--cc-mono);letter-spacing:.06em;color:var(--cc-ink3)}
+.cc-item b{display:block;font:700 18px/22px var(--cc-disp);letter-spacing:-.01em;color:var(--cc-ink)}
+.cc-item div>span{display:block;margin-top:3px;font:400 15px/1.45 var(--cc-text);color:var(--cc-ink2)}
+.cc-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;padding:18px 20px 22px;border-top:1px solid var(--cc-line);font:500 10.5px/1.4 var(--cc-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--cc-ink3)}
+@media (max-width:860px){
+  .cc-body{grid-template-columns:minmax(0,480px);align-items:start;gap:44px;padding-top:36px}
+  .cc-tag{display:none}
+  .cc-foot span:nth-child(2){display:none}
+}
+@media (max-width:420px){.cc-lk{height:21px}.cc-home{font-size:13px}.cc-dek{font-size:17px}}

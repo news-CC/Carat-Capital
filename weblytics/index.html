@@ -11,7 +11,11 @@
 <meta name="wl-home" content="/" data-label="Carat Capital">
 <title>Weblytics</title>
 <link rel="icon" href="static/mark.svg">
-<link rel="stylesheet" href="static/app.css?v=1797618342">
+<!-- Carat Capital's typefaces for the sign-in pages (the same ones caratcapital.org loads) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Lora:ital,wght@0,400..600;1,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/app.css?v=1797623014">
 <script>try{var h=document.documentElement;h.dataset.theme=localStorage.getItem("wl-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");if(localStorage.getItem("wl-side")==="rail")h.dataset.side="rail"}catch(e){}</script>
 </head>
 <body class="booting">
@@ -21,7 +25,7 @@
   <pattern id="wl-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="7" style="fill:var(--ink4)"/></pattern>
 </defs></svg>
 
-<main id="gate" class="gate" hidden></main>
+<main id="gate" class="gate cc" hidden></main>
 
 <aside class="side glass" aria-label="Weblytics">
   <a class="brand" href="#/sites" aria-label="Weblytics, all sites">
@@ -60,6 +64,6 @@
 <nav class="tabbar glass" id="tabbar" aria-label="Sections"></nav>
 <div id="tip" class="glass" role="tooltip" hidden></div>
 <div id="toast" class="glass" role="status" hidden></div>
-<script src="static/app.js?v=1797618342"></script>
+<script src="static/app.js?v=1797623014"></script>
 </body>
 </html>
