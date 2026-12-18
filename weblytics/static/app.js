@@ -7,6 +7,13 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const NF = new Intl.NumberFormat("en-US")
 const ratio = (a, b) => (b ? a / b : null)
 const API = (($('meta[name="wl-api"]') || {}).content || "").replace(/\/$/, "")
+// when this page and the server live at different addresses (caratcapital.org and the Mac's Tailscale address), a browser can
+// refuse the connection: Chrome and Edge do, on a computer that is on the Mac's own Tailscale network. The server serves this
+// same app at its own address, where nothing is refused, so every "could not be reached" offers a link there.
+const DIRECT = API && API !== location.origin ? API + "/" : ""
+const unreachable = () => "The Weblytics server could not be reached." + (DIRECT
+  ? ` Your browser may be blocking the connection, or the server may be restarting. <a class="direct" href="${DIRECT}${location.hash.startsWith("#/") ? location.hash : ""}">Open Weblytics directly</a>`
+  : " It may be restarting; try again in a minute.")
 const store = { get: (k, d) => { try { return localStorage.getItem(k) || d } catch { return d } }, set: (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v) } catch {} } }
 const S = { token: store.get("wl-token", null), me: null, site: null, route: null, range: store.get("wl-range", "7d"), from: null, to: null, data: null, live: null,
   metric: "v", asTable: false, compare: store.get("wl-compare", "1") === "1", err: null, sort: {}, shown: "", regrow: false, filters: {}, pathf: "all", camp: "camp",
@@ -89,7 +96,7 @@ async function api(path, o = {}) {
   if (o.body !== undefined) h["Content-Type"] = "application/json"
   let r
   try { r = await fetch(API + "/api/" + path, { method: o.method || "GET", headers: h, body: o.body !== undefined ? JSON.stringify(o.body) : undefined }) }
-  catch { throw new Error("The Weblytics server could not be reached. It may be restarting; try again in a minute.") }
+  catch { const e = new Error("The Weblytics server could not be reached. It may be restarting; try again in a minute."); e.unreachable = true; throw e }
   if (o.raw) return r
   let d = {}
   try { d = await r.json() } catch {}
@@ -638,7 +645,7 @@ function gate() {
   }
   const points = [["Live", "Who is on your site right now, and what they do."], ["Goals and funnels", "Which pages and clicks turn into sales."],
     ["Where they come from", "Search, social, email, campaigns and AI assistants."], ["Speed", "Core Web Vitals from real visitors."], ["Private", "No cookies. No IP addresses kept."]]
-  return `${top}<div class="cc-body"><section class="cc-form"><p class="cc-kick">Weblytics<i class="pt" aria-hidden="true"></i> Live analytics</p><h1>${title}</h1><p class="cc-dek">${dek}</p>${body}<p class="err" id="gateerr" role="alert"></p></section>
+  return `${top}<div class="cc-body"><section class="cc-form"><p class="cc-kick">Weblytics<i class="pt" aria-hidden="true"></i> Live analytics</p><h1>${title}</h1><p class="cc-dek">${dek}</p>${st.unreachable ? `<p class="cc-note" role="alert"><span>${unreachable()}</span></p>` : ""}${body}<p class="err" id="gateerr" role="alert"></p></section>
     <aside class="cc-list" aria-label="What Weblytics shows"><h2>What it shows you</h2>${points.map(([t, d], i) => `<div class="cc-item"><span class="n">W&ndash;0${i + 1}</span><div><b>${t}</b><span>${d}</span></div></div>`).join("")}</aside></div>
     <footer class="cc-foot"><span>Carat Capital</span><span>The trade paper of the jewelry world</span><span>Weblytics</span></footer>`
 }
@@ -823,7 +830,7 @@ async function go() {
   S.route = r
   if (["signin", "signup", "reset"].includes(r.kind)) {
     if (S.token && r.kind === "signin") { location.hash = "#/sites"; return }
-    if (!S.status) { try { S.status = await api("status", { quiet: true }) } catch (e) { S.status = {} } }
+    if (!S.status) { try { S.status = await api("status", { quiet: true }) } catch (e) { S.status = { unreachable: !!e.unreachable } } }
     if (S.status.firstRun && r.kind !== "signup") { location.hash = "#/signup"; return }
     render(); return
   }
@@ -834,7 +841,7 @@ async function go() {
     loadLive(); return
   }
   if (!S.token) { location.hash = "#/signin"; return }
-  if (!S.me) { try { await loadMe() } catch (e) { if (!S.token) return; $("#view").innerHTML = `<p class="loading">${esc(e.message)}</p>`; document.body.classList.remove("booting"); return } }
+  if (!S.me) { try { await loadMe() } catch (e) { if (!S.token) return; $("#view").innerHTML = `<p class="loading">${e.unreachable ? unreachable() : esc(e.message)}</p>`; document.body.classList.remove("booting"); return } }
   if (r.kind === "home") { location.hash = S.me.sites.length ? `#/s/${S.me.sites[0].id}/overview` : "#/sites"; return }
   if (r.kind === "site") {
     const site = S.me.sites.find((s) => s.id === r.site)
@@ -1003,8 +1010,8 @@ document.addEventListener("submit", async (e) => {
       $("#codebox").innerHTML = `<p class="note"><b>Invite made${r.email ? " for " + esc(r.email) : ""}.</b> Send this link. It works once, for 14 days.</p><div class="code"><code id="code">${esc(url)}</code><button type="button" class="btn" data-copy="code">${ICON.copy}<span>Copy</span></button></div>`
     }
   } catch (x) {
-    if (err) err.textContent = x.message
-    else toast(esc(x.message), true)
+    if (err) { if (x.unreachable) err.innerHTML = `<span>${unreachable()}</span>`; else err.textContent = x.message }
+    else toast(x.unreachable ? unreachable() : esc(x.message), true)
   } finally { if (btn) btn.disabled = false }
 })
 for (const id of ["from", "to"]) $("#" + id).addEventListener("change", () => { if ($("#from").value && $("#to").value) { S.range = "custom"; S.from = $("#from").value; S.to = $("#to").value; chrome(); segs(); load() } })

@@ -620,3 +620,9 @@ tbody tr:hover td:first-child,tbody tr:hover td:last-child{border-radius:0}
 }
 /* a line of code inside a form grid may not push the card wider than itself */
 .code{min-width:0}
+/* when the server cannot be reached from this page: a plain note with a way through */
+.gate.cc .cc-note{display:flex;gap:10px;align-items:baseline;margin:-12px 0 28px;padding:12px 14px;border:1px solid var(--cc-line);font:400 15px/1.5 var(--cc-text);color:var(--cc-ink2)}
+.gate.cc .cc-note::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--cc-seal);transform:translateY(-1px)}
+.gate.cc .cc-note a,.gate.cc .err a,.loading a.direct,#toast a.direct{font-weight:600;color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;white-space:nowrap}
+.gate.cc .cc-note a{color:var(--cc-ink)!important}
+#toast{pointer-events:auto}
