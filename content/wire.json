@@ -1,30 +1,25 @@
 {
- "edition": "Vol. I - No. 126",
+ "edition": "Vol. I - No. 127",
  "items": [
   {
-   "slug": "swiss-watch-exports-rise-16-percent-in-november",
-   "desk": "Watches",
-   "title": "Swiss watch exports rise 16.0% in November, year to date up 4.6%"
-  },
-  {
-   "slug": "phillips-puts-2026-watch-sales-at-713m-up-93-percent",
-   "desk": "Auctions",
-   "title": "Phillips puts 2026 watch sales at $713m, up 93% on the year"
-  },
-  {
-   "slug": "indias-november-gold-imports-rise-140-77-percent",
+   "slug": "shanghai-gold-withdrawals-reach-144t-in-november-up-71-percent",
    "desk": "Gold & Metals",
-   "title": "India's November gold imports rise 140.77%, April–November fall 23.86%"
+   "title": "Shanghai gold withdrawals reach 144t in November, up 71% on year"
+  },
+  {
+   "slug": "christies-new-york-luxury-week-makes-88-8m-up-18-percent",
+   "desk": "Auctions",
+   "title": "Christie's New York Luxury Week makes $88.8m, up 18% on year"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-17T09:58:59Z, tape's 05:00 ET opening mark 17 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-18T09:58:56Z, tape's 05:00 ET opening mark 18 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,677.10",
-   "chg": "+0.4672% vs 16 Dec mark",
-   "dir": "up",
+   "px": "3,650.70",
+   "chg": "-0.7180% vs 17 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -79,9 +74,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,310.00",
-   "chg": "+2.5039% vs 16 Dec mark",
-   "dir": "up",
+   "px": "1,302.00",
+   "chg": "-0.6107% vs 17 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -98,9 +93,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "43.181",
-   "chg": "+3.1311% vs 16 Dec mark",
-   "dir": "up",
+   "px": "42.44",
+   "chg": "-1.7160% vs 17 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -115,9 +110,9 @@
    ]
   }
  ],
- "editionDate": "2026-12-17",
+ "editionDate": "2026-12-18",
  "printed": {
-  "editionDate": "2026-12-17",
+  "editionDate": "2026-12-18",
   "clock": "06:05 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
