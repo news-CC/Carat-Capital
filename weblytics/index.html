@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Weblytics: live, private analytics for your website.">
+<meta name="robots" content="noindex">
+<!-- Where the Weblytics server answers. Empty: the same address as this page. -->
+<meta name="wl-api" content="https://roomys-mac-mini.tailfed2fd.ts.net:8443">
+<meta name="wl-home" content="/" data-label="Carat Capital">
+<title>Weblytics</title>
+<link rel="icon" href="static/mark.svg">
+<link rel="stylesheet" href="static/app.css?v=1797618342">
+<script>try{var h=document.documentElement;h.dataset.theme=localStorage.getItem("wl-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");if(localStorage.getItem("wl-side")==="rail")h.dataset.side="rail"}catch(e){}</script>
+</head>
+<body class="booting">
+<div class="ambient" aria-hidden="true"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="wl-wash" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--key);stop-opacity:.3"/><stop offset="1" style="stop-color:var(--key);stop-opacity:0"/></linearGradient>
+  <pattern id="wl-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="1.4" height="7" style="fill:var(--ink4)"/></pattern>
+</defs></svg>
+
+<main id="gate" class="gate" hidden></main>
+
+<aside class="side glass" aria-label="Weblytics">
+  <a class="brand" href="#/sites" aria-label="Weblytics, all sites">
+    <img src="static/mark.svg" alt="" width="34" height="34">
+    <span><b>Weblytics</b><small id="brandsub">Live analytics</small></span>
+  </a>
+  <div class="picker" id="picker"></div>
+  <nav id="nav" aria-label="Sections"></nav>
+  <div class="side__foot">
+    <nav id="nav2" aria-label="Account"></nav>
+    <button class="row" id="theme" type="button" data-rtip="Light or navy" aria-label="Switch between light and navy">
+      <svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor" stroke="none"/></svg>
+      <span>Light or navy</span>
+    </button>
+  </div>
+</aside>
+
+<div class="main">
+  <header class="bar">
+    <button class="round glass" id="side" type="button" aria-label="Make the sidebar narrow or wide">
+      <svg class="i" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3.5"/><path d="M9.5 5v14"/></svg>
+    </button>
+    <div class="title"><h1 id="title">Weblytics</h1><p id="period">&nbsp;</p></div>
+    <div class="tools" id="tools">
+      <a class="pill glass" id="live" href="#" data-tip="Visitors with a page open in the last 5 minutes"><i></i><b>0</b><span>on the site now</span></a>
+      <div class="seg glass" id="ranges" data-seg="range" role="group" aria-label="Period"></div>
+      <div class="dates glass">
+        <label><span class="vh">From</span><input type="date" id="from"></label><span aria-hidden="true">to</span><label><span class="vh">To</span><input type="date" id="to"></label>
+      </div>
+    </div>
+    <div class="chips" id="chips" hidden></div>
+  </header>
+  <div id="view" aria-live="polite"><p class="loading">Opening Weblytics…</p></div>
+</div>
+
+<nav class="tabbar glass" id="tabbar" aria-label="Sections"></nav>
+<div id="tip" class="glass" role="tooltip" hidden></div>
+<div id="toast" class="glass" role="status" hidden></div>
+<script src="static/app.js?v=1797618342"></script>
+</body>
+</html>

@@ -895,10 +895,10 @@ def navbar(active="", here="page"):
   <div class="mh-in">
     <button class="mh-menu" type="button" onclick="ccMenu(true)" aria-controls="omenu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="mh-menu-t">Menu</span></button>
     <a class="mh-brand" href="index.html" aria-label="Carat Capital, front page"><img src="assets/logo-mark.svg" alt="" width="33" height="22"><span>Carat Capital<i class="pt" aria-hidden="true"></i></span></a>
-    <nav class="mh-desks" aria-label="Sections">%s<a href="the-record.html"%s>The Record</a></nav>
+    <nav class="mh-desks" aria-label="Sections">%s<a href="the-record.html"%s>The Record</a><a href="/weblytics/"%s>Weblytics</a></nav>
     <a class="mh-cta" href="https://caratcapital.beehiiv.com" target="_blank" rel="noopener">Subscribe</a>
   </div>
-</header>""" % (desks, cur if active == "the-record" else "")
+</header>""" % (desks, cur if active == "the-record" else "", cur if active == "weblytics" else "")
 
 # The paper's own pages, in the order a reader looks for them; each with the line the paper already uses for it.
 PAPER_LINKS = [
@@ -910,6 +910,7 @@ PAPER_LINKS = [
     ("almanac.html", "The Almanac", "The quarter in numbers"),
     ("magazine.html", "The Folio", "The week, bound"),
     ("field-guide.html", "The Field Guide", "Learn the trade"),
+    ("/weblytics/", "Weblytics", "Live analytics for your own website"),
 ]
 
 def omenu():
