@@ -1,32 +1,32 @@
-/* Weblytics, second look, built on Apple's interface guidelines. Multi-site edition: the additions are at the end.
-   Glass only on the layer you steer with (sidebar, toolbar controls, pop-ups). What you read sits on opaque cards.
-   The chrome is plain ink; colour is kept for data (one key blue) and for up/down (green, red, always with an arrow).
-   System type, macOS sizes. Navy instead of black, as on the store. */
-@font-face{font-family:Nelphim;src:url(fonts/nelphim-regular.woff2) format("woff2");font-display:swap}
+/* Weblytics, Carat Capital edition (18 Dec 2026): the paper's identity, The Point edition 1.1.
+   Black #0D0D0F and Pearl White #F3F1EC; the data is drawn in ink, comparisons in graphite. Point Red #BE3319 marks
+   the point: the live dot, the section you are in, and a fall (the paper's own price tape prints falls in it).
+   Instrument Sans for names and numbers, IBM Plex Mono for labels, Lora for the lines that explain. No glass, no
+   washes: hairlines and flat paper, as in print. The layout underneath is the earlier one, built on Apple's guidelines. */
 :root{
   color-scheme:light;
-  --page:#ECEFF4;--card:#fff;--ink:#0F2A47;--ink2:rgba(15,42,71,.74);--ink3:rgba(15,42,71,.64);--ink4:rgba(15,42,71,.28);
-  --sep:rgba(15,42,71,.1);--fill:rgba(15,42,71,.05);--fill2:rgba(15,42,71,.09);
-  --key:#257DE0;--c1:#257DE0;--c2:#F47230;--c3:#00B894;--c0:#B9C2CE;--ring:rgba(37,125,224,.5);
-  --good:#008932;--bad:#E9152D;--live:#34C759;
-  --wash-a:rgba(255,184,181,.55);--wash-b:rgba(122,174,240,.38);--wash-c:rgba(246,242,233,.95);
-  --glass:rgba(255,255,255,.56);--glass-pop:rgba(255,255,255,.82);--rim1:rgba(255,255,255,.95);--rim2:rgba(255,255,255,.55);--rim3:rgba(255,255,255,.4);
-  --glass-shade:rgba(15,42,71,.2);--thumb:#fff;--thumb-shadow:0 1px 3px rgba(15,42,71,.16),0 0 0 .5px rgba(15,42,71,.06);
-  --shadow:0 0 0 .5px rgba(15,42,71,.07),0 1px 2px rgba(15,42,71,.04),0 14px 34px -20px rgba(15,42,71,.28);
-  --text:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
-  --round:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  --page:#F3F1EC;--card:#FBFAF7;--ink:#0D0D0F;--ink2:#3A3A3F;--ink3:#6E6D74;--ink4:rgba(13,13,15,.26);
+  --sep:rgba(13,13,15,.11);--fill:rgba(13,13,15,.045);--fill2:rgba(13,13,15,.085);
+  --key:#0D0D0F;--c1:#0D0D0F;--c2:#77737E;--c3:#B9B5C1;--c0:#E0DCD5;--ring:rgba(13,13,15,.32);
+  --good:#2E7D4F;--bad:#BE3319;--live:#BE3319;--seal:#BE3319;
+  --wash-a:transparent;--wash-b:transparent;--wash-c:transparent;
+  --glass:#FBFAF7;--glass-pop:#FBFAF7;--rim1:transparent;--rim2:transparent;--rim3:transparent;
+  --glass-shade:rgba(13,13,15,.18);--thumb:#0D0D0F;--thumb-ink:#F3F1EC;--thumb-shadow:none;
+  --shadow:0 0 0 1px var(--sep);--lift:0 0 0 1px var(--sep),0 16px 36px -18px rgba(13,13,15,.28);
+  --text:'Instrument Sans',-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --round:'Instrument Sans',-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;--serif:'Lora',Georgia,serif;
   --spring:cubic-bezier(.3,1.3,.45,1);--ease:cubic-bezier(.2,.8,.2,1);
 }
 [data-theme=dark]{
   color-scheme:dark;
-  --page:#0A1B30;--card:#132E4C;--ink:#F4F1EA;--ink2:rgba(244,241,234,.78);--ink3:rgba(244,241,234,.64);--ink4:rgba(244,241,234,.26);
-  --sep:rgba(244,241,234,.11);--fill:rgba(244,241,234,.06);--fill2:rgba(244,241,234,.12);
-  --key:#338CED;--c1:#338CED;--c2:#E76624;--c3:#00A888;--c0:#6B829B;--ring:rgba(51,140,237,.6);
-  --good:#30D158;--bad:#FF6165;--live:#30D158;
-  --wash-a:rgba(255,184,181,.14);--wash-b:rgba(51,140,237,.3);--wash-c:rgba(19,46,76,.9);
-  --glass:rgba(30,64,104,.5);--glass-pop:rgba(24,54,90,.86);--rim1:rgba(255,255,255,.3);--rim2:rgba(255,255,255,.1);--rim3:rgba(255,255,255,.1);
-  --glass-shade:rgba(2,10,22,.6);--thumb:rgba(244,241,234,.17);--thumb-shadow:0 1px 3px rgba(2,10,22,.3),inset 0 0 0 .5px rgba(255,255,255,.14);
-  --shadow:0 0 0 .5px rgba(244,241,234,.09),0 14px 34px -20px rgba(2,10,22,.8);
+  --page:#0D0D0F;--card:#151517;--ink:#F3F1EC;--ink2:#D9D5CF;--ink3:#9C99A3;--ink4:rgba(243,241,236,.26);
+  --sep:rgba(243,241,236,.12);--fill:rgba(243,241,236,.05);--fill2:rgba(243,241,236,.1);
+  --key:#F3F1EC;--c1:#F3F1EC;--c2:#9C99A3;--c3:#5E5C64;--c0:#403F45;--ring:rgba(243,241,236,.4);
+  --good:#5DBB82;--bad:#E5674F;--live:#E0472B;--seal:#E0472B;
+  --glass:#151517;--glass-pop:#1C1C1F;
+  --glass-shade:rgba(0,0,0,.6);--thumb:#F3F1EC;--thumb-ink:#0D0D0F;
+  --lift:0 0 0 1px var(--sep),0 16px 36px -18px rgba(0,0,0,.7);
 }
 *{box-sizing:border-box}
 html{font-size:13px}
@@ -45,17 +45,19 @@ button{-webkit-tap-highlight-color:transparent}
   radial-gradient(80vw 60vh at 40% 112%,var(--wash-c),transparent 70%),var(--page)}
 
 /* glass: blur and lift what is behind, a lit rim, a soft drop. Never used for cards. */
-.glass{position:relative;background:var(--glass);-webkit-backdrop-filter:blur(22px) saturate(1.8) brightness(1.04);backdrop-filter:blur(22px) saturate(1.8) brightness(1.04);
-  box-shadow:inset 1.5px 1.5px 1px -1px var(--rim1),inset -1.5px -1.5px 1px -1px var(--rim2),inset 0 0 0 .5px var(--rim3),0 12px 32px -14px var(--glass-shade),0 0 0 .5px rgba(15,42,71,.07)}
+.glass{position:relative;background:var(--glass);box-shadow:0 0 0 1px var(--sep)}
 
 /* sidebar */
-.side{position:fixed;z-index:30;left:10px;top:10px;bottom:10px;width:228px;border-radius:22px;padding:14px 10px 10px;display:flex;flex-direction:column;transition:width .35s var(--ease)}
-.brand{display:flex;align-items:center;gap:10px;padding:2px 8px 16px;text-decoration:none;white-space:nowrap;overflow:hidden}
-.brand img{flex:none;border-radius:9px}
-.brand b{display:block;font:400 22px/22px Nelphim,"New York",serif;letter-spacing:.01em}
-.brand small{display:block;margin-top:3px;font-size:11px;line-height:14px;color:var(--ink3)}
+.side{position:fixed;z-index:30;left:0;top:0;bottom:0;width:232px;border-radius:0;padding:22px 12px 12px;background:var(--page);box-shadow:inset -1px 0 0 var(--sep);display:flex;flex-direction:column;transition:width .35s var(--ease)}
+.brand{display:flex;align-items:center;gap:10px;margin:0 0 18px;padding:2px 8px 18px;border-bottom:1px solid var(--sep);color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden}
+.brand>span{display:block;min-width:0}
+.brand .cc-lockup{display:block;height:19px;width:auto}
+.brand .cc-mark{display:none;flex:none;height:19px;width:auto}
+.brand small{display:flex;align-items:center;gap:6px;margin-top:9px;font:500 10px/12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.brand small em{font-style:normal}
+.brand .pt{display:inline-block;width:4px;height:4px;margin-left:-4px;border-radius:50%;background:var(--seal)}
 #nav{display:flex;flex-direction:column;gap:2px}
-#nav a,.side .row{display:flex;align-items:center;gap:10px;width:100%;height:36px;padding:0 10px;border:0;border-radius:12px;background:none;font:500 13px/16px var(--text);color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;cursor:pointer;transition:background .15s,transform .2s ease-out}
+#nav a,.side .row{display:flex;align-items:center;gap:10px;width:100%;height:36px;padding:0 10px;border:0;border-radius:3px;background:none;font:500 14px/16px var(--text);color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;cursor:pointer;transition:background .15s,transform .2s ease-out}
 #nav a .i{color:var(--key)}
 #nav a:hover,.side .row:hover{background:var(--fill)}
 #nav a:active,.side .row:active,.round:active{transform:scale(.96)}
@@ -64,13 +66,12 @@ button{-webkit-tap-highlight-color:transparent}
 .side .row{color:var(--ink2)}
 
 /* toolbar: no bar behind it. Each control group is its own piece of glass, and the page blurs away under the top edge. */
-.main{margin-left:254px;min-width:0;transition:margin-left .35s var(--ease)}
-.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:14px 20px 12px 0;flex-wrap:wrap}
-.bar::before{content:"";position:absolute;z-index:-1;inset:0 0 -20px -16px;pointer-events:none;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  background:linear-gradient(color-mix(in srgb,var(--page) 78%,transparent) 30%,transparent);-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+.main{margin-left:268px;min-width:0;transition:margin-left .35s var(--ease)}
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;margin-bottom:18px;padding:18px 20px 16px 0;flex-wrap:wrap}
+.bar::before{content:"";position:absolute;z-index:-1;inset:0 -20px 0 -36px;pointer-events:none;background:var(--page);box-shadow:inset 0 -1px 0 var(--sep)}
 .title{min-width:0;margin-right:auto}
-.title h1{margin:0;font:700 26px/32px var(--text);letter-spacing:-.012em}
-.title p{margin:0;font-size:12px;line-height:15px;color:var(--ink2)}
+.title h1{margin:0;font:700 30px/34px var(--text);letter-spacing:-.025em}
+.title p{margin:3px 0 0;font:italic 400 14px/19px var(--serif);color:var(--ink2)}
 .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .round{display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;color:var(--ink2);cursor:pointer;transition:transform .2s ease-out,color .15s}
 .round:hover{color:var(--ink)}
@@ -88,7 +89,7 @@ button{-webkit-tap-highlight-color:transparent}
 .seg.plain{background:var(--fill)}
 .seg button{position:relative;z-index:1;height:30px;padding:0 13px;border:0;border-radius:15px;background:none;font:500 13px/16px var(--text);color:var(--ink2);white-space:nowrap;cursor:pointer;transition:color .2s}
 .seg.plain button{height:26px;padding:0 11px;font-size:12px}
-.seg button:hover,.seg button[aria-pressed=true]{color:var(--ink)}
+.seg button:hover{color:var(--ink)}.seg button[aria-pressed=true]{color:var(--thumb-ink)}
 .seg .thumb{position:absolute;z-index:0;left:0;top:0;width:0;height:30px;border-radius:15px;background:var(--thumb);box-shadow:var(--thumb-shadow);pointer-events:none;
   transition:transform .42s var(--spring),width .42s var(--spring),opacity .2s}
 
@@ -238,18 +239,20 @@ tbody tr:hover td:last-child{border-radius:0 10px 10px 0}
 /* pop-up help and the small-window tab bar */
 #tip{position:fixed;z-index:60;max-width:280px;padding:8px 12px;border-radius:12px;background:var(--glass-pop);font-size:12px;line-height:16px;pointer-events:none}
 #tip b{font-weight:600}
-.tabbar{display:none;position:fixed;z-index:30;left:10px;right:10px;bottom:10px;height:58px;padding:4px;border-radius:29px}
-.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;border-radius:25px;font:500 10px/12px var(--text);color:var(--ink2);text-decoration:none}
+.tabbar{display:none;position:fixed;z-index:30;left:0;right:0;bottom:0;height:calc(60px + env(safe-area-inset-bottom));padding:4px 4px calc(4px + env(safe-area-inset-bottom));border-radius:0;background:var(--page);box-shadow:inset 0 1px 0 var(--sep)}
+.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;border-radius:3px;font:500 10px/12px var(--text);color:var(--ink2);text-decoration:none}
 .tabbar a[aria-current]{background:var(--fill2);color:var(--ink)}
 .tabbar a[aria-current] .i{color:var(--key)}
 
 /* a narrow sidebar: chosen with the toolbar button, or by itself in a smaller window */
-[data-side=rail] .side{width:56px}
+[data-side=rail] .side{width:64px}
 [data-side=rail] .side span{display:none}
 [data-side=rail] .brand{padding-left:1px;padding-right:0}
-[data-side=rail] .main{margin-left:82px}
+[data-side=rail] .brand .cc-mark{display:block}
+[data-side=rail] .main{margin-left:96px}
 @media (max-width:1120px){
-  .side{width:56px}.side span{display:none}.brand{padding-left:1px;padding-right:0}.main{margin-left:82px}#side{display:none}
+  .side{width:64px}.side span{display:none}.brand{padding-left:1px;padding-right:0}.main{margin-left:96px}#side{display:none}
+  .brand .cc-mark{display:block}
 }
 @media (max-width:1000px){
   .card,.s4,.s5,.s7,.s8{grid-column:span 12}.kpi{grid-column:span 6}.ctl{align-items:flex-start}
@@ -303,7 +306,7 @@ tbody tr:hover td:last-child{border-radius:0 10px 10px 0}
 [hidden]{display:none!important}
 :root{--warn:#C77700}
 [data-theme=dark]{--warn:#FFB340}
-code{font:500 12px/18px ui-monospace,"SF Mono",Menlo,monospace;padding:1px 5px;border-radius:6px;background:var(--fill2);color:var(--ink)}
+code{font:400 12px/18px var(--mono);padding:1px 5px;border-radius:6px;background:var(--fill2);color:var(--ink)}
 .s6{grid-column:span 6}
 .booting .side,.booting .main,.booting .tabbar{visibility:hidden}
 
@@ -341,7 +344,7 @@ code{font:500 12px/18px ui-monospace,"SF Mono",Menlo,monospace;padding:1px 5px;b
 .btn:hover{background:color-mix(in srgb,var(--ink) 14%,transparent)}
 .btn:active{transform:scale(.96)}
 .btn:disabled{opacity:.5;cursor:progress}
-.btn.key{background:var(--key);color:#fff}
+.btn.key{background:var(--key);color:var(--page)}
 .btn.key:hover{background:color-mix(in srgb,var(--key) 86%,#000)}
 .btn.bad{color:var(--bad);background:color-mix(in srgb,var(--bad) 11%,transparent)}
 .btn.sm{height:28px;padding:0 11px;font-size:12px}
@@ -371,7 +374,7 @@ details.more-help .notes{margin-top:10px}
 details.more-help .notes li{padding:9px 0}
 details.more-help code{white-space:normal;word-break:break-word}
 .ok,.wait{display:inline-flex;align-items:center;gap:7px}
-.ok::before,.wait::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--live)}
+.ok::before,.wait::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--good)}
 .wait::before{background:var(--warn)}
 .card.hello h2{font-size:19px;line-height:24px}
 
@@ -550,3 +553,70 @@ body.gated{background:#F3F1EC}[data-theme=dark] body.gated{background:#0D0D0F}
   .cc-foot span:nth-child(2){display:none}
 }
 @media (max-width:420px){.cc-lk{height:21px}.cc-home{font-size:13px}.cc-dek{font-size:17px}}
+
+/* ================================================================ Carat Capital edition: the finish ================================================================
+   Square corners, hairlines instead of shadows, labels in mono capitals, explanations in Lora italic. */
+.card{border-radius:4px}
+.card h2{font:600 16px/20px var(--text);letter-spacing:-.01em}
+.card .sub{margin:2px 0 14px;font:italic 400 13.5px/18px var(--serif);color:var(--ink3)}
+.card.hello h2{font-size:20px;line-height:24px;letter-spacing:-.015em}
+th{font:500 10px/14px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.kpi__top{font:500 10.5px/14px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.kpi__top .i{width:16px;height:16px;padding:0;border-radius:0;background:none;color:var(--ink3)}
+.kpi__val{font:600 36px/38px var(--round);letter-spacing:-.03em}
+.kpi.sm .kpi__val{font-size:27px;line-height:30px}
+.read__cap,.cap,.ramp,.drop{font-family:var(--mono)}
+.read__cap,.cap{font-weight:500;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+.read__val,.now b,.sitecard__num b{letter-spacing:-.03em}
+.chart text{font:400 10.5px var(--mono)}
+.tag{border-radius:2px;font:500 10px/16px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.note{border-radius:0;background:none;padding:6px 0 6px 14px;box-shadow:inset 2px 0 0 var(--ink)}
+.aside{font:italic 400 12.5px/17px var(--serif)}
+.lnk,.more,details.more-help summary{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.more:hover{background:none;color:var(--ink2)}
+
+/* the chrome: flat paper, hairlines, square corners */
+.seg{border-radius:4px}.seg button,.seg .thumb{border-radius:2px}
+.pill,.dates,.round,.chip{border-radius:4px}
+.btn{border-radius:2px}.btn.wide{letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+.mini,.code,.pick,#nav2 a{border-radius:3px}
+.pickmenu{border-radius:4px;box-shadow:var(--lift)}
+.pickmenu a{border-radius:2px}
+.form input,.form select,.form textarea{border-radius:2px;border-color:color-mix(in srgb,var(--ink) 22%,transparent);background:var(--card)}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.form label>span{font:500 10px/14px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:2px}
+tbody tr:hover td:first-child,tbody tr:hover td:last-child{border-radius:0}
+#tip,#toast{border-radius:3px;box-shadow:var(--lift)}
+.ph,.steps .ph,.feed .ph,.list .ph,.fav{border-radius:3px}.fav.big{border-radius:4px}
+.bars li,.bars li i{border-radius:2px}
+.mix{border-radius:1px}.mix i{border-radius:0}
+.step .track,.step .fill,.meter,.mins i{border-radius:1px}
+.heat .c,.heat .c i{border-radius:2px}
+.ring .arc{stroke-linecap:butt}
+.sitecard{border-radius:4px}.sitecard:hover{box-shadow:var(--lift)}
+
+/* the sidebar: ink icons, and the point beside the section you are in */
+#nav a{position:relative}
+#nav a .i{color:var(--ink3)}
+#nav a[aria-current] .i,.tabbar a[aria-current] .i{color:var(--ink)}
+#nav a[aria-current]::after{content:"";position:absolute;right:12px;top:50%;width:5px;height:5px;margin-top:-2.5px;border-radius:50%;background:var(--seal)}
+[data-side=rail] #nav a[aria-current]::after{right:3px}
+@media (max-width:1120px){#nav a[aria-current]::after{right:3px}}
+.side .row{color:var(--ink3)}
+/* the number cards you can click share the class "pick" with the site picker: give them back the card's own layout */
+.kpi.pick{height:auto;padding:16px 18px;gap:0;align-items:stretch;text-align:left;border-radius:4px}
+/* the title gives way first, so the period controls stay on the title's row */
+.title{flex:1 1 200px}
+.seg:not(.plain) button{padding:0 11px}
+.title p{font-size:13.5px;line-height:18px}
+/* phones: the sidebar is hidden, so the paper's name sits above the title */
+.mbrand{display:none}
+@media (max-width:720px){
+  .mbrand{display:flex;align-items:center;gap:10px;padding:16px 12px 2px 0;color:var(--ink);text-decoration:none}
+  .mbrand .cc-lk{height:16px;width:auto}
+  .mbrand small{display:flex;align-items:center;gap:6px;padding-left:10px;border-left:1px solid var(--sep);font:500 9.5px/16px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+  .mbrand .pt{display:inline-block;width:4px;height:4px;margin-left:-4px;border-radius:50%;background:var(--seal)}
+}
+/* a line of code inside a form grid may not push the card wider than itself */
+.code{min-width:0}
