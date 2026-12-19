@@ -7,6 +7,42 @@
    "entries": [
     {
      "d": "diamonds",
+     "h": "Alrosa: open pits are reported in preparation, not idling",
+     "t": "Corrected 19 December 2026: alrosa-books-the-loss.html (6 August) still said in What it means that Alrosa 'is idling open pits', after the 18 December note said the page had been fixed, and gave a cause no source gives. It now says industry reports have Alrosa preparing pits for care and maintenance, quotes its head's reason, labels the cause as Carat Capital's reading, and says the half-year figures exclude Alrosa's subsidiaries. What was right as published: every figure.",
+     "s": "Carat Capital, alrosa-books-the-loss.html"
+    },
+    {
+     "d": "gold-metals",
+     "h": "China gold: the jewellery verdict was ours, not the council's",
+     "t": "Corrected 19 December 2026: shanghai-gold-withdrawals-reach-144t-in-november-up-71-percent.html (No. 127) said the month was not 'a turn in jewellery demand'. The World Gold Council calls jewellery demand weakening and also reports strong jewellery consumption as the price fell. The page now says the sources do not settle it. What was right as published: every figure.",
+     "s": "Carat Capital, shanghai-gold-withdrawals-reach-144t-in-november-up-71-percent.html"
+    },
+    {
+     "d": "auctions",
+     "h": "Christie's week: the 158% is the house's",
+     "t": "Clarified 19 December 2026: christies-new-york-luxury-week-makes-88-8m-up-18-percent.html (No. 127) printed the 158% hammer-versus-low-estimate figure in a row labelled as Carat Capital's sum. The figure is Christie's; the cell now says so. What was right as published: every figure.",
+     "s": "Carat Capital, christies-new-york-luxury-week-makes-88-8m-up-18-percent.html"
+    },
+    {
+     "d": "gold-metals",
+     "h": "India gold: 39.9% is seven months together",
+     "t": "Corrected 19 December 2026: indias-november-gold-imports-rise-140-77-percent.html (No. 126) said November followed 'seven that ran 39.9% below a year earlier', which reads as each month. The 39.9% is April to October taken together; the page now says so. What was right as published: the figure.",
+     "s": "Carat Capital, indias-november-gold-imports-rise-140-77-percent.html"
+    },
+    {
+     "d": "watches",
+     "h": "Swiss exports: the release is undated",
+     "t": "Corrected 19 December 2026: swiss-watch-exports-rise-16-percent-in-november.html (No. 126) said FH's November release was 'published 17 December'; the release is undated and 17 December is FH's schedule. 'A weak November a year earlier' was Carat Capital's gloss of FH's 'positive base effect' and is replaced by FH's words. What was right as published: every figure.",
+     "s": "Carat Capital, swiss-watch-exports-rise-16-percent-in-november.html"
+    },
+    {
+     "d": "auctions",
+     "h": "Phillips 2026: 99.9% is a sell-through rate",
+     "t": "Corrected 19 December 2026: phillips-puts-2026-watch-sales-at-713m-up-93-percent.html (No. 126) labelled the 99.9% 'Lots sold'. The release calls it a sell-through rate and does not say by lot; the label now uses its term. What was right as published: the figure.",
+     "s": "Carat Capital, phillips-puts-2026-watch-sales-at-713m-up-93-percent.html"
+    },
+    {
+     "d": "diamonds",
      "h": "Alrosa: 29.7 million carats was the forecast, 29.8 the result",
      "t": "Corrected 18 December 2026: alrosa-books-the-loss.html (6 August) said Alrosa's 2026 plan was down 14% from '29.7 million carats in 2025'. The 29.7 million was the forecast Alrosa gave in December 2025; its annual report puts 2025 output at 29.8 million carats. The page now says so, and its dek now says, as its source did, that industry reports have Alrosa preparing several open pits for care and maintenance. What was right as published: the plan and every half-year figure.",
      "s": "Carat Capital, alrosa-books-the-loss.html"
