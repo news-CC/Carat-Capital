@@ -1,35 +1,25 @@
 {
- "edition": "Vol. I - No. 128",
+ "edition": "Vol. I - No. 129",
  "items": [
   {
-   "slug": "chow-tai-fook-begins-trading-at-shanghai-k11-second-global-flagship",
-   "desk": "Retail & Technology",
-   "title": "Chow Tai Fook begins trading at Shanghai K11, second global flagship"
-  },
-  {
-   "slug": "gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027",
-   "desk": "Gemstones",
-   "title": "Gübelin's Cornflower Blue sapphire colour takes effect 1 January 2027"
-  },
-  {
-   "slug": "seiko-limits-star-time-the-moment-to-705-watches-at-1-1m-yen",
-   "desk": "Watches",
-   "title": "Seiko limits Star Time The Moment to 705 watches at ¥1.1m"
-  },
-  {
-   "slug": "angola-opens-4m-endiama-funded-diamond-cutting-factory-at-saurimo",
+   "slug": "brilliant-star-denies-bribery-as-namibian-police-probe-rough-records",
    "desk": "Diamonds",
-   "title": "Angola opens $4m Endiama-funded diamond cutting factory at Saurimo"
+   "title": "Brilliant Star denies bribery as Namibian police probe rough records"
+  },
+  {
+   "slug": "anjali-labtech-seeks-up-to-11bn-in-a-share-sale-closing-22-december",
+   "desk": "Diamonds",
+   "title": "Anjali LabTech seeks up to ₹11bn in a share sale closing 22 December"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-18T22:00:00Z, tape's 05:00 ET opening mark 19 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-18T22:00:00Z, tape's 05:00 ET opening mark 20 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
    "px": "3,656.90",
-   "chg": "+0.1698% vs 18 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 19 Dec mark",
+   "dir": "flat",
    "pts": [
     5,
     6,
@@ -85,8 +75,8 @@
    "name": "Platinum / oz",
    "code": "XPT",
    "px": "1,328.00",
-   "chg": "+1.9969% vs 18 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 19 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -104,8 +94,8 @@
    "name": "Silver / oz",
    "code": "XAG",
    "px": "42.772",
-   "chg": "+0.7823% vs 18 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 19 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -120,10 +110,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-19",
+ "editionDate": "2026-12-20",
  "printed": {
-  "editionDate": "2026-12-19",
-  "clock": "06:08 EST",
+  "editionDate": "2026-12-20",
+  "clock": "06:09 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }
