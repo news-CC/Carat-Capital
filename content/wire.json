@@ -1,25 +1,30 @@
 {
- "edition": "Vol. I - No. 129",
+ "edition": "Vol. I - No. 130",
  "items": [
   {
-   "slug": "brilliant-star-denies-bribery-as-namibian-police-probe-rough-records",
+   "slug": "gem-diamonds-renews-letseng-lease-to-2036-ahead-of-2029-expiry",
    "desk": "Diamonds",
-   "title": "Brilliant Star denies bribery as Namibian police probe rough records"
+   "title": "Gem Diamonds renews Letšeng lease to 2036, ahead of 2029 expiry"
   },
   {
-   "slug": "anjali-labtech-seeks-up-to-11bn-in-a-share-sale-closing-22-december",
-   "desk": "Diamonds",
-   "title": "Anjali LabTech seeks up to ₹11bn in a share sale closing 22 December"
+   "slug": "first-majestic-agrees-to-buy-endeavour-silver-for-about-us-2-6bn",
+   "desk": "Gold & Metals",
+   "title": "First Majestic agrees to buy Endeavour Silver for about US$2.6bn"
+  },
+  {
+   "slug": "christies-paris-jewellery-sale-totals-7-63m-with-buyers-premium",
+   "desk": "Auctions",
+   "title": "Christie's Paris jewellery sale totals €7.63m with buyer's premium"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-18T22:00:00Z, tape's 05:00 ET opening mark 20 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-21T09:58:58Z, tape's 05:00 ET opening mark 21 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,656.90",
-   "chg": "+0.0000% vs 19 Dec mark",
-   "dir": "flat",
+   "px": "3,650.30",
+   "chg": "-0.1805% vs 20 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -74,9 +79,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,328.00",
-   "chg": "+0.0000% vs 19 Dec mark",
-   "dir": "flat",
+   "px": "1,327.00",
+   "chg": "-0.0753% vs 20 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -93,9 +98,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.772",
-   "chg": "+0.0000% vs 19 Dec mark",
-   "dir": "flat",
+   "px": "42.711",
+   "chg": "-0.1426% vs 20 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -110,7 +115,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-20",
+ "editionDate": "2026-12-21",
  "printed": {
   "editionDate": "2026-12-20",
   "clock": "06:09 EST",
