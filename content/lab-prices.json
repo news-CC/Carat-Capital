@@ -4,24 +4,24 @@
  "title": "The Lab-Grown Diamond Price List",
  "kicker": "What a made diamond costs when nothing about it is scarce",
  "standfirst": "Lab-grown prices do not behave like natural ones. The per-carat line is flat, the fancy-shape discount has inverted, and the retail spread is wider than anything on the natural counter. Every figure below is dated, sourced, and marked with the basis it stands on.",
- "as_of": "8 December 2026 (dual-source legs) / 30 July 2026 (page-wide, superseded — see date_note)",
+ "as_of": "21 December 2026 (dual-source legs) / 30 July 2026 (page-wide, superseded — see date_note)",
  "currency": "USD",
  "headline": {
   "spec": "1.00 ct round brilliant, E colour, VS1 clarity, IGI",
   "retail_ct": 545,
-  "market_ct": 514,
+  "market_ct": null,
   "trade_lo": 350,
   "trade_hi": 600,
   "trade_mid": 475,
-  "retail_low": 302,
-  "retail_high": 754,
-  "spread_x": "2.50×",
+  "retail_low": 257,
+  "retail_high": 762,
+  "spread_x": "2.96×",
   "nat_ct": 4581,
   "vs_nat_pct": -88.1,
   "multiple": "8.4×",
-  "note": "Re-knocked 2026-12-08: Lepdo wholesale guide (https://lepdodiamonds.com/lab-grown-diamond-wholesale-price-guide/) 200, 358,586 bytes (newsroom/sources/2026-12-08/wire/lepdo.html), dateModified 2026-07-24T11:49:13+00:00 (4 hits), exact-string grep \"$350 to $600\" 4 hits; the band is unchanged. Rings.com (https://rings.com/pages/lab-grown-diamond-price-index) 200 to curl on both identities, 350,616 bytes (newsroom/sources/2026-12-08/wire/rings-b.html), now the November 2026 edition: published 29 November, prices captured 28-29 November, Black Friday weekend, when the source says several retailers listed lower than in October; 239,565 listings, seven retailers. A one-carat round lab-grown diamond asks $545 per carat against $4,581 for its natural counterpart (StoneAlgo shape sample, 25 Jul 2026, not re-read), 88.1% less, a multiple of 8.4. The published wholesale band for the same stone runs $350 to $600 for CVD material (Lepdo, dateModified 2026-07-24, unchanged). The cheapest tracked retail median at one carat, $302 at Ritani, sits below the bottom of that band. The dearest, $754 at Brilliant Earth, is 2.50 times the cheapest for an identical specification, both from Rings.com's November 2026 edition. That edition's 1ct Market Median is $514 (October $544), across Ritani, Grown Brilliance, With Clarity and Brilliant Earth; Clean Origin's 1ct cell has 15 listings, below the source's 30-listing minimum, and prints no figure.",
+  "note": "Re-knocked 2026-12-21: Lepdo wholesale guide (https://lepdodiamonds.com/lab-grown-diamond-wholesale-price-guide/) 200, 358,411 bytes (newsroom/tape/wire/lepdo-2026-12-21.html), dateModified 2026-07-24T11:49:13+00:00 (4 hits), exact-string grep \"$350 to $600\" 4 hits; the band is unchanged. Rings.com (https://rings.com/pages/lab-grown-diamond-price-index) 200, 348,091 bytes (newsroom/tape/wire/rings-2026-12-21.html), now the December 2026 edition: published 20 December, prices captured 18 December, 225,819 listings, seven retailers. A one-carat round lab-grown diamond asks $545 per carat against $4,581 for its natural counterpart (StoneAlgo shape sample, 25 Jul 2026, not re-read), 88.1% less, a multiple of 8.4. The published wholesale band for the same stone runs $350 to $600 for CVD material (Lepdo, dateModified 2026-07-24, unchanged). The cheapest tracked retail median at one carat, $257 at Clean Origin, sits below the bottom of that band. The dearest, $762 at Brilliant Earth, is 2.96 times the cheapest for an identical specification, both from Rings.com's December 2026 edition. That edition does not publish a one-carat Market Median (November $514); its 1.5 ct Market Median is $582 and its 2 ct $956.",
   "trade_date": "2026-10-12",
-  "reread_date": "2026-12-08",
+  "reread_date": "2026-12-21",
   "source_modified": "2026-07-24"
  },
  "weights": {
@@ -329,36 +329,36 @@
   "rows": [
    {
     "w": "1.00 ct",
-    "ritani": 302,
-    "clean": 370,
-    "clean_origin": null,
-    "clarity": 657,
-    "be": 754,
-    "median": 514,
-    "x": 2.5,
-    "x_all": 2.5
+    "ritani": 298,
+    "clean": 367,
+    "clean_origin": 257,
+    "clarity": 645,
+    "be": 762,
+    "median": null,
+    "x": 2.96,
+    "x_all": 2.96
    },
    {
     "w": "1.50 ct",
-    "ritani": 431,
+    "ritani": 432,
     "clean": 582,
     "clean_origin": 386,
-    "clarity": 851,
-    "be": 960,
+    "clarity": 878,
+    "be": 1202,
     "median": 582,
-    "x": 2.23,
-    "x_all": 2.49
+    "x": 3.11,
+    "x_all": 3.11
    },
    {
     "w": "2.00 ct",
-    "ritani": 666,
-    "clean": 900,
-    "clean_origin": 660,
-    "clarity": 1198,
-    "be": 1572,
-    "median": 900,
-    "x": 2.36,
-    "x_all": 2.38
+    "ritani": 724,
+    "clean": 956,
+    "clean_origin": 630,
+    "clarity": 1268,
+    "be": 2278,
+    "median": 956,
+    "x": 3.62,
+    "x_all": 3.62
    }
   ],
   "counters": {
@@ -370,9 +370,9 @@
   },
   "basis": "Total stone price in US dollars, the median for the cell, as Rings.com prints it (its methodology: the cell's median price per carat multiplied by the nominal carat weight). Not a per-carat price at 1.5 ct and 2 ct. At 1.00 ct the two are the same number.",
   "spec": "E colour, VS1 clarity, round brilliant, Excellent cut, IGI-certified, held constant across all counters; total stone price per cell (the figure for the stone, not per carat)",
-  "note": "Same stone, same paper, five counters, printed as the source prints them: total stone price, E VS1 Excellent round IGI, medians. At one carat the dearest median, Brilliant Earth's $754, is 2.50 times the cheapest, Ritani's $302; the September edition's ratio was 2.83. At 1.5 carats the five medians run from $386 (Clean Origin) to $960 (Brilliant Earth), 2.49 times; at two carats from $660 (Clean Origin) to $1,572 (Brilliant Earth), 2.38 times. The Market Median is $514 at one carat (October $544), $582 at 1.5 carats (October $672) and $900 at two carats (October $1,156). These prices were captured on Black Friday weekend, 28-29 November 2026, and the source says several retailers listed lower than in October; it states that Clean Origin listed every one of the 7,538 stones also listed in October at exactly 25% below its October price. Clean Origin's one-carat cell has 15 listings against the source's 30-listing minimum and prints no figure, so its 1ct cell is empty here. On the natural counter the equivalent one-carat spread is 2.19 times (five counters, after the 2026-09-15 James Allen correction). The September edition's 1.5ct and 2ct cells are not held, so no change on the retailer cells against September is computed here.",
-  "floor": "The cheapest tracked asking price at one carat, $302, sits below the bottom of the published CVD wholesale band for the same specification ($350–600). Either the wholesale guide is stale (its dateModified is 24 July 2026) or that counter is selling below trade, and Black Friday weekend pricing is the source's own stated explanation for part of the fall. We print both figures and let the gap stand.",
-  "src": "Rings.com lab-grown price index, November 2026 edition, published 29 Nov 2026, prices captured 28-29 Nov 2026 (Black Friday weekend), n=239,565 listings across seven retailers; read 2026-12-08, supersedes the 18 Sep 2026 edition"
+  "note": "Same stone, same paper, five counters, printed as the source prints them: total stone price, E VS1 Excellent round IGI, medians. At one carat the dearest median, Brilliant Earth's $762, is 2.96 times the cheapest, Clean Origin's $257, which has a printed one-carat cell for the first time (70 listings, against 15 in November and the source's 30-listing minimum). At 1.5 carats the five medians run from $386 (Clean Origin) to $1,202 (Brilliant Earth), 3.11 times; at two carats from $630 (Clean Origin) to $2,278 (Brilliant Earth), 3.62 times. Compared with the November edition, which could not print Clean Origin at one carat, the ratios are not like for like at one carat: November's 2.50 was Ritani $302 to Brilliant Earth $754 over four counters; over the same four counters December reads $298 to $762, 2.56 times. The Market Median is $582 at 1.5 carats (November $582, flat) and $956 at two carats (November $900); the source says the two-carat rise mostly reflects which stones were listed, not price changes on the same stones. The one-carat Market Median is not published this month: the source's rule needs every retailer in the median to have been published the month before, and Clean Origin's one-carat cell was below the minimum in November. Brilliant Earth's cell medians rose (2 ct $786 to $1,139 in the source's own table of cell medians) while the source says prices on the same stones did not rise: its matched 2 ct stones changed a median -11%. Blue Nile and Clean Origin are still at the lower prices first captured on Black Friday weekend, and so are most Grown Brilliance listings, per the source. On the natural counter the equivalent one-carat spread is 2.19 times (five counters, after the 2026-09-15 James Allen correction, natural counters dated 30 July). No change on the cells against September is computed.",
+  "floor": "The cheapest tracked asking price at one carat, $257 at Clean Origin, sits below the bottom of the published CVD wholesale band for the same specification ($350-600). Either the wholesale guide is stale (its dateModified is 24 July 2026) or that counter is selling below trade; the source says Clean Origin is still at the lower prices first captured on Black Friday weekend. We print both figures and let the gap stand.",
+  "src": "Rings.com lab-grown price index, December 2026 edition, published 20 Dec 2026, prices captured 18 Dec 2026 (the page also says 18-19 Dec), n=225,819 listings across seven retailers; read 2026-12-21, supersedes the November edition (published 29 Nov, captured 28-29 Nov)"
  },
  "index": {
   "rows": [
@@ -560,13 +560,13 @@
    "u": "stonealgo.com"
   },
   {
-   "n": "Rings.com lab-grown price index, n=239,565",
-   "d": "29 Nov 2026 (November edition, captured 28-29 Nov, Black Friday weekend; read 2026-12-08)",
+   "n": "Rings.com lab-grown price index, n=225,819",
+   "d": "20 Dec 2026 (December edition, captured 18 Dec; read 2026-12-21)",
    "u": "rings.com"
   },
   {
    "n": "Lepdo wholesale price guide",
-   "d": "24 Jul 2026 (re-knocked 2026-12-08, range and dateModified unchanged)",
+   "d": "24 Jul 2026 (re-knocked 2026-12-21, range and dateModified unchanged)",
    "u": "lepdodiamonds.com"
   },
   {
@@ -640,6 +640,6 @@
    "why": "publishes no lab-grown list. Nothing to cite and, unlike the natural page, nothing to withhold."
   }
  ],
- "date_note": "Per the chief's 2026-09-09 ruling, this page carries dates by section rather than one page-wide date. The dispersion table was rewritten 2026-12-08 from Rings.com's November 2026 edition (published 29 November, prices captured 28-29 November, Black Friday weekend, 239,565 listings, seven retailers), as the source prints it: total stone price, medians, E VS1 Excellent round IGI, five counters, with Clean Origin's one-carat cell empty because the source withholds it. Lepdo's wholesale guide was re-knocked the same day and still reads $350 to $600 under dateModified 2026-07-24. The shapes table, colour and clarity notes, the StoneAlgo figures and the index, resale and context tables were not re-fetched this run and remain dated to their own sources below.",
- "date_label": "8 Dec 2026 · trade legs / 30 Jul 2026 · retail sections"
+ "date_note": "Per the chief's 2026-09-09 ruling, this page carries dates by section rather than one page-wide date. The dispersion table was rewritten 2026-12-21 from Rings.com's December 2026 edition (published 20 December, prices captured 18 December, 225,819 listings, seven retailers), as the source prints it: total stone price, medians, E VS1 Excellent round IGI, five counters, with Clean Origin's one-carat cell now printed ($257, 70 listings) and the one-carat Market Median not published by the source this month. Lepdo's wholesale guide was re-knocked the same day and still reads $350 to $600 under dateModified 2026-07-24. The shapes table, colour and clarity notes, the StoneAlgo figures and the index, resale and context tables were not re-fetched this run and remain dated to their own sources below.",
+ "date_label": "21 Dec 2026 · counters and trade legs / 30 Jul 2026 · other retail sections"
 }
