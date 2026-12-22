@@ -918,7 +918,6 @@ PAPER_LINKS = [
     ("almanac.html", "The Almanac", "The quarter in numbers"),
     ("magazine.html", "The Folio", "The week, bound"),
     ("field-guide.html", "The Field Guide", "Learn the trade"),
-    ("/terminal/", "The Terminal", "Diamond and jewellery market data"),
     ("/weblytics/", "Weblytics", "Live analytics for your own website"),
 ]
 
@@ -931,6 +930,7 @@ def omenu():
       <a class="om-brand" href="index.html">Carat Capital<i class="pt" aria-hidden="true"></i></a>
       <button class="om-close" type="button" onclick="ccMenu(false)">Close</button>
     </div>
+    <a class="om-term" href="/terminal/"><span class="t">The Terminal<i class="pt" aria-hidden="true"></i></span><span class="d">Diamond and jewellery market data</span></a>
     <div class="om-grid">
       <nav aria-label="Menu: the six desks"><h2 class="om-l">The six desks</h2>%s</nav>
       <nav aria-label="Menu: the paper"><h2 class="om-l">The paper</h2>%s

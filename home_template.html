@@ -198,6 +198,11 @@ body.menu-open{overflow:hidden}
   background:rgba(142,146,152,.13)}
 .omx-grid{display:grid;grid-template-columns:1.35fr .95fr;gap:clamp(24px,5vw,72px);
   padding-top:clamp(16px,2.6vh,26px)}
+.omx-term{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;
+  padding:clamp(18px,3vh,30px) 0;border-bottom:1px solid rgba(142,146,152,.24)}
+.omx-term .t{font-family:'Instrument Sans',Arial,sans-serif;font-weight:700;font-size:clamp(42px,6.4vw,84px);line-height:1;letter-spacing:-.035em;color:var(--fg)}
+.omx-term .d{font-size:13.5px;line-height:1.45;color:var(--fg2)}
+.omx-term:hover .t,.omx-term:focus-visible .t{color:var(--gilt-l)}
 .omx-label{font-family:var(--mono);font-size:8.5px;letter-spacing:.28em;text-transform:uppercase;
   color:var(--acc);padding-bottom:10px}
 .omx-desk{display:grid;grid-template-columns:auto 1fr;gap:1px 15px;align-items:baseline;
@@ -976,6 +981,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 76px;margin-top:clamp(50p
         <span class="omx-brand">Carat Capital<i class="pt" aria-hidden="true"></i></span>
         <button class="omx-close" id="omxClose">Close &times;</button>
       </div>
+      <a class="omx-term" href="/terminal/"><span class="t">The Terminal<i class="pt" aria-hidden="true"></i></span><span class="d">Diamond and jewellery market data</span></a>
       <div class="omx-grid">
         <div>
           <div class="omx-label">The Six Desks</div>
@@ -992,7 +998,6 @@ footer{border-top:1px solid var(--line);padding:56px 0 76px;margin-top:clamp(50p
           <a style="--i:6" href="indices">The Carat Indices &mdash; the Trade, Marked to Market</a>
           <a style="--i:7" href="magazine">The Folio &mdash; the Week, Bound</a>
           <a style="--i:8" href="#prices">The Price Tape</a>
-          <a style="--i:9" href="/terminal/">The Terminal &mdash; Diamond and Jewellery Market Data</a>
           <a style="--i:10" href="/weblytics/">Weblytics &mdash; Live Analytics for Your Website</a>
           <a style="--i:11" href="about">About the Paper</a>
           <a style="--i:12" href="about#standards">Editorial Standards</a>
