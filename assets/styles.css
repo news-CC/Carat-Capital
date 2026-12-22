@@ -910,8 +910,8 @@ body.rd .mh{background:var(--rd-paper)}
 .om-brand{font-family:'Instrument Sans',Arial,sans-serif;font-weight:700;text-transform:uppercase;word-spacing:.06em;font-size:20px;line-height:1;letter-spacing:-.01em;color:var(--rd-ink)}
 .om-close{background:none;border:1px solid var(--rd-rule-2);border-radius:3px;padding:10px 16px;font:600 14px/1 var(--rd-sans);color:var(--rd-ink);cursor:pointer}
 .om-close:hover{border-color:var(--rd-ink)}
-.om-term{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;padding:clamp(20px,3.4vw,36px) 0;border-bottom:1px solid var(--rd-rule)}
-.om-term .t{font:700 clamp(42px,6.4vw,84px)/1 'Instrument Sans',Arial,sans-serif;letter-spacing:-.035em;color:var(--rd-ink)}
+.om-term{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 24px;padding:16px 0;border-bottom:1px solid var(--rd-rule)}
+.om-term .t{font:700 clamp(28px,3vw,36px)/1.1 'Instrument Sans',Arial,sans-serif;letter-spacing:-.02em;color:var(--rd-ink)}
 .om-term .d{font:400 15px/1.4 var(--rd-sans);color:var(--rd-ink-3)}
 .om-term:hover .t{color:var(--rd-gold)}
 .om-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(32px,6vw,96px);padding-top:clamp(28px,5vw,56px)}
