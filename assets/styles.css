@@ -899,7 +899,7 @@ body.rd .mh{background:var(--rd-paper)}
 .mh-desks a[aria-current]{color:var(--rd-ink);border-bottom-color:var(--rd-gold-lt)}
 .mh-cta{font:600 14px/1 var(--rd-sans);color:#fff;background:var(--rd-ink);padding:11px 16px;border-radius:3px;white-space:nowrap}
 .mh-cta:hover{background:var(--rd-gold)}
-@media(max-width:1100px){.mh-desks{display:none}.mh-cta{margin-left:auto}}
+@media(max-width:1200px){.mh-desks{display:none}.mh-cta{margin-left:auto}}
 @media(max-width:560px){.mh-menu-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.mh-brand{font-size:20px;gap:8px}.mh-brand img{height:18px;width:auto}.mh-cta{padding:10px 12px;font-size:13.5px}}
 
 /* ---- menu ---- */

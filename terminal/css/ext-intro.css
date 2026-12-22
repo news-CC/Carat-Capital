@@ -1,0 +1,22 @@
+/* Start screen motion. Applies once js/intro.js has marked #boot with .intro; without it the still lockup in terminal.css shows. */
+#boot.intro { background: transparent; transition: none; }
+#boot.intro .bg { position: absolute; inset: 0; background: var(--cc-black); overflow: hidden; }
+/* The stone as the T of "Terminal": the stone's height is the face's cap height (--cap, measured by js/intro.js), its point
+   sits on the baseline, and "erminal" follows in the title face. The sidebar keeps the full Carat Capital lockup. */
+#boot.intro { --F: clamp(46px, 8.2vw, 124px); --h: calc(var(--F) * 1.3); }
+#boot.intro .lockup { gap: 0; align-items: baseline; }
+#boot.intro .cc-tt { display: inline-flex; align-items: baseline; font-family: var(--f-title); font-size: var(--F); font-weight: 400; line-height: 1.2; color: #F3F1EC; white-space: nowrap; }
+#boot.intro .slot { display: inline-block; position: relative; flex: none; height: calc(var(--cap, .7) * 1em); width: calc(var(--cap, .7) * 1em * 1.53562); margin-right: .045em; }
+#boot.intro .cc-dia { position: absolute; inset: 0; width: 100%; height: 100%; display: block; overflow: visible; z-index: 1; transform-origin: 50% 50%; }
+#boot.intro .erm { display: inline-block; letter-spacing: -.012em; }
+#boot.intro .ch { display: inline-block; }
+#boot.intro .fs { display: inline-block; width: calc(var(--cap, .7) * .2em); height: calc(var(--cap, .7) * .2em); margin-left: .06em; border-radius: 50%; background: #BE3319; transform-origin: center; }
+#boot.intro .lines { opacity: 0; }
+#boot.intro .pt { transform-box: fill-box; transform-origin: center; }
+
+/* Before the first frame of the full version: nothing but black. */
+#boot.intro.m-full:not(.run) .lockup { opacity: 0; }
+
+/* The line and message under the lockup appear only when the app has not opened (no data files, or an error). */
+#boot.intro .sub { opacity: 0; transition: opacity .5s var(--ease); }
+#boot.intro.wait .sub { opacity: 1; }

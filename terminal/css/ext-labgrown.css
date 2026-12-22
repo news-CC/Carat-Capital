@@ -1,0 +1,24 @@
+/* Carat Capital Terminal: styles for the lab-grown and trade analytics cards. Uses the tokens in terminal.css. */
+
+/* Cards built on X.chartBox: keep the chart the largest thing in the card. */
+.xlg .headline { row-gap: 4px; padding-bottom: 10px; }
+.xlg .chart { min-height: 150px; }
+@media (max-width: 760px) {
+  .xlg .headline { gap: 4px 12px; padding: 2px 14px 8px; }
+  .xlg .headline .big { font-size: 20px; }
+  /* On a phone the explanatory lines give way to the chart; the headline figures stay, and footers, tooltips and tables keep the detail. */
+  .xlg .headline > .cap { display: none; }
+}
+
+/* What-if calculator: plain number fields with their unit beside them. */
+.lsc-f { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; color: var(--ink-2); }
+.lsc-box { display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 10px; border-radius: 8px; background: var(--bg-2); border: 1px solid var(--line-2); }
+.lsc-box:focus-within { border-color: var(--focus); box-shadow: 0 0 0 3px rgba(207,200,184,.25); }
+.lsc-num { width: 4.2ch; min-width: 0; border: 0; background: transparent; color: var(--ink-1); font: inherit; font-size: 14px; font-variant-numeric: tabular-nums; text-align: right; outline: none; padding: 0; }
+.lsc-u { color: var(--ink-3); font-size: 12px; white-space: nowrap; }
+
+/* A long row of options wraps inside the card instead of running past its right edge. */
+.xlg .bar-ctl .seg { flex-wrap: wrap; max-width: 100%; }
+
+/* Reserve the scroll bar space so a chart is never drawn wider than the card body once the bar appears. */
+.pn-body.xlg { scrollbar-gutter: stable; }

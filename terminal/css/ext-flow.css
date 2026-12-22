@@ -1,0 +1,58 @@
+/* Money flow screens (views-flow.js). Classes start with "fl-". */
+.fl-body { display: flex; flex-direction: column; min-height: 0; }
+.fl-ladder { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(220px, 1fr); gap: 4px 18px; padding: 0 14px 12px; }
+.is-max .fl-ladder { padding: 0 24px 16px; }
+.fl-steps { min-height: 0; overflow: auto; scrollbar-width: thin; display: flex; flex-direction: column; gap: 3px; }
+.fl-step { flex: none; display: grid; grid-template-columns: 18px minmax(120px, 1.1fr) minmax(60px, 1.3fr) 74px 58px; align-items: center; gap: 10px; min-height: 40px; padding: 5px 10px; border: 0; border-radius: 9px; background: transparent; color: var(--ink-2); text-align: left; font: inherit; cursor: pointer; }
+.fl-step:hover { background: var(--bg-2); }
+.fl-step.is-sel { background: var(--bg-3); box-shadow: inset 0 0 0 1px var(--line-2); }
+.fl-step:focus-visible { outline: 2px solid var(--ink-2); outline-offset: 1px; }
+.fl-step .k { font: 600 12px/1 var(--f-title); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.fl-step .nm { font-size: 13.5px; line-height: 1.25; color: var(--ink-1); min-width: 0; }
+.fl-step.is-side .nm { color: var(--ink-3); }
+.fl-step .bar { height: 10px; border-radius: 5px; background: var(--bg-2); overflow: hidden; }
+.fl-step.is-sel .bar { background: var(--bg-1); }
+.fl-step .bar i { display: block; height: 100%; border-radius: 5px; }
+.fl-step b { font: 600 14px/1 var(--f-title); color: var(--ink-1); text-align: right; white-space: nowrap; }
+.fl-step .d { font-size: 12px; color: var(--ink-3); text-align: right; white-space: nowrap; }
+.fl-side { min-height: 0; overflow: auto; scrollbar-width: thin; padding: 10px 12px; border-radius: 12px; background: var(--bg-2); box-shadow: inset 0 0 0 1px var(--line); }
+.fl-side-h { display: flex; flex-direction: column; gap: 2px; padding: 0 2px 8px; }
+.fl-side-h b { font: 600 15px/1.25 var(--f-title); color: var(--ink-1); }
+.fl-side-h span { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.fl-side-by { font: 600 12px/1.2 var(--f-title); color: var(--ink-3); padding: 8px 2px 4px; }
+.fl-note { margin: 0; padding: 2px 2px 8px; font-size: 12.5px; line-height: 1.45; color: var(--ink-2); }
+.fl-split { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; padding: 0 8px 10px; }
+.is-max .fl-split { padding: 0 18px 14px; }
+.fl-split .rk-name, .fl-side .rk-name { white-space: normal; line-height: 1.25; }
+.fl-form { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 0 14px 10px; }
+.is-max .fl-form { padding: 0 24px 12px; }
+.fl-form label { font-size: 12.5px; color: var(--ink-2); }
+.fl-form .inp { width: 130px; font-variant-numeric: tabular-nums; }
+@media (max-width: 900px) {
+  .fl-ladder { grid-template-columns: minmax(0, 1fr); overflow: auto; }
+  .fl-steps, .fl-side { overflow: visible; }
+  .fl-step { grid-template-columns: 16px minmax(0, 1fr) 70px; row-gap: 4px; }
+  .fl-step .bar { grid-column: 2 / 4; grid-row: 2; }
+  .fl-step .d { display: none; }
+}
+.fl-side .rk, .fl-split .rk { padding: 5px 4px; min-height: 34px; }
+.fl-side .rk-name { width: 42%; max-width: none; }
+.fl-split .rk-name { width: 48%; max-width: none; }
+.fl-side .rk-s, .fl-split .rk-s { width: 44px; flex: none; text-align: right; color: var(--ink-3); font-size: 12px; }
+/* Controls that stay on the board (the terminal hides .bar-ctl until a card is opened; these choices are the point of the card). */
+.fl-ctl { flex: none; display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; padding: 2px 14px 10px; }
+.is-max .fl-ctl { padding: 0 24px 12px; }
+.fl-ctl .muted { font-size: 12.5px; }
+@media (max-width: 760px) { .fl-ctl { padding: 2px 10px 8px; } .fl-ctl .seg { flex-wrap: wrap; max-width: 100%; } }
+/* On a phone the big diagram becomes bars: one per step, split by place. */
+.fl-stack { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; padding: 0 12px 12px; }
+.fl-st-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; font-size: 13.5px; line-height: 1.25; color: var(--ink-1); }
+.fl-st-h b { font: 600 15px/1.2 var(--f-title); white-space: nowrap; }
+.fl-st-bar { display: flex; gap: 2px; height: 14px; min-width: 10px; margin: 5px 0 4px; border-radius: 4px; overflow: hidden; }
+.fl-st-bar i { display: block; min-width: 2px; }
+.fl-st-s { font-size: 12px; line-height: 1.35; color: var(--ink-3); }
+.fl-st-a { padding: 5px 0 5px 2px; font-size: 14px; line-height: 1; color: var(--ink-3); }
+.fl-inp { height: 32px; width: 130px; padding: 0 10px; border: 1px solid transparent; border-radius: var(--r); background: var(--bg-2); color: var(--ink-1); font: inherit; font-size: 13px; font-variant-numeric: tabular-nums; }
+.fl-inp:hover { background: var(--bg-3); }
+.fl-inp:focus { outline: none; border-color: var(--focus); background: var(--bg-1); box-shadow: 0 0 0 3px rgba(207,200,184,.25); }
+@media (max-width: 900px) { .fl-ladder { display: block; } .fl-steps { margin-bottom: 10px; } }

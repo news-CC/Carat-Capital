@@ -1,0 +1,9 @@
+/* Industry atlas: the few pieces its cards need beyond the shared card styles. */
+.at-ctl { row-gap: 6px; }
+.at-ctl .sel { max-width: 100%; }
+.at-ctl .chips { flex: 1 1 100%; }
+.at-rh { flex: none; display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 10px; padding: 2px 18px 10px; }
+.at-rh b { font: 600 16px/1.2 var(--f-title); color: var(--ink-1); }
+.at-rh .muted { flex: 1 1 160px; font-size: 12.5px; }
+.at-rh .btn { margin-left: auto; }
+.scroll.recs { flex: 1; min-height: 0; }

@@ -1,0 +1,33 @@
+/* Carat Capital Terminal: styles for the company analytics cards. Uses the tokens in terminal.css. */
+.cc-how { font-size: 12px; color: var(--ink-3); line-height: 1.45; max-width: 640px; }
+.bar-ctl .cc-how { flex: 1 1 260px; }
+/* explanations never take more than two lines; the full text is in the tooltip */
+.cc-how { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; flex: none; }
+/* Charts in the company cards never get squeezed: at least 240px tall, and the card body scrolls instead. */
+.chart.cc-chart { flex: 1 0 240px; min-height: 240px; }
+.pn-body:has(.cc-chart) { overflow-y: auto; overflow-x: hidden; }
+.cc-key { padding: 2px 0 6px; }
+.cc-cell { display: inline-flex; align-items: center; gap: 8px; justify-content: flex-end; min-width: 96px; }
+.cc-cbar { display: inline-block; width: 54px; height: 6px; border-radius: 3px; background: var(--bg-3); overflow: hidden; }
+.cc-cbar i { display: block; height: 100%; border-radius: 3px; }
+.cc-stack { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.cc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px 22px; padding: 4px 18px 16px; overflow: auto; align-content: start; flex: 1; min-height: 0; }
+.cc-grid .h2 { margin-top: 0; }
+.cc-peers { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
+.cc-peers .sel { max-width: 170px; }
+.cc-split { display: flex; flex: 1; min-height: 0; gap: 0; }
+.cc-split > * { min-width: 0; }
+.cc-col { display: flex; flex-direction: column; min-height: 0; }
+.cc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; padding: 0 18px 10px; flex: none; }
+.cc-tiles .tile { padding: 8px 11px; }
+.cc-tiles .tile .l { min-height: 0; padding-right: 0; font-size: 12px; }
+.cc-tiles .tile .vs, .cc-tiles .tile .d { font-size: 11.5px; }
+.cc-tiles .tile .v { font-size: 19px; }
+@media (max-width: 760px) {
+  .cc-split { flex-direction: column; }
+  .cc-split > * { border-left: 0 !important; }
+  .bar-ctl .cc-how { flex-basis: 100%; }
+  /* tiles become one swipeable row so the chart below keeps its height */
+  .cc-tiles { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(128px, 42%); overflow-x: auto; scrollbar-width: none; }
+  .cc-tiles .tile .v { font-size: 17px; }
+}

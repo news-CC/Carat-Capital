@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carat Capital Terminal</title>
+<meta name="claude:search" content="Carat Capital Terminal: a data terminal for the global jewellery and lab-grown diamond industry with a trade-flow globe, listed companies, prices, production, demand, deals and news, each figure with its source.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#040405">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="assets/brand/icon-192.png">
+<link rel="stylesheet" href="vendor/gridstack.min.css">
+<link rel="stylesheet" href="css/terminal.css">
+<link rel="stylesheet" href="css/ext-shell.css">
+<link rel="stylesheet" href="css/ext-companies.css">
+<link rel="stylesheet" href="css/ext-labgrown.css">
+<link rel="stylesheet" href="css/ext-board.css">
+<link rel="stylesheet" href="css/ext-sections.css">
+<link rel="stylesheet" href="css/ext-flow.css">
+<link rel="stylesheet" href="css/ext-orgdata.css">
+<link rel="stylesheet" href="css/ext-builder.css">
+<link rel="stylesheet" href="css/ext-intro.css">
+<link rel="stylesheet" href="css/ext-atlas.css">
+<link rel="stylesheet" href="css/ext-brief.css">
+</head>
+<body>
+<!-- Start screen. The lockup here mirrors JXC.lockup() in js/boot.js; js/intro.js animates it. -->
+<div id="boot" role="status" aria-live="polite">
+  <div class="boot-stage">
+    <h1 class="lockup" id="bootLockup" aria-label="Carat Capital Terminal">
+      <img class="cc-sym" src="assets/brand/carat-capital-symbol-S-reverse.png" alt=""><span class="erm" aria-hidden="true">erminal</span><span class="fs" aria-hidden="true"></span>
+    </h1>
+  </div>
+  <div class="sub">
+    <p>Jewellery and diamond market data</p>
+    <div class="msg" id="bootMsg">Opening the terminal</div>
+  </div>
+</div>
+<script src="js/intro.js"></script>
+
+<div id="app">
+  <aside class="side" id="side" aria-label="Workspaces and data status">
+    <div class="side-brand" id="sideBrand" title="Carat Capital Terminal"></div>
+    <div class="side-label" id="wsLabel">Workspaces</div>
+    <nav class="tabs" id="tabs" aria-labelledby="wsLabel"></nav>
+    <div class="side-foot">
+      <div class="fresh" id="fresh"></div>
+      <details class="clocks-d"><summary id="clockSum">World clocks</summary><div class="clocks" id="clocks" aria-label="Market city times"></div></details>
+    </div>
+  </aside>
+  <div class="side-scrim" id="sideScrim"></div>
+  <div class="main">
+    <header class="top" id="top">
+      <button class="ibtn side-toggle" id="sideToggle" type="button" aria-label="Show workspaces" title="Show workspaces" aria-controls="side" aria-expanded="false"></button>
+      <div class="ws-title"><h1 id="wsTitle">Home</h1><p id="wsDesc"></p></div>
+      <nav class="subnav" id="subnav" aria-label="Screens in this section"></nav>
+      <div class="cmd" id="cmdBox">
+        <span class="gl" id="cmdGlyph" aria-hidden="true"></span>
+        <input id="cmd" type="search" autocomplete="off" spellcheck="false" placeholder="Search companies, countries, products" aria-label="Search companies, countries, products, panels and workspaces" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="cmdList">
+        <span class="key" id="cmdKey" aria-hidden="true"></span>
+        <div id="cmdList" class="cmd-list hide" role="listbox" aria-label="Search results"></div>
+      </div>
+      <button class="ibtn" id="helpBtn" type="button" aria-label="How to use this dashboard" title="How to use this dashboard" aria-haspopup="dialog" aria-expanded="false"></button>
+      <button class="ibtn" id="moreBtn" type="button" aria-label="Layout: add a card or reset" title="Layout: add a card or reset" aria-haspopup="menu" aria-expanded="false"></button>
+    </header>
+    <div class="filters none" id="filters" role="toolbar" aria-label="Filters for this workspace"></div>
+    <main class="stage" id="stage"><div class="grid-stack" id="grid"></div></main>
+    <footer class="tape" id="tape" aria-label="Key prices"></footer>
+  </div>
+</div>
+
+<script src="data/geo.js"></script>
+<script src="data/markets.js"></script>
+<script src="data/macro.js"></script>
+<script src="data/news.js"></script>
+<script src="data/trade.js"></script>
+<script src="data/research.js"></script>
+<script src="data/brief.js"></script>
+<script src="data/fundamentals.js"></script>
+<script src="data/analytics.js"></script>
+<script src="data/census.js"></script>
+<script src="data/profiles.js"></script>
+<script src="data/industry.js"></script>
+<script src="data/status.js"></script>
+<script src="data/editions.js"></script>
+<script src="data/entities.js"></script>
+<script src="data/filings.js"></script>
+<script src="data/accounts.js"></script>
+<script src="data/obsdates.js"></script>
+<script src="data/rights.js"></script>
+<script src="js/editions.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="vendor/echarts.min.js"></script>
+<script src="vendor/gridstack-all.js"></script>
+<script src="vendor/globe.gl.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/evidence.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/rights.js"></script>
+<script src="js/export.js"></script>
+<script src="js/panels.js"></script>
+<script src="js/globe.js"></script>
+<script src="js/views-overview.js"></script>
+<script src="js/views-trade.js"></script>
+<script src="js/views-markets.js"></script>
+<script src="js/views-supply.js"></script>
+<script src="js/views-intel.js"></script>
+<script src="js/calc-companies.js"></script>
+<script src="js/views-financials.js"></script>
+<script src="js/views-risk.js"></script>
+<script src="js/views-dealflow.js"></script>
+<script src="js/calc-trade.js"></script>
+<script src="js/views-labgrown.js"></script>
+<script src="js/views-tradelab.js"></script>
+<script src="js/views-signals.js"></script>
+<script src="js/views-census.js"></script>
+<script src="js/views-tiles.js"></script>
+<script src="js/views-company.js"></script>
+<script src="js/views-tracks.js"></script>
+<script src="js/views-orgs.js"></script>
+<script src="js/views-flow.js"></script>
+<script src="js/views-orgdata.js"></script>
+<script src="js/views-atlas.js"></script>
+<script src="js/views-brief.js"></script>
+<script src="js/inspector.js"></script>
+<script src="js/views-thesis.js"></script>
+<script src="js/views-evidence.js"></script>
+<script src="js/views-prices2.js"></script>
+<script src="js/views-corridor.js"></script>
+<script src="js/views-pipe.js"></script>
+<script src="js/views-issuer.js"></script>
+<script src="js/paper-css.js"></script>
+<script src="js/views-builder.js"></script>
+<script src="js/docs.js"></script>
+<script src="js/ledger-core.js"></script>
+<script src="js/views-ledger.js"></script>
+<script src="js/views-notes.js"></script>
+<script src="js/views-natlab.js"></script>
+<script src="js/views-data10.js"></script>
+<script src="js/boards.js"></script>
+<script src="js/sections.js"></script>
+<script src="js/command.js"></script>
+<script src="js/boot.js"></script>
+</body>
+</html>
