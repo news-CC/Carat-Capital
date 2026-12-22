@@ -285,8 +285,10 @@
       brand(); tabs(); toolbar(); filters(); clocks(); fresh(); tape();
       if (JXC.command) JXC.command.init();
       // A link can name the workspace to open, for example index.html#ws=markets
+      // The first visit of the day opens on Home, where the morning screen is; later visits resume where the reader was.
+      const today = new Date().toDateString(), newDay = JXC.store.get('lastDay', '') !== today; JXC.store.set('lastDay', today);
       const want = /[#&?]ws=([A-Za-z0-9_-]+)/.exec(location.hash + location.search);
-      JXC.grid.open(want && JXC.workspaces.some(w => w.id === want[1]) ? want[1] : S.ws);
+      JXC.grid.open(want && JXC.workspaces.some(w => w.id === want[1]) ? want[1] : newDay ? 'overview' : S.ws);
       // A link can also open one company's page, for example index.html#co=IGI.NS
       const co = /[#&?]co=([^&#]+)/.exec(location.hash + location.search);
       if (co && JXC.co) setTimeout(() => JXC.co.open(decodeURIComponent(co[1])), 60);

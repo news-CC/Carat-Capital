@@ -1,0 +1,44 @@
+/* The morning screen (js/views-morning.js): the first minute of the day on Home. */
+.mo-prices { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr); gap: 0 28px; padding: 0 14px; }
+.mo-g + .mo-g { border-left: 1px solid var(--line); padding-left: 28px; }
+.mo-gh { display: flex; align-items: center; justify-content: space-between; gap: 6px 12px; min-height: 32px; font-size: var(--t-cap); color: var(--ink-3); }
+.mo-gh .seg button { padding: 0 8px; min-width: 32px; }
+.mo-row { display: grid; gap: 2px; margin: 2px -8px 0; }
+.mo-row.k5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.mo-row.k4 { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 1.4fr); }
+.mo-c { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; padding: 5px 8px 6px; border: 0; border-radius: var(--r); background: none; color: var(--ink-1); font: inherit; text-align: left; cursor: pointer; }
+.mo-c:hover { background: var(--bg-2); }
+.mo-c .l { font-size: var(--t-cap); line-height: 16px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.mo-c .v { font: 600 19px/25px var(--f-title); letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mo-c .d { font-size: var(--t-cap); line-height: 16px; }
+.mo-c:focus-visible, .mo-n:focus-visible, .mo-mb:focus-visible, .mo-d:focus-visible, .mo-s:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+.mo-foot { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; margin-top: auto; padding: 7px 14px 9px; font-size: var(--t-cap); line-height: 16px; color: var(--ink-3); }
+.mo-foot a { color: var(--link); }
+.mo-list { flex: 1; min-height: 0; overflow: auto; }
+.mo-n { display: block; padding: 9px 14px; border-top: 1px solid var(--line); text-decoration: none; }
+.mo-n:first-child { border-top: 0; }
+.mo-n:hover, .mo-mb:hover, button.mo-d:hover, .mo-s:hover { background: var(--bg-2); }
+.mo-n .t { display: block; font-size: var(--t-body); line-height: 20px; color: var(--ink-1); }
+.mo-n .m, .mo-d .m { display: block; margin-top: 2px; font-size: var(--t-cap); line-height: 16px; color: var(--ink-3); }
+.mo-h { padding: 8px 14px 2px; font-size: var(--t-cap); line-height: 16px; color: var(--ink-3); }
+.mo-mb { display: flex; align-items: baseline; gap: 8px; width: 100%; padding: 4px 14px; border: 0; background: none; color: var(--ink-1); font: inherit; font-size: var(--t-body); line-height: 20px; text-align: left; cursor: pointer; }
+.mo-mb .n { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mo-mb .c { flex: 1; min-width: 0; font-size: var(--t-cap); color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mo-mb .num { flex: none; font-variant-numeric: tabular-nums; }
+.mo-m .w { display: block; margin: -2px 14px 4px; font-size: var(--t-cap); line-height: 16px; color: var(--ink-2); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mo-m .w:hover { color: var(--ink-1); text-decoration: underline; text-underline-offset: 3px; }
+.mo-d { display: flex; gap: 10px; width: 100%; padding: 8px 14px; border: 0; border-top: 1px solid var(--line); background: none; color: var(--ink-1); font: inherit; text-align: left; }
+.mo-d:first-child { border-top: 0; } button.mo-d { cursor: pointer; }
+.mo-d .w { flex: 0 0 54px; font-size: var(--t-dense); line-height: 20px; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mo-d .t { display: block; font-size: var(--t-dense); line-height: 20px; }
+.mo-paper { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; padding: 0 6px; }
+.mo-paper > .muted { grid-column: 1 / -1; padding: 6px 8px; }
+.mo-s { display: block; padding: 6px 12px 8px 8px; border-radius: var(--r); text-decoration: none; min-width: 0; }
+.mo-s .k { display: block; font-size: var(--t-cap); line-height: 16px; color: var(--ink-3); }
+.mo-s .t { display: block; margin-top: 2px; font: 500 15px/21px var(--f-title); color: var(--ink-1); }
+/* A narrow card (tablet or phone): the two price groups stack, and the stories run down the card. */
+@media (max-width: 1100px) { .mo-prices { grid-template-columns: minmax(0, 1fr); gap: 8px; } .mo-g + .mo-g { border-left: 0; padding-left: 0; } .mo-paper { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) {
+  .mo-gh { flex-wrap: wrap; } .mo-row.k5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .mo-row.k4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mo-paper { grid-template-columns: minmax(0, 1fr); } .mo-s { padding: 8px; } .mo-n, .mo-mb, .mo-d { padding-top: 10px; padding-bottom: 10px; }
+}

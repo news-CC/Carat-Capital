@@ -19,18 +19,22 @@
   const screen = (id, tab, name, desc, layout, extra) => S.push(Object.assign({ id, tab, name, desc, layout, icon: 'overview', filters: ['pick'] }, extra || {}));
 
   /* ---------- Home ---------- */
-  // Home is the morning brief: the dated changes worth reading first with their evidence, the watch list, the releases due
+  // Home opens with the morning screen: prices, headlines, share moves, what is due and the paper's stories (js/views-morning.js).
+  // The morning brief follows: the dated changes worth reading first with their evidence, the watch list, the releases due
   // and every reading that changed since the last run (js/views-brief.js). The standing figures follow as background.
   const home = lay([
+    [3, ['moPrices', 12]],
+    [7, ['moNews', 5], ['moMoves', 4], ['moDue', 3]],
+    [3, ['moPaper', 12]],
     [1, ['brHead', 12]],
-    [4, ['brNow', 12]],
+    [3, ['brNow', 12]],
     [7, ['brStory', 12]],
     [6, ['brWatch', 7], ['brDue', 5]],
     [6, ['brChanges', 7], ['brMore', 5]],
     [1, ['hdBack', 12]],
     [6, ['brRef', 12]],
   ]);
-  screen('overview', 'Home', 'Home', 'The morning brief: the dated changes worth reading first, each with its evidence, the case against it and what to check next; the watch list; the releases due; and every reading that is new, changed or removed since the last data run. Rank it for an investor or a merchant. Below it, the industry at a glance as background.', home, { filters: [] });
+  screen('overview', 'Home', 'Home', 'Prices, headlines, share moves and what is due.', home, { filters: [] });
 
   /* ---------- Lab-grown ---------- */
   screen('lg', 'Overview', 'Lab-grown: overview', 'Lab-grown diamonds only, from the reactor to the ring. Pick polished or rough on the right.', lay([

@@ -318,16 +318,38 @@
         r.unit !== 'text' && isNum(r.value) && JXC.inspect ? h('button.linkbtn', { type: 'button', title: 'Exact value, source, check state, editions and every reading', onclick: () => JXC.inspect('fig:' + r.id) }, 'Inspect') : null),
       note);
   };
-  // Keep the address bar in step with what is open, so a reload or a copied link lands on the same screen.
+  // Keep the address bar in step with what is open, so a reload or a copied link lands on the same screen. Opening another
+  // screen or a company's page adds a step to the browser's history, so Back returns to the screen before it. Changes made
+  // together are written once; the first screen, and a move made by Back or Forward itself, never add a step.
+  let hashNext = null, hashTimer = null, hashLive = false;
+  const hashParts = s => String(s || '').replace(/^#/, '').split('&').filter(Boolean), hashGet = (s, k) => { const p = hashParts(s).find(q => q.split('=')[0] === k); return p ? decodeURIComponent(p.slice(k.length + 1)) : ''; };
   JXC.hashSet = function (key, value) {
-    try {
-      let parts = location.hash.replace(/^#/, '').split('&').filter(p => p && p.split('=')[0] !== key);
-      if (key === 'ws') parts = parts.filter(p => !(/^bset=/.test(p) && value !== 'builder') && !(/^rset=/.test(p) && value !== 'reports'));
-      if (value != null && value !== '') parts.push(key + '=' + encodeURIComponent(value));
-      parts.sort((a, b) => (/^ws=/.test(b) ? 1 : 0) - (/^ws=/.test(a) ? 1 : 0));
-      history.replaceState(null, '', location.pathname + location.search + (parts.length ? '#' + parts.join('&') : ''));
-    } catch (e) { /* a page opened from a file may refuse; the screen still opens */ }
+    let parts = hashParts(hashNext == null ? location.hash : hashNext).filter(p => p.split('=')[0] !== key);
+    if (key === 'ws') parts = parts.filter(p => !(/^bset=/.test(p) && value !== 'builder') && !(/^rset=/.test(p) && value !== 'reports'));
+    if (value != null && value !== '') parts.push(key + '=' + encodeURIComponent(value));
+    parts.sort((a, b) => (/^ws=/.test(b) ? 1 : 0) - (/^ws=/.test(a) ? 1 : 0));
+    hashNext = parts.join('&');
+    clearTimeout(hashTimer); hashTimer = setTimeout(hashWrite, 0);
   };
+  function hashWrite() {
+    const next = hashNext; hashNext = null; if (next == null) return;
+    const was = location.hash.replace(/^#/, ''); if (next === was && hashLive) return;
+    const url = location.pathname + location.search + (next ? '#' + next : ''), ws = hashGet(next, 'ws') !== hashGet(was, 'ws'), co = hashGet(next, 'co');
+    try {
+      if (!hashLive) { history.replaceState(null, '', url); hashLive = true; }
+      else if (!ws && !co && hashGet(was, 'co') && history.state && history.state.co) history.back();   // the company page was opened from this screen: closing it is the same as Back
+      else if (ws || (co && !hashGet(was, 'co'))) history.pushState(co && !ws ? { co: 1 } : null, '', url);
+      else history.replaceState(history.state, '', url);
+    } catch (e) { /* a page opened from a file may refuse; the screen still opens */ }
+  }
+  const followHash = () => {
+    clearTimeout(hashTimer); hashNext = null; if (!hashLive || !JXC.grid) return;
+    const ws = hashGet(location.hash, 'ws') || 'overview', co = hashGet(location.hash, 'co');
+    if (JXC.unmax) JXC.unmax();
+    if (JXC.grid.ws && JXC.grid.ws.id !== ws && JXC.workspaces.some(w => w.id === ws)) JXC.grid.open(ws);
+    if (JXC.co) { if (co) JXC.co.open(co); else if (JXC.co.close) JXC.co.close(); }
+  };
+  window.addEventListener('popstate', followHash);
   JXC.go = function (g) {
     if (!g) return;
     const patch = {};

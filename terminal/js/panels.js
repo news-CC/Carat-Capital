@@ -160,7 +160,7 @@
   // Twelve rows fill the window: three rows of tiles (four rows each) or a strip of figures and two rows of charts.
   const fixedCell = +((/[#&?]cell=(\d+)/.exec(location.hash + location.search) || [])[1] || 0);
   const cellH = () => { if (fixedCell) return fixedCell; const st = document.querySelector('.stage'); const hgt = st ? st.clientHeight : 760; return Math.round(Math.max(52, Math.min(78, (hgt - 10) / 12))); };
-  const KEY = id => 'layout.' + id + '.v15';
+  const KEY = id => 'layout.' + id + (id === 'overview' ? '.v16' : '.v15');   // Home was laid out again in December 2026
 
   function teardown() {
     if (maxed) maxed();
@@ -202,7 +202,7 @@
         const def = JXC.defs[it[0]], w = it[3] || def.w || 4, hh = it[4] || def.h || 5, small = w <= 2 && hh <= 3;
         const fig = def.kind === 'kpi' || def.kind === 'brand', sl = String(def.kind || '').indexOf('slicer') === 0;
         if (def.kind === 'head') return [it[0], null, null, G.cols, 1];
-        if (def.tall) return [it[0], null, null, G.cols, six ? hh : +def.tall || hh];   // a card that needs its room on a phone says how many rows
+        if (def.tall) return [it[0], null, null, G.cols, six ? +def.six || hh : +def.tall || hh];   // a card that needs its room on a phone says how many rows
         if (def.kind === 'list') return [it[0], null, null, G.cols, Math.max(7, hh)];
         return [it[0], null, null, six ? (fig ? 2 : w <= 4 ? 3 : 6) : (def.kind === 'kpi' ? 1 : 2), fig ? 2 : sl ? Math.max(3, hh) : six ? hh : Math.max(4, Math.min(hh, 6))];
       });

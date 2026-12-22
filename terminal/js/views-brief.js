@@ -74,7 +74,7 @@
         const fresh = items.filter(x => x.kind === 'new' || x.kind === 'added'), obsN = new Set(fresh.map(x => x.id)).size, rel = new Set(fresh.map(x => (x.src || '') + '|' + (x.url || x.period || x.d || ''))).size, rev = items.filter(x => x.kind === 'changed' || x.kind === 'removed').length;
         const seg = JXC.seg(VIEWS, view(), v => setView(v), 'Rank the brief for'); seg.title = VIEW_NOTE[view()];
         const wsel = JXC.select(WINS, win(), v => { store.set('brief.window', v); JXC.set({ briefWin: v }); }, 'Compare with');
-        box.append(h('span.t', 'Today'), seg, wsel,
+        box.append(h('span.t', 'New in the data'), seg, wsel,
           h('span.br-hl', h('span', { title: obsN + ' observation' + (obsN === 1 ? '' : 's') + ' new to the database, from ' + rel + ' publication' + (rel === 1 ? '' : 's') }, h('b', String(rel)), ' publication' + (rel === 1 ? '' : 's') + (obsN !== rel ? ' (' + obsN + ' new observations)' : '')), h('span', h('b', String(rev)), ' revision' + (rev === 1 ? '' : 's')), (() => { const AS = alertSplit(); return h('span' + (AS.fresh.length ? '.br-rose' : ''), { title: AS.fresh.length + ' new since your review; ' + AS.active.length + ' still active from before' }, h('b', String(AS.fresh.length)), ' new alert' + (AS.fresh.length === 1 ? '' : 's') + (AS.active.length ? ' · ' + AS.active.length + ' still active' : '')); })(),
             h('button.br-src-btn', { type: 'button', title: 'Open Sources', onclick: () => JXC.grid.open('sources') }, h('b', String(S.checked.length)), ' of ' + S.src.length + ' sources checked', S.attention ? h('span.br-amber', ' · ' + S.attention + ' need attention') : null)),
           h('span.br-vw', h('button.btn.sm', { type: 'button', title: 'Record that you have read up to now, for the ' + (view() === 'mer' ? 'merchant' : 'investor') + ' view. Nothing is marked read until you press this.', onclick: () => { store.set('review.' + view(), { at: new Date(nowT()).toISOString(), pub: D.editions && D.editions.current && D.editions.current.id }); JXC.set({ briefReviewed: Date.now() }); JXC.toast('Marked reviewed.'); } }, 'Mark reviewed')));
@@ -135,7 +135,7 @@
     for (const a of AS.active) out.push({ key: 'th:' + a.t.id, kind: 'active', tag: 'Still active', text: a.t.title + (a.fired ? ': ' + a.fired : ''), why: 'Triggered before your last review and still true' });
     if (!out.length) {
       const S = srcState(), due = (B.due || []).slice().sort((a, b) => String(a.expected).localeCompare(String(b.expected)))[0];
-      out.push({ key: 'none', kind: 'none', tag: 'Quiet', text: 'No new releases, revisions or alerts since ' + W.label + '.' + (S.attention ? ' Coverage: ' + S.attention + ' of ' + S.src.length + ' sources need attention, so this is not a complete check.' : ' ' + S.checked.length + ' of ' + S.src.length + ' sources were checked.') });
+      out.push({ key: 'none', kind: 'none', tag: 'No new releases', text: 'No trade or price releases, revisions or alerts since ' + W.label + '.' + (S.attention ? ' Coverage: ' + S.attention + ' of ' + S.src.length + ' sources need attention, so this is not a complete check.' : ' ' + S.checked.length + ' of ' + S.src.length + ' sources were checked.') });
       const dueDocs = JXC.docs ? JXC.docs.all().filter(d => (d.status === 'open' || d.status === 'unresolved') && d.review && d.review <= new Date().toISOString().slice(0, 10)) : [];
       if (dueDocs.length) out.push({ key: 'due-docs', kind: 'decision', tag: 'Review due', text: dueDocs.length + ' saved decision' + (dueDocs.length === 1 ? '' : 's') + ' due for review: ' + dueDocs.slice(0, 2).map(d => d.title).join('; '), why: 'Review dates you set', doc: dueDocs[0].id });
       else if (JXC.docs && JXC.docs.all().some(d => d.status === 'open')) out.push({ key: 'open-docs', kind: 'next', tag: 'Open', text: JXC.docs.all().filter(d => d.status === 'open').length + ' open decisions in Workspace › Library; none due today', why: 'Your saved work' });
@@ -234,7 +234,7 @@
   const togglePin = s => { const p = pins(), i = p.indexOf(s); if (i >= 0) p.splice(i, 1); else p.push(s); store.set('brief.watch', p); JXC.set({ briefPins: p.join(',') }); };
   const segM1 = k => {
     const I = M.indices && M.indices.series && M.indices.series[k], n = M.indices && M.indices.days ? M.indices.days.length - 1 : -1;
-    if (!I || n < 0) return null; const a = I[n], b = I[Math.max(0, n - 21)]; return isNum(a) && isNum(b) && b ? (a / b - 1) * 100 : null;
+    if (!I || n < 0 || ((M.indices.counts || {})[k] || 0) < 5) return null; const a = I[n], b = I[Math.max(0, n - 21)]; return isNum(a) && isNum(b) && b ? (a / b - 1) * 100 : null;
   };
   function watchRows() {
     const P = new Set(pins()), now = JXC.now ? JXC.now() : Date.now(), out = [];
