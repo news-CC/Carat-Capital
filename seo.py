@@ -81,6 +81,17 @@ def metadesc(text, limit=155):
 
 # ---------------------------------------------------------------- sitemaps
 
+def terminal_url():
+    """The Terminal is its own app under /terminal/, not a built page. lastmod is the day of its newest data."""
+    import pathlib, re
+    try:
+        head = (pathlib.Path(__file__).resolve().parent / "terminal/data/status.js").read_text(encoding="utf-8")
+    except OSError:
+        return ""
+    m = re.search(r'"generatedAt":"(\d{4}-\d\d-\d\d)', head)
+    return f"<url><loc>{BASE_URL}/terminal/</loc>" + (f"<lastmod>{m.group(1)}</lastmod>" if m else "") + "</url>"
+
+
 def sitemap(entries):
     """Rule T4 — entries are (path, lastmod|None). lastmod is a date or ISO stamp."""
     def loc(p):
@@ -93,6 +104,7 @@ def sitemap(entries):
         if lm:
             u += f"<lastmod>{lm}</lastmod>"
         out.append(u + "</url>")
+    out.append(terminal_url())
     return ('<?xml version="1.0" encoding="UTF-8"?>'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
             + "".join(out) + "</urlset>")
