@@ -41330,7 +41330,7 @@
  "alrosa-books-the-loss": {
   "v": 3,
   "figures": {
-   "asof": "Alrosa, first half 2026: parent-company figures under Russian accounting standards (RAS), via see.news and Interfax, 31 July; consolidated IFRS via Reuters, 27 August",
+   "asof": "Alrosa, first half 2026: parent-company figures under Russian accounting standards (RAS), via see.news and Interfax, 31 July; IFRS via AK&M and Reuters, 27 August",
    "cells": [
     {
      "n": "74.2bn roubles",
@@ -41490,7 +41490,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Per cent year on year. Half-year accounts as reported; guidance set December 2025. The half-year figures are see.news's report, which says they exclude the performance of Alrosa's subsidiaries, including Almazy Anabara and Severalmaz (see.news, 200, 99,171 bytes, saved 18 December 2026). Basis: Interfax, 31 July 2026 (tools/door.py 06:1x EST 21 December, 200, 28,385 bytes) says Alrosa 'swung to a net loss of 10.67 billion rubles under Russian Accounting Standards (RAS)', that sales revenue fell 36% to 74.2 billion and cost of sales 20% to 69.5 billion, and that RAS statements 'are unconsolidated'. Reuters, via Kitco, 27 August 2026 (200, 114,982 bytes): net loss '9.5 billion roubles', against 'a profit of 40.6 billion roubles', revenue including subsidies 91.7 billion. The Alrosa filings themselves were not opened. Alrosa's head on the 2026 cut: 'not because we cannot mine more' (Interfax, 24 December 2025).",
+   "method": "Per cent year on year. Half-year accounts as reported; guidance set December 2025. The half-year figures are see.news's report, which says they exclude the performance of Alrosa's subsidiaries, including Almazy Anabara and Severalmaz (see.news, 200, 99,171 bytes, saved 18 December 2026). Basis: Interfax, 31 July 2026 (tools/door.py 06:1x EST 21 December, 200, 28,385 bytes) says Alrosa 'swung to a net loss of 10.67 billion rubles under Russian Accounting Standards (RAS)', that sales revenue fell 36% to 74.2 billion and cost of sales 20% to 69.5 billion, and that RAS statements 'are unconsolidated'. Reuters, via Kitco, 27 August 2026 (200, 114,982 bytes): net loss '9.5 billion roubles', against 'a profit of 40.6 billion roubles', revenue including subsidies 91.7 billion. The Reuters copy does not use the word IFRS ('IFRS' 0 in its saved text). The IFRS basis is AK&M's, 27 August 2026 (tools/door.py 22 December, 200, 61,027 bytes), headlined 'Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб.' (МСФО is IFRS); it gives the year-earlier profit as 40.598 billion. The Alrosa filings themselves were not opened. Alrosa's head on the 2026 cut: 'not because we cannot mine more' (Interfax, 24 December 2025).",
    "prior": [
     {
      "date": "2026-07-31",
@@ -41525,13 +41525,18 @@
     {
      "title": "Production Report for the Second Quarter of 2026 — De Beers Group (23 July 2026)",
      "url": "https://www.debeersgroup.com/news-insights/latest-group-news/2026/production-report-for-the-second-quarter-of-2026"
+    },
+    {
+     "title": "Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб. (Alrosa's first-half IFRS loss was 9.5bn roubles) — AK&M (27 August 2026)",
+     "url": "https://www.akm.ru/news/ubytok_alrosa_po_msfo_za_pervoe_polugodie_sostavil_9_5_mlrd_rub/"
     }
    ],
    "corrections": [
     "Corrected, 18 December 2026: the page said Alrosa's 2026 plan of 25 to 26 million carats was 'down 14% from 29.7 million carats in 2025'. The 29.7 million was the forecast Alrosa gave in December 2025, when it set the plan (Interfax, 24 December 2025); its 2025 annual report puts output at 29.8 million carats. The 14% is measured from the forecast; against the reported 29.8 million the plan is 12.8% to 16.1% lower. The sentence now names the 29.7 million as the forecast and adds the reported figure. The dek said several open pits 'go to care and maintenance this year'; the report it rests on says industry reports indicate Alrosa is preparing to do so, and the dek, the body and What it means now say that, and the dek names the first half. Three phrases now carry their sources' qualifiers: De Beers 'has proposed' the Venetia pause (its report says the pause is proposed), its $105 a carat is an 'average' realised price, and the sub-head says revenue fell 'nearly' twice as fast as cost (36% against 20%). Raised by Carat Capital's Standards desk on 17 December 2026; the care-and-maintenance wording found by Carat Capital on 18 December. What was right as published: the plan, the 14% against the forecast, and every half-year figure.",
     "Corrected, 19 December 2026: the note of 18 December said the dek and the body now carried the care-and-maintenance plan as industry reports have it; the What it means paragraph still said Alrosa 'is idling open pits', and gave a cause, that the midstream will not absorb the carats at a price that covers the digging, which neither source gives. It now says Alrosa has suspended Severalmaz and is reported to be preparing pits for care and maintenance, quotes its head's stated reason, and labels the midstream reading as Carat Capital's; the 18 December note now names What it means. The page also now says, as its source does, that the half-year figures exclude Alrosa's subsidiaries. Raised by Carat Capital's Standards desk on 18 December 2026. What was right as published: every figure.",
     "Corrected, 20 December 2026: the headline read 'Alrosa books a $134 million loss and starts idling the pits'. The source says Alrosa 'announced the suspension of mining operations at Severalmaz', one mine, and that industry reports indicate it is preparing to place several open-pit mines in care and maintenance, a plan, not a start. The headline now says 'and suspends Severalmaz', and the old headline is replaced where four other Carat Capital pages linked to this one. What it means now dates the industry reports to the 3 August report. Raised by Carat Capital's Standards desk and ruled by the Managing Editor on 19 December 2026. What was right as published: the $134 million loss and every other figure.",
-    "Corrected, 21 December 2026: the headline, dek and key figures gave a '$134 million' loss as Alrosa's result. The 10.67 billion-rouble loss is the parent company's result under Russian accounting standards (RAS), which leave out subsidiaries; the page said the figures excluded subsidiaries but did not name the standard. Alrosa's consolidated IFRS result, reported on 27 August, was a loss of 9.5 billion roubles against a 40.6 billion profit (Reuters). The dollar figure was see.news's own conversion; other outlets converted the same roubles differently. The headline and key figures now give roubles and the basis, the IFRS result is added, and the Source line names the reports read. The page also said 'no second outlet has yet carried' the figures; Interfax carried the same 10.67 billion on 31 July, six days before the page, and that sentence is replaced. 'The two largest rough producers in the world are both shrinking on purpose' now reads 'Alrosa and De Beers are both moving to cut output', since no source read ranks the two, and 'the supply story of 2026' is labelled Carat Capital's reading. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every rouble figure, on the RAS basis."
+    "Corrected, 21 December 2026: the headline, dek and key figures gave a '$134 million' loss as Alrosa's result. The 10.67 billion-rouble loss is the parent company's result under Russian accounting standards (RAS), which leave out subsidiaries; the page said the figures excluded subsidiaries but did not name the standard. Alrosa's consolidated IFRS result, reported on 27 August, was a loss of 9.5 billion roubles against a 40.6 billion profit (Reuters). The dollar figure was see.news's own conversion; other outlets converted the same roubles differently. The headline and key figures now give roubles and the basis, the IFRS result is added, and the Source line names the reports read. The page also said 'no second outlet has yet carried' the figures; Interfax carried the same 10.67 billion on 31 July, six days before the page, and that sentence is replaced. 'The two largest rough producers in the world are both shrinking on purpose' now reads 'Alrosa and De Beers are both moving to cut output', since no source read ranks the two, and 'the supply story of 2026' is labelled Carat Capital's reading. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every rouble figure, on the RAS basis.",
+    "Corrected, 22 December 2026: the page labelled the 9.5 billion-rouble first-half loss IFRS and credited Reuters, whose copy does not use the word. The IFRS label rests on AK&M's report of 27 August, which gives the same loss under МСФО (IFRS); AK&M is now in the Sources and the Method, and the key figures' as-of line names it. No figure changes. Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure, and the IFRS label."
    ]
   },
   "next": {
@@ -163728,7 +163733,7 @@
     "title": "What adjusted EBIT is",
     "text": "Operating profit before exceptional items and the IFRS 16 lease adjustments, the group's glossary says. It is the group's segment profit and its main profit measure."
    },
-   "method": "Group RNS as carried by Investegate, door.py 06:2x EST 11 December 2026, 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt before leases down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). ARCHIVE: Watches of Switzerland, ours 10 November covers the same 26 weeks, revenue £974m only; this page covers the profit lines of that half. Revenue is carried as a repeat figure and labelled so in the table note. Net debt on this page is the group's pre-IFRS 16 measure. Its RNS reads 'Net debt post-IFRS 16 was £430.2 million', made up of the £24.5 million and a £406.9 million lease liability, less capitalised transaction costs ('430.2' 2, '406.9' 9, 'Pre-IFRS 16' 15 in the saved text, 123,993 bytes, re-read 12 December 2026).",
+   "method": "Group RNS as carried by Investegate, door.py 06:2x EST 11 December 2026, 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt before leases down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). Revenue for the half, £974m, was first reported in Carat Capital's 10 November page, from a trading update; it is repeated here and labelled so in the table note. Net debt on this page is the group's pre-IFRS 16 measure. Its RNS reads 'Net debt post-IFRS 16 was £430.2 million', made up of the £24.5 million and a £406.9 million lease liability, less capitalised transaction costs ('430.2' 2, '406.9' 9, 'Pre-IFRS 16' 15 in the saved text, 123,993 bytes, re-read 12 December 2026).",
    "prior": [
     {
      "date": "2026-11-10",
@@ -168469,7 +168474,7 @@
     ]
    },
    {
-    "h": "The November deadline is met.",
+    "h": "The 21 December expiry is met.",
     "p": [
      {
       "lead": "Terms pending, Gem said.",
@@ -168521,7 +168526,9 @@
      "published": "2026-12-21"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 22 December 2026: a sub-head read 'The November deadline is met.' There was no November deadline: the facilities were due to expire on 21 December 2026, and November is when Gem said terms were being finalised. The sub-head now reads 'The 21 December expiry is met.' Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure and date."
+   ]
   },
   "next": {
    "slug": "gem-diamonds-letseng-sells-at-1945-a-carat-in-q3",
@@ -168571,7 +168578,7 @@
   "means": [
    {
     "who": "If you buy silver for manufacture:",
-    "text": "the combined group forecasts more than 20 million ounces of silver a year."
+    "text": "the combined group forecasts more than 20 million ounces of silver a year. That assumes normal output at San Dimas, where a labour strike has halted production since 18 September 2026, the release says."
    },
    {
     "who": "If you hold either share:",
@@ -168633,8 +168640,8 @@
       "text": "Endeavour owns three producing underground mines, Terronera and Guanaceví in Mexico and Kolpa in Peru, and the Pitarrilla project in Durango, the release says."
      },
      {
-      "lead": "Forecast: about 37m ounces.",
-      "text": "The combined group forecasts about 37 million ounces a year of silver-equivalent. That includes more than 20 million ounces of silver and about 175,000 ounces of gold."
+      "lead": "~37m silver-equivalent annual forecast.",
+      "text": "The combined group forecasts about 37 million ounces a year of silver-equivalent. That includes more than 20 million ounces of silver and about 175,000 ounces of gold. The forecast assumes normal output at First Majestic's San Dimas mine, which a labour strike has halted since 18 September 2026."
      }
     ]
    },
@@ -168650,7 +168657,7 @@
       "text": "The premium is 32% on closing prices and 39% on 20-day volume-weighted average prices."
      },
      {
-      "lead": "About 31%, expected.",
+      "lead": "Expected: about 31% stake.",
       "text": "Endeavour holders are expected to own about 31% of First Majestic after closing, the release says."
      }
     ]
@@ -168680,12 +168687,12 @@
    }
   ],
   "depth": {
-   "reverse": "A failed vote, a regulator's refusal or a superior proposal would change this account. The agreement gives each side a right to match a superior proposal.",
+   "reverse": "A failed vote, a regulator's refusal or a superior proposal would change this account. So would San Dimas staying shut: the production forecast assumes normal output there, and the release gives no date for a restart. The agreement gives each side a right to match a superior proposal.",
    "built": {
     "title": "How the deal is built",
     "text": "It is a court-approved plan of arrangement: Endeavour holders and optionholders vote, a court approves, and each Endeavour share is exchanged at the fixed 0.752 ratio. Endeavour's 0.25% convertible notes due 2031 stay outstanding and become convertible into First Majestic shares."
    },
-   "method": "Door: SEC EDGAR, exhibit 99.1, fetched 06:1x EST 21 December 2026 with tools/door.py's identifying header, 301 then 200, 43,760 bytes (the SEC refuses a browser identity). Greps on the raw bytes, exact strings: '8.85' 1, '0.752' 2, 'US$2.6 billion' 1, 'December 16, 2026' 2, '32%' 2, '39%' 2, 'US$106 million' 1, 'second quarter of 2027' 1, '66⅔%' 1. The release dates itself 16 December; this page prints it five days later. The US$8.85 and US$2.6bn are the companies' figures at First Majestic's 15 December close; no later price was read. Silver-equivalent ounces are the release's measure. Quotes on the page: none.",
+   "method": "Door: SEC EDGAR, exhibit 99.1, fetched 06:1x EST 21 December 2026 with tools/door.py's identifying header, 301 then 200, 43,760 bytes (the SEC refuses a browser identity). Greps on the raw bytes, exact strings: '8.85' 1, '0.752' 2, 'US$2.6 billion' 1, 'December 16, 2026' 2, '32%' 2, '39%' 2, 'US$106 million' 1, 'second quarter of 2027' 1, '66⅔%' 1. The release dates itself 16 December; this page prints it five days later. The US$8.85 and US$2.6bn are the companies' figures at First Majestic's 15 December close; no later price was read. Silver-equivalent ounces are the release's measure. Footnote 1 to the forecast says First Majestic's guidance 'assumes normalized production from the San Dimas Mine for 2026' and that production there 'has been suspended since September 18, 2026' (raw bytes: 'San Dimas' 4; 'restart' 2 and 'resume' 1, both about Jerritt Canyon, so no San Dimas restart date; grep -o -i on fm-ex99.txt, 22 December). Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-17",
@@ -168700,7 +168707,9 @@
      "published": "2026-12-16"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 22 December 2026: the page gave the combined group's forecast of about 37 million silver-equivalent ounces, including more than 20 million ounces of silver, without the release's own condition: the forecast assumes normal production at First Majestic's San Dimas mine, where the release says production has been suspended since 18 September 2026 by a labour strike. What it means, the forecast paragraph and the depth now say so. 3 places corrected: What it means, the forecast paragraph, What would change this call. A lead-in 'Forecast: about 37m ounces.' now reads '~37m silver-equivalent annual forecast.', and 'About 31%, expected.' now reads 'Expected: about 31% stake.' Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure, including the 37 million, 20 million and 175,000 ounces."
+   ]
   },
   "next": {
    "slug": "indias-november-gold-imports-rise-140-77-percent",
@@ -168870,6 +168879,676 @@
   "next": {
    "slug": "phillips-kashmir-sapphire-ring-hammers-18-9-percent-below-its-low-estimate",
    "why": "Another Kashmir sapphire ring, which sold below its low estimate in November."
+  }
+ },
+ "pc-jeweller-puts-400-crore-into-a-subsidiary-with-nil-turnover": {
+  "v": 3,
+  "kicker": "Indian jewellery retail",
+  "figures": {
+   "asof": "PC Jeweller filings to NSE and BSE dated 18 and 19 December 2026",
+   "cells": [
+    {
+     "n": "₹400 crore",
+     "dir": "up",
+     "label": "Invested on 18 December",
+     "q": "from the first tranche of the share placement",
+     "src": 1
+    },
+    {
+     "n": "₹750 crore",
+     "dir": "flat",
+     "label": "Board ceiling, approved 18 December",
+     "q": "in one or more tranches, up to FY 2027-28",
+     "src": 0
+    },
+    {
+     "n": "Nil",
+     "dir": "flat",
+     "label": "Luxury's turnover, FY 2025-26 and FY 2024-25",
+     "q": "₹26.25 lakh in FY 2023-24",
+     "src": 0
+    },
+    {
+     "n": "₹1,000",
+     "dir": "flat",
+     "label": "Face value per debenture",
+     "q": "40,00,000 debentures, allotment notified 19 December; zero coupon, unsecured",
+     "src": 1
+    }
+   ]
+  },
+  "changed": {
+   "lead": "₹400 crore went in.",
+   "text": "PC Jeweller put ₹400 crore of its share-placement proceeds into Luxury Products Trendsetter, a wholly owned subsidiary, on 18 December, its 19 December filing says. The board approved up to ₹750 crore."
+  },
+  "means": [
+   {
+    "who": "If you sell lab-grown or demi-fine in India:",
+    "text": "a listed jeweller is funding owned and franchised counters in Indian cities."
+   },
+   {
+    "who": "If you hold PC Jeweller:",
+    "text": "the money sits in unsecured debentures of a unit with nil turnover in FY 2025-26 and FY 2024-25."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "a store count, a launch date or a sales target."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The investment and the unit, as the filings state them",
+   "asof": "PC Jeweller filings dated 18 and 19 December 2026",
+   "cols": [
+    "Item",
+    "As stated"
+   ],
+   "rows": [
+    [
+     "Board approval, 18 December",
+     "Up to ₹750 crore in Luxury, in one or more tranches"
+    ],
+    [
+     "Invested, 18 December",
+     "₹400 crore, from the first tranche of the share placement"
+    ],
+    [
+     "Still to come",
+     "Up to ₹350 crore, from later tranches"
+    ],
+    [
+     "Instrument",
+     "40,00,000 zero-coupon optionally convertible debentures at ₹1,000, unsecured, 10-year tenure"
+    ],
+    [
+     "Luxury's turnover",
+     "FY 2023-24 ₹26.25 lakh; FY 2024-25 nil; FY 2025-26 nil; as on 30 September 2026 nil"
+    ],
+    [
+     "Luxury's paid-up capital",
+     "₹1 lakh; incorporated 11 December 2015"
+    ]
+   ],
+   "hi": 1,
+   "note": "<b>Source</b> PC Jeweller, outcome of the board meeting of 18 December 2026 and Annexure A, and its update of 19 December 2026. A crore is 10 million rupees and a lakh 100,000. 40,00,000 debentures at ₹1,000 each is ₹400 crore, as the 19 December filing says.",
+   "plate": "CC/2026/429"
+  },
+  "sections": [
+   {
+    "h": "The money funds a new line.",
+    "p": [
+     {
+      "lead": "Demi-fine and lab-grown.",
+      "text": "Luxury will use the money as working capital to launch demi-fine, lightweight, lower-karat gold and lab-grown diamond lines, the filings say. It plans company-owned, franchised and store-in-store counters across Metro, Tier I and Tier II cities."
+     },
+     {
+      "lead": "Apart from the brand.",
+      "text": "PC Jeweller says the subsidiary route avoids diluting the heritage positioning of its traditional jewellery business."
+     }
+    ]
+   },
+   {
+    "h": "The unit reports nil turnover.",
+    "p": [
+     {
+      "lead": "Nil since FY 2024-25.",
+      "text": "Luxury's turnover was nil in FY 2025-26 and FY 2024-25, and ₹26.25 lakh in FY 2023-24, the 18 December annexure says. Its turnover as on 30 September 2026 was also nil, and its paid-up capital is ₹1 lakh."
+     },
+     {
+      "lead": "Zero-coupon debentures.",
+      "text": "PC Jeweller took 40,00,000 unsecured zero-coupon optionally convertible debentures of ₹1,000 each; Luxury notified the allotment on 19 December. The board's terms give them a 10-year tenure, with conversion and redemption as mutually agreed."
+     }
+    ]
+   },
+   {
+    "h": "Up to ₹350 crore may follow.",
+    "p": [
+     {
+      "lead": "Up to ₹750 crore.",
+      "text": "The board approved up to ₹750 crore in one or more tranches, with an indicative completion period up to FY 2027-28. The balance of up to ₹350 crore is to come from later tranches of the placement."
+     },
+     {
+      "lead": "The first tranche.",
+      "text": "The first tranche raised ₹520.30 crore on 10 December. Shareholders approved raising up to ₹1,000 crore by postal ballot on 23 August 2026.",
+      "links": {
+       "₹520.30 crore": "a-pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip.html"
+      }
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Up to FY 2027-28",
+    "what": "The filings' indicative completion period for the investment. The test: whether the remaining up to ₹350 crore goes in."
+   },
+   {
+    "when": "PC Jeweller's next quarterly results, date not in the filings",
+    "what": "Whether Luxury reports its first turnover since FY 2023-24."
+   }
+  ],
+  "depth": {
+   "reverse": "A later filing that cut the ₹750 crore ceiling, or put the remaining money elsewhere, would change this account. Neither filing gives a store count or a sales target.",
+   "built": {
+    "title": "How the money moves",
+    "text": "PC Jeweller raised money from institutions in a qualified institutions placement. It passes the money to Luxury by subscribing to Luxury's zero-coupon optionally convertible debentures, a loan-like instrument that may later convert into shares. Luxury is wholly owned, so the company's holding does not change."
+   },
+   "method": "Doors, tools/door.py, 06:0x EST 22 December 2026: NSE archive, 18 December filing, 200, 1,084,467 bytes; 19 December filing, 200, 755,115 bytes; text by tools/pdf-text.swift (7,940 and 2,429 characters). Greps on the extracted text, exact strings: '400 crore' 1 and 2, '750 crore' 3 and 2, '350 crore' 1, '40,00,000' 1, 'FY 2025-26: Nil' 1, 'FY 2024-25: Nil' 1, '26.25 lakh' 1, 'Up to FY 2027-28' 1, '1,000 crore' 1, 'Tenure: 10 years' 1. Absences: 'target' 2 in the 18 December text, both the form label 'target entity', and 0 in the 19 December text; 'launch' 1 in each, neither with a date; the 'store' lines (21, 89-91 of the 18 December text) give no count. The ₹520.30 crore is from Carat Capital's 13 December page, which read the allotment letters; neither new filing gives a tranche size. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-12-13",
+     "slug": "pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip",
+     "claim": "PC Jeweller allots 38.1 crore shares at ₹13.65 in ₹520.30 crore QIP"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PC Jeweller Limited, 'Outcome of the Board Meeting held on December 18, 2026', with Annexure A (NSE filing)",
+     "url": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_18122026101902_outcome_of_BM.pdf",
+     "published": "2026-12-18"
+    },
+    {
+     "title": "PC Jeweller Limited, 'Update on investment of ₹ 750 crore in wholly-owned subsidiary', 19 December 2026 (NSE filing)",
+     "url": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_19122026174310_intimation.pdf",
+     "published": "2026-12-19"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "pc-jeweller-allots-38-1-crore-shares-at-13-65-in-520-30-crore-qip",
+   "why": "The share placement that raised the money, and its price."
+  }
+ },
+ "signets-operating-and-finance-chief-joan-hilson-to-leave-in-march": {
+  "v": 3,
+  "kicker": "US jewellery retail",
+  "figures": {
+   "asof": "Signet Form 8-K and press release dated 18 December 2026",
+   "cells": [
+    {
+     "n": "14 March 2027",
+     "dir": "flat",
+     "label": "Hilson's expected departure",
+     "q": "on or about, per the 8-K",
+     "src": 0
+    },
+    {
+     "n": "14 December",
+     "dir": "flat",
+     "label": "Notice given",
+     "q": "announced 18 December",
+     "src": 0
+    },
+    {
+     "n": "Search begun",
+     "dir": "flat",
+     "label": "Hilson's successor",
+     "q": "an executive recruitment firm is engaged",
+     "src": 1
+    },
+    {
+     "n": "$6.7bn–6.8bn",
+     "dir": "flat",
+     "label": "Full-year sales guidance, reaffirmed",
+     "q": "as given on 2 December, fiscal 2027",
+     "src": 1
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Hilson leaves in March.",
+   "text": "Joan Hilson, Signet's chief operating and financial officer, gave notice on 14 December that she will leave on or about 14 March 2027. She is leaving for an opportunity outside the jewelry industry, the 8-K says."
+  },
+  "means": [
+   {
+    "who": "If you supply Signet:",
+    "text": "its chief operating and financial officer leaves in March, and existing finance and operating leaders cover her areas meanwhile."
+   },
+   {
+    "who": "If you hold Signet:",
+    "text": "it reaffirmed its fourth-quarter and full-year guidance on the day it announced the departure."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "who succeeds her, or whether there will be an interim officer."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The dates in the filing, and the guidance reaffirmed",
+   "asof": "Signet 8-K and Exhibit 99.1, 18 December 2026; guidance as given on 2 December 2026",
+   "cols": [
+    "Date",
+    "What happened"
+   ],
+   "rows": [
+    [
+     "2 December 2026",
+     "Fiscal 2027 guidance: full-year sales $6.7bn to $6.8bn; fourth-quarter same-store sales from a 3.0% fall to a 2.0% rise"
+    ],
+    [
+     "14 December 2026",
+     "Hilson gives notice of her intention to leave"
+    ],
+    [
+     "18 December 2026",
+     "Signet announces the departure and reaffirms its fourth-quarter and full-year guidance of 2 December"
+    ],
+    [
+     "On or about 14 March 2027",
+     "Hilson's expected departure date"
+    ]
+   ],
+   "hi": 3,
+   "note": "<b>Source</b> Signet Form 8-K, items 5.02 and 7.01, and its 18 December release. The guidance figures are from Signet's 2 December release, as Carat Capital reported on 5 December; the 18 December filings reaffirm that guidance without restating it.",
+   "plate": "CC/2026/430"
+  },
+  "sections": [
+   {
+    "h": "She leaves the jewelry industry.",
+    "p": [
+     {
+      "lead": "Notice on 14 December.",
+      "text": "Hilson notified Signet on 14 December that she will leave on or about 14 March 2027, for an opportunity outside the jewelry industry. Her departure is not due to any disagreement with the company, the 8-K says."
+     },
+     {
+      "lead": "In role, Signet expects.",
+      "text": "Signet expects her to stay in her role until she leaves. Existing finance and operating leaders will manage their areas during the transition, the release says."
+     }
+    ]
+   },
+   {
+    "h": "No successor is named yet.",
+    "p": [
+     {
+      "lead": "A search under way.",
+      "text": "Signet has initiated a search for her successor and engaged an executive recruitment firm, the 8-K and release say. Neither names a candidate or an interim officer."
+     }
+    ]
+   },
+   {
+    "h": "Quarter and full-year guidance reaffirmed.",
+    "p": [
+     {
+      "lead": "Well within guidance ranges.",
+      "text": "On 18 December Signet reaffirmed the fourth-quarter and full-year fiscal 2027 guidance it gave on 2 December. It says it is well within those ranges, with about half the quarter left."
+     },
+     {
+      "lead": "Full-year guide, $6.7bn–6.8bn.",
+      "text": "That guidance put full-year sales at $6.7bn to $6.8bn, as Carat Capital reported on 5 December.",
+      "links": {
+       "$6.7bn to $6.8bn": "a-signet-same-store-sales-fall-2-2-percent-as-bridal-softens.html"
+      }
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "On or about 14 March 2027",
+    "what": "Hilson's expected departure. The test: whether Signet names a successor or an interim officer before then."
+   },
+   {
+    "when": "Signet's fourth-quarter results, date not in the filings",
+    "what": "Whether results land inside the reaffirmed guidance ranges."
+   }
+  ],
+  "depth": {
+   "reverse": "A named successor, or a change to the departure date, would change this account. So would a guidance revision before the fourth-quarter results.",
+   "built": {
+    "title": "What the 8-K covers",
+    "text": "Item 5.02 of an 8-K reports an officer's departure; item 7.01 furnishes a release, here the departure and the guidance reaffirmation. The release is furnished, not filed, under the Exchange Act, the 8-K says."
+   },
+   "method": "Doors, tools/door.py with the identifying header, 06:0x EST 22 December 2026: 8-K, 200, 29,570 bytes; Exhibit 99.1, 200, 35,002 bytes (the SEC refused the first fetch without the header, 403, 4,819 bytes). Greps on the stripped text, exact strings: 8-K 'March 14, 2027' 1, 'December 14, 2026' 2, 'successor' 1, 'reconfirming' 1, 'not due to any disagreement' 1, 'interim' 0; release 'reaffirmed' 1, 'well within' 1, 'approximately half' 1, 'recruitment' 1, 'interim' 0. The release says 'effective March of 2027'; the 8-K gives the day. The guidance figures are copied from Carat Capital's 5 December page: 'Signet now expects full-year sales of $6.7bn to $6.8bn' and 'fourth-quarter guide runs from a 3.0% same-store fall to a 2.0% rise'. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-12-05",
+     "slug": "signet-same-store-sales-fall-2-2-percent-as-bridal-softens",
+     "claim": "Signet Q3 same-store sales fall 2.2% as bridal softens"
+    },
+    {
+     "date": "2026-10-09",
+     "slug": "twenty-three-showrooms-become-stores",
+     "claim": "23 Blue Nile showrooms convert to stores with inventory"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Signet Jewelers Limited, Form 8-K, date of report 14 December 2026 (SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000298/sig-20261214.htm",
+     "published": "2026-12-18"
+    },
+    {
+     "title": "Signet Jewelers, 'Signet Jewelers announces transition of Chief Operating and Financial Officer Joan Hilson', 18 December 2026 (Exhibit 99.1, SEC EDGAR)",
+     "url": "https://www.sec.gov/Archives/edgar/data/832988/000083298826000298/fy27ex99112x18x26pressrele.htm",
+     "published": "2026-12-18"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "signet-same-store-sales-fall-2-2-percent-as-bridal-softens",
+   "why": "The quarter and the guidance Signet reaffirmed."
+  }
+ },
+ "f-p-journe-octa-calendrier-fetches-272-400-at-finarte-milan": {
+  "v": 3,
+  "kicker": "Milan auction",
+  "figures": {
+   "asof": "Finarte sale page, 'Orologi', Milan, 14 December 2026, lot data read 06:0x EST 22 December",
+   "cells": [
+    {
+     "n": "€272,400",
+     "dir": "up",
+     "label": "Top price, lot 185",
+     "q": "F.P. Journe Octa Calendrier, platinum; Finarte's fees included",
+     "src": 0
+    },
+    {
+     "n": "170 of 185",
+     "dir": "flat",
+     "label": "Lots sold",
+     "q": "91.9% by lot; 15 unsold",
+     "src": 0
+    },
+    {
+     "n": "€1.93m",
+     "dir": "flat",
+     "label": "Sold lots added up",
+     "q": "Carat Capital's sum, fees included; Finarte prints no total",
+     "src": 0
+    },
+    {
+     "n": "€88,200",
+     "dir": "flat",
+     "label": "Second price, lot 184",
+     "q": "Vacheron Constantin 6465, platinum, 1960s",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "€272,400 for the top lot.",
+   "text": "A platinum F.P. Journe Octa Calendrier, number 111, made €272,400 at Finarte's Milan watch sale on 14 December. Finarte's page says its prices include its fees."
+  },
+  "means": [
+   {
+    "who": "If you buy vintage platinum watches:",
+    "text": "the two highest prices at Finarte were for platinum pieces."
+   },
+   {
+    "who": "If you consign in Italy:",
+    "text": "Finarte's prices include its fees, so compare them with hammer prices elsewhere with care."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "a house total, a year-earlier comparison or the buyers."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The five highest prices, from Finarte's lot data",
+   "asof": "Finarte, 'Orologi', Milan, 14 December 2026 · prices include Finarte's fees",
+   "cols": [
+    "Lot",
+    "Watch",
+    "Price"
+   ],
+   "rows": [
+    [
+     "185",
+     "F.P. Journe Octa Calendrier, platinum, number 111, 2000s",
+     "€272,400"
+    ],
+    [
+     "184",
+     "Vacheron Constantin 6465, platinum, 1960s",
+     "€88,200"
+    ],
+    [
+     "60",
+     "Patek Philippe Nautilus 3800/1, 1990s",
+     "€60,480"
+    ],
+    [
+     "36",
+     "Vacheron Constantin 4735, oversized, double guilloché, 1950s",
+     "€49,140"
+    ],
+    [
+     "96",
+     "Patek Philippe Ellipse 4308/1, lapis lazuli dial, 1970s",
+     "€37,800"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Finarte sale page, lot records as saved 22 December 2026: 185 records, lots 1 to 185, 170 marked VENDUTO (sold) and 15 INVENDUTO (unsold). Prices are Finarte's own, rounded to the euro (lot 185's record reads 272,399.9996). Descriptions are translated from the lot titles.",
+   "plate": "CC/2026/431"
+  },
+  "sections": [
+   {
+    "h": "Platinum leads the sale.",
+    "p": [
+     {
+      "lead": "Lot 185 leads.",
+      "text": "Lot 185, a platinum F.P. Journe Octa Calendrier numbered 111, made €272,400, the highest price in the sale's lot data."
+     },
+     {
+      "lead": "A Vacheron second.",
+      "text": "A platinum Vacheron Constantin from the 1960s made €88,200, and a 1990s Patek Philippe Nautilus €60,480."
+     }
+    ]
+   },
+   {
+    "h": "170 of 185 lots sold.",
+    "p": [
+     {
+      "lead": "One session, 185 lots.",
+      "text": "The sale was one session of 185 lots. The lot data mark 170 sold, or 91.9% by lot."
+     },
+     {
+      "lead": "No printed total.",
+      "text": "The page prints no sale total. The 170 sold lots add up to €1,931,946, about €1.93m, on Carat Capital's count."
+     }
+    ]
+   },
+   {
+    "h": "Fees are in the price.",
+    "p": [
+     {
+      "lead": "Fees included.",
+      "text": "Finarte says the results on the page include its auction fees and exclude any applicable taxes and costs, unless stated otherwise."
+     },
+     {
+      "lead": "VAT stated per lot.",
+      "text": "Each lot record carries Finarte's note that its hammer price is subject to, and includes, VAT at 22%."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date given",
+    "what": "Any Finarte statement on the sale. The test: a house total to set beside Carat Capital's count."
+   }
+  ],
+  "depth": {
+   "reverse": "A Finarte total that differed from the €1,931,946 summed here, or a correction to a lot's status, would change this account.",
+   "built": {
+    "title": "How the total was counted",
+    "text": "Finarte's sale page embeds a record for each lot with its status and its price. Carat Capital added the prices of the 170 lots marked sold. The page says those prices include Finarte's fees; each record also carries a fee field."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Finarte sale page, 200, 639,776 bytes. Lot data parsed from the page's embedded JSON: 185 records, lot numbers 1 to 185 all distinct; 170 VENDUTO, 15 INVENDUTO; sum of prezzo_aggiudicazione over VENDUTO 1,931,945.9996. The session line reads 'TORNATA UNICA (lotti 1-185)', Monday 14 December 2026, 16:00, Milan. Fees: 'comprensivi dei diritti d'asta di Finarte' 1 in the stripped text; the records' fee fields sum to €394,846, so hammer prices total €1,537,100, Carat Capital's arithmetic. 'totale' 0 in the stripped page text. Estimates are not compared: 169 records read 'Offerta libera'. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-12-16",
+     "slug": "sothebys-new-york-watch-sale-makes-33-5m-95-percent-of-lots-sold",
+     "claim": "Sotheby's New York watch sale makes $33.5m, 95% of lots sold"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Finarte, 'Orologi', Milan, 14 December 2026, sale page with lot results",
+     "url": "https://www.finarte.it/asta/orologi-milano-2026-12-14",
+     "published": "2026-12-14"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "sothebys-new-york-watch-sale-makes-33-5m-95-percent-of-lots-sold",
+   "why": "December's New York watch sale, for scale."
+  }
+ },
+ "chanthaburi-gem-festival-organisers-cite-491m-baht-in-trade-and-talks": {
+  "v": 3,
+  "kicker": "Thai gem trade",
+  "figures": {
+   "asof": "GIT's festival results, as reported by Siamrath Online on 21 December 2026; the festival ran 4 to 8 December",
+   "cells": [
+    {
+     "n": "491m baht",
+     "dir": "flat",
+     "label": "Trade, talks and circulation, combined",
+     "q": "GIT's figure; not split, not a sales total",
+     "src": 0
+    },
+    {
+     "n": "12,219",
+     "dir": "flat",
+     "label": "Visitors over five days",
+     "q": "4 to 8 December",
+     "src": 0
+    },
+    {
+     "n": "311",
+     "dir": "flat",
+     "label": "Exhibitor shops",
+     "q": "exhibiting and selling",
+     "src": 0
+    },
+    {
+     "n": "127",
+     "dir": "flat",
+     "label": "GIT certificates issued",
+     "q": "to 70 clients at the fair",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A bundled figure.",
+   "text": "GIT, Thailand's gem and jewellery institute, puts trading value, business negotiations and money circulating at the festival at a combined 491 million baht, Siamrath reports. The report does not split the three."
+  },
+  "means": [
+   {
+    "who": "If you trade coloured stones through Chanthaburi:",
+    "text": "GIT reports buyers from China, Russia, the United States and Italy at the fair."
+   },
+   {
+    "who": "If you compare trade fairs:",
+    "text": "the 491 million baht bundles talks and circulation with trade, so it is not a sales figure."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "sales on their own, or a year-earlier figure."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The festival's results, as GIT reports them",
+   "asof": "Siamrath Online, 21 December 2026, reporting GIT · 7th festival, 4 to 8 December 2026",
+   "cols": [
+    "Measure",
+    "As reported"
+   ],
+   "rows": [
+    [
+     "Trading value, business negotiations and money circulating, combined",
+     "491m baht"
+    ],
+    [
+     "Trading by foreign buyers GIT invited",
+     "Not less than 10 million baht"
+    ],
+    [
+     "Visitors",
+     "12,219"
+    ],
+    [
+     "Exhibitor shops",
+     "311"
+    ],
+    [
+     "GIT Laboratory certificates",
+     "127, to 70 clients"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Siamrath Online, 21 December 2026, in Thai, reporting results from GIT (the Gem and Jewelry Institute of Thailand), which ran the festival with the Department of International Trade Promotion, Chanthaburi province and the Chanthaburi Gem and Jewelry Traders Association. Translations are Carat Capital's. GIT's own page was not read.",
+   "plate": "CC/2026/432"
+  },
+  "sections": [
+   {
+    "h": "A combined figure, not sales.",
+    "p": [
+     {
+      "lead": "Three things counted.",
+      "text": "GIT puts trading value, business negotiations and money circulating at a combined 491 million baht, Siamrath reports. The report does not split the three."
+     },
+     {
+      "lead": "A floor for buyers.",
+      "text": "Foreign buyers invited by GIT, from countries including China, Russia, the United States and Italy, generated trading of not less than 10 million baht."
+     }
+    ]
+   },
+   {
+    "h": "Visitors, stalls and labs.",
+    "p": [
+     {
+      "lead": "Five days, 12,219 visitors.",
+      "text": "The seventh festival ran from 4 to 8 December under the theme 'Chanthaburi: City of Gems'. It drew 12,219 visitors and 311 exhibitor shops, GIT says."
+     },
+     {
+      "lead": "127 certificates issued.",
+      "text": "GIT Laboratory issued 127 certificates to 70 clients at the fair, the report says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date given",
+    "what": "GIT's own release or report on the festival. The test: a sales figure split from negotiations and circulation."
+   }
+  ],
+  "depth": {
+   "reverse": "A GIT release that split sales from negotiations, or gave a year-earlier total, would change this account.",
+   "built": {
+    "title": "What the 491 million baht counts",
+    "text": "The Thai phrase counts three things together: trading value, business negotiations and money circulating. Only the first is a sale. The foreign-buyer figure is a floor: not less than 10 million baht."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Siamrath Online, 200, 113,567 bytes; page stamp datePublished 2026-12-21T11:18:25.000Z. Counts on the raw bytes, Python substring: '491 ล้านบาท' 1, '12,219' 1, '311 ร้านค้า' 1, '127 ใบ' 1, '70 ราย' 1, 'ไม่ต่ำกว่า 10 ล้านบาท' 1, 'ครั้งที่ 7' 3. 'ล้านบาท' (million baht) appears twice, both given here, so the report gives no sales figure alone and no year-earlier figure ('2568', the Thai year for 2025, 0). Thai string for the 491m: 'มูลค่าการซื้อขาย การเจรจาธุรกิจ และเงินสะพัดรวม'. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-12-19",
+     "slug": "gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027",
+     "claim": "Gübelin's Cornflower Blue sapphire colour takes effect 1 January 2027"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Siamrath Online, report of GIT's results for the 7th International Chanthaburi Gems and Jewelry Festival 2026, 21 December 2026 (in Thai)",
+     "url": "https://siamrath.co.th/business/343114",
+     "published": "2026-12-21"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027",
+   "why": "The gem desk's last report: a new sapphire colour term."
   }
  }
 }

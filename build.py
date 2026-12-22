@@ -216,13 +216,21 @@ if LAB.get("headline"):
 # Eastern wall-clock carrying a false "Z". From 8 Dec the Wire writes true UTC and says so in the mark's
 # boardZone. A Kitco stamp with no boardZone is read as America/New_York, so an old tape cannot print a
 # time five hours early again.
+# caratdesk 22 Dec (Standards 21 Dec item 2): the 21 Dec tape dropped boardZone on true-UTC stamps and the
+# homepage printed 09:58 EST for a 04:58 EST read, a time after the build. A stamp read as Eastern that lands
+# after this build's own clock cannot be Eastern: it is read as UTC and the build says so.
 def _mark_dt(_m, _field):
     _raw = (_m.get(_field) or "")
     _dt = datetime.datetime.fromisoformat(_raw.replace("Z", "+00:00"))
     if not _m.get("boardZone") and _raw.endswith("Z") and "kitco" in (_m.get("source") or "").lower():
         try:
             from zoneinfo import ZoneInfo as _ZI
-            _dt = _dt.replace(tzinfo=_ZI("America/New_York"))
+            _et = _dt.replace(tzinfo=_ZI("America/New_York"))
+            if _et > datetime.datetime.now(datetime.timezone.utc):
+                print("BUILD NOTE - %s %s has no boardZone and read as Eastern it is after this build; read as UTC"
+                      % (_m.get("key"), _raw))
+            else:
+                _dt = _et
         except Exception:
             pass
     return _dt

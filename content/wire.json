@@ -1,29 +1,34 @@
 {
- "edition": "Vol. I - No. 130",
+ "edition": "Vol. I - No. 131",
  "items": [
   {
-   "slug": "gem-diamonds-renews-letseng-lease-to-2036-ahead-of-2029-expiry",
-   "desk": "Diamonds",
-   "title": "Gem Diamonds renews Letšeng lease to 2036, ahead of 2029 expiry"
+   "slug": "pc-jeweller-puts-400-crore-into-a-subsidiary-with-nil-turnover",
+   "desk": "Retail & Technology",
+   "title": "PC Jeweller puts ₹400 crore into a subsidiary with nil turnover"
   },
   {
-   "slug": "first-majestic-agrees-to-buy-endeavour-silver-for-about-us-2-6bn",
-   "desk": "Gold & Metals",
-   "title": "First Majestic agrees to buy Endeavour Silver for about US$2.6bn"
+   "slug": "signets-operating-and-finance-chief-joan-hilson-to-leave-in-march",
+   "desk": "Retail & Technology",
+   "title": "Signet's operating and finance chief Joan Hilson to leave in March"
   },
   {
-   "slug": "christies-paris-jewellery-sale-totals-7-63m-with-buyers-premium",
-   "desk": "Auctions",
-   "title": "Christie's Paris jewellery sale totals €7.63m with buyer's premium"
+   "slug": "f-p-journe-octa-calendrier-fetches-272-400-at-finarte-milan",
+   "desk": "Watches",
+   "title": "F.P. Journe Octa Calendrier fetches €272,400 at Finarte Milan"
+  },
+  {
+   "slug": "chanthaburi-gem-festival-organisers-cite-491m-baht-in-trade-and-talks",
+   "desk": "Gemstones",
+   "title": "Chanthaburi gem festival organisers cite 491m baht in trade and talks"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-21T09:58:58Z, tape's 05:00 ET opening mark 21 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-22T09:57:56Z, tape's 05:00 ET opening mark 22 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,650.30",
-   "chg": "-0.1805% vs 20 Dec mark",
+   "px": "3,588.60",
+   "chg": "-1.6903% vs 21 Dec mark",
    "dir": "down",
    "pts": [
     5,
@@ -79,8 +84,8 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,327.00",
-   "chg": "-0.0753% vs 20 Dec mark",
+   "px": "1,314.00",
+   "chg": "-0.9797% vs 21 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -98,8 +103,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.711",
-   "chg": "-0.1426% vs 20 Dec mark",
+   "px": "41.10",
+   "chg": "-3.7719% vs 21 Dec mark",
    "dir": "down",
    "pts": [
     2,
@@ -115,10 +120,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-21",
+ "editionDate": "2026-12-22",
  "printed": {
-  "editionDate": "2026-12-20",
-  "clock": "06:09 EST",
+  "editionDate": "2026-12-22",
+  "clock": "06:15 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }
