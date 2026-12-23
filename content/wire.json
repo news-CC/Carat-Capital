@@ -1,35 +1,35 @@
 {
- "edition": "Vol. I - No. 131",
+ "edition": "Vol. I - No. 132",
  "items": [
   {
-   "slug": "pc-jeweller-puts-400-crore-into-a-subsidiary-with-nil-turnover",
-   "desk": "Retail & Technology",
-   "title": "PC Jeweller puts ₹400 crore into a subsidiary with nil turnover"
+   "slug": "anjali-labtechs-ipo-closes-103-27-times-subscribed-on-final-day",
+   "desk": "Diamonds",
+   "title": "Anjali LabTech's IPO closes 103.27 times subscribed on final day"
   },
   {
-   "slug": "signets-operating-and-finance-chief-joan-hilson-to-leave-in-march",
-   "desk": "Retail & Technology",
-   "title": "Signet's operating and finance chief Joan Hilson to leave in March"
+   "slug": "shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03",
+   "desk": "Gold & Metals",
+   "title": "Shanghai Gold Exchange cuts 2027 spot gold fee to 0.0275% from 0.03%"
   },
   {
-   "slug": "f-p-journe-octa-calendrier-fetches-272-400-at-finarte-milan",
-   "desk": "Watches",
-   "title": "F.P. Journe Octa Calendrier fetches €272,400 at Finarte Milan"
+   "slug": "surat-diamond-brokers-end-strike-with-consent-of-all-30-members",
+   "desk": "Diamonds",
+   "title": "Surat diamond brokers end strike with consent of all 30 members"
   },
   {
-   "slug": "chanthaburi-gem-festival-organisers-cite-491m-baht-in-trade-and-talks",
-   "desk": "Gemstones",
-   "title": "Chanthaburi gem festival organisers cite 491m baht in trade and talks"
+   "slug": "christies-hong-kong-autumn-jewellery-sale-totals-hk-536-9m",
+   "desk": "Auctions",
+   "title": "Christie's Hong Kong autumn jewellery sale totals HK$536.9m"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-22T09:57:56Z, tape's 05:00 ET opening mark 22 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-23T09:58:58Z, tape's 05:00 ET opening mark 23 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,588.60",
-   "chg": "-1.6903% vs 21 Dec mark",
-   "dir": "down",
+   "px": "3,602.50",
+   "chg": "+0.3873% vs 22 Dec mark",
+   "dir": "up",
    "pts": [
     5,
     6,
@@ -84,9 +84,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,314.00",
-   "chg": "-0.9797% vs 21 Dec mark",
-   "dir": "down",
+   "px": "1,317.00",
+   "chg": "+0.2283% vs 22 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -103,9 +103,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "41.10",
-   "chg": "-3.7719% vs 21 Dec mark",
-   "dir": "down",
+   "px": "41.227",
+   "chg": "+0.3090% vs 22 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -120,7 +120,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-22",
+ "editionDate": "2026-12-23",
  "printed": {
   "editionDate": "2026-12-22",
   "clock": "06:15 EST",

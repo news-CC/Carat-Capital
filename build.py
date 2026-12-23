@@ -339,7 +339,15 @@ def _lock_metal_qualifiers():
                 continue
             except ValueError:
                 pass
-        _t["chg"] = _req.sub(r"vs .*? mark", "vs %d %s mark" % (_pd.day, _pd.strftime("%b")), _t["chg"], count=1)
+        # caratdesk 23 Dec (Standards 22 Dec item 5): "mark" read as a close to a trade reader. The chip
+        # names the prior read's own time, from that tape's sourceDate, so the base is on the chip.
+        _lbl = "%d %s mark" % (_pd.day, _pd.strftime("%b"))
+        if _pm and _pm.get("sourceDate"):
+            try:
+                _lbl = "%d %s %s read" % (_pd.day, _pd.strftime("%b"), _ny_clock(_mark_dt(_pm, "sourceDate")))
+            except ValueError:
+                pass
+        _t["chg"] = _req.sub(r"vs .*? mark", "vs " + _lbl, _t["chg"], count=1)
     # carateditor 27 Oct order 1: the change prints at one decimal, rounded here from the tape's
     # own changePct, never typed; the price is the tape's value. A chip whose mark is missing a
     # field is left untouched.

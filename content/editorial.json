@@ -168642,6 +168642,10 @@
      {
       "lead": "~37m silver-equivalent annual forecast.",
       "text": "The combined group forecasts about 37 million ounces a year of silver-equivalent. That includes more than 20 million ounces of silver and about 175,000 ounces of gold. The forecast assumes normal output at First Majestic's San Dimas mine, which a labour strike has halted since 18 September 2026."
+     },
+     {
+      "lead": "Assumes US$69.98 silver.",
+      "text": "The silver-equivalent figure is adjusted to the release's 2026 Street consensus prices, US$69.98 an ounce for silver and US$4,467 for gold."
      }
     ]
    },
@@ -168653,7 +168657,7 @@
       "text": "Endeavour holders receive 0.752 of a First Majestic share plus C$0.0001 per share. The US$8.85 value rests on First Majestic's NYSE close on 15 December."
      },
      {
-      "lead": "Two premiums.",
+      "lead": "Closing and average-price premiums.",
       "text": "The premium is 32% on closing prices and 39% on 20-day volume-weighted average prices."
      },
      {
@@ -168692,7 +168696,7 @@
     "title": "How the deal is built",
     "text": "It is a court-approved plan of arrangement: Endeavour holders and optionholders vote, a court approves, and each Endeavour share is exchanged at the fixed 0.752 ratio. Endeavour's 0.25% convertible notes due 2031 stay outstanding and become convertible into First Majestic shares."
    },
-   "method": "Door: SEC EDGAR, exhibit 99.1, fetched 06:1x EST 21 December 2026 with tools/door.py's identifying header, 301 then 200, 43,760 bytes (the SEC refuses a browser identity). Greps on the raw bytes, exact strings: '8.85' 1, '0.752' 2, 'US$2.6 billion' 1, 'December 16, 2026' 2, '32%' 2, '39%' 2, 'US$106 million' 1, 'second quarter of 2027' 1, '66⅔%' 1. The release dates itself 16 December; this page prints it five days later. The US$8.85 and US$2.6bn are the companies' figures at First Majestic's 15 December close; no later price was read. Silver-equivalent ounces are the release's measure. Footnote 1 to the forecast says First Majestic's guidance 'assumes normalized production from the San Dimas Mine for 2026' and that production there 'has been suspended since September 18, 2026' (raw bytes: 'San Dimas' 4; 'restart' 2 and 'resume' 1, both about Jerritt Canyon, so no San Dimas restart date; grep -o -i on fm-ex99.txt, 22 December). Quotes on the page: none.",
+   "method": "Door: SEC EDGAR, exhibit 99.1, fetched 06:1x EST 21 December 2026 with tools/door.py's identifying header, 301 then 200, 43,760 bytes (the SEC refuses a browser identity). Greps on the raw bytes, exact strings: '8.85' 1, '0.752' 2, 'US$2.6 billion' 1, 'December 16, 2026' 2, '32%' 2, '39%' 2, 'US$106 million' 1, 'second quarter of 2027' 1, '66⅔%' 1. The release dates itself 16 December; this page prints it five days later. The US$8.85 and US$2.6bn are the companies' figures at First Majestic's 15 December close; no later price was read. Silver-equivalent ounces are the release's measure; footnote 1's third sentence gives the prices behind the conversion: 'Adjusted for 2026 Street consensus metal price assumptions of US$69.98/oz Ag, US$4,467/oz Au' (raw text: '69.98' 1, '4,467' 1, grep -c -F on fm-ex99.txt, 23 December). Those are assumptions, not the tape's price. Footnote 1 to the forecast says First Majestic's guidance 'assumes normalized production from the San Dimas Mine for 2026' and that production there 'has been suspended since September 18, 2026' (raw bytes: 'San Dimas' 4; 'restart' 2 and 'resume' 1, both about Jerritt Canyon, so no San Dimas restart date; grep -o -i on fm-ex99.txt, 22 December). Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-17",
@@ -168708,7 +168712,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 22 December 2026: the page gave the combined group's forecast of about 37 million silver-equivalent ounces, including more than 20 million ounces of silver, without the release's own condition: the forecast assumes normal production at First Majestic's San Dimas mine, where the release says production has been suspended since 18 September 2026 by a labour strike. What it means, the forecast paragraph and the depth now say so. 3 places corrected: What it means, the forecast paragraph, What would change this call. A lead-in 'Forecast: about 37m ounces.' now reads '~37m silver-equivalent annual forecast.', and 'About 31%, expected.' now reads 'Expected: about 31% stake.' Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure, including the 37 million, 20 million and 175,000 ounces."
+    "Corrected, 22 December 2026: the page gave the combined group's forecast of about 37 million silver-equivalent ounces, including more than 20 million ounces of silver, without the release's own condition: the forecast assumes normal production at First Majestic's San Dimas mine, where the release says production has been suspended since 18 September 2026 by a labour strike. What it means, the forecast paragraph and the depth now say so. 3 places corrected: What it means, the forecast paragraph, What would change this call. A lead-in 'Forecast: about 37m ounces.' now reads '~37m silver-equivalent annual forecast.', and 'About 31%, expected.' now reads 'Expected: about 31% stake.' Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure, including the 37 million, 20 million and 175,000 ounces.",
+    "Corrected, 23 December 2026: the page printed the 37 million silver-equivalent ounces without the metal prices that define the conversion. The release adjusts the figure to 2026 Street consensus prices of US$69.98 an ounce for silver and US$4,467 for gold; a paragraph and the Method now say so. 2 places corrected: the first section and the Method. The lead-in 'Two premiums.' now reads 'Closing and average-price premiums.' Raised by Carat Capital's Standards desk on 22 December 2026, the page's second correction in two days; the page was re-read whole against the release before this note. What was right as published: every figure, including the 37 million, 20 million and 175,000 ounces."
    ]
   },
   "next": {
@@ -169103,7 +169108,7 @@
   "means": [
    {
     "who": "If you supply Signet:",
-    "text": "its chief operating and financial officer leaves in March, and existing finance and operating leaders cover her areas meanwhile."
+    "text": "Hilson stays in her role until she leaves, and existing finance and operating leaders continue to manage their own areas, the release says."
    },
    {
     "who": "If you hold Signet:",
@@ -169154,12 +169159,12 @@
      },
      {
       "lead": "In role, Signet expects.",
-      "text": "Signet expects her to stay in her role until she leaves. Existing finance and operating leaders will manage their areas during the transition, the release says."
+      "text": "Signet currently expects her to stay in her role until she leaves. Existing finance and operating leaders will manage their areas during the transition, the release says."
      }
     ]
    },
    {
-    "h": "No successor is named yet.",
+    "h": "No successor named in filings.",
     "p": [
      {
       "lead": "A search under way.",
@@ -169171,8 +169176,8 @@
     "h": "Quarter and full-year guidance reaffirmed.",
     "p": [
      {
-      "lead": "Well within guidance ranges.",
-      "text": "On 18 December Signet reaffirmed the fourth-quarter and full-year fiscal 2027 guidance it gave on 2 December. It says it is well within those ranges, with about half the quarter left."
+      "lead": "In range, 18 December.",
+      "text": "On 18 December Signet reaffirmed the fourth-quarter and full-year fiscal 2027 guidance it gave on 2 December. It says it is currently well within those ranges, with about half the quarter left."
      },
      {
       "lead": "Full-year guide, $6.7bn–6.8bn.",
@@ -169200,7 +169205,7 @@
     "title": "What the 8-K covers",
     "text": "Item 5.02 of an 8-K reports an officer's departure; item 7.01 furnishes a release, here the departure and the guidance reaffirmation. The release is furnished, not filed, under the Exchange Act, the 8-K says."
    },
-   "method": "Doors, tools/door.py with the identifying header, 06:0x EST 22 December 2026: 8-K, 200, 29,570 bytes; Exhibit 99.1, 200, 35,002 bytes (the SEC refused the first fetch without the header, 403, 4,819 bytes). Greps on the stripped text, exact strings: 8-K 'March 14, 2027' 1, 'December 14, 2026' 2, 'successor' 1, 'reconfirming' 1, 'not due to any disagreement' 1, 'interim' 0; release 'reaffirmed' 1, 'well within' 1, 'approximately half' 1, 'recruitment' 1, 'interim' 0. The release says 'effective March of 2027'; the 8-K gives the day. The guidance figures are copied from Carat Capital's 5 December page: 'Signet now expects full-year sales of $6.7bn to $6.8bn' and 'fourth-quarter guide runs from a 3.0% same-store fall to a 2.0% rise'. Quotes on the page: none.",
+   "method": "Doors, tools/door.py with the identifying header, 06:0x EST 22 December 2026: 8-K, 200, 29,570 bytes; Exhibit 99.1, 200, 35,002 bytes (the SEC refused the first fetch without the header, 403, 4,819 bytes). Greps on the stripped text, exact strings: 8-K 'March 14, 2027' 1, 'December 14, 2026' 2, 'successor' 1, 'reconfirming' 1, 'not due to any disagreement' 1, 'interim' 0; release 'reaffirmed' 1, 'well within' 1, 'approximately half' 1, 'recruitment' 1, 'interim' 0. The release says 'effective March of 2027'; the 8-K gives the day. The guidance figures are copied from Carat Capital's 5 December page: 'Signet now expects full-year sales of $6.7bn to $6.8bn' and 'fourth-quarter guide runs from a 3.0% same-store fall to a 2.0% rise'. The release says 'Ms. Hilson will remain in her role until her departure' and that 'existing finance and operating leaders will continue to manage their respective areas'. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-05",
@@ -169225,7 +169230,9 @@
      "published": "2026-12-18"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 23 December 2026: What it means said existing finance and operating leaders 'cover her areas meanwhile'. The release says the opposite: Hilson remains in her role until she leaves, and existing finance and operating leaders continue to manage their own areas. 4 places corrected: What it means, the 'In role' paragraph (now 'currently expects', as the 8-K says), the guidance lead-in (now 'In range, 18 December.') and its sentence (now 'currently well within'). The sub-head 'No successor is named yet.' now reads 'No successor named in filings.' Raised by Carat Capital's Standards desk on 22 December 2026. What was right as published: every date and figure, and the depth paragraph on the transition."
+   ]
   },
   "next": {
    "slug": "signet-same-store-sales-fall-2-2-percent-as-bridal-softens",
@@ -169242,7 +169249,7 @@
      "n": "€272,400",
      "dir": "up",
      "label": "Top price, lot 185",
-     "q": "F.P. Journe Octa Calendrier, platinum; Finarte's fees included",
+     "q": "F.P. Journe Octa Calendrier, platinum; fees included, per the page footer",
      "src": 0
     },
     {
@@ -169256,7 +169263,7 @@
      "n": "€1.93m",
      "dir": "flat",
      "label": "Sold lots added up",
-     "q": "Carat Capital's sum, fees included; Finarte prints no total",
+     "q": "Carat Capital's sum, fees in per the footer; no total",
      "src": 0
     },
     {
@@ -169270,16 +169277,16 @@
   },
   "changed": {
    "lead": "€272,400 for the top lot.",
-   "text": "A platinum F.P. Journe Octa Calendrier, number 111, made €272,400 at Finarte's Milan watch sale on 14 December. Finarte's page says its prices include its fees."
+   "text": "A platinum F.P. Journe Octa Calendrier, number 111, made €272,400 at Finarte's Milan watch sale on 14 December. Finarte's page footer says its prices include its fees."
   },
   "means": [
    {
-    "who": "If you buy vintage platinum watches:",
+    "who": "If you buy platinum watches:",
     "text": "the two highest prices at Finarte were for platinum pieces."
    },
    {
     "who": "If you consign in Italy:",
-    "text": "Finarte's prices include its fees, so compare them with hammer prices elsewhere with care."
+    "text": "the page footer says prices include fees, though each lot record is labelled fees excluded; compare with hammer prices elsewhere with care."
    },
    {
     "who": "What the sources do not say:",
@@ -169354,15 +169361,15 @@
     ]
    },
    {
-    "h": "Fees are in the price.",
+    "h": "The footer puts fees in.",
     "p": [
      {
-      "lead": "Fees included.",
-      "text": "Finarte says the results on the page include its auction fees and exclude any applicable taxes and costs, unless stated otherwise."
+      "lead": "Footer says fees included.",
+      "text": "Finarte says the results on the page include its auction fees and exclude any applicable taxes and costs, unless stated otherwise. Each sold lot's record carries a contrary label, 'diritti d'asta esclusi' (fees excluded)."
      },
      {
-      "lead": "VAT stated per lot.",
-      "text": "Each lot record carries Finarte's note that its hammer price is subject to, and includes, VAT at 22%."
+      "lead": "VAT, lot by lot.",
+      "text": "Each lot record notes that, on lots marked with a symbol, the hammer price includes VAT at 22%. The footer excludes taxes unless stated otherwise."
      }
     ]
    }
@@ -169379,7 +169386,7 @@
     "title": "How the total was counted",
     "text": "Finarte's sale page embeds a record for each lot with its status and its price. Carat Capital added the prices of the 170 lots marked sold. The page says those prices include Finarte's fees; each record also carries a fee field."
    },
-   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Finarte sale page, 200, 639,776 bytes. Lot data parsed from the page's embedded JSON: 185 records, lot numbers 1 to 185 all distinct; 170 VENDUTO, 15 INVENDUTO; sum of prezzo_aggiudicazione over VENDUTO 1,931,945.9996. The session line reads 'TORNATA UNICA (lotti 1-185)', Monday 14 December 2026, 16:00, Milan. Fees: 'comprensivi dei diritti d'asta di Finarte' 1 in the stripped text; the records' fee fields sum to €394,846, so hammer prices total €1,537,100, Carat Capital's arithmetic. 'totale' 0 in the stripped page text. Estimates are not compared: 169 records read 'Offerta libera'. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Finarte sale page, 200, 639,776 bytes. Lot data parsed from the page's embedded JSON: 185 records, lot numbers 1 to 185 all distinct; 170 VENDUTO, 15 INVENDUTO; sum of prezzo_aggiudicazione over VENDUTO 1,931,945.9996. The session line reads 'TORNATA UNICA (lotti 1-185)', Monday 14 December 2026, 16:00, Milan. Fees: 'comprensivi dei diritti d'asta di Finarte' 1 in the stripped text; the records' fee fields sum to €394,846, so hammer prices total €1,537,100, Carat Capital's arithmetic. The page contradicts itself: every one of the 170 sold records carries 'diritti_asta_inclusi_label' 'diritti d'asta esclusi' (fees excluded), against the footer's 'comprensivi'. The footer is the one the numbers support: price less the fee field is a whole multiple of €100 on 170 of 170 sold lots (lot 185: 272,399.9996 less 52,399.9996 is 220,000), while the price itself is on 20 of 170 (Python over the saved 639,776 bytes, 23 December). 'totale' 0 in the stripped page text. Estimates are not compared: 169 records read 'Offerta libera'. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-16",
@@ -169394,7 +169401,9 @@
      "published": "2026-12-14"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 23 December 2026: the page said flatly, in two key-figure cells and What it means, that Finarte's prices include its fees, and did not say that every sold lot's record is labelled 'diritti d'asta esclusi' (fees excluded), against the page footer. The arithmetic supports the footer (price less the fee field is a round hundred on 170 of 170 sold lots) and the Method now shows it; the cells, What it means, the What changed sentence and the third section now attribute the basis to the footer and name the label. The VAT line now says the 22% applies to marked lots, and What it means no longer calls a 2000s watch vintage. 7 places corrected: two cells, What changed, What it means (two lines), the third section's sub-head and two paragraphs. Raised by Carat Capital's Managing Editor and Standards desk on 22 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "sothebys-new-york-watch-sale-makes-33-5m-95-percent-of-lots-sold",
@@ -169444,7 +169453,7 @@
   "means": [
    {
     "who": "If you trade coloured stones through Chanthaburi:",
-    "text": "GIT reports buyers from China, Russia, the United States and Italy at the fair."
+    "text": "GIT says it invited foreign buyers, such as from China, Russia, the United States and Italy."
    },
    {
     "who": "If you compare trade fairs:",
@@ -169491,7 +169500,7 @@
   },
   "sections": [
    {
-    "h": "A combined figure, not sales.",
+    "h": "Combined, not a sales total.",
     "p": [
      {
       "lead": "Three things counted.",
@@ -169529,7 +169538,7 @@
     "title": "What the 491 million baht counts",
     "text": "The Thai phrase counts three things together: trading value, business negotiations and money circulating. Only the first is a sale. The foreign-buyer figure is a floor: not less than 10 million baht."
    },
-   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Siamrath Online, 200, 113,567 bytes; page stamp datePublished 2026-12-21T11:18:25.000Z. Counts on the raw bytes, Python substring: '491 ล้านบาท' 1, '12,219' 1, '311 ร้านค้า' 1, '127 ใบ' 1, '70 ราย' 1, 'ไม่ต่ำกว่า 10 ล้านบาท' 1, 'ครั้งที่ 7' 3. 'ล้านบาท' (million baht) appears twice, both given here, so the report gives no sales figure alone and no year-earlier figure ('2568', the Thai year for 2025, 0). Thai string for the 491m: 'มูลค่าการซื้อขาย การเจรจาธุรกิจ และเงินสะพัดรวม'. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Siamrath Online, 200, 113,567 bytes; page stamp datePublished 2026-12-21T11:18:25.000Z. Counts on the raw bytes, Python substring: '491 ล้านบาท' 1, '12,219' 1, '311 ร้านค้า' 1, '127 ใบ' 1, '70 ราย' 1, 'ไม่ต่ำกว่า 10 ล้านบาท' 1, 'ครั้งที่ 7' 3. 'ล้านบาท' (million baht) appears twice, both given here, so the report gives no sales figure alone and no year-earlier figure ('2568', the Thai year for 2025, 0). Thai string for the 491m: 'มูลค่าการซื้อขาย การเจรจาธุรกิจ และเงินสะพัดรวม'. The buyers' list is introduced by 'อาทิ' ('such as'), and GIT 'ได้เชิญ' ('invited') them (1 hit each in the raw bytes), so the four countries are examples. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-19",
@@ -169544,11 +169553,678 @@
      "published": "2026-12-21"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 23 December 2026: the headline read 'Chanthaburi gem festival organisers cite 491m baht in trade and talks', naming two of the figure's three parts; it now names all three, trade, talks and circulation. What it means said GIT 'reports buyers from China, Russia, the United States and Italy at the fair'; the report says GIT invited foreign buyers 'such as' those four, and the line now says so. The sub-head 'A combined figure, not sales.' now reads 'Combined, not a sales total.' 3 places corrected: the headline, What it means, the first sub-head. Raised by Carat Capital's Standards desk on 22 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027",
    "why": "The gem desk's last report: a new sapphire colour term."
+  }
+ },
+ "anjali-labtechs-ipo-closes-103-27-times-subscribed-on-final-day": {
+  "v": 3,
+  "kicker": "Lab-grown diamonds, India",
+  "figures": {
+   "asof": "NSE bid data for ANJALILAB, updated 22 December 2026, 19:00",
+   "cells": [
+    {
+     "n": "103.27 times",
+     "dir": "up",
+     "label": "Times subscribed, whole offer",
+     "q": "1,553,127,102 shares bid for, 15,039,062 offered",
+     "src": 0
+    },
+    {
+     "n": "226.58 times",
+     "dir": "up",
+     "label": "Qualified institutional buyers",
+     "q": "973,595,997 bid for, 4,296,875 reserved",
+     "src": 0
+    },
+    {
+     "n": "121.03 times",
+     "dir": "up",
+     "label": "Non-institutional investors",
+     "q": "390,043,458 bid for, 3,222,656 reserved",
+     "src": 0
+    },
+    {
+     "n": "25.20 times",
+     "dir": "up",
+     "label": "Retail individual investors",
+     "q": "189,487,647 bid for, 7,519,531 reserved",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "103.27 times covered.",
+   "text": "Bids for Anjali LabTech's offer reached 1,553,127,102 shares against 15,039,062 on offer when bidding closed on 22 December, NSE's bid data show. That is 103.27 times."
+  },
+  "means": [
+   {
+    "who": "If you grow lab-grown rough:",
+    "text": "the offer whose net proceeds fund Anjali's own growing machines drew bids for 103.27 times the shares on offer."
+   },
+   {
+    "who": "If you applied as a retail investor:",
+    "text": "retail bids came to 25.20 times the retail portion."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "the final offer price, the allotment or a listing date."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Shares bid for, by investor category, at the close",
+   "asof": "NSE bid data, updated 22 December 2026, 19:00",
+   "cols": [
+    "Category",
+    "Shares reserved",
+    "Shares bid for",
+    "Times"
+   ],
+   "rows": [
+    [
+     "Qualified institutional buyers",
+     "4,296,875",
+     "973,595,997",
+     "226.58"
+    ],
+    [
+     "Non-institutional, bids above ₹10 lakh",
+     "2,148,438",
+     "273,453,840",
+     "127.28"
+    ],
+    [
+     "Non-institutional, bids above ₹2 lakh to ₹10 lakh",
+     "1,074,218",
+     "116,589,618",
+     "108.53"
+    ],
+    [
+     "Retail individual investors",
+     "7,519,531",
+     "189,487,647",
+     "25.20"
+    ],
+    [
+     "Whole offer",
+     "15,039,062",
+     "1,553,127,102",
+     "103.27"
+    ]
+   ],
+   "hi": 4,
+   "note": "<b>Source</b> NSE, IPO bid details by category for ANJALILAB, updated 22 December 2026, 19:00. 'Shares reserved' is NSE's 'offered/reserved' column. Times are NSE's, rounded to two decimals. A lakh is 100,000 rupees.",
+   "plate": "CC/2026/433"
+  },
+  "sections": [
+   {
+    "h": "Three categories, three multiples.",
+    "p": [
+     {
+      "lead": "QIBs at 226.58.",
+      "text": "Qualified institutional buyers bid for 973,595,997 shares against 4,296,875 reserved for them, or 226.58 times, NSE's data show."
+     },
+     {
+      "lead": "Non-institutional at 121.03.",
+      "text": "Non-institutional investors bid 121.03 times their 3,222,656-share portion. Bids above ₹10 lakh ran higher than smaller ones, the table shows."
+     },
+     {
+      "lead": "Retail at 25.20.",
+      "text": "Retail individual investors bid for 189,487,647 shares against 7,519,531, or 25.20 times."
+     }
+    ]
+   },
+   {
+    "h": "Net proceeds fund growing machines.",
+    "p": [
+     {
+      "lead": "Up to ₹11bn offered.",
+      "text": "The offer of up to ₹11bn was priced in a band of ₹512 to ₹539 a share, Carat Capital reported on 20 December.",
+      "links": {
+       "up to ₹11bn": "a-anjali-labtech-seeks-up-to-11bn-in-a-share-sale-closing-22-december.html"
+      }
+     },
+     {
+      "lead": "₹5.15bn of net proceeds.",
+      "text": "The prospectus earmarks ₹5,149.69m of net proceeds for MPCVD machines, which grow lab-grown rough, for Anjali's own use."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "After bidding, date not in the bid data",
+    "what": "The final offer price, which the company sets with its bankers. The test: whether it is fixed at the ₹539 top of the band."
+   },
+   {
+    "when": "First day of trading, date not in the sources read",
+    "what": "Where the shares open against the ₹539 cap."
+   }
+  ],
+  "depth": {
+   "reverse": "A revised NSE figure, or a final offer price below the top of the band, would change this account.",
+   "built": {
+    "title": "How the multiples are counted",
+    "text": "NSE divides the shares bid for in each investor category by the shares reserved for it. The whole-offer figure divides all bids by all shares on offer: 1,553,127,102 by 15,039,062 is 103.27."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: NSE ipo-active-category for ANJALILAB, 301 then 200, 2,735 bytes, stamped 'Updated as on 22-Dec-2026 19:00:00'. Fields read from the saved JSON: total noOfTotalMeant 103.27287047556557, QIB 226.58234112, non-institutional 121.03167635639672, retail 25.199397010265667; shares offered 1.5039062E7 and bid 1.553127102E9. PTI's 22 December report gives the same four multiples (Rediff, saved by the Bureau, 77,841 bytes: '103.27' 30, '226.58' 3, '121.03' 3, '25.20' 3). The band, the ₹11bn and the ₹5,149.69m are copied from Carat Capital's 20 December page. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-12-20",
+     "slug": "anjali-labtech-seeks-up-to-11bn-in-a-share-sale-closing-22-december",
+     "claim": "Anjali LabTech seeks up to ₹11bn in a share sale closing 22 December"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NSE, IPO bid details by category, ANJALILAB, updated 22 December 2026, 19:00",
+     "url": "https://www.nseindia.com/api/ipo-active-category?symbol=ANJALILAB",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "PTI, 'Anjali LabTech IPO subscribed 103.27 times on final day', 22 December 2026 (via Rediff Money)",
+     "url": "https://money.rediff.com/news/market/anjali-labtech-ipo-subscribed-103-27-times-on-final-day/60607120261222",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Anjali LabTech Limited, Abridged Prospectus dated 14 December 2026 (SEBI)",
+     "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Anjali%20LabTech%20Limited-p_p.PDF",
+     "published": "2026-12-14"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "anjali-labtech-seeks-up-to-11bn-in-a-share-sale-closing-22-december",
+   "why": "The offer's terms, its use of proceeds and the value at the top of the band."
+  }
+ },
+ "shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03": {
+  "v": 3,
+  "kicker": "Bullion market, China",
+  "figures": {
+   "asof": "SGE notices of 22 December 2026 and 22 December 2025; the 2027 trading fees as reprinted by SMM",
+   "cells": [
+    {
+     "n": "0.0275%",
+     "dir": "down",
+     "label": "Spot gold trading fee, 2027",
+     "q": "Au99.99, Au99.95, Au100g, Au99.5; SMM's reprint of the notice",
+     "src": 0
+    },
+    {
+     "n": "0.03%",
+     "dir": "flat",
+     "label": "Same contracts, 2026",
+     "q": "SGE notice of 22 December 2025",
+     "src": 2
+    },
+    {
+     "n": "0.01% a day",
+     "dir": "down",
+     "label": "Silver deferred fee from 1 January",
+     "q": "Ag(T+D); 0.011% a day at present",
+     "src": 1
+    },
+    {
+     "n": "0.015%",
+     "dir": "flat",
+     "label": "Au(T+D) trading fee, 2027",
+     "q": "same as 2026",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Spot gold fee trimmed.",
+   "text": "The Shanghai Gold Exchange will charge 0.0275% to trade its main-board spot gold contracts in 2027, against 0.03% in 2026, its notices show."
+  },
+  "means": [
+   {
+    "who": "If you buy physical gold on the exchange:",
+    "text": "the spot fee falls by a twelfth, to ¥275 per ¥1m traded from ¥300."
+   },
+   {
+    "who": "If you hold silver on deferred contracts:",
+    "text": "the daily deferred fee on Ag(T+D) falls to 0.01% from 0.011% on 1 January."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "why the spot gold rate changed."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Shanghai Gold Exchange fees, 2026 and 2027",
+   "asof": "SGE notices of 22 December 2025 and 22 December 2026",
+   "cols": [
+    "Contract",
+    "2026",
+    "2027"
+   ],
+   "rows": [
+    [
+     "Spot gold: Au99.99, Au99.95, Au100g, Au99.5",
+     "0.03%",
+     "0.0275%"
+    ],
+    [
+     "Spot silver: Ag99.99",
+     "No fee",
+     "No fee"
+    ],
+    [
+     "Au(T+D) and mAu(T+D)",
+     "0.015%",
+     "0.015%"
+    ],
+    [
+     "Ag(T+D)",
+     "0.012%",
+     "0.012%"
+    ],
+    [
+     "Au(T+N1), Au(T+N2), NYAuTN06, NYAuTN12",
+     "0.01%",
+     "0.01%"
+    ],
+    [
+     "Ag(T+D) deferred fee, per day",
+     "0.011%",
+     "0.01%"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> 2026 trading fees: SGE, Notice on Transaction Fee Rates for Relevant Products in 2026, 22 December 2025. 2027 trading fees: SGE notice of 22 December 2026, as reprinted in full by SMM, in Chinese; 万分之二点七五 is 0.0275%. Deferred fee: SGE notice of 22 December 2026, which gives the present rate and the rate from 1 January 2027.",
+   "plate": "CC/2026/434"
+  },
+  "sections": [
+   {
+    "h": "Spot gold costs less to trade.",
+    "p": [
+     {
+      "lead": "0.03% to 0.0275%.",
+      "text": "Main-board spot gold contracts carry a 0.0275% trading fee from 1 January to 31 December 2027, against 0.03% in 2026. The table names the four contracts."
+     },
+     {
+      "lead": "Spot silver stays free.",
+      "text": "Ag99.99 silver contracts remain free of trading fees in 2027, as in 2026, the notices say."
+     }
+    ]
+   },
+   {
+    "h": "Silver's deferred fee falls.",
+    "p": [
+     {
+      "lead": "0.011% to 0.01%.",
+      "text": "The 22 December notice cuts the Ag(T+D) silver deferred fee to 0.01% a day from 0.011%, from 1 January. It says it wants to reduce trading and holding costs."
+     },
+     {
+      "lead": "Deferred trading fees unchanged.",
+      "text": "Au(T+D) and mAu(T+D) trading fees stay at 0.015%, and Ag(T+D) at 0.012%, both notices show."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "1 January 2027",
+    "what": "Both changes take effect. The deferred-fee notice tells members to update the rate in their systems."
+   },
+   {
+    "when": "No date given",
+    "what": "Further deferred-fee changes: the exchange says it will assess and adjust those rates as market conditions require."
+   }
+  ],
+  "depth": {
+   "reverse": "An exchange correction to the reprinted 2027 rate, or a version on the exchange's own pages that differs from SMM's text, would change this account.",
+   "built": {
+    "title": "How the rates are written",
+    "text": "The Chinese notice states rates as parts of ten thousand: 万分之二点七五 is 2.75 in 10,000, or 0.0275%. The exchange's English notices print percentages. At 0.0275%, ¥1m of trading costs ¥275; at 0.03%, ¥300."
+   },
+   "method": "Doors, tools/door.py, 06:0x EST 23 December 2026: SGE English notice 10002787, 200, 41,973 bytes ('Current Rate Adjusted Rate Ag(T+D) 0.011% per day 0.01% per day', dated 22 December, 2026); SGE English notice 10002446, 200, 43,758 bytes, dated 2025-12-22 ('0.03%' 1, the main-board physical gold rate for 2026; '0.015%' 2; '0.012%' 1); SMM reprint, 200, 91,893 bytes, credited '来源： 上海黄金交易所 2026-12-22 17:43', with the notice signed 2026年12月22日. The 2027 notice is not in the exchange's English announcement list (47,831 bytes; 'Silver Deferred' 1, '2027 trading fee' 0) or its Chinese notice page (63,399 bytes, '2027' 0). The fee notice's only preamble is '经研究' ('after study'), so it gives no reason. ¥275 and ¥300 per ¥1m and 'a twelfth' (0.0025 of 0.03) are Carat Capital's arithmetic. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-12-09",
+     "slug": "hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027",
+     "claim": "HKEX plans 1-kg RMB gold futures, targets second half of 2027"
+    }
+   ],
+   "sources": [
+    {
+     "title": "上海黄金交易所 (Shanghai Gold Exchange), 关于2027年度相关品种交易手续费率的通知 (notice on 2027 trading fee rates), 22 December 2026, as reprinted in full by SMM",
+     "url": "https://news.smm.cn/news/5NS4CA2LMBUQGK47RNME52KBZA4BWAR37R37KBQ",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Shanghai Gold Exchange, 'Notice on Adjustments of Silver Deferred Contracts Deferred Fee Rates', 22 December 2026",
+     "url": "https://en.sge.com.cn/eng_news_Announcement/10002787",
+     "published": "2026-12-22"
+    },
+    {
+     "title": "Shanghai Gold Exchange, 'Notice on Transaction Fee Rates for Relevant Products in 2026', 22 December 2025",
+     "url": "https://en.sge.com.cn/eng_news_Announcement/10002446",
+     "published": "2025-12-22"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "hkex-plans-1-kg-rmb-gold-futures-targets-second-half-of-2027",
+   "why": "Hong Kong's planned yuan gold contract, with Shanghai Gold Exchange delivery."
+  }
+ },
+ "surat-diamond-brokers-end-strike-with-consent-of-all-30-members": {
+  "v": 3,
+  "kicker": "Surat diamond trade",
+  "figures": {
+   "asof": "DeshGujarat, Surat, 22 December 2026",
+   "cells": [
+    {
+     "n": "30 of 30",
+     "dir": "flat",
+     "label": "Association members consenting",
+     "q": "unanimous, DeshGujarat reports",
+     "src": 0
+    },
+    {
+     "n": "Two hours",
+     "dir": "flat",
+     "label": "Meeting at the Bourse",
+     "q": "22 December",
+     "src": 0
+    },
+    {
+     "n": "15 + 15",
+     "dir": "flat",
+     "label": "Joint committee to be formed",
+     "q": "Bourse and brokers' association",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "The strike is off.",
+   "text": "Surat's diamond brokers called off their strike on 22 December after a two-hour meeting at the Surat Diamond Bourse, DeshGujarat reports. Brokers resume business from that day."
+  },
+  "means": [
+   {
+    "who": "If you buy or sell through Surat brokers:",
+    "text": "broking resumes from 22 December, the report says."
+   },
+   {
+    "who": "If you trade at the Bourse or in Mahidharpura:",
+    "text": "where broking will sit is still open, and a joint committee is to work on it."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "where broking will sit, when the committee meets, or what the strike cost."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Who was in the room, and what comes next",
+   "asof": "DeshGujarat, 22 December 2026",
+   "cols": [
+    "Party",
+    "As reported"
+   ],
+   "rows": [
+    [
+     "Surat Diamond Bourse",
+     "President Arvind Ajbani and 15 committee members"
+    ],
+    [
+     "Diamond Broker Association",
+     "President Nandlal Nakrani and 15 representatives"
+    ],
+    [
+     "Joint committee, to be formed",
+     "15 from each side, 30 in all"
+    ]
+   ],
+   "hi": 2,
+   "note": "<b>Source</b> DeshGujarat, Surat, 22 December 2026. Traders also attended, the report says.",
+   "plate": "CC/2026/435"
+  },
+  "sections": [
+   {
+    "h": "A two-hour meeting ends it.",
+    "p": [
+     {
+      "lead": "All 30 consent.",
+      "text": "Association president Nandlal Nakrani announced the decision after all 30 association members consented, the report says. Bourse president Arvind Ajbani and 15 Bourse committee members attended."
+     },
+     {
+      "lead": "A split association.",
+      "text": "Some brokers opposed a shift to the Bourse and others supported it, the report says. The strike disrupted broking in the city's diamond market for several days."
+     }
+    ]
+   },
+   {
+    "h": "The demand has not changed.",
+    "p": [
+     {
+      "lead": "One location proposed.",
+      "text": "During the talks, brokers raised concerns over the proposed consolidation of broking at a single location, either Mahidharpura or the Bourse. Nakrani said the association's demand for a unified diamond market is unchanged."
+     },
+     {
+      "lead": "A 30-member committee.",
+      "text": "A committee of 15 Bourse and 15 association representatives is to be formed to address pending concerns. Gujarat Deputy Chief Minister Harsh Sanghavi had suggested talks on that basis."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date given",
+    "what": "The joint committee's first meeting. The test: whether it names one location for broking."
+   }
+  ],
+  "depth": {
+   "reverse": "A report that the strike had resumed, or a committee decision on a location, would change this account.",
+   "built": {
+    "title": "The two places at issue",
+    "text": "The report names Mahidharpura and the Surat Diamond Bourse as the two candidate single locations for broking. It does not say how many brokers work at each."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: DeshGujarat, 200, 56,779 bytes, dateline 'Surat 22 December 2026'. Exact strings in the raw bytes: 'unanimous consent from all 30 association members' 1, 'two-hour meeting' 5 (the headline, summary and share links repeat it), '15 representatives each' 2, 'remains unchanged' 1, 'either Mahidharpura or the SDB' 1, 'over the past few days' 1. Absences: 'crore' 2, both in links to other stories, and 'lakh' 0, so the report gives no cost; it gives no strike start date. Single source: the Gujarati Divya Bhaskar report was read by the Bureau's overnight desk, not by the Editor. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-08-07",
+     "slug": "fifteen-years-no-tax",
+     "claim": "Fifteen years, no tax: what Mumbai just offered to take from Dubai"
+    }
+   ],
+   "sources": [
+    {
+     "title": "DeshGujarat, 'Mahidharpura vs SDB Dispute: Surat Diamond Brokers Call Off Strike', 22 December 2026",
+     "url": "https://deshgujarat.com/2026/12/22/mahidharpura-vs-sdb-dispute-surat-diamond-brokers-call-off-strike/",
+     "published": "2026-12-22"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "anjali-labtechs-ipo-closes-103-27-times-subscribed-on-final-day",
+   "why": "A Surat lab-grown maker's share offer, bid 103.27 times over."
+  }
+ },
+ "christies-hong-kong-autumn-jewellery-sale-totals-hk-536-9m": {
+  "v": 3,
+  "kicker": "Auctions, Hong Kong",
+  "figures": {
+   "asof": "Christie's release, 24 November 2026",
+   "cells": [
+    {
+     "n": "HK$536.9m",
+     "dir": "flat",
+     "label": "Sale total, with buyer's premium",
+     "q": "HK$536,886,800; US$68,502,031",
+     "src": 0
+    },
+    {
+     "n": "HK$115.5m",
+     "dir": "flat",
+     "label": "The Pink Petal, 8.41 carats",
+     "q": "fancy vivid purple-pink; HK$95m high estimate, which excludes premium",
+     "src": 0
+    },
+    {
+     "n": "91%",
+     "dir": "flat",
+     "label": "Sale rate, Christie's figure",
+     "q": "basis not given in the release",
+     "src": 0
+    },
+    {
+     "n": "125%",
+     "dir": "up",
+     "label": "Hammer total against low estimate",
+     "q": "Christie's figure; 57% of lots above high estimate",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "HK$536.9m for the sale.",
+   "text": "Christie's Hong Kong autumn sale of jewels and jadeite on 24 November totalled HK$536,886,800, including buyer's premium, the house's release says. The Pink Petal diamond made HK$115.5m."
+  },
+  "means": [
+   {
+    "who": "If you price pink diamonds:",
+    "text": "an 8.41-carat fancy vivid purple-pink made HK$115.5m, about HK$13.7m a carat on the price as printed."
+   },
+   {
+    "who": "If you consign in Hong Kong:",
+    "text": "Christie's says 57% of lots sold above high estimate."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "who bought the Pink Petal."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The four lots Christie's named, and the total",
+   "asof": "Christie's release, 24 November 2026",
+   "cols": [
+    "Lot",
+    "HK$",
+    "US$"
+   ],
+   "rows": [
+    [
+     "The Pink Petal, 8.41-carat fancy vivid purple-pink diamond ring",
+     "115,500,000",
+     "14,736,784"
+    ],
+    [
+     "Art Deco Cartier brooch, 10.10-carat Burmese ruby",
+     "53,360,000",
+     "6,808,266"
+    ],
+    [
+     "100.16-carat Burmese sapphire and diamond pendant",
+     "42,380,000",
+     "5,407,315"
+    ],
+    [
+     "Cartier ring, 21.05-carat Kashmir sapphire",
+     "38,110,000",
+     "4,862,501"
+    ],
+    [
+     "Sale total",
+     "536,886,800",
+     "68,502,031"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source</b> Christie's press release, 24 November 2026, in Chinese; descriptions are Carat Capital's translations. Christie's says sale totals are hammer price plus buyer's premium and that estimates exclude the premium. Carat Capital reported the Pink Petal's HK$95m and the brooch's HK$60m high estimates on 16 September.",
+   "plate": "CC/2026/436"
+  },
+  "sections": [
+   {
+    "h": "The Pink Petal leads the sale.",
+    "p": [
+     {
+      "lead": "HK$115.5m for the ring.",
+      "text": "The 8.41-carat fancy vivid purple-pink Type IIa diamond ring sold for HK$115,500,000 after nearly 15 minutes of bidding, Christie's says."
+     },
+     {
+      "lead": "Estimate printed earlier.",
+      "text": "Carat Capital reported the Pink Petal's HK$95m high estimate on 16 September. Christie's says estimates exclude the buyer's premium.",
+      "links": {
+       "HK$95m high estimate": "a-ninety-five-million-in-hong-kong.html"
+      }
+     },
+     {
+      "lead": "A ruby brooch next.",
+      "text": "An Art Deco Cartier brooch set with a 10.10-carat Burmese ruby made HK$53,360,000, the release says."
+     }
+    ]
+   },
+   {
+    "h": "Christie's figures for the room.",
+    "p": [
+     {
+      "lead": "91% sold, Christie's says.",
+      "text": "Christie's puts the sale rate at 91% and the hammer total at 125% of the low estimate, with 57% of lots above high estimate."
+     },
+     {
+      "lead": "Bidders from 30 countries.",
+      "text": "Collectors from 30 countries on four continents bid, and 71% of new buyers were millennials or younger, Christie's says."
+     },
+     {
+      "lead": "Best year since 2017.",
+      "text": "Christie's says the sale lifted its annual Asian jewellery auction total to the highest since 2017. The release does not print that annual figure."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date given",
+    "what": "Christie's next Hong Kong jewellery sale; the release does not name one."
+   }
+  ],
+  "depth": {
+   "reverse": "A Christie's restatement of the total, or a premium basis for the lots different from the release's note, would change this account.",
+   "built": {
+    "title": "Totals and estimates, two bases",
+    "text": "Christie's says a sale total is the hammer price plus the buyer's premium, and that estimates exclude the premium. A lot's price and its estimate therefore sit on two bases, so neither pair is divided here."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: Christie's press centre, 301 then 200, 168,295 bytes, release dated 24 November 2026, in Chinese. Counts in the release body, exact strings: '536,886,800' 1, '68,502,031' 1, '115,500,000' 1, '14,736,784' 1, '53,360,000' 1, '42,380,000' 1, '38,110,000' 1, '91%' 1, '125%' 1, '57%' 1, '30個國家' 1, '71%' 1, '近15分鐘' 1; the footnote '估價不包括買家酬金' (estimates exclude the buyer's premium) 1 and '落槌價加上買家酬金' (hammer plus premium) 1. HK$ amounts in the body are only the total, its rounding and the four lots, so no annual total is printed. The buyer is not named. HK$13.7m a carat is 115,500,000 / 8.41, Carat Capital's arithmetic. The 16 September estimates are copied from that page: 'HK$95m high estimate' 1. Quotes on the page: none.",
+   "prior": [
+    {
+     "date": "2026-09-16",
+     "slug": "ninety-five-million-in-hong-kong",
+     "claim": "8.41-carat pink diamond carries a HK$95m Christie's estimate"
+    },
+    {
+     "date": "2026-12-21",
+     "slug": "christies-paris-jewellery-sale-totals-7-63m-with-buyers-premium",
+     "claim": "Christie's Paris jewellery sale totals €7.63m with buyer's premium"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Christie's, '佳士得香港瑰麗珠寶及翡翠首飾拍賣傲領市場' (Christie's Hong Kong jewels and jadeite sale results), press release, 24 November 2026, in Chinese",
+     "url": "https://press.christies.com/?p=233031",
+     "published": "2026-11-24"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "ninety-five-million-in-hong-kong",
+   "why": "The pre-sale estimates for the Pink Petal and the ruby brooch."
   }
  }
 }
