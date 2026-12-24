@@ -1,34 +1,34 @@
 {
- "edition": "Vol. I - No. 132",
+ "edition": "Vol. I - No. 133",
  "items": [
   {
-   "slug": "anjali-labtechs-ipo-closes-103-27-times-subscribed-on-final-day",
+   "slug": "alrosas-five-suspended-deposits-stay-idle-to-early-2028-at-most",
    "desk": "Diamonds",
-   "title": "Anjali LabTech's IPO closes 103.27 times subscribed on final day"
+   "title": "Alrosa's five suspended deposits stay idle to early 2028 at most"
   },
   {
-   "slug": "shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03",
+   "slug": "rolexs-china-notice-puts-passport-numbers-among-data-at-risk",
+   "desk": "Watches",
+   "title": "Rolex's China notice puts passport numbers among data at risk"
+  },
+  {
+   "slug": "lbma-adds-henan-zhongyuans-silver-refinery-to-good-delivery-list",
    "desk": "Gold & Metals",
-   "title": "Shanghai Gold Exchange cuts 2027 spot gold fee to 0.0275% from 0.03%"
+   "title": "LBMA adds Henan Zhongyuan's silver refinery to Good Delivery List"
   },
   {
-   "slug": "surat-diamond-brokers-end-strike-with-consent-of-all-30-members",
-   "desk": "Diamonds",
-   "title": "Surat diamond brokers end strike with consent of all 30 members"
-  },
-  {
-   "slug": "christies-hong-kong-autumn-jewellery-sale-totals-hk-536-9m",
-   "desk": "Auctions",
-   "title": "Christie's Hong Kong autumn jewellery sale totals HK$536.9m"
+   "slug": "lovisas-21-week-sales-rise-15-5-percent-as-comparable-stores-gain-3-4-percent",
+   "desk": "Retail & Technology",
+   "title": "Lovisa's 21-week sales rise 15.5% as comparable stores gain 3.4%"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-23T09:58:58Z, tape's 05:00 ET opening mark 23 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-24T09:57:56Z, tape's 05:00 ET opening mark 24 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,602.50",
-   "chg": "+0.3873% vs 22 Dec mark",
+   "px": "3,653.40",
+   "chg": "+1.4129% vs 23 Dec mark",
    "dir": "up",
    "pts": [
     5,
@@ -84,8 +84,8 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,317.00",
-   "chg": "+0.2283% vs 22 Dec mark",
+   "px": "1,386.00",
+   "chg": "+5.2392% vs 23 Dec mark",
    "dir": "up",
    "pts": [
     2,
@@ -103,8 +103,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "41.227",
-   "chg": "+0.3090% vs 22 Dec mark",
+   "px": "42.497",
+   "chg": "+3.0805% vs 23 Dec mark",
    "dir": "up",
    "pts": [
     2,
@@ -120,10 +120,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-23",
+ "editionDate": "2026-12-24",
  "printed": {
-  "editionDate": "2026-12-22",
-  "clock": "06:15 EST",
+  "editionDate": "2026-12-24",
+  "clock": "06:18 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }

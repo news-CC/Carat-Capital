@@ -6,6 +6,36 @@
    "label": "From August 20, newest first",
    "entries": [
     {
+     "d": "diamonds",
+     "h": "Alrosa: 'consolidated' was ours, not Reuters'",
+     "t": "Corrected 24 December 2026: alrosa-books-the-loss.html called Alrosa's 9.5 billion-rouble IFRS loss 'consolidated' in 5 places and attributed the basis to Reuters. Neither Reuters nor AK&M uses the word; the IFRS label is AK&M's. The word is also removed from this Record's 21 December entry. What was right as published: every figure.",
+     "s": "Carat Capital, alrosa-books-the-loss.html"
+    },
+    {
+     "d": "diamonds",
+     "h": "Anjali LabTech: the 103.27 times leaves out the anchor portion",
+     "t": "Corrected 24 December 2026: anjali-labtechs-ipo-closes-103-27-times-subscribed-on-final-day.html (No. 132) called 15,039,062 shares the whole offer. It is the count outside the anchor portion; 6,122,447 shares went to anchor investors on 17 December, the company's letter says. What was right as published: every NSE figure.",
+     "s": "Carat Capital, anjali-labtechs-ipo-closes-103-27-times-subscribed-on-final-day.html"
+    },
+    {
+     "d": "gold-metals",
+     "h": "Shanghai Gold Exchange: the 2027 notice is on the exchange's own site",
+     "t": "Corrected 24 December 2026: shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03.html (No. 132) said the 2027 spot gold fee was read in SMM's reprint and was not on the exchange's pages. The exchange publishes the notice itself, with the same text. What was right as published: every rate.",
+     "s": "Carat Capital, shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03.html"
+    },
+    {
+     "d": "gold-metals",
+     "h": "First Majestic: the 37 million ounces add two 2026 guidance figures",
+     "t": "Corrected 24 December 2026: first-majestic-agrees-to-buy-endeavour-silver-for-about-us-2-6bn.html (No. 130) gave the combined group's 37 million silver-equivalent and 20 million silver ounces a year as a forecast without saying, as footnote 1 does, that they add each company's 2026 production guidance. What was right as published: every figure.",
+     "s": "Carat Capital, first-majestic-agrees-to-buy-endeavour-silver-for-about-us-2-6bn.html"
+    },
+    {
+     "d": "diamonds",
+     "h": "Homepage RAPI chip: Rapaport's later moves now shown",
+     "t": "Clarified 24 December 2026: the homepage chip 'NATURAL 1CT (RAPI PROXY)' showed the 3,876.42 level of 25 October beside '−6.0% YTD'. The move runs to that carried point, not to date, and Rapaport's own releases report the 1-carat index down 0.9% in October and 0.4% in November. The chip now says so. What was right as published: the level, its date and the arithmetic.",
+     "s": "Carat Capital, index.html; Rapaport releases of 3 November and 3 December 2026"
+    },
+    {
      "d": "retail-tech",
      "h": "Signet: Hilson stays in role; nobody covers her areas",
      "t": "Corrected 23 December 2026: signets-operating-and-finance-chief-joan-hilson-to-leave-in-march.html (No. 131) said existing leaders 'cover her areas meanwhile'. The release says Hilson remains in her role until she leaves and the other leaders keep managing their own areas. What was right as published: every date and figure.",
@@ -62,7 +92,7 @@
     {
      "d": "diamonds",
      "h": "Alrosa: the loss is the RAS parent figure; IFRS added",
-     "t": "Corrected 21 December 2026: alrosa-books-the-loss.html (6 August) headlined a '$134 million' loss. The 10.67 billion roubles behind it is Alrosa's parent-company result under Russian accounting standards; the consolidated IFRS loss reported on 27 August was 9.5 billion roubles. The headline now reads 'Alrosa books a first-half 10.67bn-rouble RAS loss, suspends Severalmaz', in roubles, and the page adds the IFRS result. Its line that 'no second outlet' had carried the figures was false: Interfax had, on 31 July. What was right as published: every rouble figure, on the RAS basis.",
+     "t": "Corrected 21 December 2026: alrosa-books-the-loss.html (6 August) headlined a '$134 million' loss. The 10.67 billion roubles behind it is Alrosa's parent-company result under Russian accounting standards; the IFRS loss reported on 27 August was 9.5 billion roubles. The headline now reads 'Alrosa books a first-half 10.67bn-rouble RAS loss, suspends Severalmaz', in roubles, and the page adds the IFRS result. Its line that 'no second outlet' had carried the figures was false: Interfax had, on 31 July. What was right as published: every rouble figure, on the RAS basis.",
      "s": "Carat Capital, alrosa-books-the-loss.html"
     },
     {

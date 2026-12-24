@@ -155,6 +155,15 @@ if PRICES.get("headline"):
                         _lbl = " \u00b7 carried, " + _pds
                 else:
                     _lbl = " \u00b7 carried, " + _pds
+                    # 2026-12-24 (caratdesk, Standards 23 Dec item 5): a carried point's move runs to that
+                    # point, not to date, and Rapaport's own later monthly 1 ct moves are shown beside it.
+                    # Both come from prices.json (rapi_later); nothing here is typed.
+                    if " YTD" in (_t.get("chg") or ""):
+                        _t["chg"] = _t["chg"].replace(" YTD", " to " + _pds, 1)
+                    _later = PRICES["headline"].get("rapi_later") or []
+                    if _later:
+                        _lbl += " \u00b7 Rapaport: 1 ct " + ", ".join(
+                            ("\u2212" if _m["pct"] < 0 else "+") + "%.1f%% %s" % (abs(_m["pct"]), _m["month"]) for _m in _later)
                 _t["chg"] = ((_t.get("chg") or "") + _lbl).lstrip(" \u00b7")
                 _t["carried"] = _pd
 
