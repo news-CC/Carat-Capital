@@ -114,14 +114,14 @@
     render(ctx) {
       const today = new Date(nowT()).toISOString().slice(0, 10), rows = [];
       for (const d of (D.brief || {}).due || []) if (d.expected && d.expected >= today) rows.push({ d: d.expected, t: d.what, s: d.who, est: true });
-      for (const e of M.equities || []) if (e.earn && e.earn >= today) rows.push({ d: e.earn, t: e.n + ' results', s: e.earnEst ? 'Date not confirmed' : 'Date set by the company', est: e.earnEst, sym: e.s });
+      for (const x of JXC.earnings ? JXC.earnings.next() : []) if (x.date) rows.push({ d: x.date, t: x.n + (x.kind === 'sales' ? ' sales' : ' results'), s: JXC.earnings.trust(x), est: x.status === 'estimate', sym: x.s });
       rows.sort((a, b) => a.d.localeCompare(b.d));
       const week = rows.filter(r => Date.parse(r.d) - Date.parse(today) <= 7 * DAY), list = rows.slice(0, 6);
       ctx.sub(week.length ? week.length + ' in the next seven days' : 'nothing in the next seven days');
       const box = h('div.mo-list.scroll'); ctx.body.append(box);
       for (const r of list) box.append(h(r.sym ? 'button.mo-d' : 'div.mo-d', r.sym ? { type: 'button', onclick: () => JXC.go({ sym: r.sym }) } : null, h('span.w', (r.est ? '~' : '') + fmt.day(r.d).replace(/ \d{4}$/, '')), h('span.b', h('span.t', r.t), h('span.m', r.s))));
       if (!list.length) box.append(JXC.empty('Nothing on file', ''));
-      foot(ctx, h('span', '~ marks an estimated date.'));
+      foot(ctx, more('All results dates', () => JXC.grid.open('earnings')), h('span', '~ marks an estimated date.'));
       return {};
     },
   });

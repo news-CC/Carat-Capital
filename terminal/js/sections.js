@@ -146,6 +146,13 @@
     [5, ['tlIndia', 6], ['tlForm', 6]],
   ]));
 
+  /* ---------- Earnings: the latest results and what is due (js/views-earnings.js) ---------- */
+  screen('earnings', 'Earnings', 'Earnings', 'Latest results, and who reports next.', lay([
+    [2, ['erHead', 12]],
+    [14, ['erNext', 4], ['erLast', 8]],
+    [7, ['erLaw', 12]],
+  ]), { filters: [] });
+
   /* ---------- Companies ---------- */
   screen('dir', 'Directory', 'Company directory', 'Every company in the terminal, what it does and where it sits in the chain. Click one for its full page.', lay([
     [2, ['kCoAll', 2], ['kCoLab', 2], ['kCoNat', 2], ['kCoJw', 2], ['kMcap', 2], ['kPrivate', 2]],
@@ -193,6 +200,7 @@
   JXC.navMap = { home: 'today', mk: 'markets / trade', flow: 'trade', atlas: 'trade (atlas) and companies (firms and people)', lab: 'markets, trade and companies by step', nat: 'markets, trade and companies by step', jw: 'markets and companies', cmp: 'markets (lab-grown against natural) and trade (explorer, analytics)', co: 'companies', tools: 'workspace (theses, reports, chart builder, money tools) and data (data library)', news: 'intelligence (signals) and markets (metals, trackers)', src: 'intelligence (evidence, organisations, marketplaces) and data (sources, feeds)' };
   JXC.sections = [
     { id: 'today', name: 'Today', icon: 'overview', groups: [['', ['overview']]] },
+    { id: 'earnings', name: 'Earnings', icon: 'calendar', groups: [['', ['earnings']]] },
     { id: 'markets', name: 'Markets', icon: 'prices', groups: [['Prices', ['dprices', 'prices', 'trackers', 'pulse']], ['Lab-grown', ['lg', 'lgGrow', 'lgPrice']], ['Natural', ['nat', 'natMine', 'natPrice', 'producers']], ['Jewellery', ['jw', 'jwRetail']], ['Compare', ['natlab', 'lgd']]] },
     { id: 'trade', name: 'Trade', icon: 'trade', groups: [['Countries', ['corridor', 'natCut', 'lgTrade']], ['Flows', ['flow', 'flowRoutes']], ['Explore', ['trade', 'tradelab']], ['Atlas', ['atlas', 'atlasBuild', 'atlasGems']]] },
     { id: 'companies', name: 'Companies', icon: 'people', groups: [['Issuers', ['issuer', 'dir', 'fin', 'valuation', 'markets', 'risk']], ['By step', ['lgCo', 'natCo', 'jwCo']], ['Private', ['deals', 'pvtcap', 'atlasPeople']]] },
