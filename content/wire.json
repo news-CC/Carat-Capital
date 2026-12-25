@@ -1,35 +1,30 @@
 {
- "edition": "Vol. I - No. 133",
+ "edition": "Vol. I - No. 134",
  "items": [
   {
-   "slug": "alrosas-five-suspended-deposits-stay-idle-to-early-2028-at-most",
+   "slug": "uae-to-check-rough-diamond-values-against-3-566-categories",
    "desk": "Diamonds",
-   "title": "Alrosa's five suspended deposits stay idle to early 2028 at most"
+   "title": "UAE to check rough diamond values against 3,566 categories"
   },
   {
-   "slug": "rolexs-china-notice-puts-passport-numbers-among-data-at-risk",
-   "desk": "Watches",
-   "title": "Rolex's China notice puts passport numbers among data at risk"
+   "slug": "sothebys-projects-9-7bn-of-2026-sales-against-7-1bn-in-2025",
+   "desk": "Auctions",
+   "title": "Sotheby's projects $9.7bn of 2026 sales against $7.1bn in 2025"
   },
   {
-   "slug": "lbma-adds-henan-zhongyuans-silver-refinery-to-good-delivery-list",
-   "desk": "Gold & Metals",
-   "title": "LBMA adds Henan Zhongyuan's silver refinery to Good Delivery List"
-  },
-  {
-   "slug": "lovisas-21-week-sales-rise-15-5-percent-as-comparable-stores-gain-3-4-percent",
-   "desk": "Retail & Technology",
-   "title": "Lovisa's 21-week sales rise 15.5% as comparable stores gain 3.4%"
+   "slug": "colombias-emerald-exports-reach-136-5m-3-3m-short-of-2025",
+   "desk": "Gemstones",
+   "title": "Colombia's emerald exports reach $136.5m, $3.3m short of 2025"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-24T09:57:56Z, tape's 05:00 ET opening mark 24 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-24T18:45:00Z, tape's 05:00 ET opening mark 25 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,653.40",
-   "chg": "+1.4129% vs 23 Dec mark",
-   "dir": "up",
+   "px": "3,636.10",
+   "chg": "-0.4735% vs 24 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -84,9 +79,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,386.00",
-   "chg": "+5.2392% vs 23 Dec mark",
-   "dir": "up",
+   "px": "1,379.00",
+   "chg": "-0.5051% vs 24 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -103,8 +98,8 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.497",
-   "chg": "+3.0805% vs 23 Dec mark",
+   "px": "42.50",
+   "chg": "+0.0071% vs 24 Dec mark",
    "dir": "up",
    "pts": [
     2,
@@ -120,9 +115,9 @@
    ]
   }
  ],
- "editionDate": "2026-12-24",
+ "editionDate": "2026-12-25",
  "printed": {
-  "editionDate": "2026-12-24",
+  "editionDate": "2026-12-25",
   "clock": "06:18 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }

@@ -41330,7 +41330,7 @@
  "alrosa-books-the-loss": {
   "v": 3,
   "figures": {
-   "asof": "Alrosa, first half 2026: parent-company figures under Russian accounting standards (RAS), via see.news and Interfax, 31 July; IFRS via AK&M and Reuters, 27 August",
+   "asof": "Alrosa, first half 2026: parent-company figures under Russian accounting standards (RAS), via see.news and Interfax, 31 July; IFRS via AK&M, 27 August (Reuters gives the same loss)",
    "cells": [
     {
      "n": "74.2bn roubles",
@@ -41348,7 +41348,7 @@
      "n": "−9.5bn roubles",
      "dir": "down",
      "label": "net loss, first half, IFRS",
-     "q": "per AK&M; from a 40.6bn profit; Reuters"
+     "q": "per AK&M; from a 40.6bn profit"
     },
     {
      "n": "25–26Mct",
@@ -41396,7 +41396,7 @@
    },
    {
     "who": "",
-    "text": "For a retailer the practical read is on natural rough-fed goods in the 2027 buying calendar, not on today's case: production decisions taken this quarter reach the counter in eighteen months. The half-year figures here are Alrosa's parent-company results under Russian accounting standards, which Interfax reported on 31 July; the IFRS loss of 9.5 billion roubles followed on 27 August."
+    "text": "For a retailer the practical read, also Carat Capital's, is on natural rough-fed goods in the 2027 buying calendar, not on today's case. The half-year figures here are Alrosa's parent-company results under Russian accounting standards, which Interfax reported on 31 July; the IFRS loss of 9.5 billion roubles followed on 27 August."
    }
   ],
   "visual": {
@@ -41431,19 +41431,24 @@
     "p": [
      {
       "lead": "",
-      "text": "Alrosa's first-half accounts show revenue of 74.2 billion roubles, about $932.5 million, down 36% year on year, and a net loss of 10.67 billion roubles, about $134.1 million, against a net profit of 39 billion roubles, about $490.1 million, in the first half of 2025. The figures, as the report gives them, exclude Alrosa's subsidiaries, including Almazy Anabara and Severalmaz: they are the parent company's results under Russian accounting standards (RAS), as Interfax reported on 31 July. AK&M names the other basis as IFRS. On it, Reuters reported on 27 August a 9.5 billion-rouble net loss against a 40.6 billion profit. Revenue including subsidies was 91.7 billion roubles. Dollar amounts on this page are see.news's conversions; Alrosa reports in roubles."
+      "text": "Alrosa's first-half accounts show revenue of 74.2 billion roubles, about $932.5 million, down 36% year on year, and a net loss of 10.67 billion roubles, about $134.1 million, against a net profit of 39 billion roubles, about $490.1 million, in the first half of 2025. The figures, as the report gives them, exclude Alrosa's subsidiaries, including Almazy Anabara and Severalmaz: they are the parent company's results under Russian accounting standards (RAS), as Interfax reported on 31 July. On the other basis, IFRS, AK&M reported on 27 August a 9.5 billion-rouble net loss against a 40.6 billion profit, on sales revenue of 90.3 billion roubles. Reuters gave the same loss and profit, and revenue 'including subsidies' of 91.7 billion. Dollar amounts on this page are see.news's conversions; Alrosa reports in roubles."
      },
      {
       "lead": "",
       "text": "Cost of sales fell 20% to 69.5 billion roubles, about $873.4 million, which is the whole problem in one line: revenue fell nearly twice as fast as the cost of producing it."
-     },
+     }
+    ]
+   },
+   {
+    "h": "A disposal flattered the 2025 base",
+    "p": [
      {
       "lead": "Part of the swing is arithmetic rather than trading.",
       "text": "The comparative half carried about 53.1 billion roubles, some $667.3 million, of non-operating income, including roughly 30 billion roubles, about $377 million, from the sale of Alrosa's stake in Angola's Catoca venture."
      },
      {
       "lead": "",
-      "text": "Strip that out and the 2025 base was already a thin operating year dressed up by a disposal."
+      "text": "Operating profit was 19.2 billion roubles in the first half of 2025, against an operating loss of 5 billion in 2026, see.news reports. Non-operating income fell to 2.4 billion roubles."
      },
      {
       "lead": "",
@@ -41452,7 +41457,7 @@
     ]
    },
    {
-    "h": "A disposal flattered the base",
+    "h": "Care and maintenance, not closure",
     "p": [
      {
       "lead": "The operational response is the part the trade should read twice.",
@@ -41469,7 +41474,7 @@
     ]
    },
    {
-    "h": "Care and maintenance, not closure",
+    "h": "The 2026 plan is not new",
     "p": [
      {
       "lead": "",
@@ -41490,7 +41495,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Per cent year on year. Half-year accounts as reported; guidance set December 2025. The half-year figures are see.news's report, which says they exclude the performance of Alrosa's subsidiaries, including Almazy Anabara and Severalmaz (see.news, 200, 99,171 bytes, saved 18 December 2026). Basis: Interfax, 31 July 2026 (tools/door.py 06:1x EST 21 December, 200, 28,385 bytes) says Alrosa 'swung to a net loss of 10.67 billion rubles under Russian Accounting Standards (RAS)', that sales revenue fell 36% to 74.2 billion and cost of sales 20% to 69.5 billion, and that RAS statements 'are unconsolidated'. Reuters, via Kitco, 27 August 2026 (200, 114,982 bytes): net loss '9.5 billion roubles', against 'a profit of 40.6 billion roubles', revenue including subsidies 91.7 billion. The Reuters copy does not use the word IFRS ('IFRS' 0 in its saved text). The IFRS basis is AK&M's, 27 August 2026 (tools/door.py 22 December, 200, 61,027 bytes), headlined 'Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб.' (МСФО is IFRS); it gives the year-earlier profit as 40.598 billion. IFRS group accounts are consolidated, so the loss covers subsidiaries; that is Carat Capital's reading, not a word Reuters or AK&M uses ('consolidated' 0 in the saved Reuters text; AK&M's two hits are sidebar links). The Alrosa filings themselves were not opened. Alrosa's head on the 2026 cut: 'not because we cannot mine more' (Interfax, 24 December 2025).",
+   "method": "Per cent year on year. Half-year accounts as reported; guidance set December 2025. The half-year figures are see.news's report, which says they exclude the performance of Alrosa's subsidiaries, including Almazy Anabara and Severalmaz (see.news, 200, 99,171 bytes, saved 18 December 2026). Basis: Interfax, 31 July 2026 (tools/door.py 06:1x EST 21 December, 200, 28,385 bytes) says Alrosa 'swung to a net loss of 10.67 billion rubles under Russian Accounting Standards (RAS)', that sales revenue fell 36% to 74.2 billion and cost of sales 20% to 69.5 billion, and that RAS statements 'are unconsolidated'. Reuters, via Kitco, 27 August 2026 (200, 114,982 bytes): net loss '9.5 billion roubles', against 'a profit of 40.6 billion roubles', revenue including subsidies 91.7 billion. The Reuters copy does not use the word IFRS ('IFRS' 0 in its saved text). The IFRS basis is AK&M's, 27 August 2026 (tools/door.py 22 December, 200, 61,027 bytes), headlined 'Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб.' (МСФО is IFRS); it gives the year-earlier profit as 40.598 billion. IFRS group accounts are consolidated, so the loss covers subsidiaries; that is Carat Capital's reading, not a word Reuters or AK&M uses ('consolidated' 0 in the saved Reuters text; AK&M's two hits are sidebar links). The Alrosa filings themselves were not opened. Alrosa's head on the 2026 cut: 'not because we cannot mine more' (Interfax, 24 December 2025). see.news (saved 24 December by Carat Capital's Standards desk, 97,253 bytes) gives an operating loss of 5 billion roubles in the first half of 2026 against an operating profit of 19.2 billion a year earlier, and non-operating income of 2.4 billion in 2026. AK&M gives IFRS sales revenue of 90.3 billion roubles ('до 90.3 млрд руб.', 1 hit in the saved copy); 'including subsidies' is Reuters' wording for its 91.7 billion.",
    "prior": [
     {
      "date": "2026-07-31",
@@ -41537,7 +41542,8 @@
     "Corrected, 20 December 2026: the headline read 'Alrosa books a $134 million loss and starts idling the pits'. The source says Alrosa 'announced the suspension of mining operations at Severalmaz', one mine, and that industry reports indicate it is preparing to place several open-pit mines in care and maintenance, a plan, not a start. The headline now says 'and suspends Severalmaz', and the old headline is replaced where four other Carat Capital pages linked to this one. What it means now dates the industry reports to the 3 August report. Raised by Carat Capital's Standards desk and ruled by the Managing Editor on 19 December 2026. What was right as published: the $134 million loss and every other figure.",
     "Corrected, 21 December 2026: the headline, dek and key figures gave a '$134 million' loss as Alrosa's result. The 10.67 billion-rouble loss is the parent company's result under Russian accounting standards (RAS), which leave out subsidiaries; the page said the figures excluded subsidiaries but did not name the standard. Alrosa's IFRS result, reported on 27 August, was a loss of 9.5 billion roubles against a 40.6 billion profit (Reuters). The dollar figure was see.news's own conversion; other outlets converted the same roubles differently. The headline and key figures now give roubles and the basis, the IFRS result is added, and the Source line names the reports read. The page also said 'no second outlet has yet carried' the figures; Interfax carried the same 10.67 billion on 31 July, six days before the page, and that sentence is replaced. 'The two largest rough producers in the world are both shrinking on purpose' now reads 'Alrosa and De Beers are both moving to cut output', since no source read ranks the two, and 'the supply story of 2026' is labelled Carat Capital's reading. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every rouble figure, on the RAS basis.",
     "Corrected, 22 December 2026: the page labelled the 9.5 billion-rouble first-half loss IFRS and credited Reuters, whose copy does not use the word. The IFRS label rests on AK&M's report of 27 August, which gives the same loss under МСФО (IFRS); AK&M is now in the Sources and the Method, and the key figures' as-of line names it. No figure changes. Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure, and the IFRS label.",
-    "Corrected, 24 December 2026: the dek, a key-figure cell, What it means, the first section and the 21 December note called Alrosa's 9.5 billion-rouble IFRS result 'consolidated', and the dek and first section attributed that basis to Reuters. Neither Reuters nor AK&M uses the word, and the IFRS label is AK&M's, not Reuters'. 5 places corrected: the dek, the cell, What it means, the first section, the 21 December note. The Method now says, as Carat Capital's reading, that IFRS group accounts are consolidated. Raised by Carat Capital's Standards desk on 22 and 23 December 2026; ruled by the Managing Editor on 23 December. What was right as published: every figure, including the 9.5 billion roubles."
+    "Corrected, 24 December 2026: the dek, a key-figure cell, What it means, the first section and the 21 December note called Alrosa's 9.5 billion-rouble IFRS result 'consolidated', and the dek and first section attributed that basis to Reuters. Neither Reuters nor AK&M uses the word, and the IFRS label is AK&M's, not Reuters'. 5 places corrected: the dek, the cell, What it means, the first section, the 21 December note. The Method now says, as Carat Capital's reading, that IFRS group accounts are consolidated. Raised by Carat Capital's Standards desk on 22 and 23 December 2026; ruled by the Managing Editor on 23 December. What was right as published: every figure, including the 9.5 billion roubles.",
+    "Corrected, 25 December 2026: What it means said 'production decisions taken this quarter reach the counter in eighteen months'. No source on the page gives that lag, and it is cut. The first section called the 2025 base 'a thin operating year dressed up by a disposal'; see.news, the page's own source, gives a 19.2 billion-rouble operating profit for that half, which the page did not print. The sentence now gives the operating figures. The dek and the key figures' as-of line still credited the IFRS result to 'AK&M and Reuters'; the IFRS label is AK&M's, and Reuters gives the same figures without it. The first section now gives AK&M's IFRS sales revenue of 90.3 billion roubles beside Reuters' 91.7 billion 'including subsidies'. The four sub-heads now sit over the paragraphs they describe; they had each run one section late since the page was migrated on 3 September, and the last one is new. 6 places corrected: What it means, the first section (two sentences), the dek, the as-of line, the sub-heads. Raised by Carat Capital's Standards desk on 24 December 2026; the sub-heads found by Carat Capital on 25 December. What was right as published: every figure."
    ]
   },
   "next": {
@@ -169573,8 +169579,8 @@
     {
      "n": "103.27 times",
      "dir": "up",
-     "label": "Times subscribed, outside anchor",
-     "q": "1,553,127,102 shares bid for, 15,039,062 offered outside the anchor portion",
+     "label": "Times subscribed, NSE count",
+     "q": "1,553,127,102 shares bid for, 15,039,062 in NSE's count at the ₹512 floor",
      "src": 0
     },
     {
@@ -169602,12 +169608,12 @@
   },
   "changed": {
    "lead": "103.27 times covered.",
-   "text": "Bids for Anjali LabTech's offer reached 1,553,127,102 shares against 15,039,062 offered outside the anchor portion when bidding closed on 22 December, NSE's data show. That is 103.27 times."
+   "text": "Bids for Anjali LabTech's offer reached 1,553,127,102 shares when bidding closed on 22 December, 103.27 times NSE's count, NSE's data show. That count excludes the anchor portion and is computed at the floor of the price band."
   },
   "means": [
    {
     "who": "If you grow lab-grown rough:",
-    "text": "the offer whose net proceeds fund Anjali's own growing machines drew bids for 103.27 times the shares offered outside the anchor portion."
+    "text": "the offer whose net proceeds fund Anjali's own growing machines drew bids for 103.27 times the shares in NSE's count, which excludes the anchor portion."
    },
    {
     "who": "If you applied as a retail investor:",
@@ -169654,14 +169660,14 @@
      "25.20"
     ],
     [
-     "All categories, outside anchor",
+     "All categories, NSE count",
      "15,039,062",
      "1,553,127,102",
      "103.27"
     ]
    ],
    "hi": 4,
-   "note": "<b>Source</b> NSE, IPO bid details by category for ANJALILAB, updated 22 December 2026, 19:00. 'Shares reserved' is NSE's 'offered/reserved' column. NSE's 'offered' column leaves out the 6,122,447 shares allotted to anchor investors on 17 December. Times are NSE's, rounded to two decimals. A lakh is 100,000 rupees.",
+   "note": "<b>Source, NSE, updated 22 December 2026, 19:00</b> IPO bid details by category for ANJALILAB. 'Shares reserved' is NSE's 'offered/reserved' column, which excludes the anchor portion and is computed at the ₹512 floor price, DSIJ reports. At the ₹539 cap DSIJ puts the count outside the anchor at 14,285,714. The anchor allotment was 6,122,447 shares at ₹539 on 17 December, the company's letter says. Times are NSE's, rounded to two decimals. A lakh is 100,000 rupees.",
    "plate": "CC/2026/433"
   },
   "sections": [
@@ -169713,9 +169719,9 @@
    "reverse": "A revised NSE figure, or a final offer price below the top of the band, would change this account.",
    "built": {
     "title": "How the multiples are counted",
-    "text": "NSE divides the shares bid for in each investor category by the shares reserved for it. The headline figure divides all bids by all shares offered outside the anchor portion: 1,553,127,102 by 15,039,062 is 103.27."
+    "text": "NSE divides the shares bid for in each investor category by the shares reserved for it. The headline figure divides all bids by NSE's whole count, which excludes the anchor portion and is computed at the ₹512 floor price: 1,553,127,102 by 15,039,062 is 103.27."
    },
-   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: NSE ipo-active-category for ANJALILAB, 301 then 200, 2,735 bytes, stamped 'Updated as on 22-Dec-2026 19:00:00'. Fields read from the saved JSON: total noOfTotalMeant 103.27287047556557, QIB 226.58234112, non-institutional 121.03167635639672, retail 25.199397010265667; shares offered 1.5039062E7 and bid 1.553127102E9. PTI's 22 December report gives the same four multiples (Rediff, saved by the Bureau, 77,841 bytes: '103.27' 30, '226.58' 3, '121.03' 3, '25.20' 3). The band, the ₹11bn and the ₹5,149.69m are copied from Carat Capital's 20 December page. Anchor portion: the company's letter to BSE and NSE dated 17 December 2026, as posted by Chittorgarh (tools/door.py 06:01 EST 24 December, 200, 1,843,057 bytes, image-only, read by tools/ocr-pdf.swift): allocation of '61,22,447 Equity Shares' to 35 anchor investors at ₹539, total ₹3,299,998,933 by the letter's own column. DSIJ says the exchange's share count is 'computed at the floor price of Rs 512 (1,50,39,062 net shares)'. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: NSE ipo-active-category for ANJALILAB, 301 then 200, 2,735 bytes, stamped 'Updated as on 22-Dec-2026 19:00:00'. Fields read from the saved JSON: total noOfTotalMeant 103.27287047556557, QIB 226.58234112, non-institutional 121.03167635639672, retail 25.199397010265667; shares offered 1.5039062E7 and bid 1.553127102E9. PTI's 22 December report gives the same four multiples (Rediff, saved by the Bureau, 77,841 bytes: '103.27' 30, '226.58' 3, '121.03' 3, '25.20' 3). The band, the ₹11bn and the ₹5,149.69m are copied from Carat Capital's 20 December page. Anchor portion: the company's letter to BSE and NSE dated 17 December 2026, as posted by Chittorgarh (tools/door.py 06:01 EST 24 December, 200, 1,843,057 bytes, image-only, read by tools/ocr-pdf.swift): allocation of '61,22,447 Equity Shares' to 35 anchor investors at ₹539, total ₹3,299,998,933 by the letter's own column. DSIJ says the exchange's share count is 'computed at the floor price of Rs 512 (1,50,39,062 net shares)'. DSIJ, 21 December 2026, in a note under its bid table: 'Shares offered exclude the anchor portion' (6 words) and the count is 'calculated at the upper price band of Rs 539' (9 words), giving 1,42,85,714 (14,285,714). Carat Capital's arithmetic for NSE's count: ₹11,000,000,000 / ₹512 = 21,484,375 shares; 70% of that is 15,039,062.5, NSE's 15,039,062. The anchor's 6,122,447 shares are 30% of ₹11bn at ₹539 (20,408,163 shares), not of the ₹512 count, so the two figures do not add up to the offer. No multiple is recomputed here: the final price is not set. Quotes on the page: none. Method strings: 4.",
    "prior": [
     {
      "date": "2026-12-20",
@@ -169743,10 +169749,16 @@
      "title": "Anjali LabTech Limited, letter to BSE and NSE on the anchor investor allocation, 17 December 2026 (via Chittorgarh)",
      "url": "https://www.chittorgarh.net/reports/anchor-investor/anjali-labtech-anchor-book.pdf",
      "published": "2026-12-17"
+    },
+    {
+     "title": "DSIJ, 'Anjali LabTech IPO Day 2: 10.93x Subscribed; Key Details and Risks', 21 December 2026",
+     "url": "https://insights.dsij.in/dsijarticledetail/anjali-labtech-ipo-day-2-1093x-subscribed-key-details-and-risks-61107",
+     "published": "2026-12-21T14:58:00Z"
     }
    ],
    "corrections": [
-    "Corrected, 24 December 2026: the page said bids came to 103.27 times 'the shares on offer' and set 1,553,127,102 shares against '15,039,062 on offer' as the whole offer. NSE's share count leaves out the anchor portion, 6,122,447 shares allotted at ₹539 on 17 December, according to the company's letter to the exchanges. 6 places corrected: What changed, What it means, the first key-figure cell and its label, the table's last row and its note, How the multiples are counted. Raised by Carat Capital's Standards desk on 23 December 2026. What was right as published: every NSE figure, including the 103.27."
+    "Corrected, 24 December 2026: the page said bids came to 103.27 times 'the shares on offer' and set 1,553,127,102 shares against '15,039,062 on offer' as the whole offer. NSE's share count leaves out the anchor portion. 6 places corrected: What changed, What it means, the first key-figure cell and its label, the table's last row and its note, How the multiples are counted. Raised by Carat Capital's Standards desk on 23 December 2026. What was right as published: every NSE figure, including the 103.27. This note was amended on 25 December: see below.",
+    "Corrected, 25 December 2026: the 24 December correction called 15,039,062 the shares 'offered outside the anchor portion' and set it beside the 6,122,447 anchor shares allotted at ₹539, crediting the company's letter, as if the two made up the offer. The letter says nothing about NSE's count. NSE's count is computed at the ₹512 floor price, DSIJ reports; at the ₹539 cap DSIJ puts the count outside the anchor at 14,285,714. 7 places corrected: What changed, What it means, the first key-figure cell and its label, the table's last row and its note, How the multiples are counted, and the 24 December note. Raised by Carat Capital's Standards desk on 24 December 2026. What was right as published: every NSE figure, including the 103.27, and the anchor allotment of 6,122,447 shares at ₹539."
    ]
   },
   "next": {
@@ -170281,7 +170293,7 @@
   },
   "changed": {
    "lead": "At most early 2028.",
-   "text": "Alrosa's mining suspension at five deposits has a time frame of at most early 2028, Natural Resources Minister Alexander Kozlov told Interfax on 21 December."
+   "text": "Alrosa's suspension at five deposits runs at most until early 2028, Natural Resources Minister Alexander Kozlov told Interfax in an interview published on 21 December."
   },
   "means": [
    {
@@ -170346,7 +170358,7 @@
     ]
    ],
    "hi": 0,
-   "note": "<b>Source</b> Interfax, 21 December 2026, quoting Natural Resources Minister Alexander Kozlov. The time frame is the minister's, for the five suspensions as a group.",
+   "note": "<b>Source, Interfax, 21 December 2026</b> The report quotes Natural Resources Minister Alexander Kozlov. The time frame is the minister's, for the five suspensions as a group.",
    "plate": "CC/2026/437"
   },
   "sections": [
@@ -170413,7 +170425,7 @@
     "title": "What the minister's dates cover",
     "text": "Interfax's headline calls it conservation of the deposits; its body calls it a suspension of mining. The minister's dates are a time frame for that suspension, not a schedule for restarts."
    },
-   "method": "Door, tools/door.py, 06:2x EST 24 December 2026: Interfax, 200, 29,359 bytes (the same count the Bureau saved at 04:30), dated '21 Dec 2026 10:10' with the dateline 'MOSCOW. Dec 21 (Interfax)'. Counts in the saved text, exact strings: 'Zarya' 1, 'Verkhne-Munskoye' 1, 'Vodorazdelnye Galechniki' 1, 'autumn 2027 or early 2028' 1, 'at most until early 2028' 1, 'around 3%' 1, 'three months in 2026' 1, '2027-2028' 1. 'Five' is Carat Capital's count of the deposits the minister names. The interview's own date is not stated. Alrosa's own statement was not opened. The 6 August wording is copied from that page's built HTML (grep -o, 1 hit). Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:2x EST 24 December 2026: Interfax, 200, 29,359 bytes (the same count the Bureau saved at 04:30), dated '21 Dec 2026 10:10' with the dateline 'MOSCOW. Dec 21 (Interfax)'. Counts in the saved text, exact strings: 'Zarya' 1, 'Verkhne-Munskoye' 1, 'Vodorazdelnye Galechniki' 1, 'autumn 2027 or early 2028' 1, 'at most until early 2028' 1, 'around 3%' 1, 'three months in 2026' 1, '2027-2028' 1. 'Five' is Carat Capital's count of the deposits the minister names. The interview's own date is not stated. Alrosa's own statement was not opened. The 6 August wording is copied from that page's built HTML (grep -o, 1 hit). Quotes on the page: 1, the second key-figure cell's 'autumn 2027 or early 2028' (5 words, the minister's, via Interfax).",
    "prior": [
     {
      "date": "2026-08-06",
@@ -170428,7 +170440,9 @@
      "published": "2026-12-21"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 25 December 2026: the dek and What changed said the minister 'told Interfax on 21 December'. Interfax dates its report 21 December and does not date the interview, so both now say he told Interfax 'in an interview published on 21 December'. The Method said the page carries no quote; the second key figure quotes the minister's 'autumn 2027 or early 2028', five words, and the Method now counts it. 3 places corrected: the dek, What changed, the Method. Raised by Carat Capital's Standards desk on 24 December 2026. What was right as published: every figure and the time frame."
+   ]
   },
   "next": {
    "slug": "alrosa-books-the-loss",
@@ -170980,6 +170994,574 @@
   "next": {
    "slug": "signets-operating-and-finance-chief-joan-hilson-to-leave-in-march",
    "why": "Another jeweller's finance-chief change, at Signet."
+  }
+ },
+ "uae-to-check-rough-diamond-values-against-3-566-categories": {
+  "v": 3,
+  "kicker": "Rough trade, UAE",
+  "figures": {
+   "asof": "DMCC release, 22 December 2026",
+   "cells": [
+    {
+     "n": "1 January 2027",
+     "dir": "flat",
+     "label": "Platform goes live",
+     "q": "every rough import and export",
+     "src": 0
+    },
+    {
+     "n": "3,566",
+     "dir": "flat",
+     "label": "Rough categories priced",
+     "q": "natural rough, updated monthly",
+     "src": 0
+    },
+    {
+     "n": "$16.4bn",
+     "dir": "flat",
+     "label": "UAE rough trade, 2025",
+     "q": "imports plus exports, DMCC chairman",
+     "src": 0
+    },
+    {
+     "n": "Over 180 million",
+     "dir": "flat",
+     "label": "Rough carats, 2025",
+     "q": "imports plus exports, same quote",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Every shipment, from 1 January.",
+   "text": "From 1 January 2027 the UAE Kimberley Process Office will check every rough shipment's declared value against an independent market benchmark. DMCC announced the system on 22 December."
+  },
+  "means": [
+   {
+    "who": "If you ship rough through Dubai:",
+    "text": "each declared value will meet a 3,566-category price book, and large gaps may be reviewed."
+   },
+   {
+    "who": "If you dispute a valuation:",
+    "text": "an expert committee hears it, and a government authority decides."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "any penalty, or how large a gap counts as significant."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "The UAE rough valuation platform, as DMCC describes it",
+   "asof": "DMCC release, 22 December 2026",
+   "cols": [
+    "Item",
+    "What the release says"
+   ],
+   "rows": [
+    [
+     "Goes live",
+     "1 January 2027"
+    ],
+    [
+     "Covers",
+     "All UAE rough diamond imports and exports"
+    ],
+    [
+     "Benchmark",
+     "A price book of 3,566 categories of natural rough, updated monthly"
+    ],
+    [
+     "Price basis",
+     "Actual sales at major international and Dubai-based tenders and auctions"
+    ],
+    [
+     "Replaces",
+     "Manual valuation submissions and reporting"
+    ],
+    [
+     "Disputes",
+     "Referred to the UAE KP Office's expert committee"
+    ],
+    [
+     "Final decision",
+     "The relevant government authority"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, DMCC release, 22 December 2026</b> Built with eValuer, an independent rough diamond valuer, for the UAE Kimberley Process Office. The descriptions are DMCC's and eValuer's.",
+   "plate": "CC/2026/441"
+  },
+  "sections": [
+   {
+    "h": "A price book, not a declaration.",
+    "p": [
+     {
+      "lead": "Built from sale prices.",
+      "text": "The price book draws on actual sales at major international and Dubai-based tenders and auctions, DMCC says. Its builder, the independent valuer eValuer, updates it monthly."
+     },
+     {
+      "lead": "Paper filings end.",
+      "text": "The system replaces manual valuation submissions and reporting with a paperless process. DMCC calls the UAE the first country to run such a system across all rough imports and exports."
+     }
+    ]
+   },
+   {
+    "h": "Large gaps may go to review.",
+    "p": [
+     {
+      "lead": "Officers compare values.",
+      "text": "Officers will set each declared value beside the benchmark and single out shipments that need a closer look, said Ahmed Bin Sulayem, DMCC's executive chairman."
+     },
+     {
+      "lead": "A committee hears disputes.",
+      "text": "Significant discrepancies may be reviewed further, and valuation disputes go to the KP Office's expert committee. Final valuation decisions stay with the relevant government authority, the release says."
+     }
+    ]
+   },
+   {
+    "h": "$16.4bn of rough in 2025.",
+    "p": [
+     {
+      "lead": "Over 180 million carats.",
+      "text": "The UAE's rough imports and exports came to more than 180 million carats, valued at USD 16.4 billion, in 2025, Bin Sulayem said."
+     },
+     {
+      "lead": "$41.7bn across categories.",
+      "text": "Dubai recorded USD 41.7 billion of diamond trade across all categories in 2025, which DMCC calls an all-time high."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "1 January 2027",
+    "what": "The platform goes live. The test: whether DMCC or the KP Office says how large a gap triggers a review."
+   },
+   {
+    "when": "Monthly from January",
+    "what": "Each update of the 3,566-category price book, DMCC says."
+   }
+  ],
+  "depth": {
+   "reverse": "A notice moving the 1 January start, or limiting the check to some shipments, would change this account.",
+   "built": {
+    "title": "How the benchmark is built",
+    "text": "eValuer's price book values each of 3,566 categories of natural rough from actual tender and auction sales, updated monthly. The KP Office compares each declared value with it."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 25 December 2026: DMCC release, 103 then 200, 89,901 bytes (the count the Bureau saved at 04:30), dated 'December 22, 2026'. Counts in the saved, tag-stripped text: '3,566' 3, '1 January 2027' 2, 'updated monthly' 1, '180 million carats' 1, 'USD 16.4 billion' 1, 'USD 41.7 billion' 1, 'expert committee' 1. Absence, same text, case-insensitive: 'penalt' 0, 'sanction' 0, 'toleran' 0, 'threshold' 0, 'per cent' 0; the release says only that 'significant discrepancies may be subject to further review' (8 words). The $16.4bn and 180 million carats are the chairman's 2025 figures for imports and exports combined; the release does not say the platform will value any stated sum. 'First country' is DMCC's claim and was not tested against other Kimberley Process offices. Google News dates an IDEX Online headline on UAE online rough valuations to 7 November 2026; its body was not readable, so this page does not say when the plan was first reported. Rapaport and Retail Jeweller titles on the release are dated 24 December. Quotes on the page: none. Method strings: 1.",
+   "prior": [
+    {
+     "date": "2026-12-08",
+     "slug": "kimberley-process-names-armenia-vice-chair-four-decisions-adopted",
+     "claim": "Kimberley Process names Armenia vice-chair; four decisions adopted"
+    }
+   ],
+   "sources": [
+    {
+     "title": "DMCC, 'DMCC and eValuer Announce World-First Digital Rough Diamond Valuation System for UAE Kimberley Process Office', 22 December 2026",
+     "url": "https://dmcc.ae/latest-news/dmcc-and-evaluer-announce-world-first-digital-rough-diamond-valuation-system-for-uae-kimberley-process-office",
+     "published": "2026-12-22"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "kimberley-process-names-armenia-vice-chair-four-decisions-adopted",
+   "why": "The Kimberley Process's own decisions this month, at its plenary."
+  }
+ },
+ "sothebys-projects-9-7bn-of-2026-sales-against-7-1bn-in-2025": {
+  "v": 3,
+  "kicker": "Auction houses, year",
+  "figures": {
+   "asof": "Sotheby's release, 16 December 2026 · 2026 projected and unaudited; 2025 actuals",
+   "cells": [
+    {
+     "n": "$9.7bn",
+     "dir": "up",
+     "label": "Consolidated sales, 2026",
+     "q": "projected; $7.1bn in 2025",
+     "src": 0
+    },
+    {
+     "n": "+36%",
+     "dir": "up",
+     "label": "Change on 2025",
+     "q": "Sotheby's figure, projected",
+     "src": 0
+    },
+    {
+     "n": "$268.7m",
+     "dir": "up",
+     "label": "Watch sales, 2026",
+     "q": "an all-time company record",
+     "src": 0
+    },
+    {
+     "n": "88%",
+     "dir": "up",
+     "label": "Jewelry sell-through rate",
+     "q": "a record, Sotheby's says",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "$9.7bn, projected.",
+   "text": "Sotheby's projects consolidated 2026 sales of $9.7bn, up 36% on $7.1bn in 2025, its 16 December release says. All 2026 figures are projected and unaudited."
+  },
+  "means": [
+   {
+    "who": "If you consign jewels in 2027:",
+    "text": "Sotheby's reports a record 88% jewelry sell-through, but no jewelry sales total."
+   },
+   {
+    "who": "If you sell watches at auction:",
+    "text": "watch sales reached $268.7m, a company record, with a 91% sell-through rate."
+   },
+   {
+    "who": "What this is not:",
+    "text": "an audited result. Sotheby's says every 2026 figure is projected and unaudited."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Sotheby's sales, 2026 projected against 2025",
+   "asof": "Sotheby's release, 16 December 2026",
+   "cols": [
+    "Measure",
+    "2026, projected",
+    "2025, actual",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Consolidated sales",
+     "$9.7bn",
+     "$7.1bn",
+     "+36%"
+    ],
+    [
+     "Auction sales",
+     "$7.9bn",
+     "$5.7bn",
+     "+37%"
+    ],
+    [
+     "Private sales",
+     "$1.8bn",
+     "$1.4bn",
+     "+32%"
+    ],
+    [
+     "Luxury auction sales",
+     "$2.9bn",
+     "not given",
+     "a company record"
+    ],
+    [
+     "Watch sales",
+     "$268.7m",
+     "not given",
+     "a company record"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, Sotheby's release, 16 December 2026</b> The first three rows are the release's own table, an image on its page 2; the luxury and watch rows are from its text. Changes and the word record are Sotheby's. All 2026 figures are projected and unaudited.",
+   "plate": "CC/2026/442"
+  },
+  "sections": [
+   {
+    "h": "Auctions carried most of it.",
+    "p": [
+     {
+      "lead": "Auctions at $7.9bn.",
+      "text": "Auction sales are projected at $7.9bn and private sales at $1.8bn, the release's table shows. Together they make the $9.7bn."
+     },
+     {
+      "lead": "Americas grew fastest.",
+      "text": "Americas auction sales are projected at $4.8bn, up 39%, faster than either EMEA or Asia, the table shows."
+     }
+    ]
+   },
+   {
+    "h": "Jewelry: a rate, not a total.",
+    "p": [
+     {
+      "lead": "88% of jewelry sold.",
+      "text": "Jewelry achieved a record 88% sell-through rate across all sales, Sotheby's says. The house's own rate was 89%, also a record."
+     },
+     {
+      "lead": "Karpidas made $25m.",
+      "text": "The December sale of the Collection of Pauline Karpidas made $25m, with 90% of lots above their high estimates, the release says.",
+      "links": {
+       "Collection of Pauline Karpidas": "a-sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold.html"
+      }
+     },
+     {
+      "lead": "Not one jewel.",
+      "text": "None of the ten lots Sotheby's lists as its most valuable of 2026 is a jewel. The top lot was Van Gogh's Châtaigniers en fleurs, at $190.4m."
+     }
+    ]
+   },
+   {
+    "h": "Watches set a company record.",
+    "p": [
+     {
+      "lead": "$268.7m in watches.",
+      "text": "Watch sales reached $268.7m, an all-time record for the company, with a 91% sell-through rate and 6.1 bidders per lot sold, Sotheby's says."
+     },
+     {
+      "lead": "Watches recruited most.",
+      "text": "Watches brought in more new bidders than any other category for the tenth year running. New bidders were 30% of the category's total, the release says."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "After the year's last sales",
+    "what": "Sotheby's final 2026 figures. The test: whether the $9.7bn projection holds once audited."
+   },
+   {
+    "when": "Date not in the sources read",
+    "what": "Christie's 2026 total, the other side of the comparison."
+   }
+  ],
+  "depth": {
+   "reverse": "Audited figures well below the projection would change this account. The release says it expects only minor changes and adjustments.",
+   "built": {
+    "title": "How the totals are counted",
+    "text": "Consolidated sales are auction sales plus private sales, $7.9bn and $1.8bn in the release's table. Its footnote says prices achieved include the hammer price, buyer's premium and overhead premium."
+   },
+   "method": "Door, tools/door.py, 06:0x EST 25 December 2026: Sotheby's release PDF, 200, 704,777 bytes, 8 pages, byte-identical to the Bureau's 04:33 save (cmp). Text read through tools/pdf-text.swift (24,673 characters): '9.7' 1, '268.7' 1, '88%' 2, '89%' 4, '91%' 3, 'unaudited' 1, '$25M' 1. The 2025 actuals ($7.1B, $5.7B, $1.4B) and the regional rows are not in the text layer: they sit in an image table on page 2, read from a PDFKit render of that page at twice its size. The top-ten list is an image table on page 7, read the same way: 10 of 10 lots, none a jewel. Carat Capital's arithmetic: 9.7 / 7.1 = 1.366, which Sotheby's gives as +36%; 7.9 + 1.8 = 9.7. Americas +39% against EMEA +36% and Asia +29%: 3 of 3 regions compared. The release's text names 36% for 'consolidated Global Fine Art and Luxury sales' (6 words) and its table gives the same 36% for consolidated sales. Jewelry: 'jewel' appears on 4 lines of the text (grep -n -i), none of them a jewelry sales total. Quotes on the page: none. Method strings: 1.",
+   "prior": [
+    {
+     "date": "2026-12-16",
+     "slug": "sothebys-new-york-watch-sale-makes-33-5m-95-percent-of-lots-sold",
+     "claim": "Sotheby's New York watch sale makes $33.5m, 95% of lots sold"
+    },
+    {
+     "date": "2026-12-12",
+     "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
+     "claim": "Sotheby's sells 68 Karpidas jewels for $25m, every lot sold"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sotheby's, 'Sotheby's Projects Record 2026 Sales of $9.7 Billion', release, New York, 16 December 2026 (PDF)",
+     "url": "https://www.sothebys.com/en/docs/pdf/sothebys-projects-record-2026-sales-of-9-7-billion.pdf",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Sotheby's, release page for the same announcement, 16 December 2026",
+     "url": "https://www.sothebys.com/articles/sothebys-projects-record-2026-sales-of-9-7-billion-1",
+     "published": "2026-12-16T16:14:28Z"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
+   "why": "The December jewelry sale the year-end release names."
+  }
+ },
+ "colombias-emerald-exports-reach-136-5m-3-3m-short-of-2025": {
+  "v": 3,
+  "kicker": "Emeralds, Colombia",
+  "figures": {
+   "asof": "Fedesmeraldas figures via Portafolio, 14 December 2026; the president's statement via Portafolio, 16 December",
+   "cells": [
+    {
+     "n": "US$136.5m",
+     "dir": "up",
+     "label": "Exports, January to November",
+     "q": "2025 full year US$139.8m",
+     "src": 0
+    },
+    {
+     "n": "US$129.2m",
+     "dir": "up",
+     "label": "Cut stones, January to November",
+     "q": "94.6% of value; 2025 US$113.3m",
+     "src": 0
+    },
+    {
+     "n": "US$7.34m",
+     "dir": "flat",
+     "label": "Rough, January to November",
+     "q": "516,094 carats",
+     "src": 0
+    },
+    {
+     "n": "0%",
+     "dir": "down",
+     "label": "US reciprocal duty, promised",
+     "q": "once the agreement is in force",
+     "src": 1
+    }
+   ]
+  },
+  "changed": {
+   "lead": "US$3.3m to go.",
+   "text": "Colombian emerald exports reached US$136.5m from January to November, against US$139.8m for all of 2025, Fedesmeraldas figures reported by Portafolio show. December is not yet counted."
+  },
+  "means": [
+   {
+    "who": "If you buy cut Colombian emerald:",
+    "text": "cut stones were 94.6% of export value, and their US$129.2m already tops 2025's full-year US$113.3m."
+   },
+   {
+    "who": "If you import emeralds into the US:",
+    "text": "Colombia's president says they will pay no US reciprocal duty once a new agreement enters into force."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "December's exports, or the date the agreement takes effect."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Colombian emerald exports, January to November 2026 against 2025",
+   "asof": "Fedesmeraldas via Portafolio, 14 December 2026",
+   "cols": [
+    "Measure",
+    "Jan to Nov 2026",
+    "Full year 2025"
+   ],
+   "rows": [
+    [
+     "All emerald exports",
+     "US$136.5m",
+     "US$139.8m"
+    ],
+    [
+     "Cut stones",
+     "US$129.2m",
+     "US$113.3m"
+    ],
+    [
+     "Rough",
+     "US$7.34m",
+     "not given"
+    ],
+    [
+     "Rough, carats",
+     "516,094",
+     "not given"
+    ],
+    [
+     "Cut, carats",
+     "234,355",
+     "not given"
+    ],
+    [
+     "Export operations",
+     "391",
+     "not given"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, Fedesmeraldas, via Portafolio, 14 December 2026</b> The federation's consolidated count. Exports were US$182.7m in 2023, the same report says.",
+   "plate": "CC/2026/443"
+  },
+  "sections": [
+   {
+    "h": "Cut stones, 94.6% of value.",
+    "p": [
+     {
+      "lead": "Cut already above 2025.",
+      "text": "Cut emerald exports of US$129.2m to November are about 14% above all of 2025, Portafolio reports. Rough exports were US$7.34m."
+     },
+     {
+      "lead": "Still below 2023.",
+      "text": "Exports were US$182.7m in 2023, the same report says. The federation expects 2027 to look like 2026, citing the peso and higher digging costs."
+     }
+    ]
+   },
+   {
+    "h": "Zero US duty, once in force.",
+    "p": [
+     {
+      "lead": "12.5%, the federation says.",
+      "text": "Fedesmeraldas says worked emerald exports to the US pay an additional 12.5% duty, set by a USTR notice published on 28 July 2026, Portafolio reports."
+     },
+     {
+      "lead": "Zero after the deal.",
+      "text": "President Abelardo de la Espriella said on 16 December that emeralds will face a 0% US reciprocal duty once a new agreement takes effect."
+     },
+     {
+      "lead": "Not in USTR's text.",
+      "text": "The USTR fact sheet on the framework, read on 25 December, names no gemstone of any kind."
+     }
+    ]
+   },
+   {
+    "h": "Two US figures, not comparable.",
+    "p": [
+     {
+      "lead": "2025 includes rubies.",
+      "text": "Fedesmeraldas puts 2018 cut-emerald exports to the US at US$44.36m. For 2025, UN data show US$16.1m for a category that also includes worked rubies and sapphires."
+     },
+     {
+      "lead": "Different classifications.",
+      "text": "Portafolio says the two figures are not directly comparable."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Date not announced",
+    "what": "Fedesmeraldas' December figure. The test: whether full-year exports pass 2025's US$139.8m."
+   },
+   {
+    "when": "Date not set",
+    "what": "The US-Colombia agreement entering into force, when the president says the zero duty applies."
+   }
+  ],
+  "depth": {
+   "reverse": "A December figure under US$3.3m would leave 2026 below 2025. A revised federation count would move the gap.",
+   "built": {
+    "title": "How the figures are counted",
+    "text": "Fedesmeraldas consolidates the year's emerald export operations, 391 to November, and reports their value and carats, split between rough and cut stones."
+   },
+   "method": "Doors, tools/door.py, 06:0x EST 25 December 2026: Portafolio 14 December, 200, 143,985 bytes, dateline '14.12.2026 12:43'; Portafolio 16 December, 200, 135,692 bytes, dateline '16.12.2026 17:49'; RCN 17 December, 200, 59,699 bytes; USTR fact sheet, 200, 34,555 bytes. Counts in the tag-stripped Portafolio text: '136,5' 2, '139,8' 2, '129,2' 1, '7,34' 1, '113,3' 1, '94,6' 1, '516.094' 1, '234.355' 1, '182,7' 1, '28 de julio' 1. USTR fact sheet, grep -c -i 'emer\\|gemst\\|precious' on the saved bytes: 0. Carat Capital's arithmetic: 139.8 - 136.5 = 3.3; 129.2 + 7.34 = 136.54; 129.2 / 136.5 = 94.65%, the report's 94.6%; 129.2 / 113.3 = 1.140, the report's 'about 14%'. The duty: the 12.5% is the federation's account, via Portafolio, which ties it to a USTR notice of 28 July 2026; the USTR notice itself was not opened. The zero rate is the president's post of 16 December as Portafolio quotes it, effective 'una vez entre en vigor' (4 words; once it enters into force). RCN gives a separate DANE and DIAN series: worked emerald exports of US$108.4m for January to September 2026, up 23.5%; different window and series, not reconciled with the federation's figures. Fedesmeraldas' own release was not found. Quotes on the page: none. Method strings: 1.",
+   "prior": [
+    {
+     "date": "2026-12-05",
+     "slug": "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat",
+     "claim": "Gemfields sells all 45 emerald lots at $160.47 a carat"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Portafolio, 'Esmeraldas colombianas enfrentan retos para crecer en 2027', 14 December 2026 (Fedesmeraldas figures)",
+     "url": "https://www.portafolio.co/economia/crecimiento/esmeraldas-colombianas-enfrentan-retos-para-crecer-en-2027-altos-costos-dolar-y-aranceles-amenazan-al-sector-508272",
+     "published": "2026-12-14T12:43:00-05:00"
+    },
+    {
+     "title": "Portafolio, 'Adiós al arancel del 12,5 %: De la Espriella anuncia acuerdo comercial entre Colombia y Estados Unidos', 16 December 2026",
+     "url": "https://www.portafolio.co/economia/gobierno/adios-al-arancel-del-12-5-de-la-espriella-anuncia-acuerdo-comercial-entre-colombia-y-estados-unidos-508480",
+     "published": "2026-12-16T17:49:00-05:00"
+    },
+    {
+     "title": "Noticias RCN, 'Colombia busca recuperar mercado de esmeraldas en Estados Unidos tras eliminación de aranceles', 17 December 2026",
+     "url": "https://www.noticiasrcn.com/colombia/colombia-busca-recuperar-mercado-de-esmeraldas-en-estados-unidos-tras-eliminacion-de-aranceles-1092930",
+     "published": "2026-12-17T16:31:19-05:00"
+    },
+    {
+     "title": "USTR, 'Fact Sheet: The United States and Colombia Reach a Framework for an Agreement on Reciprocal Trade', December 2026",
+     "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade",
+     "published": "2026-12"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat",
+   "why": "Gemfields' December emerald auction, the rough market's last price."
   }
  }
 }
