@@ -381,8 +381,19 @@ def _lock_metal_qualifiers():
         # session. The chip says "held at <day> close", with the day read from the mark.
         if (_m.get("status") or "fresh") != "fresh":
             try:
-                _sd = _dtq.datetime.fromisoformat((_m.get("sourceDate") or "").replace("Z", "+00:00")).date()
-                _t["chg"] = "held at %s %d %s close" % (_sd.strftime("%a"), _sd.day, _sd.strftime("%b"))
+                # caratdesk 26 Dec: "close" only when the mark's own note says close and names no bid;
+                # a held Kitco bid is a quote at a time, and the chip prints that time (frame test 3).
+                _sdt = _mark_dt(_m, "sourceDate")
+                try:
+                    from zoneinfo import ZoneInfo as _ZI
+                    _sdl = _sdt.astimezone(_ZI("America/New_York"))
+                except Exception:
+                    _sdl = _sdt
+                _mn = (_m.get("note") or "").lower()
+                if "close" in _mn and "bid" not in _mn:
+                    _t["chg"] = "held at %s %d %s close" % (_sdl.strftime("%a"), _sdl.day, _sdl.strftime("%b"))
+                else:
+                    _t["chg"] = "held at %s %d %s %s quote" % (_sdl.strftime("%a"), _sdl.day, _sdl.strftime("%b"), _ny_clock(_sdt).strip())
             except ValueError:
                 _t["chg"] = "held, not a session move"
             _t["dir"] = "flat"

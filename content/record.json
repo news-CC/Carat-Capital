@@ -6,6 +6,12 @@
    "label": "From August 20, newest first",
    "entries": [
     {
+     "d": "gold-metals",
+     "h": "Front-page metal chips: a held bid is not a close",
+     "t": "Corrected 26 December 2026: when the tape holds a metal unchanged, the front page's gold, silver and platinum chips said 'held at Thu 24 Dec close'. The held figure is a Kitco bid quoted at 13:45 EST on 24 December, and the tape records no close for that session. The chips now say 'held at Thu 24 Dec 13:45 EST quote', and say close only when the tape's own note records a close. The wording has been used on held days since 10 November. What was right as published: every price.",
+     "s": "Carat Capital tape, newsroom/tape/2026-12-26.json (sessionStatus intraday; sourceDate 2026-12-24T18:45:00Z)"
+    },
+    {
      "d": "diamonds",
      "h": "Alrosa: four sentences cut back to their sources",
      "t": "Corrected 26 December 2026: alrosa-books-the-loss.html called the cost-of-sales line 'the whole problem in one line', though other income fell 50.7 billion roubles, more than the 49.67 billion swing in net result (Interfax, 31 July). It called the revenue fall a demand statement; Reuters also cites the rouble, rates and inflation. It said Alrosa 'has suspended' Severalmaz; Interfax says for three months in 2026, and this Record's 6 August entry now says so. 'The cheapest way' is now labelled Carat Capital's reading. What was right as published: every figure.",
