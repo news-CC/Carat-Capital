@@ -877,6 +877,38 @@ def metadesc(text, limit=155):
     return cut.rstrip(" ,;:.\u2014-") + "\u2026"
 
 
+_QUALIFIER_RE = _re.compile(r"\b(projected|projection|estimated?|unaudited|preliminary|provisional|unch)\b", _re.I)
+
+
+def dekcut(dek, cap=150):
+    """Shorten a dek for a card, a ledger row, the Folio or llms.txt.
+
+    Ends on a whole sentence, never mid-word; the word cut and its ellipsis are
+    the last resort. A sentence carrying a qualifier (projected, estimate,
+    unaudited, preliminary, provisional, unch.) is never dropped: if the cut
+    would drop one, the whole dek prints. Added 2026-12-26 (caratdesk, Standards
+    25 Dec item 2: a fixed [:150] slice printed Sotheby's record without
+    'projected' and cut 19 Folio cards mid-word).
+    """
+    dek = (dek or "").strip()
+    if len(dek) <= cap:
+        return dek
+    parts = _re.split(r"(?<=[.?])\s+(?=[A-Z0-9\u00a3$\u20ac\u20b9])", dek)
+    out, n = "", 0
+    for s in parts:
+        if len((out + " " + s).strip()) > cap:
+            break
+        out = (out + " " + s).strip()
+        n += 1
+    if out:
+        if any(_QUALIFIER_RE.search(x) for x in parts[n:]):
+            return dek
+        return out
+    if _QUALIFIER_RE.search(dek):
+        return dek
+    return dek[:cap].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+
+
 def head(title, desc, path="", extra="", og_type="website", og_image=None, body_cls=""):
     canonical = cu(f"{BASE_URL}/{path}") if path else BASE_URL
     return f"""<!DOCTYPE html>
@@ -1022,7 +1054,7 @@ def rss_feed():
 
 def llms_txt():
     desks = "\n".join(f"- [{d['title']}]({BASE_URL}/{d['slug']}): {d['tag']}" for d in DESKS)
-    arts = "\n".join(f"- [{a['title']}]({BASE_URL}/a-{a['slug']}): {a['dek'][:140]}" for a in ARTICLES[:15])
+    arts = "\n".join(f"- [{a['title']}]({BASE_URL}/a-{a['slug']}): {dekcut(a['dek'], 140)}" for a in ARTICLES[:15])
     return f"""# Carat Capital
 
 > The trade paper of the jewelry world — original, sourced daily reporting on diamonds, gold and precious metals, colored gemstones, watches, jewelry auctions, and jewelry retail and technology. Published at {BASE_URL}. All articles are original writing with named, linked sources; prices are dated and indicative.
@@ -2423,7 +2455,7 @@ def _folio_issue():
             top = arts[:3]
             items = "".join(
                 f'<div class="dst"><h3><a href="a-{a["slug"]}.html">{H.escape(a["title"])}</a></h3>'
-                f'<p>{H.escape((a.get("dek") or "")[:150])}</p></div>' for a in top)
+                f'<p>{H.escape(dekcut(a.get("dek") or "", 150))}</p></div>' for a in top)
             body = items + (f'<div class="pnote">{len(arts)} stories filed this week &middot; '
                             f'<a href="{d["slug"]}.html">open the desk &rarr;</a></div>')
         else:
@@ -3891,7 +3923,7 @@ def index_page():
           "num": "&rarr;", "lab": DESK_NAMES.get(a.get("desk"), "the desks"),
           "dk": "#6FE3E3", "desk": "D—%s" % next((d["no"] for d in DESKS if d["slug"]==a.get("desk")), "06"),
           "move": a["title"],
-          "ctr": (a.get("dek") or "")[:150],
+          "ctr": dekcut(a.get("dek") or "", 150),
           "viz": {"t":"split","a":["Filed today",100,"#6FE3E3"],"b":["",0,"rgba(220,234,245,.22)"]},
           "work": ["filed by %s" % a.get("byline","the desk"), "%s minutes" % a.get("minutes",5)],
           "src": [a["title"], "a-%s.html" % a["slug"]]})
@@ -3903,20 +3935,9 @@ def index_page():
     _WORDS = {0:"No", 1:"One", 2:"Two", 3:"Three", 4:"Four", 5:"Five", 6:"Six"}
     _today = (LEAD or {}).get("date")
     def _blurb(dek, cap=160):
-        # a homepage blurb ends at a sentence, never mid-word (Managing Editor, 24 Oct 2026):
-        # the dek's first sentence if it fits, else the whole sentences that fit, else the dek cut at a word
-        dek = dek.strip()
-        if len(dek) <= cap:
-            return dek
-        parts = _re.split(r"(?<=[.?])\s+(?=[A-Z0-9\u00a3$\u20ac])", dek)
-        out = ""
-        for s in parts:
-            if len((out + " " + s).strip()) > cap:
-                break
-            out = (out + " " + s).strip()
-        if out:
-            return out
-        return dek[:cap].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
+        # a homepage blurb ends at a sentence, never mid-word (Managing Editor, 24 Oct 2026),
+        # and never drops a qualifier sentence (dekcut, 26 Dec 2026)
+        return dekcut(dek, cap)
     _todays = [x for x in ARTICLES if not x.get("lead") and x.get("date") == _today]
     if len(_todays) >= 2:
         _pick = _todays[:6]

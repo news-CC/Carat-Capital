@@ -41392,7 +41392,7 @@
   "means": [
    {
     "who": "",
-    "text": "Alrosa and De Beers are both moving to cut output. De Beers has proposed pausing Venetia. Alrosa has suspended Severalmaz and, as of the 3 August report, industry reports said it was preparing to place several open pits in care and maintenance. Its head said in December 2025 the cut is meant to regulate demand and inventories, and not because Alrosa cannot mine more. That this is the supply story of 2026, and that the midstream will not absorb the carats at a price that covers costs, is Carat Capital's reading."
+    "text": "Alrosa and De Beers are both moving to cut output. De Beers has proposed pausing Venetia. Alrosa suspended Severalmaz, for three months in 2026, Interfax reported on 21 December. As of the 3 August report, industry reports said it was preparing to place several open pits in care and maintenance. Its head said in December 2025 the cut is meant to regulate demand and inventories, and not because Alrosa cannot mine more. That this is the supply story of 2026, and that the midstream will not absorb the carats at a price that covers costs, is Carat Capital's reading."
    },
    {
     "who": "",
@@ -41435,7 +41435,7 @@
      },
      {
       "lead": "",
-      "text": "Cost of sales fell 20% to 69.5 billion roubles, about $873.4 million, which is the whole problem in one line: revenue fell nearly twice as fast as the cost of producing it."
+      "text": "Cost of sales fell 20% to 69.5 billion roubles, about $873.4 million, so revenue fell nearly twice as fast as the cost of producing it."
      }
     ]
    },
@@ -41448,11 +41448,11 @@
      },
      {
       "lead": "",
-      "text": "Operating profit was 19.2 billion roubles in the first half of 2025, against an operating loss of 5 billion in 2026, see.news reports. Non-operating income fell to 2.4 billion roubles."
+      "text": "Operating profit was 19.2 billion roubles in the first half of 2025, against an operating loss of 5 billion in 2026, see.news reports. Non-operating income fell to 2.4 billion roubles. Other income fell from 53.1 billion roubles to 2.4 billion in the half, Interfax reported on 31 July. That 50.7 billion fall is larger than the 49.67 billion swing in first-half net result, from a 39 billion profit to a 10.67 billion loss."
      },
      {
       "lead": "",
-      "text": "What is not arithmetic is the 36% revenue fall, which is a volume and price statement about rough demand, and it sits alongside De Beers' consolidated average realised price of $105 a carat for the same six months, down 32%, which this desk filed on 31 July."
+      "text": "What is not arithmetic is the 36% revenue fall. For the group's separate 33% fall in revenue including subsidies, Reuters cites weak market conditions, a stronger rouble, high interest rates and inflation in Russia. No source on this page splits the fall into volume and price. De Beers' average realised rough price fell 32% to US$105 a carat over the same six months, GJEPC's Solitaire reported on 31 July."
      }
     ]
    },
@@ -41461,11 +41461,11 @@
     "p": [
      {
       "lead": "The operational response is the part the trade should read twice.",
-      "text": "Industry reports say Alrosa is preparing to place several open-pit mines into care and maintenance during 2026, and has suspended mining at Severalmaz, which accounts for roughly 10% of Russian diamond output."
+      "text": "Industry reports say Alrosa is preparing to place several open-pit mines into care and maintenance during 2026. Alrosa suspended mining at Severalmaz, for three months in 2026 (Interfax, 21 December), and the mine accounts for roughly 10% of Russian diamond output."
      },
      {
       "lead": "",
-      "text": "Care and maintenance is not a closure and it is not a pause in the Venetia sense. It is a mine kept alive at minimum cost with the option to restart, and it is the cheapest way a producer can take carats out of the market without conceding the reserve."
+      "text": "Care and maintenance is not a closure and it is not a pause in the Venetia sense. It is a mine kept alive at minimum cost with the option to restart. In Carat Capital's reading, it is a cheaper way to take carats out of the market than closing a mine and keeps the reserve."
      },
      {
       "lead": "",
@@ -41495,12 +41495,12 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Per cent year on year. Half-year accounts as reported; guidance set December 2025. The half-year figures are see.news's report, which says they exclude the performance of Alrosa's subsidiaries, including Almazy Anabara and Severalmaz (see.news, 200, 99,171 bytes, saved 18 December 2026). Basis: Interfax, 31 July 2026 (tools/door.py 06:1x EST 21 December, 200, 28,385 bytes) says Alrosa 'swung to a net loss of 10.67 billion rubles under Russian Accounting Standards (RAS)', that sales revenue fell 36% to 74.2 billion and cost of sales 20% to 69.5 billion, and that RAS statements 'are unconsolidated'. Reuters, via Kitco, 27 August 2026 (200, 114,982 bytes): net loss '9.5 billion roubles', against 'a profit of 40.6 billion roubles', revenue including subsidies 91.7 billion. The Reuters copy does not use the word IFRS ('IFRS' 0 in its saved text). The IFRS basis is AK&M's, 27 August 2026 (tools/door.py 22 December, 200, 61,027 bytes), headlined 'Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб.' (МСФО is IFRS); it gives the year-earlier profit as 40.598 billion. IFRS group accounts are consolidated, so the loss covers subsidiaries; that is Carat Capital's reading, not a word Reuters or AK&M uses ('consolidated' 0 in the saved Reuters text; AK&M's two hits are sidebar links). The Alrosa filings themselves were not opened. Alrosa's head on the 2026 cut: 'not because we cannot mine more' (Interfax, 24 December 2025). see.news (saved 24 December by Carat Capital's Standards desk, 97,253 bytes) gives an operating loss of 5 billion roubles in the first half of 2026 against an operating profit of 19.2 billion a year earlier, and non-operating income of 2.4 billion in 2026. AK&M gives IFRS sales revenue of 90.3 billion roubles ('до 90.3 млрд руб.', 1 hit in the saved copy); 'including subsidies' is Reuters' wording for its 91.7 billion.",
+   "method": "Per cent year on year. Half-year accounts as reported; guidance set December 2025. The half-year figures are see.news's report, which says they exclude the performance of Alrosa's subsidiaries, including Almazy Anabara and Severalmaz (see.news, 200, 99,171 bytes, saved 18 December 2026). Basis: Interfax, 31 July 2026 (tools/door.py 06:1x EST 21 December, 200, 28,385 bytes) says Alrosa 'swung to a net loss of 10.67 billion rubles under Russian Accounting Standards (RAS)', that sales revenue fell 36% to 74.2 billion and cost of sales 20% to 69.5 billion, and that RAS statements 'are unconsolidated'. Reuters, via Kitco, 27 August 2026 (200, 114,982 bytes): net loss '9.5 billion roubles', against 'a profit of 40.6 billion roubles', revenue including subsidies 91.7 billion. The Reuters copy does not use the word IFRS ('IFRS' 0 in its saved text). The IFRS basis is AK&M's, 27 August 2026 (tools/door.py 22 December, 200, 61,027 bytes), headlined 'Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб.' (МСФО is IFRS); it gives the year-earlier profit as 40.598 billion. IFRS group accounts are consolidated, so the loss covers subsidiaries; that is Carat Capital's reading, not a word Reuters or AK&M uses ('consolidated' 0 in the saved Reuters text; AK&M's two hits are sidebar links). The Alrosa filings themselves were not opened. Alrosa's head on the 2026 cut: 'not because we cannot mine more' (Interfax, 24 December 2025). see.news (saved 24 December by Carat Capital's Standards desk, 97,253 bytes) gives an operating loss of 5 billion roubles in the first half of 2026 against an operating profit of 19.2 billion a year earlier, and non-operating income of 2.4 billion in 2026. AK&M gives IFRS sales revenue of 90.3 billion roubles ('до 90.3 млрд руб.', 1 hit in the saved copy); 'including subsidies' is Reuters' wording for its 91.7 billion. Interfax, 31 July (saved copy, 20 December): 'Other income was 2.4 billion rubles in H1 2026, down from 53.1 billion rubles'. Carat Capital's arithmetic: 53.1 - 2.4 = 50.7; 39 + 10.67 = 49.67. Reuters via Kitco, 27 August: revenue 'fell 33% year-on-year to 91.7 billion roubles due to weak market conditions' (12 words), with the rouble, rates and inflation named after it. Interfax, 21 December 2026 (saved 24 December, Standards): 'suspended mining operations at Severalmaz (Arkhangelsk region) for three months in 2026' (11 words). Not established: whether that pause had ended by 6 August; no source read says. GJEPC Solitaire, 31 July 2026 (tools/door.py 26 December, 200, 662,874 bytes): 'The average realised rough diamond price fell 32% to US$105 per carat' (12 words).",
    "prior": [
     {
      "date": "2026-07-31",
      "slug": "de-beers-narrows-the-loss",
-     "title": "De Beers narrows the loss, and the price",
+     "title": "De Beers loses $188 million and points at a steady index",
      "claim": ""
     },
     {
@@ -41534,6 +41534,14 @@
     {
      "title": "Убыток АЛРОСА по МСФО за первое полугодие составил 9.5 млрд руб. (Alrosa's first-half IFRS loss was 9.5bn roubles) — AK&M (27 August 2026)",
      "url": "https://www.akm.ru/news/ubytok_alrosa_po_msfo_za_pervoe_polugodie_sostavil_9_5_mlrd_rub/"
+    },
+    {
+     "title": "Alrosa's suspension of mining at some deposits has time frame of at most until early 2028, minister says — Interfax (21 December 2026)",
+     "url": "https://interfax.com/newsroom/top-stories/120411/"
+    },
+    {
+     "title": "De Beers Cuts Interim Losses Despite 32% Drop in Rough Diamond Prices — GJEPC Solitaire (31 July 2026)",
+     "url": "https://gjepc.org/solitaire/?p=37433"
     }
    ],
    "corrections": [
@@ -41543,7 +41551,8 @@
     "Corrected, 21 December 2026: the headline, dek and key figures gave a '$134 million' loss as Alrosa's result. The 10.67 billion-rouble loss is the parent company's result under Russian accounting standards (RAS), which leave out subsidiaries; the page said the figures excluded subsidiaries but did not name the standard. Alrosa's IFRS result, reported on 27 August, was a loss of 9.5 billion roubles against a 40.6 billion profit (Reuters). The dollar figure was see.news's own conversion; other outlets converted the same roubles differently. The headline and key figures now give roubles and the basis, the IFRS result is added, and the Source line names the reports read. The page also said 'no second outlet has yet carried' the figures; Interfax carried the same 10.67 billion on 31 July, six days before the page, and that sentence is replaced. 'The two largest rough producers in the world are both shrinking on purpose' now reads 'Alrosa and De Beers are both moving to cut output', since no source read ranks the two, and 'the supply story of 2026' is labelled Carat Capital's reading. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every rouble figure, on the RAS basis.",
     "Corrected, 22 December 2026: the page labelled the 9.5 billion-rouble first-half loss IFRS and credited Reuters, whose copy does not use the word. The IFRS label rests on AK&M's report of 27 August, which gives the same loss under МСФО (IFRS); AK&M is now in the Sources and the Method, and the key figures' as-of line names it. No figure changes. Raised by Carat Capital's Standards desk on 21 December 2026. What was right as published: every figure, and the IFRS label.",
     "Corrected, 24 December 2026: the dek, a key-figure cell, What it means, the first section and the 21 December note called Alrosa's 9.5 billion-rouble IFRS result 'consolidated', and the dek and first section attributed that basis to Reuters. Neither Reuters nor AK&M uses the word, and the IFRS label is AK&M's, not Reuters'. 5 places corrected: the dek, the cell, What it means, the first section, the 21 December note. The Method now says, as Carat Capital's reading, that IFRS group accounts are consolidated. Raised by Carat Capital's Standards desk on 22 and 23 December 2026; ruled by the Managing Editor on 23 December. What was right as published: every figure, including the 9.5 billion roubles.",
-    "Corrected, 25 December 2026: What it means said 'production decisions taken this quarter reach the counter in eighteen months'. No source on the page gives that lag, and it is cut. The first section called the 2025 base 'a thin operating year dressed up by a disposal'; see.news, the page's own source, gives a 19.2 billion-rouble operating profit for that half, which the page did not print. The sentence now gives the operating figures. The dek and the key figures' as-of line still credited the IFRS result to 'AK&M and Reuters'; the IFRS label is AK&M's, and Reuters gives the same figures without it. The first section now gives AK&M's IFRS sales revenue of 90.3 billion roubles beside Reuters' 91.7 billion 'including subsidies'. The four sub-heads now sit over the paragraphs they describe; they had each run one section late since the page was migrated on 3 September, and the last one is new. 6 places corrected: What it means, the first section (two sentences), the dek, the as-of line, the sub-heads. Raised by Carat Capital's Standards desk on 24 December 2026; the sub-heads found by Carat Capital on 25 December. What was right as published: every figure."
+    "Corrected, 25 December 2026: What it means said 'production decisions taken this quarter reach the counter in eighteen months'. No source on the page gives that lag, and it is cut. The first section called the 2025 base 'a thin operating year dressed up by a disposal'; see.news, the page's own source, gives a 19.2 billion-rouble operating profit for that half, which the page did not print. The sentence now gives the operating figures. The dek and the key figures' as-of line still credited the IFRS result to 'AK&M and Reuters'; the IFRS label is AK&M's, and Reuters gives the same figures without it. The first section now gives AK&M's IFRS sales revenue of 90.3 billion roubles beside Reuters' 91.7 billion 'including subsidies'. The four sub-heads now sit over the paragraphs they describe; they had each run one section late since the page was migrated on 3 September, and the last one is new. 6 places corrected: What it means, the first section (two sentences), the dek, the as-of line, the sub-heads. Raised by Carat Capital's Standards desk on 24 December 2026; the sub-heads found by Carat Capital on 25 December. What was right as published: every figure.",
+    "Corrected, 26 December 2026: four sentences on this page were stronger than its sources. The first section called the cost-of-sales line 'the whole problem in one line'; Interfax's own figures show other income fell 50.7 billion roubles, more than the 49.67 billion swing in net result, and the disposal section now says so. The second section called the 36% revenue fall 'a volume and price statement about rough demand'; Reuters, a source on this page, cites weak markets, a stronger rouble, interest rates and inflation, and no source splits volume from price. What it means and the care-and-maintenance section said Alrosa 'has suspended' Severalmaz with no limit; Interfax, 21 December, says for three months in 2026. Care and maintenance was called 'the cheapest way' to take carats off the market; that is now labelled Carat Capital's reading, without the superlative. The De Beers price is now cited to GJEPC's Solitaire, and the Story so far link carries that article's current headline. 7 places corrected: the first section, the disposal section (two sentences), What it means, the care-and-maintenance section (two sentences), Sources. Raised by Carat Capital's Standards desk on 25 December 2026. What was right as published: every figure."
    ]
   },
   "next": {
@@ -41642,7 +41651,7 @@
     },
     {
      "also": {
-      "t": "De Beers narrows the loss, and the price",
+      "t": "De Beers loses $188 million and points at a steady index",
       "href": "a-de-beers-narrows-the-loss.html"
      }
     }
@@ -171323,10 +171332,6 @@
    {
     "when": "After the year's last sales",
     "what": "Sotheby's final 2026 figures. The test: whether the $9.7bn projection holds once audited."
-   },
-   {
-    "when": "Date not in the sources read",
-    "what": "Christie's 2026 total, the other side of the comparison."
    }
   ],
   "depth": {
@@ -171360,7 +171365,9 @@
      "published": "2026-12-16T16:14:28Z"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 26 December 2026: the dek's first sentence said watches 'set' a record $268.7m and jewelry 'a record 88%' sell-through rate, and left 'projected and unaudited' to the second sentence. The front page card, the ledger, the Folio and llms.txt showed only the first sentence, or cut the dek at 150 characters, and so printed the record without its qualifier. The dek's first sentence now says Sotheby's projects both, unaudited, and the site's cards no longer drop a sentence that carries a qualifier. What to watch no longer points to a Christie's comparison the page does not make. 3 places corrected: the dek, the cards built from it, What to watch. Raised by Carat Capital's Standards desk on 25 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
@@ -171562,6 +171569,395 @@
   "next": {
    "slug": "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat",
    "why": "Gemfields' December emerald auction, the rough market's last price."
+  }
+ },
+ "surats-notified-zone-to-host-a-rough-sale-on-29-december": {
+  "v": 3,
+  "kicker": "Rough trade, India",
+  "figures": {
+   "asof": "DeshGujarat and Financial Express, 25 December 2026; CBIC Circular 44/2026-Customs, 28 September 2026",
+   "cells": [
+    {
+     "n": "29 December",
+     "dir": "flat",
+     "label": "Sale date, two dailies report",
+     "q": "seller: UAE-based Star Gems DMCC",
+     "src": 0
+    },
+    {
+     "n": "80 to 100",
+     "dir": "flat",
+     "label": "Importers expected, DeshGujarat says",
+     "q": "75-odd likely, Financial Express's sources say",
+     "src": 0
+    },
+    {
+     "n": "15 cabins",
+     "dir": "flat",
+     "label": "Cabins at the facility",
+     "q": "can hold about 300 to 400 traders, DeshGujarat says",
+     "src": 0
+    },
+    {
+     "n": "75 days",
+     "dir": "flat",
+     "label": "Limit to re-export unsold rough",
+     "q": "from the date of import, CBIC circular",
+     "src": 2
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A date and a seller.",
+   "text": "Star Gems DMCC will hold a rough diamond sale in the Surat Diamond Bourse's notified zone on 29 December, two dailies reported on 25 December."
+  },
+  "means": [
+   {
+    "who": "If you buy rough in Surat:",
+    "text": "eligible foreign companies can sell rough in the city, DeshGujarat says."
+   },
+   {
+    "who": "If you sell rough into India:",
+    "text": "unsold lots may leave for any destination outside India on a shipping bill filed within 75 days."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "the sale's value or carats, or whether customs has authorised the zone."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "How a sale in the Surat zone works",
+   "asof": "CBIC Circular 44/2026-Customs, 28 September 2026",
+   "cols": [
+    "Step",
+    "What the circular says"
+   ],
+   "rows": [
+    [
+     "Location",
+     "SIDC, 2nd Floor, Tower-B, Surat Diamond Bourse, Khajod"
+    ],
+    [
+     "Replaces",
+     "The zone at Gujarat Hira Bourse, Ichhapore, set up under Circular 36/2019"
+    ],
+    [
+     "Start",
+     "Only after written authorisation by customs in Ahmedabad"
+    ],
+    [
+     "Sellers",
+     "Companies permitted under RBI Circular No. 116 of 1 April 2014"
+    ],
+    [
+     "Import",
+     "Air cargo only, transhipped from Mumbai's Sahar air cargo complex"
+    ],
+    [
+     "Lots",
+     "Whole lots only; no sub-lot sales and no mixing of lots"
+    ],
+    [
+     "Sold lots",
+     "Cleared on a bill of entry, after duty is paid"
+    ],
+    [
+     "Unsold lots",
+     "Exported under a shipping bill filed within 75 days of import"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, CBIC Circular 44/2026-Customs, 28 September 2026</b> The circular names the Surat International Diatrade Centre (SIDC), a GJEPC subsidiary, as the zone's operator. Lots are re-packed within 60 days of import.",
+   "plate": "CC/2026/444"
+  },
+  "sections": [
+   {
+    "h": "Two dailies, one named seller.",
+    "p": [
+     {
+      "lead": "Star Gems sells first.",
+      "text": "DeshGujarat says Star Gems DMCC will be the first company to sell under the arrangement. Neither daily says what it will offer."
+     },
+     {
+      "lead": "Two importer counts.",
+      "text": "DeshGujarat expects 80 to 100 leading rough importers, while Financial Express's sources say 75-odd are likely to take part."
+     },
+     {
+      "lead": "15 cabins, DeshGujarat says.",
+      "text": "The zone has 15 cabins for about 300 to 400 traders, DeshGujarat says."
+     },
+     {
+      "lead": "First, the dailies say.",
+      "text": "Both dailies call it India's first rough diamond sale. In March, DeshGujarat reported a seven-day pre-auction rough exhibition at the bourse by Dubai-based Stargems Group."
+     }
+    ]
+   },
+   {
+    "h": "Customs allowed a move in September.",
+    "p": [
+     {
+      "lead": "From Ichhapore to Khajod.",
+      "text": "CBIC's circular of 28 September allowed the zone at the Surat Diamond Bourse. It replaces one at Gujarat Hira Bourse, Ichhapore, set up under a 2019 circular."
+     },
+     {
+      "lead": "Only after authorisation.",
+      "text": "Operations start only after written authorisation by the Principal Commissioner or Commissioner of Customs, Ahmedabad. No source read says whether it has been given."
+     }
+    ]
+   },
+   {
+    "h": "Sold lots pay duty in Surat.",
+    "p": [
+     {
+      "lead": "The invoice sets value.",
+      "text": "The mining company's sale invoice is the value declaration for customs. Buyers clear sold lots on a bill of entry and pay duty before delivery, the circular says."
+     },
+     {
+      "lead": "Unsold rough is re-exported.",
+      "text": "Unsold goods leave under a shipping bill filed within 75 days of import, to any destination outside India."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "29 December",
+    "what": "The sale. The test: whether Star Gems, GJEPC or the bourse publishes a value or carats sold."
+   },
+   {
+    "when": "Within 10 days of the new zone operating",
+    "what": "Customs starts closing the old Ichhapore zone, the circular says."
+   }
+  ],
+  "depth": {
+   "reverse": "A customs notice withholding the zone's authorisation, or an organiser notice moving the date, would change this account.",
+   "built": {
+    "title": "How the zone works",
+    "text": "Rough arrives by air with an invoice, packing list, insurance papers and a Kimberley Process certificate. Customs checks the carat weight, seals the parcels and moves them to the zone's strong room for viewing."
+   },
+   "method": "Doors, tools/door.py, 06:03 EST 26 December 2026: DeshGujarat 25 December, 200, 59,658 bytes; Financial Express 25 December, 200, 556,470 bytes, byline 'December 25, 2026 20:33 IST'; CBIC Circular 44/2026-Customs (CA Alley copy), 200, 105,415 bytes, 4 pages, text read through tools/pdf-text.swift; DeshGujarat 25 March, 200, 56,699 bytes. Counts in the tag-stripped DeshGujarat text: 'December 29' 5, 'Star Gems DMCC' 5, '15 cabins' 1, '300 to 400' 1, '80 to 100' 1. Financial Express: '75-odd' 1, 'first rough diamond sale' 2. Circular text: 'Gujarat Hira Bourse' 3, '36/2019' 1, 'written authorisation' 1, '75 days' 1, '60 days' 1, 'Air cargo mode only' 1. Absences, case-insensitive, in both 25 December texts: 'tender' 0 and 0, 'carat' 0 in DeshGujarat and 1 in Financial Express (an export volume, not the sale), 'authoris' and 'authoriz' 0 and 0. Neither daily gives a value for the sale. The circular makes operations conditional on 'written authorisation by the Principal Commissioner or Commissioner of Customs, Ahmedabad' (11 words); no source read says it has been given. 'First' is the dailies' word; the circular shows a Surat zone at Gujarat Hira Bourse set up under Circular 36/2019, and DeshGujarat's March report describes a Stargems Group pre-auction exhibition at the bourse. Whether Star Gems DMCC and Stargems Group are one company is not established. The 29 December date and the seller rest on the two dailies; no organiser notice was found. Quotes on the page: none. Method strings: 20, longest 11 words (every single-quoted string in this section, counted by regex).",
+   "prior": [
+    {
+     "date": "2026-08-07",
+     "slug": "fifteen-years-no-tax",
+     "claim": "Fifteen years, no tax: what Mumbai just offered to take from Dubai"
+    }
+   ],
+   "sources": [
+    {
+     "title": "DeshGujarat, 'Surat to Host India's First Rough Diamond Sale on December 29', 25 December 2026",
+     "url": "https://deshgujarat.com/2026/12/25/surat-to-host-indias-first-rough-diamond-sale-on-december-29/",
+     "published": "2026-12-25"
+    },
+    {
+     "title": "Financial Express, 'Surat diamond trade looks for brighter days', Nandini Oza, 25 December 2026",
+     "url": "https://www.financialexpress.com/business/industry-surat-diamond-trade-looks-for-brighter-days-4419569/",
+     "published": "2026-12-25T20:33:00+05:30"
+    },
+    {
+     "title": "CBIC, Circular No. 44/2026-Customs, 'Establishment of a Special Notified Zone (SNZ) at Surat International Diatrade Centre (SIDC)', 28 September 2026 (CA Alley copy)",
+     "url": "https://www.caalley.com/cus26/Circular-No-44-2026.pdf",
+     "published": "2026-09-28"
+    },
+    {
+     "title": "DeshGujarat, 'West Asia Conflict Pushes Diamond Auctions to Surat Diamond Bourse', 25 March 2026",
+     "url": "https://deshgujarat.com/2026/03/25/west-asia-conflict-pushes-diamond-auctions-to-surat-diamond-bourse/",
+     "published": "2026-03-25"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "fifteen-years-no-tax",
+   "why": "The tax change that ties a foreign seller's exemption to a notified zone."
+  }
+ },
+ "platinum-guild-puts-chinas-q3-gem-set-fabrication-up-29-year-on-year": {
+  "v": 3,
+  "kicker": "Platinum jewellery, Q3",
+  "figures": {
+   "asof": "PGI Q3 2026 Platinum Jewellery Business Review, released 22 December 2026, via GJEPC",
+   "cells": [
+    {
+     "n": "+29%",
+     "dir": "up",
+     "label": "Gem-set platinum fabrication, China",
+     "q": "Q3, year on year; fabrication, not sales",
+     "src": 0
+    },
+    {
+     "n": "+2.1%",
+     "dir": "up",
+     "label": "Platinum jewellery unit sales, Japan",
+     "q": "Q3, year on year",
+     "src": 0
+    },
+    {
+     "n": "15–20%",
+     "dir": "up",
+     "label": "Growth on China's major online platforms",
+     "q": "about, quarter on quarter",
+     "src": 0
+    },
+    {
+     "n": "40–50%",
+     "dir": "up",
+     "label": "Value growth, PGI's top India partners",
+     "q": "sell-out volumes broadly stable",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Up 29% year on year.",
+   "text": "Gem-set platinum fabrication in China rose 29% year on year in the third quarter, according to Platinum Guild International's review of 22 December."
+  },
+  "means": [
+   {
+    "who": "If you make gem-set platinum:",
+    "text": "PGI credits China's gain to lighter, fashion-led designs set with lab-grown diamonds and semi-precious stones."
+   },
+   {
+    "who": "If you sell platinum in Japan:",
+    "text": "unit sales exceeded total jewellery unit growth for a third consecutive quarter, PGI says."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "a global total, tonnes or ounces, or China's retail sales of platinum jewellery."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Platinum jewellery in the third quarter, by market",
+   "asof": "PGI Q3 2026 review, via GJEPC, 24 December 2026",
+   "cols": [
+    "Market",
+    "Measure",
+    "Q3 2026"
+   ],
+   "rows": [
+    [
+     "China",
+     "Gem-set platinum fabrication, year on year",
+     "+29%"
+    ],
+    [
+     "China",
+     "Platinum jewellery on major e-commerce platforms, quarter on quarter",
+     "about +15–20%"
+    ],
+    [
+     "Japan",
+     "Platinum jewellery unit sales, Q3, year on year",
+     "+2.1%"
+    ],
+    [
+     "India",
+     "Value at PGI's top strategic retail partners",
+     "+40–50%"
+    ],
+    [
+     "North America",
+     "Platinum jewellery fabrication, year on year",
+     "a modest rise, analysts estimate"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, PGI Q3 2026 Platinum Jewellery Business Review, as published by GJEPC</b> Each market is measured differently, and GJEPC's copy of the review gives no figure for all markets together. The North America figure is an industry analysts' estimate, the review says.",
+   "plate": "CC/2026/445"
+  },
+  "sections": [
+   {
+    "h": "China: up 29% year on year.",
+    "p": [
+     {
+      "lead": "Lighter designs, PGI says.",
+      "text": "PGI says growth in China came from lighter-weight, fashion-led designs with lab-grown diamonds and semi-precious stones. Overall platinum fabrication improved on the previous quarter."
+     },
+     {
+      "lead": "Online about 15–20%.",
+      "text": "Major e-commerce platforms reported about 15–20% quarter-on-quarter growth in platinum jewellery, the review says. PGI calls China's recovery early, against a slowing wider jewellery market."
+     }
+    ]
+   },
+   {
+    "h": "Japan beats its jewellery market.",
+    "p": [
+     {
+      "lead": "Units up 2.1%.",
+      "text": "Platinum jewellery unit sales in Japan grew 2.1% year on year in Q3, ahead of total jewellery unit growth, PGI says."
+     },
+     {
+      "lead": "Pendants and necklaces led.",
+      "text": "Pendants, necklaces and Kihei jewellery led demand, despite rain and typhoons that disrupted store visits, the review says."
+     }
+    ]
+   },
+   {
+    "h": "India and the UAE on price.",
+    "p": [
+     {
+      "lead": "Partners up 40–50%.",
+      "text": "PGI's top strategic retail partners in India reported broadly stable sell-out volumes and value growth of 40–50%. The review gives that figure for those partners only."
+     },
+     {
+      "lead": "Substitution, PGI says.",
+      "text": "In the UAE, a favourable platinum-to-gold price differential has encouraged substitution, especially among affluent and bridal buyers, PGI says. GJEPC's copy of the review gives no price."
+     },
+     {
+      "lead": "The tape's two bids.",
+      "text": "Kitco's bids, quoted 24 December, were $3,636.10 an ounce for gold and $1,379 for platinum on Carat Capital's tape."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "30 and 31 December",
+    "what": "PGI's Japan office closes on 30 December and its US office on 31 December, JCK reported in October."
+   },
+   {
+    "when": "Q4 review, date not in the source",
+    "what": "The test: whether the Q4 demand PGI expects in India and the UAE appears."
+   }
+  ],
+  "depth": {
+   "reverse": "A Q4 review showing China's gem-set fabrication falling, or Japan's units trailing the wider market, would change this account.",
+   "built": {
+    "title": "How the review measures",
+    "text": "The review uses a different measure for each market: fabrication for China and North America, unit sales for Japan, and partner sell-out value for India. It gives no figure that adds them up."
+   },
+   "method": "Door, tools/door.py, 06:03 EST 26 December 2026: GJEPC's page on PGI's Q3 2026 Platinum Jewellery Business Review, 200, 35,453 bytes, the count the Bureau saved at 04:30; the page is labelled 'Dec 24, 2026 @ PGI' and says the report was 'released on 22 December 2026'. Counts in the tag-stripped text: '29%' 1, '2.1%' 1, '15–20%' 1, '40–50%' 1, 'third consecutive quarter' 1, 'Kihei' 1. Absences, same text, case-insensitive: 'global' 0, 'glob' 0, 'world' 0, 'combined' 0, 'tonne' 0, 'ounce' 0, 'retail sales' 0. The 29% is gem-set fabrication, not sales; the 40–50% is for PGI's top strategic retail partners in India only; the North America figure is an analysts' estimate of fabrication, with no number. PGI's own copy of the review was not read. Gold and platinum: Kitco bids on Carat Capital's tape of 26 December, $3,636.10 and $1,379, both quoted 24 December 13:45 EST and carried unchanged. The office closures are from this paper's 26 October report of JCK's story. Quotes on the page: none. Method strings: 15, longest 5 words (every single-quoted string in this section, counted by regex).",
+   "prior": [
+    {
+     "date": "2026-10-26",
+     "slug": "platinum-guild-to-close-four-offices-including-new-york",
+     "claim": "Platinum Guild cuts four offices, including New York"
+    },
+    {
+     "date": "2026-07-30",
+     "slug": "platinum-loses-its-teacher",
+     "claim": "Platinum jumps to $1,628 as the man who taught it retires"
+    }
+   ],
+   "sources": [
+    {
+     "title": "GJEPC, 'Platinum Jewellery Defies Market Pressures in India', on PGI's Q3 2026 Platinum Jewellery Business Review (released 22 December 2026), posted 24 December 2026",
+     "url": "https://www.gjepc.org/news_detail.php?news=platinum-jewellery-defies-market-pressures-in-india-1",
+     "published": "2026-12-24"
+    },
+    {
+     "title": "Carat Capital tape, 26 December 2026: Kitco bids, quoted 24 December 13:45 EST",
+     "url": "https://caratcapital.org/",
+     "published": "2026-12-26"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "platinum-guild-to-close-four-offices-including-new-york",
+   "why": "The guild's office closures that take effect this week."
   }
  }
 }

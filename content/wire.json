@@ -1,5 +1,5 @@
 {
- "edition": "Vol. I - No. 134",
+ "edition": "Vol. I - No. 135",
  "items": [
   {
    "slug": "uae-to-check-rough-diamond-values-against-3-566-categories",
@@ -17,14 +17,14 @@
    "title": "Colombia's emerald exports reach $136.5m, $3.3m short of 2025"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-24T18:45:00Z, tape's 05:00 ET opening mark 25 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-24T18:45:00Z, tape's 05:00 ET opening mark 26 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
    "px": "3,636.10",
-   "chg": "-0.4735% vs 24 Dec mark",
-   "dir": "down",
+   "chg": "+0.0000% vs 25 Dec mark",
+   "dir": "flat",
    "pts": [
     5,
     6,
@@ -80,8 +80,8 @@
    "name": "Platinum / oz",
    "code": "XPT",
    "px": "1,379.00",
-   "chg": "-0.5051% vs 24 Dec mark",
-   "dir": "down",
+   "chg": "+0.0000% vs 25 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -99,8 +99,8 @@
    "name": "Silver / oz",
    "code": "XAG",
    "px": "42.50",
-   "chg": "+0.0071% vs 24 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 25 Dec mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -115,7 +115,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-25",
+ "editionDate": "2026-12-26",
  "printed": {
   "editionDate": "2026-12-25",
   "clock": "06:18 EST",
