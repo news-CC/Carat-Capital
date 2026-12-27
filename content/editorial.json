@@ -39104,19 +39104,19 @@
     {
      "n": "1 Oct 2026",
      "dir": "",
-     "label": "start, to 31 Mar 2041",
+     "label": "start, up to 31 Mar 2041",
      "q": ""
     },
     {
-     "n": "1.25%",
+     "n": "4%",
      "dir": "",
-     "label": "current safe harbour, of gross revenue",
+     "label": "safe harbour a seller can opt for, deemed profit on gross receipts",
      "q": ""
     },
     {
-     "n": "~33%",
+     "n": "35%",
      "dir": "",
-     "label": "corporate rate if safe harbour not elected",
+     "label": "foreign-company tax rate, plus surcharge",
      "q": ""
     }
    ]
@@ -39124,15 +39124,15 @@
   "hero": {
    "bars": [
     {
-     "l": "Corporate Rate, On Profit",
-     "v": 33.0,
-     "d": "up to ~33%",
+     "l": "Foreign-Company Rate, On Profit",
+     "v": 35.0,
+     "d": "35% + surcharge",
      "hi": false
     },
     {
-     "l": "Safe Harbour, On Revenue",
-     "v": 1.25,
-     "d": "1.25%",
+     "l": "Safe Harbour, Tax On Gross Receipts",
+     "v": 1.4,
+     "d": "about 1.4%",
      "hi": false
     },
     {
@@ -39172,12 +39172,12 @@
    ],
    "rows": [
     [
-     "Corporate Rate, On Profit",
-     "up to ~33%"
+     "Foreign-Company Rate, On Profit",
+     "35% + surcharge"
     ],
     [
-     "Safe Harbour, On Revenue",
-     "1.25%"
+     "Safe Harbour, Tax On Gross Receipts",
+     "about 1.4% before surcharge (35% of a 4% deemed profit)"
     ],
     [
      "Proposed, From 1 Oct 2026",
@@ -39198,7 +39198,7 @@
      },
      {
       "lead": "",
-      "text": "The exemption is conditional on the sale taking place inside a Special Notified Zone, of which two matter: the zone inside the Bharat Diamond Bourse in Mumbai and the one at the Surat Diamond Bourse."
+      "text": "The exemption is conditional on the sale taking place inside a Special Notified Zone, of which two matter: the zone inside the Bharat Diamond Bourse in Mumbai and the one in Surat."
      },
      {
       "lead": "",
@@ -39210,7 +39210,7 @@
      },
      {
       "lead": "",
-      "text": "A foreign miner selling rough in an Indian zone today can elect a safe harbour that presumes taxable profit at 1.25% of gross revenue, or else face Indian corporate tax at rates reaching about 33% of profit. Neither figure is punitive on its own."
+      "text": "A foreign miner selling rough in an Indian zone today can elect a safe harbour that deems taxable profit at 4% of gross receipts, taxed at the foreign-company rate of 35% plus surcharge. That is about 1.4% of receipts before surcharge, by Carat Capital's arithmetic. Neither figure is punitive on its own."
      },
      {
       "lead": "",
@@ -39298,9 +39298,26 @@
     {
      "title": "Taxation and Other Laws (Amendment) Bill, 2026 — Explained",
      "url": "https://vajiramandravi.com/current-affairs/taxation-amendment-bill-2026/"
+    },
+    {
+     "title": "CBIC, Circular No. 44/2026-Customs, 'Establishment of a Special Notified Zone (SNZ) at Surat International Diatrade Centre (SIDC)', 28 September 2026 (CA Alley copy)",
+     "url": "https://www.caalley.com/cus26/Circular-No-44-2026.pdf",
+     "published": "2026-09-28"
+    },
+    {
+     "title": "GJEPC Solitaire, 'Govt. Notifies Safe Harbour Rules for Diamond Mining Cos. Facilitating Rough Trading at SNZs', 2 December 2024",
+     "url": "https://gjepc.org/solitaire/govt-notifies-safe-harbour-rules-for-diamond-mining-cos-facilitating-rough-trading-at-snzs/",
+     "published": "2024-12-02"
+    },
+    {
+     "title": "TaxGuru, 'CBDT clarifies safe harbour rules for rough diamond sales in Special Notified Zones', 12 May 2026 (carrying CBDT's answers)",
+     "url": "https://taxguru.in/income-tax/cbdt-clarifies-safe-harbour-rules-rough-diamond-sales-special-notified-zones.html",
+     "published": "2026-05-12"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 27 December 2026: this page placed Surat's notified zone at the Surat Diamond Bourse. GJEPC, a source here, names it the Gem and Jewellery Hub. CBIC Circular 44/2026, of 28 September, places it at Gujarat Hira Bourse, Ichhapore, and allowed a move to the Surat Diamond Bourse only then. The page also said the safe harbour presumes profit at 1.25% of gross revenue, against corporate rates of about 33%. The safe harbour deems profit at 4% of gross receipts, taxed at the foreign-company rate of 35% plus surcharge, GJEPC's Solitaire and CBDT's answers carried by TaxGuru say; 1.25% was not the deemed profit. 9 places corrected: the dek, two key-figure cells, two strip cells, the chart, Table I, the first section (two sentences). The Record's 7 August entry is corrected too. Zone raised by Carat Capital's Standards desk on 26 December 2026; the tax figures found by the Editor on 27 December. What was right as published: the 15-year window, the dates and the class of seller."
+   ]
   },
   "next": {
    "slug": "every-metal-runs-before-payrolls",
@@ -39317,15 +39334,15 @@
      },
      {
       "fig": "1 Oct 2026",
-      "lab": "start, to 31 Mar 2041"
+      "lab": "start, up to 31 Mar 2041"
      },
      {
-      "fig": "1.25%",
-      "lab": "current safe harbour, of gross revenue"
+      "fig": "4%",
+      "lab": "safe harbour a seller can opt for, deemed profit on gross receipts"
      },
      {
-      "fig": "~33%",
-      "lab": "corporate rate if safe harbour not elected"
+      "fig": "35%",
+      "lab": "foreign-company tax rate, plus surcharge"
      },
      {
       "fig": "2",
@@ -39339,14 +39356,14 @@
      "title": "What a foreign rough seller pays in an Indian notified zone",
      "rows": [
       {
-       "l": "CORPORATE RATE, ON PROFIT",
-       "v": 33,
-       "d": "up to ~33%"
+       "l": "FOREIGN-COMPANY RATE, ON PROFIT",
+       "v": 35,
+       "d": "35% + surcharge"
       },
       {
-       "l": "SAFE HARBOUR, ON REVENUE",
-       "v": 1.25,
-       "d": "1.25%"
+       "l": "SAFE HARBOUR, TAX ON GROSS RECEIPTS",
+       "v": 1.4,
+       "d": "about 1.4%"
       },
       {
        "l": "PROPOSED, FROM 1 OCT 2026",
@@ -171107,7 +171124,7 @@
     "p": [
      {
       "lead": "Built from sale prices.",
-      "text": "The price book draws on actual sales at major international and Dubai-based tenders and auctions, DMCC says. Its builder, the independent valuer eValuer, updates it monthly."
+      "text": "The price book draws on actual sales at major international and Dubai-based tenders and auctions and is updated monthly, DMCC says. The platform was developed with the independent valuer eValuer."
      },
      {
       "lead": "Paper filings end.",
@@ -171156,7 +171173,7 @@
    "reverse": "A notice moving the 1 January start, or limiting the check to some shipments, would change this account.",
    "built": {
     "title": "How the benchmark is built",
-    "text": "eValuer's price book values each of 3,566 categories of natural rough from actual tender and auction sales, updated monthly. The KP Office compares each declared value with it."
+    "text": "The platform's price book covers 3,566 categories of natural rough, based on actual tender and auction sales and updated monthly, DMCC says. The KP Office compares each declared value with it."
    },
    "method": "Door, tools/door.py, 06:0x EST 25 December 2026: DMCC release, 103 then 200, 89,901 bytes (the count the Bureau saved at 04:30), dated 'December 22, 2026'. Counts in the saved, tag-stripped text: '3,566' 3, '1 January 2027' 2, 'updated monthly' 1, '180 million carats' 1, 'USD 16.4 billion' 1, 'USD 41.7 billion' 1, 'expert committee' 1. Absence, same text, case-insensitive: 'penalt' 0, 'sanction' 0, 'toleran' 0, 'threshold' 0, 'per cent' 0; the release says only that 'significant discrepancies may be subject to further review' (8 words). The $16.4bn and 180 million carats are the chairman's 2025 figures for imports and exports combined; the release does not say the platform will value any stated sum. 'First country' is DMCC's claim and was not tested against other Kimberley Process offices. Google News dates an IDEX Online headline on UAE online rough valuations to 7 November 2026; its body was not readable, so this page does not say when the plan was first reported. Rapaport and Retail Jeweller titles on the release are dated 24 December. Quotes on the page: none. Method strings: 1.",
    "prior": [
@@ -171173,7 +171190,9 @@
      "published": "2026-12-22"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 27 December 2026: this page called eValuer the price book's builder and said eValuer updates it monthly, and How the benchmark is built called it eValuer's price book. DMCC's release says the price book is updated monthly and the platform was developed in partnership with eValuer; it does not say who updates the book. 2 places corrected: the first section and How the benchmark is built. Raised by Carat Capital's Standards desk on 25 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "kimberley-process-names-armenia-vice-chair-four-decisions-adopted",
@@ -171483,7 +171502,7 @@
      },
      {
       "lead": "Still below 2023.",
-      "text": "Exports were US$182.7m in 2023, the same report says. The federation expects 2027 to look like 2026, citing the peso and higher digging costs."
+      "text": "Exports were US$182.7m in 2023, the same report says. The federation is building its 2027 projections on a scenario like 2026, citing exchange-rate uncertainty and international market conditions."
      }
     ]
    },
@@ -171564,7 +171583,9 @@
      "published": "2026-12"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 27 December 2026: the headline set eleven months of 2026 against all of 2025 without saying so; it now says 'by November'. A sentence said the federation expects 2027 to look like 2026, citing the peso and higher digging costs; Portafolio says it is building its 2027 projections on a scenario like 2026, citing exchange-rate uncertainty and international market conditions, and the sentence now says that. 2 places corrected on the page: the headline and the first section. Raised by Carat Capital's Standards desk on 25 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "gemfields-sells-all-45-emerald-lots-at-160-47-dollars-a-carat",
@@ -171575,7 +171596,7 @@
   "v": 3,
   "kicker": "Rough trade, India",
   "figures": {
-   "asof": "DeshGujarat and Financial Express, 25 December 2026; CBIC Circular 44/2026-Customs, 28 September 2026",
+   "asof": "DeshGujarat and Financial Express, 25 December 2026; GJEPC's release via Mines to Market, 26 December 2026; CBIC Circular 44/2026-Customs, 28 September 2026",
    "cells": [
     {
      "n": "29 December",
@@ -171587,9 +171608,9 @@
     {
      "n": "80 to 100",
      "dir": "flat",
-     "label": "Importers expected, DeshGujarat says",
-     "q": "75-odd likely, Financial Express's sources say",
-     "src": 0
+     "label": "Count at the 29 December programme, GJEPC says",
+     "q": "approximately; importers and industry representatives; 75-odd importers likely, Financial Express's sources say",
+     "src": 4
     },
     {
      "n": "15 cabins",
@@ -171601,7 +171622,7 @@
     {
      "n": "75 days",
      "dir": "flat",
-     "label": "Limit to re-export unsold rough",
+     "label": "Limit to file the export bill for unsold rough",
      "q": "from the date of import, CBIC circular",
      "src": 2
     }
@@ -171681,7 +171702,7 @@
      },
      {
       "lead": "Two importer counts.",
-      "text": "DeshGujarat expects 80 to 100 leading rough importers, while Financial Express's sources say 75-odd are likely to take part."
+      "text": "DeshGujarat expects 80 to 100 leading rough importers, while Financial Express's sources say 75-odd are likely to take part. GJEPC's release places the 80 to 100 importers and industry representatives at a programme marking the sale."
      },
      {
       "lead": "15 cabins, DeshGujarat says.",
@@ -171689,7 +171710,7 @@
      },
      {
       "lead": "First, the dailies say.",
-      "text": "Both dailies call it India's first rough diamond sale. In March, DeshGujarat reported a seven-day pre-auction rough exhibition at the bourse by Dubai-based Stargems Group."
+      "text": "Both dailies call it India's first rough diamond sale. In March, DeshGujarat reported a seven-day pre-auction rough exhibition at the bourse by Dubai-based Stargems Group. GJEPC limits it to the SIDC zone; its own account puts India's first notified zone in Mumbai in 2015."
      }
     ]
    },
@@ -171736,7 +171757,7 @@
     "title": "How the zone works",
     "text": "Rough arrives by air with an invoice, packing list, insurance papers and a Kimberley Process certificate. Customs checks the carat weight, seals the parcels and moves them to the zone's strong room for viewing."
    },
-   "method": "Doors, tools/door.py, 06:03 EST 26 December 2026: DeshGujarat 25 December, 200, 59,658 bytes; Financial Express 25 December, 200, 556,470 bytes, byline 'December 25, 2026 20:33 IST'; CBIC Circular 44/2026-Customs (CA Alley copy), 200, 105,415 bytes, 4 pages, text read through tools/pdf-text.swift; DeshGujarat 25 March, 200, 56,699 bytes. Counts in the tag-stripped DeshGujarat text: 'December 29' 5, 'Star Gems DMCC' 5, '15 cabins' 1, '300 to 400' 1, '80 to 100' 1. Financial Express: '75-odd' 1, 'first rough diamond sale' 2. Circular text: 'Gujarat Hira Bourse' 3, '36/2019' 1, 'written authorisation' 1, '75 days' 1, '60 days' 1, 'Air cargo mode only' 1. Absences, case-insensitive, in both 25 December texts: 'tender' 0 and 0, 'carat' 0 in DeshGujarat and 1 in Financial Express (an export volume, not the sale), 'authoris' and 'authoriz' 0 and 0. Neither daily gives a value for the sale. The circular makes operations conditional on 'written authorisation by the Principal Commissioner or Commissioner of Customs, Ahmedabad' (11 words); no source read says it has been given. 'First' is the dailies' word; the circular shows a Surat zone at Gujarat Hira Bourse set up under Circular 36/2019, and DeshGujarat's March report describes a Stargems Group pre-auction exhibition at the bourse. Whether Star Gems DMCC and Stargems Group are one company is not established. The 29 December date and the seller rest on the two dailies; no organiser notice was found. Quotes on the page: none. Method strings: 20, longest 11 words (every single-quoted string in this section, counted by regex).",
+   "method": "Doors, tools/door.py, 06:03 EST 26 December 2026: DeshGujarat 25 December, 200, 59,658 bytes; Financial Express 25 December, 200, 556,470 bytes, byline 'December 25, 2026 20:33 IST'; CBIC Circular 44/2026-Customs (CA Alley copy), 200, 105,415 bytes, 4 pages, text read through tools/pdf-text.swift; DeshGujarat 25 March, 200, 56,699 bytes. Added 27 December 2026, tools/door.py at 06:01 EST: Mines to Market, carrying GJEPC's release, 200, 339,097 bytes, datePublished 14:27 IST 26 December. Counts in the tag-stripped DeshGujarat text: 'December 29' 5, 'Star Gems DMCC' 5, '15 cabins' 1, '300 to 400' 1, '80 to 100' 1. Financial Express: '75-odd' 1, 'first rough diamond sale' 2. Circular text: 'Gujarat Hira Bourse' 3, '36/2019' 1, 'written authorisation' 1, '75 days' 1, '60 days' 1, 'Air cargo mode only' 1. Absences, case-insensitive, in both 25 December texts: 'tender' 0 and 0, 'carat' 0 in DeshGujarat and 1 in Financial Express (an export volume, not the sale), 'authoris' and 'authoriz' 0 and 0. Neither daily gives a value for the sale. The circular makes operations conditional on 'written authorisation by the Principal Commissioner or Commissioner of Customs, Ahmedabad' (11 words); no source read says it has been given. 'First' is the dailies' word; the circular shows a Surat zone at Gujarat Hira Bourse set up under Circular 36/2019, and DeshGujarat's March report describes a Stargems Group pre-auction exhibition at the bourse. Whether Star Gems DMCC and Stargems Group are one company is not established. The 29 December date and the seller rest on the two dailies and on GJEPC's release, carried by Mines to Market on 26 December. That release gives no value or carats and does not say whether customs has authorised the zone. Quotes on the page: none. Method strings: 20, longest 11 words (every single-quoted string in this section, counted by regex).",
    "prior": [
     {
      "date": "2026-08-07",
@@ -171764,9 +171785,16 @@
      "title": "DeshGujarat, 'West Asia Conflict Pushes Diamond Auctions to Surat Diamond Bourse', 25 March 2026",
      "url": "https://deshgujarat.com/2026/03/25/west-asia-conflict-pushes-diamond-auctions-to-surat-diamond-bourse/",
      "published": "2026-03-25"
+    },
+    {
+     "title": "Mines to Market, 'First rough diamond sale to be conducted by UAE-based Star Gems DMCC at Surat International DiaTrade Centre (SIDC)', 26 December 2026, carrying GJEPC's release",
+     "url": "https://minestomarket.news/first-rough-diamond-sale-to-be-conducted-by-uae-based-star-gems-dmcc-at-surat-international-diatrade-centre-sidc/",
+     "published": "2026-12-26T14:27:06+05:30"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 27 December 2026: Method said no organiser notice was found. GJEPC's release, carried by Mines to Market on 26 December, two hours before this page's sources were read, gives the same date and seller and is now a source. A key-figure label called the 80 to 100 importers expected by DeshGujarat; GJEPC counts importers and industry representatives at a programme marking the sale, and the label and the importer paragraph now say so. GJEPC's own account puts India's first notified zone in Mumbai in 2015, now beside the dailies' 'first'. The 75-day cell now limits the filing of the export bill, as the circular does. 6 places corrected: two key-figure labels, the importer paragraph, the 'first' paragraph, Method, Sources. Raised by Carat Capital's Standards desk on 26 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "fifteen-years-no-tax",
@@ -171876,7 +171904,7 @@
       "text": "PGI says growth in China came from lighter-weight, fashion-led designs with lab-grown diamonds and semi-precious stones. Overall platinum fabrication improved on the previous quarter."
      },
      {
-      "lead": "Online about 15–20%.",
+      "lead": "Online platforms.",
       "text": "Major e-commerce platforms reported about 15–20% quarter-on-quarter growth in platinum jewellery, the review says. PGI calls China's recovery early, against a slowing wider jewellery market."
      }
     ]
@@ -171885,7 +171913,7 @@
     "h": "Japan beats its jewellery market.",
     "p": [
      {
-      "lead": "Units up 2.1%.",
+      "lead": "Japan's unit sales.",
       "text": "Platinum jewellery unit sales in Japan grew 2.1% year on year in Q3, ahead of total jewellery unit growth, PGI says."
      },
      {
@@ -171898,7 +171926,7 @@
     "h": "India and the UAE on price.",
     "p": [
      {
-      "lead": "Partners up 40–50%.",
+      "lead": "Partners' value growth.",
       "text": "PGI's top strategic retail partners in India reported broadly stable sell-out volumes and value growth of 40–50%. The review gives that figure for those partners only."
      },
      {
@@ -171951,13 +171979,393 @@
      "title": "Carat Capital tape, 26 December 2026: Kitco bids, quoted 24 December 13:45 EST",
      "url": "https://caratcapital.org/",
      "published": "2026-12-26"
+    },
+    {
+     "title": "JCK, 'PGI Restructures, Closing Offices as It Concentrates on China and India', 23 October 2026",
+     "url": "https://www.jckonline.com/editorial-article/pgi-restructures-globally/",
+     "published": "2026-10-23"
+    }
+   ],
+   "corrections": [
+    "Corrected, 27 December 2026: three bold lead-ins printed a figure without its base ('Online about 15–20%.', 'Units up 2.1%.', 'Partners up 40–50%.'); the sentence after each carried it. They now name the measure and leave the figure to the sentence. JCK's 23 October report, the source of the office closing dates in What to watch, is now in Sources. 4 places corrected: three lead-ins and Sources. Raised by Carat Capital's Standards desk on 26 December 2026. What was right as published: every figure."
+   ]
+  },
+  "next": {
+   "slug": "platinum-guild-to-close-four-offices-including-new-york",
+   "why": "The guild's office closures that take effect this week."
+  }
+ },
+ "india-polished-exports-fall-7-48-percent-to-10-85bn-in-january-november": {
+  "v": 3,
+  "kicker": "Polished trade, India",
+  "figures": {
+   "asof": "GJEPC provisional reports for December 2025, March 2026 and November 2026; January to March by Carat Capital's subtraction",
+   "cells": [
+    {
+     "n": "$10.85bn",
+     "dir": "down",
+     "label": "Gross polished exports, January to November 2026",
+     "q": "against $11.73bn a year earlier, provisional",
+     "src": 0
+    },
+    {
+     "n": "−10.36%",
+     "dir": "down",
+     "label": "Gross polished exports, January to March 2026, year on year",
+     "q": "$3,169.36m against $3,535.71m, provisional",
+     "src": 1
+    },
+    {
+     "n": "−6.24%",
+     "dir": "down",
+     "label": "Gross polished exports, April to November 2026, year on year",
+     "q": "$7,684.52m, GJEPC's November report",
+     "src": 0
+    },
+    {
+     "n": "−2.95%",
+     "dir": "down",
+     "label": "Gross polished carats, January to November 2026, year on year",
+     "q": "147.15 lakh carats against 151.62 lakh",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Gross exports fell.",
+   "text": "India's gross cut and polished diamond exports were $10.85bn from January to November 2026, against $11.73bn a year earlier. Both are sums of GJEPC's provisional reports for 2025 and 2026."
+  },
+  "means": [
+   {
+    "who": "If you sell polished from India:",
+    "text": "the eleven-month fall in gross exports is deeper than April to November's because January to March fell 10.36%."
+   },
+   {
+    "who": "If you price polished:",
+    "text": "gross exports earned about $738 a carat against about $774 in 2025, by Carat Capital's division."
+   },
+   {
+    "who": "What this is not:",
+    "text": "final data. GJEPC's figures are provisional, to be reconciled with DGCI&S data."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Gross polished exports by period",
+   "asof": "GJEPC provisional reports; January to March by subtraction",
+   "cols": [
+    "Period",
+    "2026",
+    "2025",
+    "Change"
+   ],
+   "rows": [
+    [
+     "January to March, gross $m",
+     "3,169.36",
+     "3,535.71",
+     "−10.36%"
+    ],
+    [
+     "April to November, gross $m",
+     "7,684.52",
+     "8,195.54",
+     "−6.24%"
+    ],
+    [
+     "January to November, gross $m",
+     "10,853.88",
+     "11,731.25",
+     "−7.48%"
+    ],
+    [
+     "April to November, gross lakh carats",
+     "111.03",
+     "105.23",
+     "+5.51%"
+    ],
+    [
+     "January to November, gross lakh carats",
+     "147.15",
+     "151.62",
+     "−2.95%"
+    ]
+   ],
+   "hi": 2,
+   "note": "<b>Source, GJEPC provisional reports</b> For each year, January to March is the March 2026 report's April-March total less the December 2025 report's April-December total. The November 2026 report gives April to November for both years.",
+   "plate": "CC/2026/446"
+  },
+  "sections": [
+   {
+    "h": "Gross exports fell hardest January-March.",
+    "p": [
+     {
+      "lead": "Gross, January to March.",
+      "text": "Gross exports were $3,169.36m in the first three months of 2026, against $3,535.71m a year earlier, down 10.36%. The quarter is the March report's full-year total less the December report's April-December total."
+     },
+     {
+      "lead": "Gross, April to November.",
+      "text": "GJEPC's November report puts the fiscal year so far at $7,684.52m, down 6.24%. GJEPC's chairman told Financial Express the fall had narrowed from around 20% at the beginning of FY27."
+     }
+    ]
+   },
+   {
+    "h": "Gross carats fell over eleven months.",
+    "p": [
+     {
+      "lead": "Gross carats since April.",
+      "text": "Gross carats exported rose 5.51% from April to November, to 111.03 lakh, GJEPC's November report says."
+     },
+     {
+      "lead": "Gross carats since January.",
+      "text": "From January to November gross carats fell 2.95%, to 147.15 lakh, with January to March down 22.14%."
+     },
+     {
+      "lead": "Gross value per carat.",
+      "text": "That puts exports at about $738 a carat, against about $774 a year earlier, by Carat Capital's division."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "29 December",
+    "what": "The first rough sale in Surat's notified zone, set by GJEPC's release of 26 December."
+   },
+   {
+    "when": "January 2027",
+    "what": "GJEPC's December report, which closes the calendar year. Its December 2025 report is dated 7 January 2026."
+   }
+  ],
+  "depth": {
+   "reverse": "Reconciled DGCI&S data that revise January to March would move the eleven-month total, because that quarter is the difference of two provisional reports.",
+   "built": {
+    "title": "How the eleven months are built",
+    "text": "GJEPC reports India's fiscal year, April to March. January to March is the March report's full-year total less the December report's April-December total; April to November comes from the November report."
+   },
+   "method": "Doors, tools/door.py, 06:03 EST 27 December 2026: GJEPC statistics page, 200, 608,155 bytes; GJEPC November 2026 report, 200, 579,385 bytes; March 2026 report, 200, 563,163 bytes; December 2025 report, 200, 553,344 bytes; Financial Express 25 December, 200, 555,958 bytes. The three reports were read as text through tools/pdf-text.swift. Counts in the November report: '7684.52' 1, '8195.54' 1, '111.03' 1, '105.23' 1, '950.89' 3, '754.26' 3. March report: '12159.83' 1, '13292.43' 1, '160.04' 1, '166.45' 1. December report: '8990.47' 1, '9756.72' 1, '123.92' 1, '120.06' 1. All are gross cut and polished figures, US$ million or lakh carats. Arithmetic: 12,159.83 - 8,990.47 = 3,169.36 (January to March 2026); 13,292.43 - 9,756.72 = 3,535.71 (2025); 3,169.36 + 7,684.52 = 10,853.88; 3,535.71 + 8,195.54 = 11,731.25; 10,853.88 / 11,731.25 = 0.9252, a fall of 7.48%; 3,169.36 / 3,535.71 = 0.8964, a fall of 10.36%. Carats: 160.04 - 123.92 = 36.12 and 166.45 - 120.06 = 46.39 lakh; 36.12 + 111.03 = 147.15 and 46.39 + 105.23 = 151.62; 147.15 / 151.62 = 0.9705, a fall of 2.95%; 36.12 / 46.39 = 0.7786, a fall of 22.14%. Per carat: 10,853.88 / 14.715 = $737.6; 11,731.25 / 15.162 = $773.7. Financial Express prints the same totals: '7.48%' 1, '$10.85 billion' 1, '$11.73 billion' 1 in its tag-stripped text, and attributes them to GJEPC data. Its chairman's line: 'around 20%' 1, 'beginning of FY27' 1. Each report says 'Trade figures are Provisional and further shall be reconciled with DGCI&S data' (November report, 13 hits); a revision to April-December inside the March report would fall into this page's January to March. Quotes on the page: none. Method strings: 20, longest 12 words (every single-quoted string in this section, counted by regex).",
+   "prior": [
+    {
+     "date": "2026-12-15",
+     "slug": "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november",
+     "claim": "India's gross cut diamond exports fall 20.05% to $735.36m in November"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The Gem & Jewellery Export Promotion Council, 'Gem and Jewellery Exports-Imports Master Report for the Month of November 2026' (provisional, letter dated 11 December 2026)",
+     "url": "https://www.gjepc.org/admin/StatisticsExport/379888866_Gem_and_Jewellery_Exports-Imports_--Master_Report_for_the_Month_of_November_2026_exp.pdf",
+     "published": "2026-12-11"
+    },
+    {
+     "title": "The Gem & Jewellery Export Promotion Council, 'Gem and Jewellery Exports-Imports Master Report for the Month of March 2026' (provisional, letter dated 10 April 2026)",
+     "url": "https://www.gjepc.org/admin/StatisticsExport/1423119220_Gem_and_Jewellery_Exports-Imports--Master_Report_for_the_Month_of_March_2026.pdf",
+     "published": "2026-04-10"
+    },
+    {
+     "title": "The Gem & Jewellery Export Promotion Council, 'Gem and Jewellery Exports-Imports Master Report for the Month of December 2025' (provisional, letter dated 7 January 2026)",
+     "url": "https://www.gjepc.org/admin/StatisticsExport/1716518538_Gem_and_Jewellery_Exports-Imports--Master_Report_for_the_Month_of_December_2025_new_.pdf",
+     "published": "2026-01-07"
+    },
+    {
+     "title": "Financial Express, 'Surat diamond trade looks for brighter days', Nandini Oza, 25 December 2026",
+     "url": "https://www.financialexpress.com/business/industry-surat-diamond-trade-looks-for-brighter-days-4419569/",
+     "published": "2026-12-25T20:33:54+05:30"
     }
    ],
    "corrections": []
   },
   "next": {
-   "slug": "platinum-guild-to-close-four-offices-including-new-york",
-   "why": "The guild's office closures that take effect this week."
+   "slug": "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november",
+   "why": "November alone: cut and polished exports down 20.05%, rough imports down 41.51%."
+  }
+ },
+ "sebi-sets-7-january-start-for-bullion-vault-rules-covering-etfs": {
+  "v": 3,
+  "kicker": "Bullion regulation, India",
+  "figures": {
+   "asof": "SEBI circular of 16 December 2026",
+   "cells": [
+    {
+     "n": "7 January 2027",
+     "dir": "flat",
+     "label": "Circular takes effect",
+     "q": "para 3",
+     "src": 0
+    },
+    {
+     "n": "Fortnightly",
+     "dir": "flat",
+     "label": "Clearing corporations' physical check of each vault, at least",
+     "q": "may be half-yearly for a vault empty six months",
+     "src": 0
+    },
+    {
+     "n": "Three years",
+     "dir": "flat",
+     "label": "Direct lease on a leased vault, at least",
+     "q": "no third party, including the owner, has a role in operations",
+     "src": 0
+    },
+    {
+     "n": "Five years",
+     "dir": "flat",
+     "label": "Shortest period records are kept",
+     "q": "financial years, physical or electronic",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A start date is set.",
+   "text": "SEBI's circular of 16 December takes effect on 7 January 2027 for vaults holding bullion under bullion ETFs and derivatives. It follows vault-manager rule amendments published in October."
+  },
+  "means": [
+   {
+    "who": "If you run a bullion vault in India:",
+    "text": "insurance must cover the bullion's full value, marked to market on replacement value daily."
+   },
+   {
+    "who": "If you refine gold for Indian exchanges:",
+    "text": "exchanges trading electronic gold receipts empanel refineries meeting LBMA Good Delivery, SEBI or exchange norms."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "how much bullion the rules cover, or how many vaults."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Eight of the circular's requirements",
+   "asof": "SEBI circular of 16 December 2026",
+   "cols": [
+    "Requirement",
+    "Who",
+    "Standard"
+   ],
+   "rows": [
+    [
+     "Physical check",
+     "Clearing corporations",
+     "Each vault at least once a fortnight; may be half-yearly if it held no bullion for six months"
+    ],
+    [
+     "Reconciliation",
+     "Clearing corporations and vault managers",
+     "Records against physical bullion, daily (derivatives)"
+    ],
+    [
+     "Insurance",
+     "Vault managers",
+     "Full value, marked to market on replacement value daily"
+    ],
+    [
+     "Leased vault",
+     "Vault managers",
+     "Direct lease of at least three years"
+    ],
+    [
+     "Moving a vault",
+     "Vault managers",
+     "At least one month's notice to clients and to SEBI"
+    ],
+    [
+     "Records",
+     "Vault managers",
+     "At least five financial years"
+    ],
+    [
+     "Complaints data",
+     "Vault managers",
+     "On their websites by the 7th of the next month"
+    ],
+    [
+     "Compliance declaration",
+     "Vault managers' compliance officers",
+     "Each quarter, within seven working days"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, SEBI circular of 16 December 2026</b> Chapters 2 to 4 of Annexure I. Clients means the depositories, clearing corporations, or asset managers and custodians a vault serves.",
+   "plate": "CC/2026/447"
+  },
+  "sections": [
+   {
+    "h": "Instruments including ETFs come in.",
+    "p": [
+     {
+      "lead": "Scope widened.",
+      "text": "SEBI's board approved the amendments on 24 September. Published on 9 October, they bring vaulting for SEBI-specified bullion instruments, including bullion derivatives and bullion ETFs, under SEBI's oversight, the circular says."
+     },
+     {
+      "lead": "Who must act.",
+      "text": "Exchanges, clearing corporations, depositories, vault managers, asset management companies and custodians are advised to change their systems to implement it."
+     }
+    ]
+   },
+   {
+    "h": "Vaults checked at least fortnightly.",
+    "p": [
+     {
+      "lead": "Clearing corporations inspect.",
+      "text": "Clearing corporations must physically verify the bullion in each vault at least once a fortnight. A vault that held no bullion for six months may be inspected half-yearly."
+     },
+     {
+      "lead": "Full insurance.",
+      "text": "Vault managers must insure the bullion's full value against theft, fire, fraud, cyber attack and other perils, marked to market on replacement value daily."
+     }
+    ]
+   },
+   {
+    "h": "Leases, racks and records.",
+    "p": [
+     {
+      "lead": "Direct control.",
+      "text": "A leased vault needs a direct lease of at least three years, and the owner may have no role in its operations. A move needs a month's notice to SEBI."
+     },
+     {
+      "lead": "Separate racks.",
+      "text": "Bullion for SEBI instruments sits in separate racks, split by instrument and by each client. Records are kept for at least five financial years."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "7 January 2027",
+    "what": "The circular takes effect. The test: clearing corporations' websites listing their vaults and bullion held for derivatives, as it requires."
+   },
+   {
+    "when": "By the 7th of each month",
+    "what": "Vault managers' complaint data for the month before, on their own websites."
+   }
+  ],
+  "depth": {
+   "reverse": "A SEBI notice moving the 7 January date would change this account.",
+   "built": {
+    "title": "How the framework is built",
+    "text": "The circular amends SEBI's master circular for electronic gold receipts of 24 June 2024 to fit the amended vault-manager rules. It adds operating procedures for vaults holding bullion under derivatives and other SEBI-specified instruments."
+   },
+   "method": "Door, tools/door.py, 06:04 EST 27 December 2026: SEBI circular PDF, 200, 377,931 bytes, 25 pages, read as text through tools/pdf-text.swift and counted with whitespace collapsed. Counts: 'December 16, 2026' 1, 'Jan 07, 2027' 1, 'Oct 09, 2026' 1, 'September 24, 2026' 1, 'once in a fortnight' 1, 'half yearly' 1, 'three years' 1, 'five financial years' 1, 'replacement value' 1, 'June 24, 2024' 1, 'LBMA Good Delivery' 1, '7th of succeeding month' 1, 'seven working days' 1. Scope: para 2 names 'derivatives on bullion, and bullion Exchange Traded Funds' (1) inside a list that begins 'including', so the page says 'including'. Para 4 names six addressees, all listed on the page. Absences, case-insensitive, in the same text: 'tonne' 0, 'kg' 0, 'tons' 0; the circular gives no quantity of bullion and no count of vaults or vault managers. Reconciliation daily is in Chapter 2, which covers bullion under derivatives; the table says so. Quotes on the page: none. Method strings: 19, longest 8 words (every single-quoted string in this section, counted by regex).",
+   "prior": [
+    {
+     "date": "2026-12-24",
+     "slug": "lbma-adds-henan-zhongyuans-silver-refinery-to-good-delivery-list",
+     "claim": "LBMA adds Henan Zhongyuan's silver refinery to Good Delivery list"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Securities and Exchange Board of India, Circular HO/47/16/13(18)2026-MRD-POD1/I/27778/2026, 'Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments', 16 December 2026",
+     "url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797421603889.pdf",
+     "published": "2026-12-16"
+    }
+   ],
+   "corrections": []
+  },
+  "next": {
+   "slug": "lbma-adds-henan-zhongyuans-silver-refinery-to-good-delivery-list",
+   "why": "The Good Delivery standard the circular names for electronic gold receipts."
   }
  }
 }

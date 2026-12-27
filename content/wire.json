@@ -1,20 +1,15 @@
 {
- "edition": "Vol. I - No. 135",
+ "edition": "Vol. I - No. 136",
  "items": [
   {
-   "slug": "uae-to-check-rough-diamond-values-against-3-566-categories",
+   "slug": "india-polished-exports-fall-7-48-percent-to-10-85bn-in-january-november",
    "desk": "Diamonds",
-   "title": "UAE to check rough diamond values against 3,566 categories"
+   "title": "India's gross polished exports fall 7.48% to $10.85bn in Jan-Nov"
   },
   {
-   "slug": "sothebys-projects-9-7bn-of-2026-sales-against-7-1bn-in-2025",
-   "desk": "Auctions",
-   "title": "Sotheby's projects $9.7bn of 2026 sales against $7.1bn in 2025"
-  },
-  {
-   "slug": "colombias-emerald-exports-reach-136-5m-3-3m-short-of-2025",
-   "desk": "Gemstones",
-   "title": "Colombia's emerald exports reach $136.5m, $3.3m short of 2025"
+   "slug": "sebi-sets-7-january-start-for-bullion-vault-rules-covering-etfs",
+   "desk": "Gold & Metals",
+   "title": "SEBI sets 7 January start for bullion vault rules, including ETFs"
   }
  ],
  "tape_ts": "Kitco bid, board stamp 2026-12-24T18:45:00Z, tape's 05:00 ET opening mark 26 Dec",
@@ -115,10 +110,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-26",
+ "editionDate": "2026-12-27",
  "printed": {
-  "editionDate": "2026-12-25",
-  "clock": "06:18 EST",
+  "editionDate": "2026-12-27",
+  "clock": "06:19 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }
