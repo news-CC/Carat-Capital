@@ -4,7 +4,7 @@
  "title": "The Lab-Grown Diamond Price List",
  "kicker": "What a made diamond costs when nothing about it is scarce",
  "standfirst": "Lab-grown prices do not behave like natural ones. The per-carat line is flat, the fancy-shape discount has inverted, and the retail spread is wider than anything on the natural counter. Every figure below is dated, sourced, and marked with the basis it stands on.",
- "as_of": "21 December 2026 (dual-source legs) / 30 July 2026 (page-wide, superseded — see date_note)",
+ "as_of": "28 December 2026 (dual-source legs re-read, unchanged) / 30 July 2026 (page-wide, superseded — see date_note)",
  "currency": "USD",
  "headline": {
   "spec": "1.00 ct round brilliant, E colour, VS1 clarity, IGI",
@@ -19,9 +19,9 @@
   "nat_ct": 4581,
   "vs_nat_pct": -88.1,
   "multiple": "8.4×",
-  "note": "Re-knocked 2026-12-21: Lepdo wholesale guide (https://lepdodiamonds.com/lab-grown-diamond-wholesale-price-guide/) 200, 358,411 bytes (newsroom/tape/wire/lepdo-2026-12-21.html), dateModified 2026-07-24T11:49:13+00:00 (4 hits), exact-string grep \"$350 to $600\" 4 hits; the band is unchanged. Rings.com (https://rings.com/pages/lab-grown-diamond-price-index) 200, 348,091 bytes (newsroom/tape/wire/rings-2026-12-21.html), now the December 2026 edition: published 20 December, prices captured 18 December, 225,819 listings, seven retailers. A one-carat round lab-grown diamond asks $545 per carat against $4,581 for its natural counterpart (StoneAlgo shape sample, 25 Jul 2026, not re-read), 88.1% less, a multiple of 8.4. The published wholesale band for the same stone runs $350 to $600 for CVD material (Lepdo, dateModified 2026-07-24, unchanged). The cheapest tracked retail median at one carat, $257 at Clean Origin, sits below the bottom of that band. The dearest, $762 at Brilliant Earth, is 2.96 times the cheapest for an identical specification, both from Rings.com's December 2026 edition. That edition does not publish a one-carat Market Median (November $514); its 1.5 ct Market Median is $582 and its 2 ct $956.",
+  "note": "Re-read 2026-12-28, nothing moved: Lepdo (https://lepdodiamonds.com/lab-grown-diamond-wholesale-price-guide/) 200, 358,561 bytes (newsroom/tape/wire/lepdo-2026-12-28.html), dateModified 2026-07-24 (2 hits), exact-string grep \"$350 to $600\" 4 hits; Rings.com (https://rings.com/pages/lab-grown-diamond-price-index) browser identity 403 twice, identifying identity 200, 349,926 bytes (newsroom/tape/wire/rings-2026-12-28.html), still the December 2026 edition (\"Data as of December 20, 2026\", prices captured 18 December, \"225,819\" 8 hits, next edition January 2027). Earlier read, 2026-12-21: Lepdo wholesale guide (https://lepdodiamonds.com/lab-grown-diamond-wholesale-price-guide/) 200, 358,411 bytes (newsroom/tape/wire/lepdo-2026-12-21.html), dateModified 2026-07-24T11:49:13+00:00 (4 hits), exact-string grep \"$350 to $600\" 4 hits; the band is unchanged. Rings.com (https://rings.com/pages/lab-grown-diamond-price-index) 200, 348,091 bytes (newsroom/tape/wire/rings-2026-12-21.html), now the December 2026 edition: published 20 December, prices captured 18 December, 225,819 listings, seven retailers. A one-carat round lab-grown diamond asks $545 per carat against $4,581 for its natural counterpart (StoneAlgo shape sample, 25 Jul 2026, not re-read), 88.1% less, a multiple of 8.4. The published wholesale band for the same stone runs $350 to $600 for CVD material (Lepdo, dateModified 2026-07-24, unchanged). The cheapest tracked retail median at one carat, $257 at Clean Origin, sits below the bottom of that band. The dearest, $762 at Brilliant Earth, is 2.96 times the cheapest for an identical specification, both from Rings.com's December 2026 edition. That edition does not publish a one-carat Market Median (November $514); its 1.5 ct Market Median is $582 and its 2 ct $956.",
   "trade_date": "2026-10-12",
-  "reread_date": "2026-12-21",
+  "reread_date": "2026-12-28",
   "source_modified": "2026-07-24"
  },
  "weights": {
