@@ -325,8 +325,16 @@ def _lock_metal_qualifiers():
             _pd = _dtq.date.fromisoformat(_hit.group(1))
         except ValueError:
             continue
+        # caratdesk 28 Dec: read the prior tape's mark first. A weekend tape that HELD a weekday quote
+        # (27 Dec held Thu 24 Dec 13:45 EST) is no Friday close; it goes to the held branch below.
+        try:
+            _pt0 = _tp.parent / ("%s.json" % _hit.group(1))
+            _pm0 = {m.get("key"): m for m in json.loads(_pt0.read_text()).get("marks", [])}.get(_map.get(_t.get("code"), "")) or {}
+        except Exception:
+            _pm0 = {}
+        _held0 = bool(_pm0) and (_pm0.get("status") or "fresh") != "fresh"
         # carateditor 26 Oct order 6: a weekend tape carries Friday's close; say so.
-        if _pd.weekday() >= 5:
+        if _pd.weekday() >= 5 and not _held0:
             _fr = _pd - _dtq.timedelta(days=_pd.weekday() - 4)
             _t["chg"] = _req.sub(r"vs .*? mark", "vs Fri %d %s close" % (_fr.day, _fr.strftime("%b")), _t["chg"], count=1)
             continue
@@ -888,7 +896,7 @@ def metadesc(text, limit=155):
     return cut.rstrip(" ,;:.\u2014-") + "\u2026"
 
 
-_QUALIFIER_RE = _re.compile(r"\b(projected|projection|estimated?|unaudited|preliminary|provisional|unch)\b", _re.I)
+_QUALIFIER_RE = _re.compile(r"\b(projected|projections?|estimated?|estimates|unaudited|not audited|preliminary|provisional|forecasts?|may|only after|has not|have not|unch)\b", _re.I)
 
 
 def dekcut(dek, cap=150):
@@ -896,7 +904,8 @@ def dekcut(dek, cap=150):
 
     Ends on a whole sentence, never mid-word; the word cut and its ellipsis are
     the last resort. A sentence carrying a qualifier (projected, estimate,
-    unaudited, preliminary, provisional, unch.) is never dropped: if the cut
+    unaudited, preliminary, provisional, forecast, may, only after, has not,
+    unch.; widened 2026-12-28, ME order 4 of 27 Dec) is never dropped: if the cut
     would drop one, the whole dek prints. Added 2026-12-26 (caratdesk, Standards
     25 Dec item 2: a fixed [:150] slice printed Sotheby's record without
     'projected' and cut 19 Folio cards mid-word).

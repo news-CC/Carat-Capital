@@ -1,5 +1,5 @@
 {
- "edition": "Vol. I - No. 136",
+ "edition": "Vol. I - No. 137",
  "items": [
   {
    "slug": "india-polished-exports-fall-7-48-percent-to-10-85bn-in-january-november",
@@ -12,14 +12,14 @@
    "title": "SEBI sets 7 January start for bullion vault rules, including ETFs"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-24T18:45:00Z, tape's 05:00 ET opening mark 26 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-28T09:58:55Z, tape's 05:00 ET opening mark 28 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,636.10",
-   "chg": "+0.0000% vs 25 Dec mark",
-   "dir": "flat",
+   "px": "3,604.30",
+   "chg": "-0.8746% vs 27 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -74,9 +74,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,379.00",
-   "chg": "+0.0000% vs 25 Dec mark",
-   "dir": "flat",
+   "px": "1,382.00",
+   "chg": "+0.2175% vs 27 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -93,9 +93,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.50",
-   "chg": "+0.0000% vs 25 Dec mark",
-   "dir": "flat",
+   "px": "41.713",
+   "chg": "-1.8518% vs 27 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -110,7 +110,7 @@
    ]
   }
  ],
- "editionDate": "2026-12-27",
+ "editionDate": "2026-12-28",
  "printed": {
   "editionDate": "2026-12-27",
   "clock": "06:19 EST",

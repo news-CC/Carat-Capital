@@ -39093,12 +39093,12 @@
  "fifteen-years-no-tax": {
   "v": 3,
   "figures": {
-   "asof": "Taxation and Other Laws (Amendment) Bill, 2026",
+   "asof": "Taxation and Other Laws (Amendment) Bill, 2026; Act No. 21 of 2026, assented 17 August 2026",
    "cells": [
     {
      "n": "15 yrs",
      "dir": "",
-     "label": "proposed income-tax exemption",
+     "label": "income-tax exemption, as GJEPC counts it; Act assented 17 Aug 2026",
      "q": ""
     },
     {
@@ -39136,7 +39136,7 @@
      "hi": false
     },
     {
-     "l": "Proposed, From 1 Oct 2026",
+     "l": "Under The Act, From 1 Oct 2026",
      "v": 0.0,
      "d": "nil",
      "hi": true
@@ -39144,7 +39144,7 @@
    ],
    "bars_cap": "What a foreign rough seller pays in an Indian notified zone",
    "n": "15 yrs",
-   "what": "proposed income-tax exemption",
+   "what": "income-tax exemption, as GJEPC counts it; Act assented 17 Aug 2026",
    "since": "",
    "src": "Taxation and Other Laws (Amendment) Bill, 2026"
   },
@@ -39155,11 +39155,11 @@
   "means": [
    {
     "who": "",
-    "text": "The cheapest thing a government can give a diamond trade is certainty about where the paperwork happens, and India has just offered fifteen years of it. Price is not what has kept rough tenders in Dubai and Antwerp; predictability is, and a fifteen-year window is long enough to survive three Indian governments and to justify a producer moving a permanent sales function rather than flying in for a week."
+    "text": "The cheapest thing a government can give a diamond trade is certainty about where the paperwork happens, and India has just offered fifteen years of it. Carat Capital's reading: price is not what has kept rough tenders in Dubai and Antwerp; predictability is, and a fifteen-year window is long enough to survive three Indian governments and to justify a producer moving a permanent sales function rather than flying in for a week."
    },
    {
     "who": "",
-    "text": "The read for a cutter is that landed rough cost could fall by the intermediary's cut rather than by any change in the mine price, which is the only kind of cost relief available in a year when both major producers are shrinking output on purpose. The read for Dubai is that its 100% clearance rates were earned in the absence of a competitor with a hundred thousand polishers behind it."
+    "text": "The read for a cutter is that landed rough cost could fall by the intermediary's cut rather than by any change in the mine price. The read for Dubai is that no rival tender centre has had Surat behind it, a diamond hub Al Jazeera says employs more than 600,000 workers."
    }
   ],
   "visual": {
@@ -39180,12 +39180,12 @@
      "about 1.4% before surcharge (35% of a 4% deemed profit)"
     ],
     [
-     "Proposed, From 1 Oct 2026",
+     "Under The Act, From 1 Oct 2026",
      "nil"
     ]
    ],
    "hi": 2,
-   "note": "Per cent. Existing regime against the exemption proposed in the Bill passed by the Lok Sabha, 6 August 2026. Carat Capital graphics desk. &nbsp;CC/2026/188",
+   "note": "Per cent. Existing regime against the exemption in the Bill passed by the Lok Sabha on 6 August 2026 and assented on 17 August 2026. Carat Capital graphics desk. &nbsp;CC/2026/188",
    "plate": ""
   },
   "sections": [
@@ -39235,24 +39235,24 @@
      },
      {
       "lead": "",
-      "text": "The Gem and Jewellery Export Promotion Council, which has lobbied for this change for years, welcomed the introduction as a step for India's rough trading ecosystem. Antwerp, whose position this desk covered on 2 August, has the same exposure with less growth behind it."
+      "text": "The Gem and Jewellery Export Promotion Council, which has lobbied for this change for years, welcomed the introduction as a step for India's rough trading ecosystem. Antwerp, whose tariff position was covered here on 2 August, is the other centre IDEX names."
      }
     ]
    },
    {
-    "h": "Cleared one house of two",
+    "h": "One house of two, on 7 August",
     "p": [
      {
-      "lead": "None of this is law.",
-      "text": "The Bill has cleared the lower house only. It requires passage through the Rajya Sabha and presidential assent before any exemption exists, and no date has been set for a hearing in the upper house, though the trade bodies quoted expect it to pass."
+      "lead": "One house of two.",
+      "text": "As of 7 August the Bill had cleared the lower house only. It required passage through the Rajya Sabha and presidential assent before any exemption existed, and no date had been set for a hearing in the upper house, though the trade bodies quoted expected it to pass."
      },
      {
       "lead": "",
-      "text": "That leaves the 1 October start date as an intention rather than a commitment, roughly eight weeks out, with two procedural steps and no calendar between here and there."
+      "text": "That left the 1 October start date as an intention rather than a commitment. The Rajya Sabha passed the Bill on 10 August and it received assent on 17 August as Act No. 21 of 2026, the Act's own cover records."
      },
      {
       "lead": "",
-      "text": "A miner building a 2027 tender schedule around a Mumbai or Surat sale is currently building it on a Bill, and the sensible position is to plan the logistics and withhold the commitment until assent."
+      "text": "On 7 August a miner building a 2027 tender schedule around a Mumbai or Surat sale was building it on a Bill; assent on 17 August removed that reason to wait."
      }
     ]
    }
@@ -39261,7 +39261,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Per cent. Existing regime against the exemption proposed in the Bill passed by the Lok Sabha, 6 August 2026.",
+   "method": "Per cent. Existing regime against the exemption proposed in the Bill passed by the Lok Sabha, 6 August 2026. Added 28 December 2026, tools/door.py at about 06:01 and 06:02 EST (the saved files' times): News on AIR, 11 August, 200, 78,320 bytes; LiveLaw, 200, 1,045,652 bytes; the Act as assented, CA Alley copy, 200, 364,051 bytes, its cover reading 'ASSENTED TO ON 17 AUG 2026' and 'RAJYA SABHA ON 10TH AUGUST, 2026'; Al Jazeera, 9 December 2025, 200, 246,773 bytes. LiveLaw dates the Rajya Sabha's passage to a Tuesday, 11 August; the Act's cover says 10 August, and this page uses the Act.",
    "prior": [
     {
      "date": "2026-08-02",
@@ -39313,10 +39313,35 @@
      "title": "TaxGuru, 'CBDT clarifies safe harbour rules for rough diamond sales in Special Notified Zones', 12 May 2026 (carrying CBDT's answers)",
      "url": "https://taxguru.in/income-tax/cbdt-clarifies-safe-harbour-rules-rough-diamond-sales-special-notified-zones.html",
      "published": "2026-05-12"
+    },
+    {
+     "title": "Bill No. 150-F of 2026, the Taxation and Other Laws (Amendment) Bill, 2026 as passed by both Houses, assented 17 August 2026, Act No. 21 of 2026 (CA Alley copy)",
+     "url": "https://www.caalley.com/itax26/TAXATION824202654015PM.pdf",
+     "published": "2026-08-17"
+    },
+    {
+     "title": "News on AIR, 'Parliament passes Taxation and Other Laws (Amendment) Bill to enhance ease of doing business', 11 August 2026",
+     "url": "https://newsonair.gov.in/parliament-passes-taxation-and-other-laws-amendment-bill-to-enhance-ease-of-doing-business/",
+     "published": "2026-08-11"
+    },
+    {
+     "title": "LiveLaw, 'Parliament Passes Taxation Laws Amendment Bill, Paving Way For Possible UPI Charges', August 2026",
+     "url": "https://www.livelaw.in/news-updates/parliament-passes-taxation-laws-amendment-bill-paving-way-for-possible-upi-charges-545218"
+    },
+    {
+     "title": "Al Jazeera, 'US tariffs ruin education dreams for children in India's diamond hub', 9 December 2025",
+     "url": "https://www.aljazeera.com/economy/2025/12/9/us-tariffs-ruin-education-dreams-for-children-in-indias-diamond-hub",
+     "published": "2025-12-09"
+    },
+    {
+     "title": "Carat Capital, 'Antwerp's $19.1bn trade turns to India as De Wever visits Mumbai', 6 September 2026, carrying the University of Antwerp's estimate that 90% to 95% of the world's rough is cut in India",
+     "url": "https://caratcapital.org/a-de-wever-goes-to-mumbai.html",
+     "published": "2026-09-06"
     }
    ],
    "corrections": [
-    "Corrected, 27 December 2026: this page placed Surat's notified zone at the Surat Diamond Bourse. GJEPC, a source here, names it the Gem and Jewellery Hub. CBIC Circular 44/2026, of 28 September, places it at Gujarat Hira Bourse, Ichhapore, and allowed a move to the Surat Diamond Bourse only then. The page also said the safe harbour presumes profit at 1.25% of gross revenue, against corporate rates of about 33%. The safe harbour deems profit at 4% of gross receipts, taxed at the foreign-company rate of 35% plus surcharge, GJEPC's Solitaire and CBDT's answers carried by TaxGuru say; 1.25% was not the deemed profit. 9 places corrected: the dek, two key-figure cells, two strip cells, the chart, Table I, the first section (two sentences). The Record's 7 August entry is corrected too. Zone raised by Carat Capital's Standards desk on 26 December 2026; the tax figures found by the Editor on 27 December. What was right as published: the 15-year window, the dates and the class of seller."
+    "Corrected, 27 December 2026: this page placed Surat's notified zone at the Surat Diamond Bourse. GJEPC, a source here, names it the Gem and Jewellery Hub. CBIC Circular 44/2026, of 28 September, places it at Gujarat Hira Bourse, Ichhapore, and allowed a move to the Surat Diamond Bourse only then. The page also said the safe harbour presumes profit at 1.25% of gross revenue, against corporate rates of about 33%. The safe harbour deems profit at 4% of gross receipts, taxed at the foreign-company rate of 35% plus surcharge, GJEPC's Solitaire and CBDT's answers carried by TaxGuru say; 1.25% was not the deemed profit. 9 places corrected: the dek, two key-figure cells, two strip cells, the chart, Table I, the first section (two sentences). The Record's 7 August entry is corrected too. Zone raised by Carat Capital's Standards desk on 26 December 2026; the tax figures found by the Editor on 27 December. What was right as published: the 15-year window, the dates and the class of seller.",
+    "Updated and corrected, 28 December 2026: this page was written on 7 August, when the Bill had cleared the Lok Sabha only, and said none of it was law. The Rajya Sabha passed it on 10 August and it received assent on 17 August as Act No. 21 of 2026, the Act's own cover says; the exemption runs from 1 October 2026. The page put a hundred thousand polishers behind Surat, a figure with no source; Al Jazeera says the hub employs more than 600,000 workers. It called one tender's 100% Dubai's clearance rates, and carried unsourced lines on the producers' output and on Antwerp's growth; those are cut, and the reading on predictability is labelled as Carat Capital's. 12 places corrected: the status section (heading, lead-in, three paragraphs), the key-figure label, the chart label and its bar, Table I's row and note, What it means (two sentences), the Antwerp sentence, Sources. The Record's 7 August entry is updated too. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: the figures, the dates and the class of seller."
    ]
   },
   "next": {
@@ -39330,7 +39355,7 @@
     "cells": [
      {
       "fig": "15 yrs",
-      "lab": "proposed income-tax exemption"
+      "lab": "income-tax exemption, as GJEPC counts it; Act assented 17 Aug 2026"
      },
      {
       "fig": "1 Oct 2026",
@@ -39401,7 +39426,7 @@
      }
     },
     {
-     "sub": "Cleared one house of two.",
+     "sub": "One house of two, on 7 August.",
      "n": "§3"
     },
     {
@@ -154098,7 +154123,7 @@
     "title": "Where the estimates come from",
     "text": "Sotheby's sale page names the sapphire, its weight and the tiara. Its estimate was not read from the house page. Every estimate on this page is as JCK reported it on 4 November."
    },
-   "method": "Sotheby's sale page for Royal and Noble Jewels, sale code GE2609, read 7 November 2026 (748,936 bytes): 'The Royal and Noble Jewels sale this November will feature many outstanding historical pieces, led by the 197.80 carat Romanov sapphire mounted by Cartier and an exceptional, transformable opal and diamond tiara created by Cartier in the 1930s for Mary Cavendish, Duchess of Devonshire, worn at the coronation of Queen Elizabeth II in 1953'; sale dates '28 October - 11 November 2026 • Geneva'; 'have for the last three consecutive editions achieved white glove status'; viewing 'Mandarin Oriental, Geneva 6–10 November'. Lot estimates in that page's data are written as plain numbers ('850000', not '850,000'), and the copy read at 06:04 EST 7 November (748,936 bytes) loaded 48 lots, 1001 to 1048, not the sapphire's; a re-read at 06:2x EST 8 November (749,630 bytes) held the same 48 and no '850000'. National Jeweler, '197-Carat Romanov Sapphire Heads to Sotheby's Geneva', 2 November 2026 (99,903 bytes): 'The jewel is estimated to achieve CHF 850,000 to CHF 1,700,000', attributed to the auction house. JCK, '197-Ct. Romanov Sapphire Leads Sotheby's Royal Jewels Auction', JCK News Desk, 4 November 2026 (112,913 bytes): 'The Romanov Sapphire is estimated at 850,000–1,700,000 Swiss francs'; 'Sotheby's estimates it at 780,000–1,100,000 Swiss francs' for the Devonshire piece; 'The nearly 80-lot sale'; the 1903 ball, the Soviet dispersal, Ganna Walska and the 2015 Cartier setting. JCK also reports laboratory findings on the stone's origin and treatment; this page does not carry them. JCK's dollar conversions are not used.",
+   "method": "Sotheby's sale page for Royal and Noble Jewels, sale code GE2609, read 7 November 2026 (748,936 bytes): 'The Royal and Noble Jewels sale this November will feature many outstanding historical pieces, led by the 197.80 carat Romanov sapphire mounted by Cartier and an exceptional, transformable opal and diamond tiara created by Cartier in the 1930s for Mary Cavendish, Duchess of Devonshire, worn at the coronation of Queen Elizabeth II in 1953'; sale dates '28 October - 11 November 2026 • Geneva'; 'have for the last three consecutive editions achieved white glove status'; viewing 'Mandarin Oriental, Geneva 6–10 November'. Lot estimates in that page's data are written as plain numbers ('850000', not '850,000'), and the copy read at 06:04 EST 7 November (748,936 bytes) loaded 48 lots, 1001 to 1048, not the sapphire's; a re-read at about 06:03 EST 8 November (749,630 bytes, the saved file's time) held the same 48 and no '850000'. National Jeweler, '197-Carat Romanov Sapphire Heads to Sotheby's Geneva', 2 November 2026 (99,903 bytes): 'The jewel is estimated to achieve CHF 850,000 to CHF 1,700,000', attributed to the auction house. JCK, '197-Ct. Romanov Sapphire Leads Sotheby's Royal Jewels Auction', JCK News Desk, 4 November 2026 (112,913 bytes): 'The Romanov Sapphire is estimated at 850,000–1,700,000 Swiss francs'; 'Sotheby's estimates it at 780,000–1,100,000 Swiss francs' for the Devonshire piece; 'The nearly 80-lot sale'; the 1903 ball, the Soviet dispersal, Ganna Walska and the 2015 Cartier setting. JCK also reports laboratory findings on the stone's origin and treatment; this page does not carry them. JCK's dollar conversions are not used.",
    "prior": [
     {
      "date": "2026-10-30",
@@ -154124,7 +154149,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 8 November 2026: this page said Sotheby's sale page prints no estimate for the sapphire. The copy of the page read on 7 November loaded lots 1001 to 1048 only, and its data writes estimates as plain numbers, so the search could not establish what the full page shows. The page now says only that the estimate was not read from the house page, and adds National Jeweler, which attributes the same CHF 850,000 to 1,700,000 to Sotheby's. What was right as published: the estimate, the 197.80-carat weight and the sale dates."
+    "Corrected, 8 November 2026: this page said Sotheby's sale page prints no estimate for the sapphire. The copy of the page read on 7 November loaded lots 1001 to 1048 only, and its data writes estimates as plain numbers, so the search could not establish what the full page shows. The page now says only that the estimate was not read from the house page, and adds National Jeweler, which attributes the same CHF 850,000 to 1,700,000 to Sotheby's. What was right as published: the estimate, the 197.80-carat weight and the sale dates.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -159509,7 +159535,7 @@
     "title": "Kagem's two auction grades",
     "text": "Gemfields sells Kagem's rough emeralds by auction, in higher-quality and commercial-quality sales. Size, colour and clarity vary from one sale to the next, so averages are not always directly comparable, the company says."
    },
-   "method": "Gemfields RNS, 'Auction Results: Higher-Quality Emeralds', dated 'LONDON, 27 NOVEMBER 2026', via Investegate, door.py 06:2x EST 5 December 2026, 200, 98,827 bytes. Greps: '35.3' 3, '160.47' 3, '91.7' 2, '220,059' 3, 'third-highest' 2, '56th' 1. Table rows, five auctions from oldest: total sales realised USD 35.0m, 16.1m, 32.0m, 26.8m, 35.3m; average per carat USD 167.51, 113.96, 160.78, 146.08, 160.47; companies bidding 60, 56, 65, 57, 55. National Jeweler, 1 December 2026, 200, 82,497 bytes (the Bureau's capture), calls it Gemfields' 'third and final emerald auction of 2026'. Carat Capital's arithmetic: 160.47/146.08 = 1.0985, 9.9% higher; 35.3/26.8 = 1.3172, 31.7% higher; 220,059/183,385 = 1.2000, 20.0% more; 26.8 + 29.6 + 35.3 = 91.7, with the $29.6m from Gemfields' September commercial-quality result as reported here on 11 September.",
+   "method": "Gemfields RNS, 'Auction Results: Higher-Quality Emeralds', dated 'LONDON, 27 NOVEMBER 2026', via Investegate, door.py about 06:07 EST 5 December 2026 (the saved file's time), 200, 98,827 bytes. Greps: '35.3' 3, '160.47' 3, '91.7' 2, '220,059' 3, 'third-highest' 2, '56th' 1. Table rows, five auctions from oldest: total sales realised USD 35.0m, 16.1m, 32.0m, 26.8m, 35.3m; average per carat USD 167.51, 113.96, 160.78, 146.08, 160.47; companies bidding 60, 56, 65, 57, 55. National Jeweler, 1 December 2026, 200, 82,497 bytes (the Bureau's capture), calls it Gemfields' 'third and final emerald auction of 2026'. Carat Capital's arithmetic: 160.47/146.08 = 1.0985, 9.9% higher; 35.3/26.8 = 1.3172, 31.7% higher; 220,059/183,385 = 1.2000, 20.0% more; 26.8 + 29.6 + 35.3 = 91.7, with the $29.6m from Gemfields' September commercial-quality result as reported here on 11 September.",
    "prior": [
     {
      "date": "2026-10-20",
@@ -159540,7 +159566,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 6 December 2026: two rows of Gemfields' table quoted in the method note ran to 20 and 15 words. They are now given as figures with the table named, under this paper's rule that a quoted source string is under 15 words. Raised by Carat Capital's Standards desk on 5 December 2026. What was right as published: every figure."
+    "Corrected, 6 December 2026: two rows of Gemfields' table quoted in the method note ran to 20 and 15 words. They are now given as figures with the table named, under this paper's rule that a quoted source string is under 15 words. Raised by Carat Capital's Standards desk on 5 December 2026. What was right as published: every figure.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -159881,7 +159908,7 @@
     "title": "Exports, not sales",
     "text": "FH publishes customs export values for all Swiss watch companies, in francs. It is not sales to consumers, and a market such as France can rise on goods re-exported elsewhere."
    },
-   "method": "FH commentary PDF, door.py 06:2x EST 5 December 2026, 200, 164,746 bytes (identical to the Bureau's 04:31 copy by cmp); tables PDF, 200, 143,868 bytes (identical by cmp). Text extracted with PDFKit. Greps: '2,456.4' 1, '+9.1%' 1, 'fifth consecutive' 1, '363.7' 1, '+60.8%' 2, '0.1%' 1, '239.8' 1, '+101.6%' 2, '166.9' 1, '-12.1%' 2, '778.0' 1, '859.2' 1, '23.5%' 1, '9.2%' 1. FH's commentary credits the US rise (+60.8%) to a favourable base effect linked to US tariffs, and France's (+101.6%) mainly to re-exports to other markets. Tables PDF: 'Oct 25 2,250.7 Oct 26 2,456.4 +9.1%'; 2,456.4/2,250.7 = 1.0914. The release date, 19 November 2026, is the next-release date FH's statistics page carried on 20 October; FH's PDFs carry no day. FH's statistics page, door.py 5 December 2026, 200, 18,944 bytes, gives the next results as 17/12/2026. The share column is FH's. Over ten months, FH gives total exports 'close to 22 billion francs', +3.4%.",
+   "method": "FH commentary PDF, door.py about 06:06 EST 5 December 2026 (the saved file's time), 200, 164,746 bytes (identical to the Bureau's 04:31 copy by cmp); tables PDF, 200, 143,868 bytes (identical by cmp). Text extracted with PDFKit. Greps: '2,456.4' 1, '+9.1%' 1, 'fifth consecutive' 1, '363.7' 1, '+60.8%' 2, '0.1%' 1, '239.8' 1, '+101.6%' 2, '166.9' 1, '-12.1%' 2, '778.0' 1, '859.2' 1, '23.5%' 1, '9.2%' 1. FH's commentary credits the US rise (+60.8%) to a favourable base effect linked to US tariffs, and France's (+101.6%) mainly to re-exports to other markets. Tables PDF: 'Oct 25 2,250.7 Oct 26 2,456.4 +9.1%'; 2,456.4/2,250.7 = 1.0914. The release date, 19 November 2026, is the next-release date FH's statistics page carried on 20 October; FH's PDFs carry no day. FH's statistics page, door.py 5 December 2026, 200, 18,944 bytes, gives the next results as 17/12/2026. The share column is FH's. Over ten months, FH gives total exports 'close to 22 billion francs', +3.4%.",
    "prior": [
     {
      "date": "2026-10-20",
@@ -159908,7 +159935,8 @@
    ],
    "corrections": [
     "Corrected, 6 December 2026: two sentences from FH's commentary quoted in the method note ran to 18 and 15 words. They are now paraphrased with the commentary named, under this paper's rule that a quoted source string is under 15 words. Raised by Carat Capital's Standards desk on 5 December 2026. What was right as published: every figure.",
-    "Corrected, 7 December 2026: a sub-head read 'Steel and bimetal led value', which reads as a level. FH's figures here are about the rise: steel and gold-steel watches grew fastest, while precious-metal watches, rising least, are not shown to be smaller by value. It now reads 'Steel and bimetal led the rise'. Raised by Carat Capital's Managing Editor and Standards desk on 6 December 2026. What was right as published: every figure."
+    "Corrected, 7 December 2026: a sub-head read 'Steel and bimetal led value', which reads as a level. FH's figures here are about the rise: steel and gold-steel watches grew fastest, while precious-metal watches, rising least, are not shown to be smaller by value. It now reads 'Steel and bimetal led the rise'. Raised by Carat Capital's Managing Editor and Standards desk on 6 December 2026. What was right as published: every figure.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -163375,7 +163403,7 @@
     "title": "How WGC's table is built",
     "text": "Year-to-date returns use the LBMA Gold Price PM in dollars, converted into each currency. India's row uses the MCX Gold Spot Price (PM) and China's the Shanghai Gold Benchmark PM. The data run to 30 November 2026."
    },
-   "method": "World Gold Council page, door.py 06:2x EST 11 December 2026, 200, 114,137 bytes, the same count as the Bureau's read. Greps on the raw bytes: '10 December, 2026' 1; '-16.4%' 1 (Table 2, USD row); 'Down 16% through November' 1 (the text rounds the table's 16.4%); '(±5%)' 1; '10%–15%' 1; '10%–20%' 1; 'nearly 35%' 1; '6.5%' 1; 'nearly 1%' 1; '675t' 1; 'nearly US$40bn' 1; 'split almost evenly' 1; '1,000t' 2; '800t' 1; 'higher taxation' 1; 'Measures introduced in 2026' 1; 'Data as of 30 November 2026' 5. Table 2 cells, one hit each: 3,653, 3,359, 2,803, 3,077, 124,630, 784, 18,754, 5,215, 5,526, 185,625 and -16.4%, -9.6%, -13.5%, -11.0%, -6.0%, -19.5%, -14.6%, -12.8%, -15.2%, -1.0%. The page prints the 10%–15% two ways: a summary line, 'could push gold down by 10%–15%', and a body line, 'an additional 10%', with a drop of more than 15% called unlikely; the page carries both. WGC calls 2026 gold's 'worst return in more than a decade' (1 hit); no series was traced, so it is not printed above. Table 2's record high in dollars is 5,405 (LBMA PM); the $5,500 is WGC's intraday figure. WGC does not state the base of its 'nearly 35%'. The tape's gold mark, a Kitco bid of 3,726.70 at 04:58 EST on 11 December, is 2.0% above WGC's 30 November LBMA PM of 3,653 (3726.7 / 3653 = 1.020); the two are different instruments on different dates, so the page compares neither with WGC's range. Every scenario is WGC's. No forecast is Carat Capital's.",
+   "method": "World Gold Council page, door.py about 06:01 EST 11 December 2026 (the saved file's time), 200, 114,137 bytes, the same count as the Bureau's read. Greps on the raw bytes: '10 December, 2026' 1; '-16.4%' 1 (Table 2, USD row); 'Down 16% through November' 1 (the text rounds the table's 16.4%); '(±5%)' 1; '10%–15%' 1; '10%–20%' 1; 'nearly 35%' 1; '6.5%' 1; 'nearly 1%' 1; '675t' 1; 'nearly US$40bn' 1; 'split almost evenly' 1; '1,000t' 2; '800t' 1; 'higher taxation' 1; 'Measures introduced in 2026' 1; 'Data as of 30 November 2026' 5. Table 2 cells, one hit each: 3,653, 3,359, 2,803, 3,077, 124,630, 784, 18,754, 5,215, 5,526, 185,625 and -16.4%, -9.6%, -13.5%, -11.0%, -6.0%, -19.5%, -14.6%, -12.8%, -15.2%, -1.0%. The page prints the 10%–15% two ways: a summary line, 'could push gold down by 10%–15%', and a body line, 'an additional 10%', with a drop of more than 15% called unlikely; the page carries both. WGC calls 2026 gold's 'worst return in more than a decade' (1 hit); no series was traced, so it is not printed above. Table 2's record high in dollars is 5,405 (LBMA PM); the $5,500 is WGC's intraday figure. WGC does not state the base of its 'nearly 35%'. The tape's gold mark, a Kitco bid of 3,726.70 at 04:58 EST on 11 December, is 2.0% above WGC's 30 November LBMA PM of 3,653 (3726.7 / 3653 = 1.020); the two are different instruments on different dates, so the page compares neither with WGC's range. Every scenario is WGC's. No forecast is Carat Capital's.",
    "prior": [
     {
      "date": "2026-12-10",
@@ -163401,7 +163429,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 12 December 2026: a sub-head said 'WGC blames rates and the dollar.' WGC lists three headwinds, a stronger dollar, higher interest rates and shifting investor sentiment, and the sub-head now says so. The page said the US 10-year Treasury yield 'gained nearly 1 point'; WGC wrote 'nearly 1%', which need not mean a percentage point, and the line now carries WGC's wording. A watch line said a date was 'not yet announced'; it now says the outlook does not give one. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
+    "Corrected, 12 December 2026: a sub-head said 'WGC blames rates and the dollar.' WGC lists three headwinds, a stronger dollar, higher interest rates and shifting investor sentiment, and the sub-head now says so. The page said the US 10-year Treasury yield 'gained nearly 1 point'; WGC wrote 'nearly 1%', which need not mean a percentage point, and the line now carries WGC's wording. A watch line said a date was 'not yet announced'; it now says the outlook does not give one. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -163452,7 +163481,7 @@
   "means": [
    {
     "who": "If you hold this tranche:",
-    "text": "the early exit pays 4.03 times the 2019 nominal price. Interest is paid half-yearly on the nominal value under the scheme."
+    "text": "the early exit pays 4.03 times the 2019 nominal price. Interest is paid half-yearly on the nominal value."
    },
    {
     "who": "If you price gold in rupees:",
@@ -163541,7 +163570,7 @@
     "title": "How the bond is built",
     "text": "Sovereign Gold Bonds are issued by RBI for the Government of India in units of 1 gram of gold. They pay 2.50% a year on the nominal value, half-yearly, and run eight years with an exit after the fifth."
    },
-   "method": "RBI release 2026-2027/1696, door.py 06:2x EST 11 December 2026, 200, 113,858 bytes (the Bureau read 113,852; '12,894' is 1 hit in both). Greps: '12,894' 1; 'Dec 10, 2026' 1; 'December 08, December 09, and December 10, 2026' 1; '999 purity' 1; 'IBJA' 1; 'after fifth year' 1; 'June 11, 2019' 1. The release says 'per unit of SGB' and does not say gram. RBI's 31 May 2019 release, door.py 200, 113,710 bytes: '3,196' 1; '3,146' 1; 'May 29 - May 31, 2019' 1; '₹50' 1. RBI's 30 May 2019 scheme release, door.py 200, 121,313 bytes: 'basic unit of 1 gram' 1; '2.50 per cent' 1; 'semi-annually' 1; '8 years' 1; 'after 5th year' 1. Arithmetic: 12894 / 3196 = 4.034, printed 4.03 times; 12894 / 3146 = 4.099, printed 4.10 times. Neither includes interest or tax, and no return is computed.",
+   "method": "RBI release 2026-2027/1696, door.py about 06:01 EST 11 December 2026 (the saved file's time), 200, 113,858 bytes (the Bureau read 113,852; '12,894' is 1 hit in both). Greps: '12,894' 1; 'Dec 10, 2026' 1; 'December 08, December 09, and December 10, 2026' 1; '999 purity' 1; 'IBJA' 1; 'after fifth year' 1; 'June 11, 2019' 1. The release says 'per unit of SGB' and does not say gram. RBI's 31 May 2019 release, door.py 200, 113,710 bytes: '3,196' 1; '3,146' 1; 'May 29 - May 31, 2019' 1; '₹50' 1. RBI's 30 May 2019 scheme release, door.py 200, 121,313 bytes: 'basic unit of 1 gram' 1; '2.50 per cent' 1; 'semi-annually' 1; '8 years' 1; 'after 5th year' 1. Arithmetic: 12894 / 3196 = 4.034, printed 4.03 times; 12894 / 3146 = 4.099, printed 4.10 times. Neither includes interest or tax, and no return is computed.",
    "prior": [
     {
      "date": "2026-09-22",
@@ -163572,7 +163601,8 @@
     }
    ],
    "corrections": [
-    "Clarified, 12 December 2026: the holders' line said 'Interest was paid separately', a past-tense statement about this tranche that the 10 December release does not make. It now gives the 2019 scheme's terms: interest is paid half-yearly on the nominal value. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
+    "Clarified, 12 December 2026: the holders' line said 'Interest was paid separately', a past-tense statement about this tranche that the 10 December release does not make. It now gives the 2019 scheme's terms: interest is paid half-yearly on the nominal value. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -163766,7 +163796,7 @@
     "title": "What adjusted EBIT is",
     "text": "Operating profit before exceptional items and the IFRS 16 lease adjustments, the group's glossary says. It is the group's segment profit and its main profit measure."
    },
-   "method": "Group RNS as carried by Investegate, door.py 06:2x EST 11 December 2026, 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt before leases down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). Revenue for the half, £974m, was first reported in Carat Capital's 10 November page, from a trading update; it is repeated here and labelled so in the table note. Net debt on this page is the group's pre-IFRS 16 measure. Its RNS reads 'Net debt post-IFRS 16 was £430.2 million', made up of the £24.5 million and a £406.9 million lease liability, less capitalised transaction costs ('430.2' 2, '406.9' 9, 'Pre-IFRS 16' 15 in the saved text, 123,993 bytes, re-read 12 December 2026).",
+   "method": "Group RNS as carried by Investegate, door.py about 06:01 EST 11 December 2026 (the saved file's time), 200, 783,999 bytes (the Bureau read 783,998). The page opens with an Investegate 'AI Summary'; every figure here is from the group's own text and tables below it. Greps on the text: '26 weeks to 1 November 2026' 5; '90.6' 10; '68.5' 9; '86.3' 5; '60.9' 4; '974.0' 15; '845.1' 11; '66.2' 8; '48.4' 3; '24.5' 10; '57.0' 2; '112.4' 5; '+19% ccy' 1; '+15% ccy' 2; '53.2' 4; '41.7' 4; 'increasing by 17%' 1; 'lab-grown diamond jewellery' 1; '22 January 2026' 1; '7 - 10%' 1; 'one fewer trading week' 1; 'UK showroom consolidation' 1; 'Roberto Coin was the largest contributor' 1. Arithmetic: 90.6 / 68.5 = 1.323, up 32.3%; 86.3 / 60.9 = 1.417, up 41.7% (the group rounds to 42%); 66.2 / 48.4 = 1.368, up 36.8%; 24.5 / 112.4 = 21.8% of the year-earlier net debt, so 78.2% below it (the group's table prints (78)%). Jewellery £123m against £103m is up 19.4% on rounded figures; the group reports 20% reported and 19% at constant currency. Headline measures and their direction: revenue up, adjusted EBIT up, statutory profit before tax up, free cash flow up, net debt before leases down, FY27 guidance reiterated. None moves against the page's direction word. Confound: the half includes Deutsch & Deutsch (bought 22 January 2026); the year-earlier half does not. The release gives no revenue or profit figure for it, so the extreme case cannot be computed. Group adjusted EBIT rose £22.1m (90.6 - 68.5). Revenue for the half, £974m, was first reported in Carat Capital's 10 November page, from a trading update; it is repeated here and labelled so in the table note. Net debt on this page is the group's pre-IFRS 16 measure. Its RNS reads 'Net debt post-IFRS 16 was £430.2 million', made up of the £24.5 million and a £406.9 million lease liability, less capitalised transaction costs ('430.2' 2, '406.9' 9, 'Pre-IFRS 16' 15 in the saved text, 123,993 bytes, re-read 12 December 2026).",
    "prior": [
     {
      "date": "2026-11-10",
@@ -163797,7 +163827,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 12 December 2026: the key figure, table row, sub-head and body gave net debt as £24.5m without saying it is the group's measure before lease liabilities (pre-IFRS 16). Including £406.9m of lease liabilities, the group's total net debt at 1 November was £430.2m. Each line now says 'before leases'. A lead-in, 'The US led.', is now 'US revenue grew faster.', because UK adjusted EBIT grew faster than US adjusted EBIT. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure."
+    "Corrected, 12 December 2026: the key figure, table row, sub-head and body gave net debt as £24.5m without saying it is the group's measure before lease liabilities (pre-IFRS 16). Including £406.9m of lease liabilities, the group's total net debt at 1 November was £430.2m. Each line now says 'before leases'. A lead-in, 'The US led.', is now 'US revenue grew faster.', because UK adjusted EBIT grew faster than US adjusted EBIT. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -164583,8 +164614,8 @@
   },
   "means": [
    {
-    "who": "If you plan to deliver gold into Hong Kong's new clearing system:",
-    "text": "the government says the LBMA has licensed its list, and its system will refer to it for gold going in."
+    "who": "If you deliver gold into Hong Kong's new clearing system:",
+    "text": "the government says the LBMA has licensed its list, and its system will refer to it for incoming gold."
    },
    {
     "who": "If you plan for 2027:",
@@ -164678,7 +164709,7 @@
     "title": "What the Good Delivery List is",
     "text": "The LBMA owns and manages the Good Delivery Lists for gold and silver, its site says. It calls Good Delivery the standard that guarantees metal quality in the market."
    },
-   "method": "LBMA article, door.py 06:2x EST 13 December 2026, 200, 273,533 bytes, the Bureau's 12 December count; 'datePublished' 1; page date 'December 11, 2026' 1; body: 'jointly signed a new Good Delivery List (GDL) Licensing Agreement yesterday (Thursday, 10 December)'; 'underpins the use of LBMA intellectual property'; 'Asia Forum in Hong Kong on 19-20 April 2027'. The Bank of China sentence is in the page's meta description, og:description and structured data ('Bank of China' 5, all there), not in the visible body, so it is attributed to the LBMA's page summary. Hong Kong Government remarks, door.py 06:2x EST, 200, 13,707 bytes: 'licensed their delivery list to us'; 'launched in Q1 next year'; 'Delivery versus Payment'; 'Real Time Gross Settlement system'; 'Christopher Hui'. Names, side by side and not equated: the LBMA writes 'HKPMCCC' (7 hits in its page) and never expands it; the government page carries 'HKPMCC (Hong Kong Precious Metals Central Clearing Company Limited)' in a reporter's question, and the Secretary's answer names neither ('HKPMCCC' 0 hits on the government page). Q1 2027 is the Secretary's 'Q1 next year', said on 12 December 2026, and the date the 16 September Policy Address gave. Neither page prints the agreement's terms, fees or a launch day ('fee' 0 in the LBMA body).",
+   "method": "LBMA article, door.py about 06:03 EST 13 December 2026 (the saved file's time), 200, 273,533 bytes, the Bureau's 12 December count; 'datePublished' 1; page date 'December 11, 2026' 1; body: 'jointly signed a new Good Delivery List (GDL) Licensing Agreement yesterday (Thursday, 10 December)'; 'underpins the use of LBMA intellectual property'; 'Asia Forum in Hong Kong on 19-20 April 2027'. The Bank of China sentence is in the page's meta description, og:description and structured data ('Bank of China' 5, all there), not in the visible body, so it is attributed to the LBMA's page summary. Hong Kong Government remarks, door.py about 06:02 EST (the saved file's time), 200, 13,707 bytes: 'licensed their delivery list to us'; 'launched in Q1 next year'; 'Delivery versus Payment'; 'Real Time Gross Settlement system'; 'Christopher Hui'. Names, side by side and not equated: the LBMA writes 'HKPMCCC' (7 hits in its page) and never expands it; the government page carries 'HKPMCC (Hong Kong Precious Metals Central Clearing Company Limited)' in a reporter's question, and the Secretary's answer names neither ('HKPMCCC' 0 hits on the government page). Q1 2027 is the Secretary's 'Q1 next year', said on 12 December 2026, and the date the 16 September Policy Address gave. Neither page prints the agreement's terms, fees or a launch day ('fee' 0 in the LBMA body).",
    "prior": [
     {
      "date": "2026-09-17",
@@ -164704,7 +164735,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 14 December 2026: a reader line opened 'If you ship bars to Hong Kong:'. The Secretary's words cover gold going into the new clearing system, not every bar shipped to the city; it now reads 'If you plan to deliver gold into Hong Kong's new clearing system:'. The page said the licence 'covers a vault'; the LBMA's page summary says it covers 'the operation of a vault', and the page now says so. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every date and figure."
+    "Corrected, 14 December 2026: a reader line opened 'If you ship bars to Hong Kong:'. The Secretary's words cover gold going into the new clearing system, not every bar shipped to the city; it now reads 'If you plan to deliver gold into Hong Kong's new clearing system:'. The page said the licence 'covers a vault'; the LBMA's page summary says it covers 'the operation of a vault', and the page now says so. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every date and figure.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -168162,7 +168194,7 @@
     "title": "How Namibia's rough is sold",
     "text": "NDTC sorts, values and markets Namibian diamonds. Brilliant Star says losing its sightholder status meant it could no longer buy from NDTC. The affidavit says the law requires prescribed registers so every rough stone bought, processed and exported can be accounted for."
    },
-   "method": "Doors, tools/door.py, 06:2x EST 20 December 2026: Namibian Sun, 200, 259,272 bytes (a subscriber wall follows; the lines used are in the saved bytes, stripped text 6,654 bytes); IDEX Online, 200, 19,279 bytes (stripped text 3,549 bytes). Greps on the stripped text, exact strings: Namibian Sun 'January 2023' 3, '18 and 19 November' 1, 'Prosperita' 1, '50/50' 1, '2007' 1, '30 October' 1, '17 November 2026' 1, '20 November' 1, page stamp '2026-12-16 00:05:00' 1; IDEX 'December 17, 26' 1, 'November 2' 1, 'November 18 and 19' 1, '71 held by Namibians' 1, 'more than 100 jobs' 1, 'October 24' 1, 'October 30' 1, 'categorically denies paying bribes' 1, 'No bribery charge' 1, 'secured preferential supplies of rough diamonds' 1, 'providing financial or other benefits to officials' 1 (re-fetched 21 December, 200, 19,279 bytes). The court applicant in Namibian Sun is 'Brilliant Star Diamonds Namibia'; IDEX calls Brilliant Star 'the Antwerp-based diamond manufacturer'. The page names the company as each report does and does not say which entity owns the other. The affidavit's filing date is 'last week' in a report dated 16 December; the exact day is not given. The court papers, NDTC and De Beers were not reached; the sightholder withdrawal, the De Beers loss and the job count are the company's account in one report. Namibian Sun also reports the deputy commissioner's suspicion of a tip-off before the raid; it is an allegation about an unnamed official and is not printed above. Quotes on the page: none.",
+   "method": "Doors, tools/door.py, about 06:04 EST 20 December 2026 (the saved files' times): Namibian Sun, 200, 259,272 bytes (a subscriber wall follows; the lines used are in the saved bytes, stripped text 6,654 bytes); IDEX Online, 200, 19,279 bytes (stripped text 3,549 bytes). Greps on the stripped text, exact strings: Namibian Sun 'January 2023' 3, '18 and 19 November' 1, 'Prosperita' 1, '50/50' 1, '2007' 1, '30 October' 1, '17 November 2026' 1, '20 November' 1, page stamp '2026-12-16 00:05:00' 1; IDEX 'December 17, 26' 1, 'November 2' 1, 'November 18 and 19' 1, '71 held by Namibians' 1, 'more than 100 jobs' 1, 'October 24' 1, 'October 30' 1, 'categorically denies paying bribes' 1, 'No bribery charge' 1, 'secured preferential supplies of rough diamonds' 1, 'providing financial or other benefits to officials' 1 (re-fetched 21 December, 200, 19,279 bytes). The court applicant in Namibian Sun is 'Brilliant Star Diamonds Namibia'; IDEX calls Brilliant Star 'the Antwerp-based diamond manufacturer'. The page names the company as each report does and does not say which entity owns the other. The affidavit's filing date is 'last week' in a report dated 16 December; the exact day is not given. The court papers, NDTC and De Beers were not reached; the sightholder withdrawal, the De Beers loss and the job count are the company's account in one report. Namibian Sun also reports the deputy commissioner's suspicion of a tip-off before the raid; it is an allegation about an unnamed official and is not printed above. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-10-19",
@@ -168188,7 +168220,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 21 December 2026: the headline, dek and What changed carried the company's denial of bribery, and the page never said what the allegation was. IDEX reports the investigation concerns allegations that Brilliant Star secured preferential supplies of rough from NDTC by providing financial or other benefits to officials. What changed and the section on the denial now state the allegation before the denial. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every figure and date."
+    "Corrected, 21 December 2026: the headline, dek and What changed carried the company's denial of bribery, and the page never said what the allegation was. IDEX reports the investigation concerns allegations that Brilliant Star secured preferential supplies of rough from NDTC by providing financial or other benefits to officials. What changed and the section on the denial now state the allegation before the denial. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every figure and date.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -170451,7 +170484,7 @@
     "title": "What the minister's dates cover",
     "text": "Interfax's headline calls it conservation of the deposits; its body calls it a suspension of mining. The minister's dates are a time frame for that suspension, not a schedule for restarts."
    },
-   "method": "Door, tools/door.py, 06:2x EST 24 December 2026: Interfax, 200, 29,359 bytes (the same count the Bureau saved at 04:30), dated '21 Dec 2026 10:10' with the dateline 'MOSCOW. Dec 21 (Interfax)'. Counts in the saved text, exact strings: 'Zarya' 1, 'Verkhne-Munskoye' 1, 'Vodorazdelnye Galechniki' 1, 'autumn 2027 or early 2028' 1, 'at most until early 2028' 1, 'around 3%' 1, 'three months in 2026' 1, '2027-2028' 1. 'Five' is Carat Capital's count of the deposits the minister names. The interview's own date is not stated. Alrosa's own statement was not opened. The 6 August wording is copied from that page's built HTML (grep -o, 1 hit). Quotes on the page: 1, the second key-figure cell's 'autumn 2027 or early 2028' (5 words, the minister's, via Interfax).",
+   "method": "Door, tools/door.py, about 06:08 EST 24 December 2026 (the saved file's time): Interfax, 200, 29,359 bytes (the same count the Bureau saved at 04:30), dated '21 Dec 2026 10:10' with the dateline 'MOSCOW. Dec 21 (Interfax)'. Counts in the saved text, exact strings: 'Zarya' 1, 'Verkhne-Munskoye' 1, 'Vodorazdelnye Galechniki' 1, 'autumn 2027 or early 2028' 1, 'at most until early 2028' 1, 'around 3%' 1, 'three months in 2026' 1, '2027-2028' 1. 'Five' is Carat Capital's count of the deposits the minister names. The interview's own date is not stated. Alrosa's own statement was not opened. The 6 August wording is copied from that page's built HTML (grep -o, 1 hit). Quotes on the page: 1, the second key-figure cell's 'autumn 2027 or early 2028' (5 words, the minister's, via Interfax).",
    "prior": [
     {
      "date": "2026-08-06",
@@ -170467,7 +170500,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 25 December 2026: the dek and What changed said the minister 'told Interfax on 21 December'. Interfax dates its report 21 December and does not date the interview, so both now say he told Interfax 'in an interview published on 21 December'. The Method said the page carries no quote; the second key figure quotes the minister's 'autumn 2027 or early 2028', five words, and the Method now counts it. 3 places corrected: the dek, What changed, the Method. Raised by Carat Capital's Standards desk on 24 December 2026. What was right as published: every figure and the time frame."
+    "Corrected, 25 December 2026: the dek and What changed said the minister 'told Interfax on 21 December'. Interfax dates its report 21 December and does not date the interview, so both now say he told Interfax 'in an interview published on 21 December'. The Method said the page carries no quote; the second key figure quotes the minister's 'autumn 2027 or early 2028', five words, and the Method now counts it. 3 places corrected: the dek, What changed, the Method. Raised by Carat Capital's Standards desk on 24 December 2026. What was right as published: every figure and the time frame.",
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -170817,7 +170851,7 @@
     "title": "What the list is",
     "text": "The LBMA keeps the London Good Delivery List of refiners whose gold and silver bars met its standard for the London bullion market when first tested, its release says."
    },
-   "method": "Door, tools/door.py, 06:2x EST 24 December 2026: LBMA release, 200, 274,530 bytes (the count the Bureau saved at 04:30), dated 'December 22, 2026'. Counts in the saved text, exact strings: 'with effect from Tuesday, 22 December 2026' 1, 'Zhongjin Gold Co., Ltd.' 1, 'China National Gold Group Corporation' 1, '28 March 2006' 1, 'copper anode slime' 1, '69 gold and 87 silver' 1, 'June 2015' 1. No capacity, tonnage or bar count appears in the release. Quotes on the page: none.",
+   "method": "Door, tools/door.py, about 06:08 EST 24 December 2026 (the saved file's time): LBMA release, 200, 274,530 bytes (the count the Bureau saved at 04:30), dated 'December 22, 2026'. Counts in the saved text, exact strings: 'with effect from Tuesday, 22 December 2026' 1, 'Zhongjin Gold Co., Ltd.' 1, 'China National Gold Group Corporation' 1, '28 March 2006' 1, 'copper anode slime' 1, '69 gold and 87 silver' 1, 'June 2015' 1. No capacity, tonnage or bar count appears in the release. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-11-15",
@@ -170837,7 +170871,9 @@
      "published": "2026-12-22"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+   ]
   },
   "next": {
    "slug": "lbma-adds-fujian-jinyudeshang-refinery-to-gold-good-delivery-list",
@@ -170995,7 +171031,7 @@
     "title": "Two rates for the same weeks",
     "text": "The notice gives total sales growth and comparable store sales growth for the same 21 weeks. It gives no store count and does not define comparable stores, so the gap cannot be split between new and existing stores."
    },
-   "method": "Doors, tools/door.py: ASX PDF of 24 November, 200, 129,159 bytes (06:2x EST 24 December); ASX file of 3 December, 200, 143,417 bytes (the Bureau's 04:30 fetch). Text by tools/pdf-text.swift. Counts, exact strings: 'first 21 weeks of FY27' 1, '15.5%' 1, '3.4%' 1, 'constant currency' 1, 'store opening momentum continuing' 1; '1 March 2027' 1, '7 April 2027' 1, 'from 2016 to 2025' 1, 'fast-paced global new store rollout' 1. The 24 November notice's only figures besides the dates and contact numbers are 21, 15.5% and 3.4%. Lovisa sells earrings, necklaces, rings and bracelets on lovisa.com (200, 1,228,172 bytes, its meta description). The update is 30 days old on this page's date. Quotes on the page: none.",
+   "method": "Doors, tools/door.py: ASX PDF of 24 November, 200, 129,159 bytes (about 06:08 EST 24 December, the saved file's time); ASX file of 3 December, 200, 143,417 bytes (the Bureau's 04:30 fetch). Text by tools/pdf-text.swift. Counts, exact strings: 'first 21 weeks of FY27' 1, '15.5%' 1, '3.4%' 1, 'constant currency' 1, 'store opening momentum continuing' 1; '1 March 2027' 1, '7 April 2027' 1, 'from 2016 to 2025' 1, 'fast-paced global new store rollout' 1. The 24 November notice's only figures besides the dates and contact numbers are 21, 15.5% and 3.4%. Lovisa sells earrings, necklaces, rings and bracelets on lovisa.com (200, 1,228,172 bytes, its meta description). The update is 30 days old on this page's date. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-22",
@@ -171015,7 +171051,9 @@
      "published": "2026-12-03"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+   ]
   },
   "next": {
    "slug": "signets-operating-and-finance-chief-joan-hilson-to-leave-in-march",
@@ -172004,28 +172042,28 @@
     {
      "n": "$10.85bn",
      "dir": "down",
-     "label": "Gross polished exports, January to November 2026",
+     "label": "Gross natural polished exports, January to November 2026",
      "q": "against $11.73bn a year earlier, provisional",
      "src": 0
     },
     {
      "n": "−10.36%",
      "dir": "down",
-     "label": "Gross polished exports, January to March 2026, year on year",
+     "label": "Gross natural polished exports, January to March 2026, year on year",
      "q": "$3,169.36m against $3,535.71m, provisional",
      "src": 1
     },
     {
      "n": "−6.24%",
      "dir": "down",
-     "label": "Gross polished exports, April to November 2026, year on year",
+     "label": "Gross natural polished exports, April to November 2026, year on year",
      "q": "$7,684.52m, GJEPC's November report",
      "src": 0
     },
     {
      "n": "−2.95%",
      "dir": "down",
-     "label": "Gross polished carats, January to November 2026, year on year",
+     "label": "Gross natural polished carats, January to November 2026, year on year",
      "q": "147.15 lakh carats against 151.62 lakh",
      "src": 0
     }
@@ -172033,12 +172071,12 @@
   },
   "changed": {
    "lead": "Gross exports fell.",
-   "text": "India's gross cut and polished diamond exports were $10.85bn from January to November 2026, against $11.73bn a year earlier. Both are sums of GJEPC's provisional reports for 2025 and 2026."
+   "text": "India's gross exports of natural cut and polished diamonds were $10.85bn from January to November 2026, against $11.73bn a year earlier. Both are sums of GJEPC's provisional reports, which count polished lab-grown separately."
   },
   "means": [
    {
     "who": "If you sell polished from India:",
-    "text": "the eleven-month fall in gross exports is deeper than April to November's because January to March fell 10.36%."
+    "text": "the eleven-month fall is deeper than April to November's because January to March fell 10.36%."
    },
    {
     "who": "If you price polished:",
@@ -172051,7 +172089,7 @@
   ],
   "visual": {
    "type": "table",
-   "cap": "Gross polished exports by period",
+   "cap": "Gross natural polished exports by period",
    "asof": "GJEPC provisional reports; January to March by subtraction",
    "cols": [
     "Period",
@@ -172105,7 +172143,11 @@
      },
      {
       "lead": "Gross, April to November.",
-      "text": "GJEPC's November report puts the fiscal year so far at $7,684.52m, down 6.24%. GJEPC's chairman told Financial Express the fall had narrowed from around 20% at the beginning of FY27."
+      "text": "GJEPC's November report puts the fiscal year so far at $7,684.52m, down 6.24%. GJEPC's chairman said the fall in natural exports had narrowed from around 20% at the beginning of FY27, Financial Express reports."
+     },
+     {
+      "lead": "Lab-grown counted apart.",
+      "text": "GJEPC reports polished lab-grown on its own line: $950.89m from April to November, up 26.07% from $754.26m."
      }
     ]
    },
@@ -172173,7 +172215,9 @@
      "published": "2026-12-25T20:33:54+05:30"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 28 December 2026: the headline and key-figure labels said 'polished exports' and did not say natural. GJEPC reports polished lab-grown on a separate line, $950.89m from April to November, up 26.07%; the $10.85bn is the cut and polished line, which GJEPC's chairman calls natural. The page also said the chairman told Financial Express; Financial Express reports what he said. 9 places corrected: the headline, What changed, four key-figure labels, the table title, the chairman's sentence, and a new paragraph on lab-grown; one sentence of What it means is shortened to fit the page's word limit. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "india-cut-diamond-exports-fall-20-05-percent-to-735-36m-in-november",
@@ -172218,7 +172262,7 @@
   },
   "changed": {
    "lead": "A start date is set.",
-   "text": "SEBI's circular of 16 December takes effect on 7 January 2027 for vaults holding bullion under bullion ETFs and derivatives. It follows vault-manager rule amendments published in October."
+   "text": "SEBI's circular of 16 December takes effect on 7 January 2027 and covers electronic gold receipts as well as vaulting for bullion ETFs and derivatives. It follows vault-manager rule amendments published in October."
   },
   "means": [
    {
@@ -172325,7 +172369,7 @@
      },
      {
       "lead": "Separate racks.",
-      "text": "Bullion for SEBI instruments sits in separate racks, split by instrument and by each client. Records are kept for at least five financial years."
+      "text": "Bullion for SEBI instruments sits in racks apart from the vault manager's other business, and is kept separate by instrument and by client. Records are kept for at least five financial years."
      }
     ]
    }
@@ -172361,11 +172405,412 @@
      "published": "2026-12-16"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 28 December 2026: What changed limited the start date to vaults for bullion ETFs and derivatives; paragraph 3 of the circular brings the whole circular into effect on 7 January 2027, including its chapter on electronic gold receipts. The dek credited the circular with bringing vaulting under the rules, which the 9 October amendments did; it now says the circular sets how vaulting works under them. The page said all bullion sits in separate racks by instrument and by client; the circular requires racks apart from the vault manager's other business and clear separation by instrument and by client. 3 places corrected: What changed, the dek, the racks paragraph. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and date."
+   ]
   },
   "next": {
    "slug": "lbma-adds-henan-zhongyuans-silver-refinery-to-good-delivery-list",
    "why": "The Good Delivery standard the circular names for electronic gold receipts."
+  }
+ },
+ "china-group-s-undercover-check-collects-74-forged-gem-certificates": {
+  "v": 3,
+  "kicker": "Certificates, China",
+  "figures": {
+   "asof": "中国质量万里行促进会's account, carried by China National Radio, 27 December 2026",
+   "cells": [
+    {
+     "n": "0.6 yuan",
+     "dir": "down",
+     "label": "Agreed price per forged certificate, in a bulk order",
+     "q": "bargained down from 5 yuan, then 3 yuan",
+     "src": 0
+    },
+    {
+     "n": "74",
+     "dir": "flat",
+     "label": "Fake certificates the team collected",
+     "q": "from a designated vehicle",
+     "src": 0
+    },
+    {
+     "n": "334",
+     "dir": "flat",
+     "label": "Platform listings screened",
+     "q": "on six platforms; evidence fixed on 15 shops",
+     "src": 0
+    },
+    {
+     "n": "626",
+     "dir": "flat",
+     "label": "Market points checked offline",
+     "q": "in 36 markets; problems confirmed at 20 shops",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Certificates made from photos.",
+   "text": "A Chinese quality association's undercover team says a seller agreed to make jewellery and jade certificates from photos, at 0.6 yuan each for 100. Its members collected 74 fakes from a designated car."
+  },
+  "means": [
+   {
+    "who": "If you sell jade or coloured stones into China:",
+    "text": "some fakes carry their own scan-to-check pages, the association says."
+   },
+   {
+    "who": "If you list on Chinese platforms:",
+    "text": "the team screened six platforms for offers of certificates from a photo."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "which labs, shops or platforms, when the check ran, or whether regulators acted."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What the undercover check counted",
+   "asof": "The association's account, 27 December 2026",
+   "cols": [
+    "Measure",
+    "Count"
+   ],
+   "rows": [
+    [
+     "Length of the check",
+     "More than 60 days"
+    ],
+    [
+     "Specialist markets, offline",
+     "36"
+    ],
+    [
+     "Market points, offline",
+     "626"
+    ],
+    [
+     "Shops with problems confirmed, offline",
+     "20"
+    ],
+    [
+     "E-commerce platforms",
+     "6"
+    ],
+    [
+     "Shops monitored, online",
+     "200"
+    ],
+    [
+     "Listings screened, online",
+     "334"
+    ],
+    [
+     "Shops with evidence fixed, online",
+     "15"
+    ],
+    [
+     "Fake certificates collected",
+     "74"
+    ]
+   ],
+   "hi": 8,
+   "note": "<b>Source, 中国质量万里行促进会 via China National Radio</b> As carried by 大众网 on 27 December 2026. The association's own counts, not audited.",
+   "plate": "CC/2026/448"
+  },
+  "sections": [
+   {
+    "h": "From 5 yuan to 0.6",
+    "p": [
+     {
+      "lead": "Bargained down.",
+      "text": "After several rounds of bargaining the unit price fell from 5 yuan to 3 yuan, the team says. The final terms were 0.6 yuan a certificate for a large batch, with the same or different serial numbers."
+     },
+     {
+      "lead": "Photos, not stones.",
+      "text": "The seller said no physical item was needed and product photos were enough. A test report could be bought separately for 500 yuan, with no sample sent and no test run."
+     },
+     {
+      "lead": "Collected from a car.",
+      "text": "The seller would not meet in person. Team members went to a place they were told of and collected 74 fake certificates from a designated vehicle."
+     }
+    ]
+   },
+   {
+    "h": "Markets and platforms checked",
+    "p": [
+     {
+      "lead": "Several provinces covered.",
+      "text": "Cui Yan, a member of the expert team, says in China National Radio's report of 27 December that the check ran more than 60 days. It covered traditional-crafts markets in several provinces, including jewellery and jade, precious-metal ornaments and redwood."
+     },
+     {
+      "lead": "Shops checked offline.",
+      "text": "Offline the team checked 36 specialist markets and 626 market points, and confirmed problems at 20 shops."
+     },
+     {
+      "lead": "Listings screened online.",
+      "text": "Online it monitored 200 shops across six e-commerce platforms and screened 334 listings, fixing evidence against 15 shops."
+     }
+    ]
+   },
+   {
+    "h": "Scan codes on fake papers",
+    "p": [
+     {
+      "lead": "Self-built lookups.",
+      "text": "Some fake certificates carry self-built information that can be checked by scanning, Cui says, which makes them more convincing. Brokers offer guaranteed passes and certificates to order, and some shut accounts reopen under new names."
+     },
+     {
+      "lead": "An old practice.",
+      "text": "The trade is not new. Yangtse Evening Post's site reported in August 2025 that Hetian jade certificates for Afghan jade cost 2 yuan each, with scan codes."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date set",
+    "what": "Whether the association names the 20 offline or 15 online shops, or passes them to regulators. The account says neither."
+   }
+  ],
+  "depth": {
+   "reverse": "A regulator's finding, or the association naming the shops and labs, would test these counts. A named platform's account of its own listings could narrow them.",
+   "built": {
+    "title": "How the check was run",
+    "text": "The association says it combined undercover market visits, online platform screening, a sift of complaints and public opinion, and expert review. Online, its team searched for offers of certificates from a photo, on the same day, with no sample and a guaranteed pass."
+   },
+   "method": "Doors, tools/door.py, about 06:05 EST 28 December 2026 (the saved files' times): 大众网, 200, 32,844 bytes, dateline '央广网北京12月27日消息' (Beijing is the radio's dateline, not a venue); 扬子晚报网, 200, 41,779 bytes, dated 2025-08-18. China National Radio's own page was not opened. Counts in the saved 大众网 bytes: '6毛钱' 14, '0.6元' 2, '74张' 2, '500元' 3, '5元降至3元' 2, '60余天' 2, '626个' 2, '36个' 2, '20家' 2, '200家' 2, '334条' 2, '15家' 2, '六大电商平台' 2, '可扫码查询的自建信息' 2 (the page repeats its body in a share block). In the 扬子晚报网 bytes: '每张2元' 1, '阿富汗玉' 3. The association's name, 中国质量万里行促进会, is rendered here as a Chinese quality association; the account does not describe its seat or members. The 100 is the batch size in the offer; the account does not say the 74 collected were from that order. English-language search: the Bureau's three queries on 28 December found no report of the check; that is the whole claim. Quotes on the page: none. Method strings: 17, each one Chinese phrase.",
+   "prior": [
+    {
+     "date": "2026-07-16",
+     "slug": "vietnam-certificate-scandal",
+     "claim": "28,000 diamonds, one lab: Vietnam's certificate scandal"
+    }
+   ],
+   "sources": [
+    {
+     "title": "大众网 (dzwww.com), '珠宝玉石“鉴定书”6毛钱就能买到' (jewellery and jade certificates for 0.6 yuan), carrying 央广网 (China National Radio), Beijing, 27 December 2026",
+     "url": "https://www.dzwww.com/news/sddc/202612/t20261228_18425890.htm",
+     "published": "2026-12-27"
+    },
+    {
+     "title": "扬子晚报网 (yzwb.net), '玉石市场乱象调查：和田玉假鉴定证书2元一张还能扫码验真' (fake Hetian jade certificates at 2 yuan each, scan-verifiable), 18 August 2025",
+     "url": "https://www.yzwb.net/news/txs/202508/t20250818_251511.html",
+     "published": "2025-08-18"
+    }
+   ]
+  },
+  "next": {
+   "slug": "vietnam-certificate-scandal",
+   "why": "A lab-certificate fraud in Vietnam, counted in diamonds."
+  }
+ },
+ "sothebys-a-la-vieille-russie-sale-totals-23m-91-percent-of-lots-sold": {
+  "v": 3,
+  "kicker": "Auctions, New York",
+  "figures": {
+   "asof": "Sotheby's release, New York, 16 December 2026",
+   "cells": [
+    {
+     "n": "$23m",
+     "dir": "up",
+     "label": "Sale total, premiums included",
+     "q": "against a $14-20.5m estimate, premiums excluded",
+     "src": 0
+    },
+    {
+     "n": "91%",
+     "dir": "flat",
+     "label": "Lots sold",
+     "q": "Sotheby's sell-through rate",
+     "src": 0
+    },
+    {
+     "n": "$1.5m",
+     "dir": "down",
+     "label": "Fabergé gypsy figure Varya Panina",
+     "q": "estimate $1.8-2.5m",
+     "src": 0
+    },
+    {
+     "n": "Nearly $5m",
+     "dir": "flat",
+     "label": "Nine automata, together",
+     "q": "Sotheby's figure",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "The sale passed its estimate.",
+   "text": "Sotheby's sale of treasures from the A La Vieille Russie gallery made $23m in New York on 16 December, against a $14-20.5m estimate. The total includes buyer's premiums; the estimate does not."
+  },
+  "means": [
+   {
+    "who": "If you consign Fabergé:",
+    "text": "all 12 hardstone animals sold above high estimates, while the jewelled gypsy figure missed its low, premiums included."
+   },
+   {
+    "who": "If you deal in automata:",
+    "text": "nine made nearly $5m, led by a singing-bird box at three times its low estimate."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "who bought, the hammer total, or how many lots were offered."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "Seven of the 14 lots the release prices",
+   "asof": "Sotheby's release, 16 December 2026",
+   "cols": [
+    "Lot",
+    "Estimate",
+    "Price achieved",
+    "Against estimate"
+   ],
+   "rows": [
+    [
+     "Aivazovsky, The Bay of Yalta (painting)",
+     "$600,000-800,000",
+     "$2m",
+     "Above"
+    ],
+    [
+     "Humbert & Golay singing-bird box",
+     "$500,000-700,000",
+     "$1.6m",
+     "Above"
+    ],
+    [
+     "Fabergé gypsy figure, Varya Panina",
+     "$1.8-2.5m",
+     "$1.5m",
+     "Below the low"
+    ],
+    [
+     "Fabergé sedan chair, Henrik Wigström",
+     "$1.2-1.8m",
+     "$1.3m",
+     "Within"
+    ],
+    [
+     "Fabergé dandelion study",
+     "$250,000-450,000",
+     "$704,000",
+     "Above"
+    ],
+    [
+     "Fabergé agate pig",
+     "high estimate $35,000",
+     "$153,600",
+     "Above"
+    ],
+    [
+     "Fabergé agate owl",
+     "$25,000-35,000",
+     "$128,000",
+     "Above"
+    ]
+   ],
+   "hi": 2,
+   "note": "<b>Source, Sotheby's release of 16 December 2026</b> Estimates exclude buyer's and overhead premium; prices achieved include both, net of fees paid to an irrevocable bidder. The release gives only the pig's high estimate.",
+   "plate": "CC/2026/449"
+  },
+  "sections": [
+   {
+    "h": "Fabergé lots on both sides",
+    "p": [
+     {
+      "lead": "One figure short.",
+      "text": "Fabergé's jewelled hardstone gypsy woman, known as Varya Panina, sold for $1.5m against a $1.8-2.5m estimate, the release says."
+     },
+     {
+      "lead": "Below the low estimate.",
+      "text": "That is 16.7% under the low estimate, by Carat Capital's division, though the price includes premiums the estimate leaves out."
+     },
+     {
+      "lead": "A chair within range.",
+      "text": "A Fabergé sedan chair by workmaster Henrik Wigström sold for $1.3m, inside its $1.2-1.8m estimate."
+     },
+     {
+      "lead": "A dandelion above.",
+      "text": "A Fabergé study of a dandelion in two-colour gold, nephrite and rock crystal made $704,000 against $250,000-450,000."
+     }
+    ]
+   },
+   {
+    "h": "Hardstone animals above high estimates",
+    "p": [
+     {
+      "lead": "Animals above high estimates.",
+      "text": "All 12 Fabergé hardstone animals sold above their high estimates, Sotheby's says. A jewelled agate pig made $153,600, more than four times its $35,000 high estimate."
+     },
+     {
+      "lead": "An owl above estimate.",
+      "text": "A jewelled, gold-mounted agate owl brought $128,000 against a $25,000-35,000 estimate."
+     }
+    ]
+   },
+   {
+    "h": "Automata made nearly $5m",
+    "p": [
+     {
+      "lead": "Nine automata together.",
+      "text": "Nine automata made nearly $5m, Sotheby's says, and 91% of all lots sold."
+     },
+     {
+      "lead": "Singing birds lead.",
+      "text": "A Humbert & Golay gold, enamel and diamond box with two singing birds sold for $1.6m against $500,000-700,000."
+     },
+     {
+      "lead": "A painting topped it.",
+      "text": "The top lot was a painting, Ivan Aivazovsky's The Bay of Yalta, at $2m against $600,000-800,000."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "No date set",
+    "what": "Lot-level results with hammer prices, which would put the total and the estimate on the same basis."
+   }
+  ],
+  "depth": {
+   "reverse": "Hammer prices without premiums would show whether the sale beat its estimate on one basis. The release gives none, so the $23m against $14-20.5m compares two bases.",
+   "built": {
+    "title": "How the total is counted",
+    "text": "Prices achieved include the hammer price plus buyer's premium and overhead premium, net of fees paid to a purchaser who gave an irrevocable bid. Estimates include neither premium, the release's footnote says."
+   },
+   "method": "Doors, tools/door.py, about 06:04 EST 28 December 2026 (the saved file's time): Sotheby's release PDF, 200, 398,739 bytes, 3 pages, read as text through PyMuPDF; dateline 'NEW YORK, 16 DECEMBER 2026' 1 (the sale's own date, also 16 December, from the same release). Counts in the extracted text: '$23 million' 2, '91%' 3, 'Varya Panina' 1, '$1.8–2.5 million' 1, '$1.3 million' 1, '$704,000' 1, '$153,600' 1, '$128,000' 1, 'Nearly $5 Million' 1, '$1.6 million' 2, '$2 million' 3. Arithmetic: 1.5 / 1.8 = 83.3% of the low estimate, so 16.7% below it; 1.6 / 0.5 = 3.2 times the low estimate. The release prices 14 lots; the table shows 7 of them. It gives no lot count, no buyers and no hammer total. Quotes on the page: none. Method strings: 12, longest 4 words.",
+   "prior": [
+    {
+     "date": "2026-12-25",
+     "slug": "sothebys-projects-9-7bn-of-2026-sales-against-7-1bn-in-2025",
+     "claim": "Sotheby's projects $9.7bn of 2026 sales against $7.1bn in 2025"
+    },
+    {
+     "date": "2026-12-12",
+     "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
+     "claim": "Sotheby's sells 68 Karpidas jewels for $25m, every lot sold"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sotheby's, 'Sotheby's Sale of Treasures from A La Vieille Russie Achieves $23 Million, Surpassing High Estimate', New York, 16 December 2026 (release PDF)",
+     "url": "https://www.sothebys.com/en/docs/pdf/press-release-a-la-vieille-russie-post-sale.pdf",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Sotheby's, release page, 'From Fabergé to Russian Paintings: A La Vieille Russie Sale Achieves $23 Million at Sotheby's New York', 16 December 2026",
+     "url": "https://www.sothebys.com/articles/from-faberge-to-russian-paintings-a-la-vieille-russie-sale-achieves-23-million-at-sothebys-new-york",
+     "published": "2026-12-16"
+    }
+   ]
+  },
+  "next": {
+   "slug": "sothebys-sells-68-karpidas-jewels-for-25m-every-lot-sold",
+   "why": "Sotheby's December jewellery sale, every lot sold."
   }
  }
 }
