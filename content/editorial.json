@@ -11233,11 +11233,11 @@
   "means": [
    {
     "who": "",
-    "text": "The useful comparison is not Movado against Fossil, it is licensed against owned. Movado's licensed brands grew 9.0% and its own name grew 0.7%, and the Fossil quarter this paper read last week showed the same shape from the other side, with the fall concentrated in leathers and jewellery rather than watches."
+    "text": "In Carat Capital's reading, the useful comparison is not Movado against Fossil, it is licensed against owned. Movado's licensed brands grew 9.0% and its owned brands, Movado, Concord, EBEL, Olivia Burton and MVMT, grew 0.7%, and the Fossil quarter this paper read on 26 August showed the same shape from the other side, with the fall concentrated in leathers and jewellery rather than watches."
    },
    {
     "who": "",
-    "text": "Two filings a month apart now say the watch line is holding and the trouble is elsewhere in these companies. The 530 basis points of margin will be the number to watch next quarter, because roughly 150 of them do not look repeatable."
+    "text": "In Carat Capital's reading, two filings thirteen days apart, on 13 and 26 August, said the watch line was holding and the trouble was elsewhere in these companies. On 27 August the 530 basis points of margin were the number to watch in the next quarter: the company attributes about 190 of them to the duty refunds. Movado's third quarter was reported here on 6 December."
    }
   ],
   "visual": {
@@ -11318,11 +11318,11 @@
      },
      {
       "lead": "That refund line is worth separating from the operating result.",
-      "text": "Against net income of $12.3 million, $3.2 million of duty refunds is a little over a quarter of the quarter's profit, and it is a recovery of duties previously paid rather than a trading gain."
+      "text": "Against net income of $12.3 million, $3.2 million of duty refunds is equal to 26%, by Carat Capital's division, though the refund sits in pre-tax gross profit; it is a recovery of duties previously paid rather than a trading gain."
      },
      {
       "lead": "",
-      "text": "This paper covered a watch retailer taking the same tariff regime to court on 28 July. A reader comparing this quarter with the next should expect the refund not to repeat, and should note the company operated 57 retail outlet locations at both period ends, so the store estate did not contribute growth by expansion."
+      "text": "A watch retailer's suit over tariffs and unpaid IEEPA refunds was reported here on 28 July. The company paid about $10.0 million in IEEPA tariffs and says it continues to pursue recoveries of the rest, so further refunds were possible after this quarter. It operated 57 retail outlet locations at both period ends, so the store estate did not contribute growth by expansion."
      }
     ]
    }
@@ -11331,7 +11331,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Everything grew; the company's own brands grew least",
+   "method": "Read by the sentence on 29 December 2026 against Movado's Form 10-Q for the quarter to 31 July 2026 (SEC, tools/door.py with the identifying header, 200, 3,465,995 bytes, 06:23:11 EST, ls -lT) and SEC submissions (200, 171,134 bytes: 10-Q filed 2026-08-26). The filing attributes the 530 basis points to sales mix (about 380), duty refunds (about 190) and currency (about 30), offset by shipping (about 50) and other costs. Arithmetic: 12.3 / 3.0 = 4.10; 19.2 / 4.4 = 4.36; 142.9 / 169.8 = 84.2%; 3.2 / 12.3 = 26%.",
    "prior": [
     {
      "date": "2026-08-26",
@@ -11356,7 +11356,9 @@
      "url": "https://data.sec.gov/submissions/CIK0000072573.json"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 29 December 2026, read by the sentence: this page told readers to expect the duty refund not to repeat; Movado's 10-Q says the company paid about $10.0 million in IEEPA tariffs and continues to pursue recoveries of the rest. It said roughly 150 of the 530 basis points of margin did not look repeatable; the filing attributes about 190 to the duty refunds. It called the $3.2 million a little over a quarter of profit; the refund sits in pre-tax gross profit and net income is after tax, so the 26% now says so. It said the Fossil quarter was read last week and that the two filings were a month apart; they were read on 26 August and filed thirteen days apart. It called the 0.7% the growth of Movado's own name; it is the owned brands category, Movado, Concord, EBEL, Olivia Burton and MVMT. Two readings are labelled as Carat Capital's. 9 places corrected: the owned-brands sentence, the refund paragraph (three sentences), the desk's view (three sentences), the tariff-suit sentence, Method. Raised by the Editor's old-page triage. What was right as published: every sales, profit and margin figure."
+   ]
   },
   "next": {
    "slug": "a-chart-of-the-rough-trade",
@@ -80425,7 +80427,7 @@
      "q": ""
     },
     {
-     "n": "Global Diamond Consortium · Gareth Penny",
+     "n": "Global Diamond Consortium · led by Gareth Penny, Bloomberg says",
      "dir": "",
      "label": "Preferred bidder",
      "q": ""
@@ -80441,19 +80443,19 @@
      "hi": false
     },
     {
-     "l": "Diamonds' Share Of Botswana Exports",
-     "v": 80.0,
-     "d": "~80",
+     "l": "Diamonds' Share Of Foreign-Exchange Earnings",
+     "v": 75.0,
+     "d": "~75",
      "hi": true
     },
     {
-     "l": "Share Of State Revenue",
+     "l": "Diamonds' Share Of Fiscal Revenue",
      "v": 33.0,
      "d": "~33",
      "hi": false
     },
     {
-     "l": "Botswana'S Stake Today",
+     "l": "Botswana'S Stake, 17 July",
      "v": 15.0,
      "d": "15",
      "hi": false
@@ -80467,12 +80469,12 @@
   },
   "changed": {
    "lead": "",
-   "text": "The preferred bidder was named in London; the answer came from Gaborone."
+   "text": "Botswana's parliament heard on 17 July that Anglo American had picked a preferred bidder for De Beers; the minister also set out how Botswana could answer."
   },
   "means": [
    {
-    "who": "Anglo has chosen its buyer, but Botswana gets to choose the deal.",
-    "text": "A pre-emption right held by a seller's most important partner is the closest thing M&A has to a veto, and Gaborone has now said, politely and in parliament, that it knows it."
+    "who": "Carat Capital's reading: Anglo has chosen its buyer, but Botswana gets to choose the deal.",
+    "text": "A pre-emption right held by a seller's most important partner is close to a veto, and on 17 July Gaborone said in parliament that it would use its right as it saw fit."
    }
   ],
   "visual": {
@@ -80489,20 +80491,20 @@
      "85"
     ],
     [
-     "Diamonds' Share Of Botswana Exports",
-     "~80"
+     "Diamonds' Share Of Foreign-Exchange Earnings",
+     "~75"
     ],
     [
-     "Share Of State Revenue",
+     "Diamonds' Share Of Fiscal Revenue",
      "~33"
     ],
     [
-     "Botswana'S Stake Today",
+     "Botswana'S Stake, 17 July",
      "15"
     ]
    ],
    "hi": 1,
-   "note": "A corporate sale on one line; a national budget on the next The arithmetic beneath the De Beers sale. Carat Capital graphics desk. &nbsp;CC/2026/073",
+   "note": "Stakes from Reuters' 17 July report; diamonds' shares of fiscal revenue and foreign-exchange earnings from Reuters' 25 June report, both typical values. Carat Capital graphics desk. &nbsp;CC/2026/073",
    "plate": ""
   },
   "sections": [
@@ -80511,15 +80513,11 @@
     "p": [
      {
       "lead": "",
-      "text": "On Friday, Moeti Mohwasa, Botswana's minister for state president, defence and security, confirmed to lawmakers that Anglo American has selected the Global Diamond Consortium as preferred bidder for its 85% of De Beers — and then spent the rest of his statement reminding the room who actually holds the cards."
+      "text": "On Friday 17 July, Moeti Mohwasa, Botswana's minister for state president, defence and security, told lawmakers that Anglo American had identified the Global Diamond Consortium as preferred bidder for its 85% of De Beers, after a process with three shortlisted bidders."
      },
      {
       "lead": "",
-      "text": "Botswana's 15% stake carries a right of first refusal, and Mohwasa said the state retains \"complete freedom\" in how it plays it: join the consortium as a partner, exercise pre-emption on its own, or exercise it alongside a third party of its choosing."
-     },
-     {
-      "lead": "",
-      "text": "Nothing, in other words, has been decided except the identity of the party Botswana will be negotiating with — or against."
+      "text": "As of 17 July, Botswana's 15% stake carried a right of first refusal, and Mohwasa said the state had \"complete freedom\" in how it used it: join the preferred bidder as a partner, exercise pre-emption on its own, or exercise it with a third party."
      }
     ]
    },
@@ -80528,11 +80526,11 @@
     "p": [
      {
       "lead": "The consortium itself is a reunion.",
-      "text": "It is led by Gareth Penny, De Beers' chief executive from 2006 to 2010 and now chair of asset manager Ninety One, with a Qatari investment fund and Israeli businessman Nir Livnat alongside; its proposal contemplates participation by Angola and Namibia."
+      "text": "Bloomberg reported that the consortium is led by Gareth Penny, De Beers' chief executive from 2006 to 2010 and now chair of asset manager Ninety One. Mohwasa welcomed its proposal to include Angola and Namibia. A rival group led by Israeli businessman Nir Livnat had also been seen as a front-runner, JCK reported."
      },
      {
       "lead": "",
-      "text": "The field has narrowed from six bidders in 2025 to two, and Anglo — which put De Beers up for sale in May 2024 — is aiming to close by the fourth quarter, subject to conditions that prominently include Botswana's approval."
+      "text": "Sources had told Reuters that two consortia remained in the running, down from six in 2025. Anglo put De Beers up for sale in May 2024, and Mohwasa said the sale was likely to close by the fourth quarter of 2026, subject to conditions including the Botswana government's approval."
      }
     ]
    },
@@ -80540,12 +80538,8 @@
     "h": "A nation, not a company",
     "p": [
      {
-      "lead": "The stakes in Gaborone are not corporate but national.",
-      "text": "Diamonds account for roughly 80% of Botswana's exports and about a third of state revenue, and President Duma Boko's government has said openly that it wants a larger — even controlling — position in the company that sells them."
-     },
-     {
-      "lead": "",
-      "text": "Every path to closing runs through the same capital city that just declined to commit itself."
+      "lead": "The stakes are national.",
+      "text": "Diamonds typically account for about a third of Botswana's fiscal revenues and roughly three-quarters of its foreign-exchange earnings, Reuters reported on 25 June. President Duma Boko has always said he wanted to increase Botswana's stake in De Beers, James Campbell of Botswana Minerals told Miningmx."
      }
     ]
    }
@@ -80554,7 +80548,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "A corporate sale on one line; a national budget on the next",
+   "method": "Read by the sentence on 29 December 2026 against Reuters' 17 July report as carried by Mining.com (tools/door.py 200, 127,209 bytes, 06:20:38 EST, ls -lT), Miningmx (200, 121,090 bytes), JCK (200, 112,929 bytes) and Reuters' 25 June report as carried by Kitco (200, 181,106 bytes). Mining Weekly returned 403, 5,568 bytes; Rapaport 403, 103 bytes; US News 000, not measured. The ledger is newsroom/sources/2026-12-29/desk/ledger-gaborone-answers-penny.txt.",
    "prior": [
     {
      "date": "2026-07-18",
@@ -80587,9 +80581,31 @@
     {
      "title": "US News — Botswana Says Anglo Picks De Beers Buyer",
      "url": "https://money.usnews.com/investing/news/articles/2026-07-17/botswana-says-anglo-picks-de-beers-buyer-weighs-options-for-optimal-structure"
+    },
+    {
+     "title": "Reuters, 'Botswana says Anglo picks De Beers buyer, weighs options for optimal structure', 17 July 2026, as carried by Mining.com",
+     "url": "https://www.mining.com/web/botswana-says-anglo-picks-de-beers-buyer-weighs-options-for-optimal-structure/",
+     "published": "2026-07-17"
+    },
+    {
+     "title": "Miningmx, 'Botswana weighs options as Anglo picks De Beers bidder', 17 July 2026",
+     "url": "https://miningmx.com/news/diamonds/2026-07-17-botswana-weighs-options-as-anglo-picks-de-beers-bidder/",
+     "published": "2026-07-17"
+    },
+    {
+     "title": "JCK, 'Reports: Gareth Penny's Consortium Is Top De Beers Bidder', 17 July 2026",
+     "url": "https://www.jckonline.com/editorial-article/gareth-penny-de-beers-bidder/",
+     "published": "2026-07-17"
+    },
+    {
+     "title": "Reuters, 'Botswana's Debswana plans 20% diamond output hike in 2026', 25 June 2026, as carried by Kitco",
+     "url": "https://www.kitco.com/news/off-the-wire/2026-06-25/botswanas-debswana-plans-20-diamond-output-hike-2026",
+     "published": "2026-06-25"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 29 December 2026, read by the sentence: this page put Israeli businessman Nir Livnat in Gareth Penny's consortium; JCK reported that Livnat led a rival group. It said Anglo was aiming to close by the fourth quarter; that was the estimate of Botswana's minister, Moeti Mohwasa. It said the preferred bidder was named in London; Mohwasa named it to Botswana's parliament. It said diamonds are roughly 80% of Botswana's exports and that the government wants a controlling position, with no source; Reuters puts diamonds at about a third of fiscal revenue and roughly three-quarters of foreign-exchange earnings, and a mining executive told Miningmx that President Boko wants a larger stake. The fall from six bidders to two is now attributed to Reuters' sources, beside the minister's three shortlisted bidders. Two unsourced sentences and a pull quote are cut, status lines are dated 17 July, and the desk's view is labelled as Carat Capital's reading. 14 places corrected: the dek, What changed, five body paragraphs, the desk's view, the preferred-bidder cell, the chart and Table I (two rows each), the spec's partners and close rows, Method and Sources. Raised by the Editor's old-page triage. What was right as published: the 15% and 85% stakes, the minister's three options, Penny's De Beers years and the May 2024 sale date."
+   ]
   },
   "next": {
    "slug": "penny-gets-the-nod",
@@ -80614,15 +80630,15 @@
      },
      {
       "l": "Preferred bidder",
-      "v": "Global Diamond Consortium · Gareth Penny"
+      "v": "Global Diamond Consortium · led by Gareth Penny, Bloomberg says"
      },
      {
-      "l": "Alongside",
-      "v": "Qatari fund · Nir Livnat · Angola, Namibia eyed"
+      "l": "Its proposal",
+      "v": "Angola and Namibia included, which the minister welcomed"
      },
      {
       "l": "Close eyed",
-      "v": "<b>Q4 2026</b> · Botswana approval required"
+      "v": "<b>Q4 2026</b>, the minister's estimate · Botswana approval required"
      }
     ]
    },
@@ -80637,23 +80653,23 @@
        "d": "85"
       },
       {
-       "l": "DIAMONDS' SHARE OF BOTSWANA EXPORTS",
-       "v": 80,
-       "d": "~80",
+       "l": "DIAMONDS' SHARE OF FOREIGN-EXCHANGE EARNINGS",
+       "v": 75,
+       "d": "~75",
        "hi": true
       },
       {
-       "l": "SHARE OF STATE REVENUE",
+       "l": "DIAMONDS' SHARE OF FISCAL REVENUE",
        "v": 33,
        "d": "~33"
       },
       {
-       "l": "BOTSWANA'S STAKE TODAY",
+       "l": "BOTSWANA'S STAKE, 17 JULY",
        "v": 15,
        "d": "15"
       }
      ],
-     "note": "A corporate sale on one line; a national budget on the next",
+     "note": "Diamonds' shares are typical values, Reuters, 25 June 2026",
      "cap": "The arithmetic beneath the De Beers sale. Carat Capital graphics desk. &nbsp;CC/2026/073"
     }
    ],
@@ -80667,12 +80683,6 @@
     },
     {
      "p": 1
-    },
-    {
-     "pull": {
-      "q": "Nothing, in other words, has been decided except the identity of the party Botswana will be negotiating with — or against.",
-      "attr": "The Policy Desk"
-     }
     },
     {
      "sub": "A reunion at the table.",
@@ -169102,7 +169112,7 @@
     "title": "How the money moves",
     "text": "PC Jeweller raised money from institutions in a qualified institutions placement. It passes the money to Luxury by subscribing to Luxury's zero-coupon optionally convertible debentures, a loan-like instrument that may later convert into shares. Luxury is wholly owned, so the company's holding does not change."
    },
-   "method": "Doors, tools/door.py, 06:0x EST 22 December 2026: NSE archive, 18 December filing, 200, 1,084,467 bytes; 19 December filing, 200, 755,115 bytes; text by tools/pdf-text.swift (7,940 and 2,429 characters). Greps on the extracted text, exact strings: '400 crore' 1 and 2, '750 crore' 3 and 2, '350 crore' 1, '40,00,000' 1, 'FY 2025-26: Nil' 1, 'FY 2024-25: Nil' 1, '26.25 lakh' 1, 'Up to FY 2027-28' 1, '1,000 crore' 1, 'Tenure: 10 years' 1. Absences: 'target' 2 in the 18 December text, both the form label 'target entity', and 0 in the 19 December text; 'launch' 1 in each, neither with a date; the 'store' lines (21, 89-91 of the 18 December text) give no count. The ₹520.30 crore is from Carat Capital's 13 December page, which read the allotment letters; neither new filing gives a tranche size. Quotes on the page: none.",
+   "method": "Doors, tools/door.py, 06:01:44 and 06:01:45 EST 22 December 2026 (ls -lT): NSE archive, 18 December filing, 200, 1,084,467 bytes; 19 December filing, 200, 755,115 bytes; text by tools/pdf-text.swift (7,940 and 2,429 characters). Greps on the extracted text, exact strings: '400 crore' 1 and 2, '750 crore' 3 and 2, '350 crore' 1, '40,00,000' 1, 'FY 2025-26: Nil' 1, 'FY 2024-25: Nil' 1, '26.25 lakh' 1, 'Up to FY 2027-28' 1, '1,000 crore' 1, 'Tenure: 10 years' 1. Absences: 'target' 2 in the 18 December text, both the form label 'target entity', and 0 in the 19 December text; 'launch' 1 in each, neither with a date; the 'store' lines (21, 89-91 of the 18 December text) give no count. The ₹520.30 crore is from Carat Capital's 13 December page, which read the allotment letters; neither new filing gives a tranche size. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-13",
@@ -169269,7 +169279,7 @@
     "title": "What the 8-K covers",
     "text": "Item 5.02 of an 8-K reports an officer's departure; item 7.01 furnishes a release, here the departure and the guidance reaffirmation. The release is furnished, not filed, under the Exchange Act, the 8-K says."
    },
-   "method": "Doors, tools/door.py with the identifying header, 06:0x EST 22 December 2026: 8-K, 200, 29,570 bytes; Exhibit 99.1, 200, 35,002 bytes (the SEC refused the first fetch without the header, 403, 4,819 bytes). Greps on the stripped text, exact strings: 8-K 'March 14, 2027' 1, 'December 14, 2026' 2, 'successor' 1, 'reconfirming' 1, 'not due to any disagreement' 1, 'interim' 0; release 'reaffirmed' 1, 'well within' 1, 'approximately half' 1, 'recruitment' 1, 'interim' 0. The release says 'effective March of 2027'; the 8-K gives the day. The guidance figures are copied from Carat Capital's 5 December page: 'Signet now expects full-year sales of $6.7bn to $6.8bn' and 'fourth-quarter guide runs from a 3.0% same-store fall to a 2.0% rise'. The release says 'Ms. Hilson will remain in her role until her departure' and that 'existing finance and operating leaders will continue to manage their respective areas'. Quotes on the page: none.",
+   "method": "Doors, tools/door.py with the identifying header, 06:01:52 and 06:02:04 EST 22 December 2026 (ls -lT): 8-K, 200, 29,570 bytes; Exhibit 99.1, 200, 35,002 bytes (the SEC refused the first fetch without the header, 403, 4,819 bytes). Greps on the stripped text, exact strings: 8-K 'March 14, 2027' 1, 'December 14, 2026' 2, 'successor' 1, 'reconfirming' 1, 'not due to any disagreement' 1, 'interim' 0; release 'reaffirmed' 1, 'well within' 1, 'approximately half' 1, 'recruitment' 1, 'interim' 0. The release says 'effective March of 2027'; the 8-K gives the day. The guidance figures are copied from Carat Capital's 5 December page: 'Signet now expects full-year sales of $6.7bn to $6.8bn' and 'fourth-quarter guide runs from a 3.0% same-store fall to a 2.0% rise'. The release says 'Ms. Hilson will remain in her role until her departure' and that 'existing finance and operating leaders will continue to manage their respective areas'. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-05",
@@ -169307,7 +169317,7 @@
   "v": 3,
   "kicker": "Milan auction",
   "figures": {
-   "asof": "Finarte sale page, 'Orologi', Milan, 14 December 2026, lot data read 06:0x EST 22 December",
+   "asof": "Finarte sale page, 'Orologi', Milan, 14 December 2026, lot data read 06:01:46 EST 22 December",
    "cells": [
     {
      "n": "€272,400",
@@ -169450,7 +169460,7 @@
     "title": "How the total was counted",
     "text": "Finarte's sale page embeds a record for each lot with its status and its price. Carat Capital added the prices of the 170 lots marked sold. The page says those prices include Finarte's fees; each record also carries a fee field."
    },
-   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Finarte sale page, 200, 639,776 bytes. Lot data parsed from the page's embedded JSON: 185 records, lot numbers 1 to 185 all distinct; 170 VENDUTO, 15 INVENDUTO; sum of prezzo_aggiudicazione over VENDUTO 1,931,945.9996. The session line reads 'TORNATA UNICA (lotti 1-185)', Monday 14 December 2026, 16:00, Milan. Fees: 'comprensivi dei diritti d'asta di Finarte' 1 in the stripped text; the records' fee fields sum to €394,846, so hammer prices total €1,537,100, Carat Capital's arithmetic. The page contradicts itself: every one of the 170 sold records carries 'diritti_asta_inclusi_label' 'diritti d'asta esclusi' (fees excluded), against the footer's 'comprensivi'. The footer is the one the numbers support: price less the fee field is a whole multiple of €100 on 170 of 170 sold lots (lot 185: 272,399.9996 less 52,399.9996 is 220,000), while the price itself is on 20 of 170 (Python over the saved 639,776 bytes, 23 December). 'totale' 0 in the stripped page text. Estimates are not compared: 169 records read 'Offerta libera'. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:01:46 EST 22 December 2026 (ls -lT): Finarte sale page, 200, 639,776 bytes. Lot data parsed from the page's embedded JSON: 185 records, lot numbers 1 to 185 all distinct; 170 VENDUTO, 15 INVENDUTO; sum of prezzo_aggiudicazione over VENDUTO 1,931,945.9996. The session line reads 'TORNATA UNICA (lotti 1-185)', Monday 14 December 2026, 16:00, Milan. Fees: 'comprensivi dei diritti d'asta di Finarte' 1 in the stripped text; the records' fee fields sum to €394,846, so hammer prices total €1,537,100, Carat Capital's arithmetic. The page contradicts itself: every one of the 170 sold records carries 'diritti_asta_inclusi_label' 'diritti d'asta esclusi' (fees excluded), against the footer's 'comprensivi'. The footer is the one the numbers support: price less the fee field is a whole multiple of €100 on 170 of 170 sold lots (lot 185: 272,399.9996 less 52,399.9996 is 220,000), while the price itself is on 20 of 170 (Python over the saved 639,776 bytes, 23 December). 'totale' 0 in the stripped page text. Estimates are not compared: 169 records read 'Offerta libera'. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-16",
@@ -169602,7 +169612,7 @@
     "title": "What the 491 million baht counts",
     "text": "The Thai phrase counts three things together: trading value, business negotiations and money circulating. Only the first is a sale. The foreign-buyer figure is a floor: not less than 10 million baht."
    },
-   "method": "Door, tools/door.py, 06:0x EST 22 December 2026: Siamrath Online, 200, 113,567 bytes; page stamp datePublished 2026-12-21T11:18:25.000Z. Counts on the raw bytes, Python substring: '491 ล้านบาท' 1, '12,219' 1, '311 ร้านค้า' 1, '127 ใบ' 1, '70 ราย' 1, 'ไม่ต่ำกว่า 10 ล้านบาท' 1, 'ครั้งที่ 7' 3. 'ล้านบาท' (million baht) appears twice, both given here, so the report gives no sales figure alone and no year-earlier figure ('2568', the Thai year for 2025, 0). Thai string for the 491m: 'มูลค่าการซื้อขาย การเจรจาธุรกิจ และเงินสะพัดรวม'. The buyers' list is introduced by 'อาทิ' ('such as'), and GIT 'ได้เชิญ' ('invited') them (1 hit each in the raw bytes), so the four countries are examples. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:01:47 EST 22 December 2026 (ls -lT): Siamrath Online, 200, 113,567 bytes; page stamp datePublished 2026-12-21T11:18:25.000Z. Counts on the raw bytes, Python substring: '491 ล้านบาท' 1, '12,219' 1, '311 ร้านค้า' 1, '127 ใบ' 1, '70 ราย' 1, 'ไม่ต่ำกว่า 10 ล้านบาท' 1, 'ครั้งที่ 7' 3. 'ล้านบาท' (million baht) appears twice, both given here, so the report gives no sales figure alone and no year-earlier figure ('2568', the Thai year for 2025, 0). Thai string for the 491m: 'มูลค่าการซื้อขาย การเจรจาธุรกิจ และเงินสะพัดรวม'. The buyers' list is introduced by 'อาทิ' ('such as'), and GIT 'ได้เชิญ' ('invited') them (1 hit each in the raw bytes), so the four countries are examples. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-19",
@@ -169777,7 +169787,7 @@
     "title": "How the multiples are counted",
     "text": "NSE divides the shares bid for in each investor category by the shares reserved for it. The headline figure divides all bids by NSE's whole count, which excludes the anchor portion and is computed at the ₹512 floor price: 1,553,127,102 by 15,039,062 is 103.27."
    },
-   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: NSE ipo-active-category for ANJALILAB, 301 then 200, 2,735 bytes, stamped 'Updated as on 22-Dec-2026 19:00:00'. Fields read from the saved JSON: total noOfTotalMeant 103.27287047556557, QIB 226.58234112, non-institutional 121.03167635639672, retail 25.199397010265667; shares offered 1.5039062E7 and bid 1.553127102E9. PTI's 22 December report gives the same four multiples (Rediff, saved by the Bureau, 77,841 bytes: '103.27' 30, '226.58' 3, '121.03' 3, '25.20' 3). The band, the ₹11bn and the ₹5,149.69m are copied from Carat Capital's 20 December page. Anchor portion: the company's letter to BSE and NSE dated 17 December 2026, as posted by Chittorgarh (tools/door.py 06:01 EST 24 December, 200, 1,843,057 bytes, image-only, read by tools/ocr-pdf.swift): allocation of '61,22,447 Equity Shares' to 35 anchor investors at ₹539, total ₹3,299,998,933 by the letter's own column. DSIJ says the exchange's share count is 'computed at the floor price of Rs 512 (1,50,39,062 net shares)'. DSIJ, 21 December 2026, in a note under its bid table: 'Shares offered exclude the anchor portion' (6 words) and the count is 'calculated at the upper price band of Rs 539' (9 words), giving 1,42,85,714 (14,285,714). Carat Capital's arithmetic for NSE's count: ₹11,000,000,000 / ₹512 = 21,484,375 shares; 70% of that is 15,039,062.5, NSE's 15,039,062. The anchor's 6,122,447 shares are 30% of ₹11bn at ₹539 (20,408,163 shares), not of the ₹512 count, so the two figures do not add up to the offer. No multiple is recomputed here: the final price is not set. Quotes on the page: none. Method strings: 4.",
+   "method": "Door, tools/door.py, 06:05:39 EST 23 December 2026 (ls -lT): NSE ipo-active-category for ANJALILAB, 301 then 200, 2,735 bytes, stamped 'Updated as on 22-Dec-2026 19:00:00'. Fields read from the saved JSON: total noOfTotalMeant 103.27287047556557, QIB 226.58234112, non-institutional 121.03167635639672, retail 25.199397010265667; shares offered 1.5039062E7 and bid 1.553127102E9. PTI's 22 December report gives the same four multiples (Rediff, saved by the Bureau, 77,841 bytes: '103.27' 30, '226.58' 3, '121.03' 3, '25.20' 3). The band, the ₹11bn and the ₹5,149.69m are copied from Carat Capital's 20 December page. Anchor portion: the company's letter to BSE and NSE dated 17 December 2026, as posted by Chittorgarh (tools/door.py 06:01 EST 24 December, 200, 1,843,057 bytes, image-only, read by tools/ocr-pdf.swift): allocation of '61,22,447 Equity Shares' to 35 anchor investors at ₹539, total ₹3,299,998,933 by the letter's own column. DSIJ says the exchange's share count is 'computed at the floor price of Rs 512 (1,50,39,062 net shares)'. DSIJ, 21 December 2026, in a note under its bid table: 'Shares offered exclude the anchor portion' (6 words) and the count is 'calculated at the upper price band of Rs 539' (9 words), giving 1,42,85,714 (14,285,714). Carat Capital's arithmetic for NSE's count: ₹11,000,000,000 / ₹512 = 21,484,375 shares; 70% of that is 15,039,062.5, NSE's 15,039,062. The anchor's 6,122,447 shares are 30% of ₹11bn at ₹539 (20,408,163 shares), not of the ₹512 count, so the two figures do not add up to the offer. No multiple is recomputed here: the final price is not set. Quotes on the page: none. Method strings: 4.",
    "prior": [
     {
      "date": "2026-12-20",
@@ -169965,7 +169975,7 @@
     "title": "How the rates are written",
     "text": "The Chinese notice states rates as parts of ten thousand: 万分之二点七五 is 2.75 in 10,000, or 0.0275%. The exchange's English notices print percentages. At 0.0275%, ¥1m of trading costs ¥275; at 0.03%, ¥300."
    },
-   "method": "Doors, tools/door.py, 06:0x EST 23 December 2026: SGE English notice 10002787, 200, 41,973 bytes ('Current Rate Adjusted Rate Ag(T+D) 0.011% per day 0.01% per day', dated 22 December, 2026); SGE English notice 10002446, 200, 43,758 bytes, dated 2025-12-22 ('0.03%' 1, the main-board physical gold rate for 2026; '0.015%' 2; '0.012%' 1); SMM reprint, 200, 91,893 bytes, credited '来源： 上海黄金交易所 2026-12-22 17:43', with the notice signed 2026年12月22日. The 2027 notice is on the exchange's own site, sge.com.cn/jjsnotice/10007727 (tools/door.py 06:0x EST 24 December, 200, 47,327 bytes; '万分之二点七五' 1); its body, from '各会员单位' to '特此通知', matches SMM's reprint character for character (1,265 each, whitespace removed). It is not in the English announcement list (47,831 bytes, '2027 trading fee' 0) or the Chinese page sjzx/tzgg (63,399 bytes, '2027' 0), the two pages first searched. The fee notice's only preamble is '经研究' ('after study'), so it gives no reason. ¥275 and ¥300 per ¥1m and 'a twelfth' (0.0025 of 0.03) are Carat Capital's arithmetic. Quotes on the page: none.",
+   "method": "Doors, tools/door.py, 06:04:59 and 06:05:17 EST 23 December 2026 (ls -lT): SGE English notice 10002787, 200, 41,973 bytes ('Current Rate Adjusted Rate Ag(T+D) 0.011% per day 0.01% per day', dated 22 December, 2026); SGE English notice 10002446, 200, 43,758 bytes, dated 2025-12-22 ('0.03%' 1, the main-board physical gold rate for 2026; '0.015%' 2; '0.012%' 1); SMM reprint, 200, 91,893 bytes, credited '来源： 上海黄金交易所 2026-12-22 17:43', with the notice signed 2026年12月22日. The 2027 notice is on the exchange's own site, sge.com.cn/jjsnotice/10007727 (tools/door.py 06:01:43 EST 24 December, ls -lT, 200, 47,327 bytes; '万分之二点七五' 1); its body, from '各会员单位' to '特此通知', matches SMM's reprint character for character (1,265 each, whitespace removed). It is not in the English announcement list (47,831 bytes, '2027 trading fee' 0) or the Chinese page sjzx/tzgg (63,399 bytes, '2027' 0), the two pages first searched. The fee notice's only preamble is '经研究' ('after study'), so it gives no reason. ¥275 and ¥300 per ¥1m and 'a twelfth' (0.0025 of 0.03) are Carat Capital's arithmetic. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-09",
@@ -170117,7 +170127,7 @@
     "title": "The two places at issue",
     "text": "The report names Mahidharpura and the Surat Diamond Bourse as the two candidate single locations for broking. It does not say how many brokers work at each."
    },
-   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: DeshGujarat, 200, 56,779 bytes, dateline 'Surat 22 December 2026'. Exact strings in the raw bytes: 'unanimous consent from all 30 association members' 1, 'two-hour meeting' 5 (the headline, summary and share links repeat it), '15 representatives each' 2, 'remains unchanged' 1, 'either Mahidharpura or the SDB' 1, 'over the past few days' 1. Absences: 'crore' 2, both in links to other stories, and 'lakh' 0, so the report gives no cost; it gives no strike start date. Single source: the Gujarati Divya Bhaskar report was read by the Bureau's overnight desk, not by the Editor. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:06:09 EST 23 December 2026 (ls -lT): DeshGujarat, 200, 56,779 bytes, dateline 'Surat 22 December 2026'. Exact strings in the raw bytes: 'unanimous consent from all 30 association members' 1, 'two-hour meeting' 5 (the headline, summary and share links repeat it), '15 representatives each' 2, 'remains unchanged' 1, 'either Mahidharpura or the SDB' 1, 'over the past few days' 1. Absences: 'crore' 2, both in links to other stories, and 'lakh' 0, so the report gives no cost; it gives no strike start date. Single source: the Gujarati Divya Bhaskar report was read by the Bureau's overnight desk, not by the Editor. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-08-07",
@@ -170284,7 +170294,7 @@
     "title": "Totals and estimates, two bases",
     "text": "Christie's says a sale total is the hammer price plus the buyer's premium, and that estimates exclude the premium. A lot's price and its estimate therefore sit on two bases, so neither pair is divided here."
    },
-   "method": "Door, tools/door.py, 06:0x EST 23 December 2026: Christie's press centre, 301 then 200, 168,295 bytes, release dated 24 November 2026, in Chinese. Counts in the release body, exact strings: '536,886,800' 1, '68,502,031' 1, '115,500,000' 1, '14,736,784' 1, '53,360,000' 1, '42,380,000' 1, '38,110,000' 1, '91%' 1, '125%' 1, '57%' 1, '30個國家' 1, '71%' 1, '近15分鐘' 1; the footnote '估價不包括買家酬金' (estimates exclude the buyer's premium) 1 and '落槌價加上買家酬金' (hammer plus premium) 1. HK$ amounts in the body are only the total, its rounding and the four lots, so no annual total is printed. The buyer is not named. HK$13.7m a carat is 115,500,000 / 8.41, Carat Capital's arithmetic. The 16 September estimates are copied from that page: 'HK$95m high estimate' 1. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:06:39 EST 23 December 2026 (ls -lT): Christie's press centre, 301 then 200, 168,295 bytes, release dated 24 November 2026, in Chinese. Counts in the release body, exact strings: '536,886,800' 1, '68,502,031' 1, '115,500,000' 1, '14,736,784' 1, '53,360,000' 1, '42,380,000' 1, '38,110,000' 1, '91%' 1, '125%' 1, '57%' 1, '30個國家' 1, '71%' 1, '近15分鐘' 1; the footnote '估價不包括買家酬金' (estimates exclude the buyer's premium) 1 and '落槌價加上買家酬金' (hammer plus premium) 1. HK$ amounts in the body are only the total, its rounding and the four lots, so no annual total is printed. The buyer is not named. HK$13.7m a carat is 115,500,000 / 8.41, Carat Capital's arithmetic. The 16 September estimates are copied from that page: 'HK$95m high estimate' 1. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-09-16",
@@ -170498,7 +170508,7 @@
    ],
    "corrections": [
     "Corrected, 25 December 2026: the dek and What changed said the minister 'told Interfax on 21 December'. Interfax dates its report 21 December and does not date the interview, so both now say he told Interfax 'in an interview published on 21 December'. The Method said the page carries no quote; the second key figure quotes the minister's 'autumn 2027 or early 2028', five words, and the Method now counts it. 3 places corrected: the dek, What changed, the Method. Raised by Carat Capital's Standards desk on 24 December 2026. What was right as published: every figure and the time frame.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time as with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -170671,7 +170681,7 @@
     "title": "Three layers between notice and page",
     "text": "Rolex's notices go to customers. Jiemian News reported the China notice and China Daily reported Jiemian; JCK reported the 18 December notice. Neither notice was opened for this page."
    },
-   "method": "Doors, tools/door.py, 06:0x EST 24 December 2026: China Daily, 200, 56,426 bytes, 'Updated: 2026-12-23 21:25', byline Wang Zhuoqiong; JCK, 200, 108,024 bytes, dated 21 December 2026, an AI-assisted draft reviewed by staff, its own note says; BleepingComputer (Omega), 301 then 200, 86,813 bytes, dated 16 December 2026; WatchPro, 403, 772 bytes, not read. Counts in China Daily's text: 'passport numbers' 1, 'wrist measurements' 1, 'Dec 23' 1, 'Jiemian News' 1, 'has not been publicly disclosed' 1; 'password' 1, about Omega only. In JCK's text: 'Dec. 18' 1, 'social media profiles' 1, 'no passwords were stolen' 1, 'treated as separate' 1. 'Eight' is Carat Capital's count of China Daily's list. Rolex's own notices and any Swiss or Hong Kong regulator statement were not reached; a customer count seen in one Chinese-language headline is not carried. Quotes on the page: none.",
+   "method": "Doors, tools/door.py, 06:03:37 EST 24 December 2026 (ls -lT): China Daily, 200, 56,426 bytes, 'Updated: 2026-12-23 21:25', byline Wang Zhuoqiong; JCK, 200, 108,024 bytes, dated 21 December 2026, an AI-assisted draft reviewed by staff, its own note says; BleepingComputer (Omega), 301 then 200, 86,813 bytes, dated 16 December 2026; WatchPro, 403, 772 bytes, not read. Counts in China Daily's text: 'passport numbers' 1, 'wrist measurements' 1, 'Dec 23' 1, 'Jiemian News' 1, 'has not been publicly disclosed' 1; 'password' 1, about Omega only. In JCK's text: 'Dec. 18' 1, 'social media profiles' 1, 'no passwords were stolen' 1, 'treated as separate' 1. 'Eight' is Carat Capital's count of China Daily's list. Rolex's own notices and any Swiss or Hong Kong regulator statement were not reached; a customer count seen in one Chinese-language headline is not carried. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-07-23",
@@ -170869,7 +170879,7 @@
     }
    ],
    "corrections": [
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time as with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -171049,7 +171059,7 @@
     }
    ],
    "corrections": [
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time as with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -171210,7 +171220,7 @@
     "title": "How the benchmark is built",
     "text": "The platform's price book covers 3,566 categories of natural rough, based on actual tender and auction sales and updated monthly, DMCC says. The KP Office compares each declared value with it."
    },
-   "method": "Door, tools/door.py, 06:0x EST 25 December 2026: DMCC release, 103 then 200, 89,901 bytes (the count the Bureau saved at 04:30), dated 'December 22, 2026'. Counts in the saved, tag-stripped text: '3,566' 3, '1 January 2027' 2, 'updated monthly' 1, '180 million carats' 1, 'USD 16.4 billion' 1, 'USD 41.7 billion' 1, 'expert committee' 1. Absence, same text, case-insensitive: 'penalt' 0, 'sanction' 0, 'toleran' 0, 'threshold' 0, 'per cent' 0; the release says only that 'significant discrepancies may be subject to further review' (8 words). The $16.4bn and 180 million carats are the chairman's 2025 figures for imports and exports combined; the release does not say the platform will value any stated sum. 'First country' is DMCC's claim and was not tested against other Kimberley Process offices. Google News dates an IDEX Online headline on UAE online rough valuations to 7 November 2026; its body was not readable, so this page does not say when the plan was first reported. Rapaport and Retail Jeweller titles on the release are dated 24 December. Quotes on the page: none. Method strings: 1.",
+   "method": "Door, tools/door.py, 25 December 2026: DMCC release, 103 then 200, 89,901 bytes (the count the Bureau saved at 04:30), dated 'December 22, 2026'. Counts in the saved, tag-stripped text: '3,566' 3, '1 January 2027' 2, 'updated monthly' 1, '180 million carats' 1, 'USD 16.4 billion' 1, 'USD 41.7 billion' 1, 'expert committee' 1. Absence, same text, case-insensitive: 'penalt' 0, 'sanction' 0, 'toleran' 0, 'threshold' 0, 'per cent' 0; the release says only that 'significant discrepancies may be subject to further review' (8 words). The $16.4bn and 180 million carats are the chairman's 2025 figures for imports and exports combined; the release does not say the platform will value any stated sum. 'First country' is DMCC's claim and was not tested against other Kimberley Process offices. Google News dates an IDEX Online headline on UAE online rough valuations to 7 November 2026; its body was not readable, so this page does not say when the plan was first reported. Rapaport and Retail Jeweller titles on the release are dated 24 December. Quotes on the page: none. Method strings: 1.",
    "prior": [
     {
      "date": "2026-12-08",
@@ -171394,7 +171404,7 @@
     "title": "How the totals are counted",
     "text": "Consolidated sales are auction sales plus private sales, $7.9bn and $1.8bn in the release's table. Its footnote says prices achieved include the hammer price, buyer's premium and overhead premium."
    },
-   "method": "Door, tools/door.py, 06:0x EST 25 December 2026: Sotheby's release PDF, 200, 704,777 bytes, 8 pages, byte-identical to the Bureau's 04:33 save (cmp). Text read through tools/pdf-text.swift (24,673 characters): '9.7' 1, '268.7' 1, '88%' 2, '89%' 4, '91%' 3, 'unaudited' 1, '$25M' 1. The 2025 actuals ($7.1B, $5.7B, $1.4B) and the regional rows are not in the text layer: they sit in an image table on page 2, read from a PDFKit render of that page at twice its size. The top-ten list is an image table on page 7, read the same way: 10 of 10 lots, none a jewel. Carat Capital's arithmetic: 9.7 / 7.1 = 1.366, which Sotheby's gives as +36%; 7.9 + 1.8 = 9.7. Americas +39% against EMEA +36% and Asia +29%: 3 of 3 regions compared. The release's text names 36% for 'consolidated Global Fine Art and Luxury sales' (6 words) and its table gives the same 36% for consolidated sales. Jewelry: 'jewel' appears on 4 lines of the text (grep -n -i), none of them a jewelry sales total. Quotes on the page: none. Method strings: 1.",
+   "method": "Door, tools/door.py, 25 December 2026: Sotheby's release PDF, 200, 704,777 bytes, 8 pages, byte-identical to the Bureau's 04:33 save (cmp). Text read through tools/pdf-text.swift (24,673 characters): '9.7' 1, '268.7' 1, '88%' 2, '89%' 4, '91%' 3, 'unaudited' 1, '$25M' 1. The 2025 actuals ($7.1B, $5.7B, $1.4B) and the regional rows are not in the text layer: they sit in an image table on page 2, read from a PDFKit render of that page at twice its size. The top-ten list is an image table on page 7, read the same way: 10 of 10 lots, none a jewel. Carat Capital's arithmetic: 9.7 / 7.1 = 1.366, which Sotheby's gives as +36%; 7.9 + 1.8 = 9.7. Americas +39% against EMEA +36% and Asia +29%: 3 of 3 regions compared. The release's text names 36% for 'consolidated Global Fine Art and Luxury sales' (6 words) and its table gives the same 36% for consolidated sales. Jewelry: 'jewel' appears on 4 lines of the text (grep -n -i), none of them a jewelry sales total. Quotes on the page: none. Method strings: 1.",
    "prior": [
     {
      "date": "2026-12-16",
@@ -171588,7 +171598,7 @@
     "title": "How the figures are counted",
     "text": "Fedesmeraldas consolidates the year's emerald export operations, 391 to November, and reports their value and carats, split between rough and cut stones."
    },
-   "method": "Doors, tools/door.py, 06:0x EST 25 December 2026: Portafolio 14 December, 200, 143,985 bytes, dateline '14.12.2026 12:43'; Portafolio 16 December, 200, 135,692 bytes, dateline '16.12.2026 17:49'; RCN 17 December, 200, 59,699 bytes; USTR fact sheet, 200, 34,555 bytes. Counts in the tag-stripped Portafolio text: '136,5' 2, '139,8' 2, '129,2' 1, '7,34' 1, '113,3' 1, '94,6' 1, '516.094' 1, '234.355' 1, '182,7' 1, '28 de julio' 1. USTR fact sheet, grep -c -i 'emer\\|gemst\\|precious' on the saved bytes: 0. Carat Capital's arithmetic: 139.8 - 136.5 = 3.3; 129.2 + 7.34 = 136.54; 129.2 / 136.5 = 94.65%, the report's 94.6%; 129.2 / 113.3 = 1.140, the report's 'about 14%'. The duty: the 12.5% is the federation's account, via Portafolio, which ties it to a USTR notice of 28 July 2026; the USTR notice itself was not opened. The zero rate is the president's post of 16 December as Portafolio quotes it, effective 'una vez entre en vigor' (4 words; once it enters into force). RCN gives a separate DANE and DIAN series: worked emerald exports of US$108.4m for January to September 2026, up 23.5%; different window and series, not reconciled with the federation's figures. Fedesmeraldas' own release was not found. Quotes on the page: none. Method strings: 1.",
+   "method": "Doors, tools/door.py, 25 December 2026: Portafolio 14 December, 200, 143,985 bytes, dateline '14.12.2026 12:43'; Portafolio 16 December, 200, 135,692 bytes, dateline '16.12.2026 17:49'; RCN 17 December, 200, 59,699 bytes; USTR fact sheet, 200, 34,555 bytes. Counts in the tag-stripped Portafolio text: '136,5' 2, '139,8' 2, '129,2' 1, '7,34' 1, '113,3' 1, '94,6' 1, '516.094' 1, '234.355' 1, '182,7' 1, '28 de julio' 1. USTR fact sheet, grep -c -i 'emer\\|gemst\\|precious' on the saved bytes: 0. Carat Capital's arithmetic: 139.8 - 136.5 = 3.3; 129.2 + 7.34 = 136.54; 129.2 / 136.5 = 94.65%, the report's 94.6%; 129.2 / 113.3 = 1.140, the report's 'about 14%'. The duty: the 12.5% is the federation's account, via Portafolio, which ties it to a USTR notice of 28 July 2026; the USTR notice itself was not opened. The zero rate is the president's post of 16 December as Portafolio quotes it, effective 'una vez entre en vigor' (4 words; once it enters into force). RCN gives a separate DANE and DIAN series: worked emerald exports of US$108.4m for January to September 2026, up 23.5%; different window and series, not reconciled with the federation's figures. Fedesmeraldas' own release was not found. Quotes on the page: none. Method strings: 1.",
    "prior": [
     {
      "date": "2026-12-05",
