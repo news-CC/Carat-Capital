@@ -11158,7 +11158,7 @@
     {
      "n": "$169.8M",
      "dir": "up",
-     "label": "net sales, against $161.9M",
+     "label": "net sales, against $161.8M",
      "q": ""
     },
     {
@@ -11190,7 +11190,7 @@
      "hi": true
     },
     {
-     "l": "United States",
+     "l": "Watch & Accessory, US",
      "v": 5.9,
      "d": "+5.9%",
      "hi": false
@@ -11202,7 +11202,7 @@
      "hi": false
     },
     {
-     "l": "International",
+     "l": "Watch & Accessory, international",
      "v": 5.0,
      "d": "+5.0%",
      "hi": false
@@ -11222,7 +11222,7 @@
    ],
    "bars_cap": "Movado, quarter to 31 July - growth by line, %",
    "n": "$169.8M",
-   "what": "net sales, against $161.9M",
+   "what": "net sales, against $161.8M",
    "since": "",
    "src": "Movado Group, quarter to 31 July"
   },
@@ -11254,7 +11254,7 @@
      "+9.0%"
     ],
     [
-     "United States",
+     "Watch & Accessory, US",
      "+5.9%"
     ],
     [
@@ -11262,7 +11262,7 @@
      "+5.3%"
     ],
     [
-     "International",
+     "Watch & Accessory, international",
      "+5.0%"
     ],
     [
@@ -11275,7 +11275,7 @@
     ]
    ],
    "hi": 0,
-   "note": "Everything grew; the company's own brands grew least Bars scaled at ten times the percentage. The spread between licensed and owned is the quarter's real story. Carat Capital graphics desk, on Movado's Form 10-Q. &nbsp;CC/2026/046",
+   "note": "Every line charted grew; the owned brands grew least. Table I omits the filing's 'Other' line, which includes after-sales service, unallocated adjustments to net sales, hedges and shipping, and fell $1.4m. Bars scaled at ten times the percentage. The spread between licensed and owned is the quarter's real story. Carat Capital graphics desk, on Movado's Form 10-Q. &nbsp;CC/2026/046",
    "plate": ""
   },
   "sections": [
@@ -11289,7 +11289,7 @@
     ]
    },
    {
-    "h": "Licensed brands grew thirteen times faster than the company's own name",
+    "h": "Licensed brands grew thirteen times faster than owned brands",
     "p": [
      {
       "lead": "The composition.",
@@ -11306,7 +11306,7 @@
     ]
    },
    {
-    "h": "A quarter of the profit is a tariff refund",
+    "h": "Tariff refunds lifted gross profit",
     "p": [
      {
       "lead": "The profit line moved much further than the sales line.",
@@ -11331,7 +11331,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Read by the sentence on 29 December 2026 against Movado's Form 10-Q for the quarter to 31 July 2026 (SEC, tools/door.py with the identifying header, 200, 3,465,995 bytes, 06:23:11 EST, ls -lT) and SEC submissions (200, 171,134 bytes: 10-Q filed 2026-08-26). The filing attributes the 530 basis points to sales mix (about 380), duty refunds (about 190) and currency (about 30), offset by shipping (about 50) and other costs. Arithmetic: 12.3 / 3.0 = 4.10; 19.2 / 4.4 = 4.36; 142.9 / 169.8 = 84.2%; 3.2 / 12.3 = 26%.",
+   "method": "Read by the sentence on 29 December 2026 against Movado's Form 10-Q for the quarter to 31 July 2026 (SEC, tools/door.py with the identifying header, 200, 3,465,995 bytes, 06:23:11 EST, ls -lT) and SEC submissions (200, 171,134 bytes: 10-Q filed 2026-08-26). The filing attributes the 530 basis points to sales mix (about 380), duty refunds (about 190) and currency (about 30), offset by shipping (about 50) and other costs. Arithmetic: 12.3 / 3.0 = 4.10; 19.2 / 4.4 = 4.36; 142.9 / 169.8 = 84.2%; 3.2 / 12.3 = 26%. Added 30 December 2026, the same saved 10-Q: prior-year net sales $161,829 thousand = $161.8m; 'Other' net sales 1,138 to (233) thousand, a fall of 1,371 thousand, about $1.4m; owned brands 42,120 to 42,399, licensed 92,419 to 100,693; 9.0 / 0.7 = 12.9, the subhead's thirteen.",
    "prior": [
     {
      "date": "2026-08-26",
@@ -11357,7 +11357,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 29 December 2026, read by the sentence: this page told readers to expect the duty refund not to repeat; Movado's 10-Q says the company paid about $10.0 million in IEEPA tariffs and continues to pursue recoveries of the rest. It said roughly 150 of the 530 basis points of margin did not look repeatable; the filing attributes about 190 to the duty refunds. It called the $3.2 million a little over a quarter of profit; the refund sits in pre-tax gross profit and net income is after tax, so the 26% now says so. It said the Fossil quarter was read last week and that the two filings were a month apart; they were read on 26 August and filed thirteen days apart. It called the 0.7% the growth of Movado's own name; it is the owned brands category, Movado, Concord, EBEL, Olivia Burton and MVMT. Two readings are labelled as Carat Capital's. 9 places corrected: the owned-brands sentence, the refund paragraph (three sentences), the desk's view (three sentences), the tariff-suit sentence, Method. Raised by the Editor's old-page triage. What was right as published: every sales, profit and margin figure."
+    "Corrected, 29 December 2026, read by the sentence: this page told readers to expect the duty refund not to repeat; Movado's 10-Q says the company paid about $10.0 million in IEEPA tariffs and continues to pursue recoveries of the rest. It said roughly 150 of the 530 basis points of margin did not look repeatable; the filing attributes about 190 to the duty refunds. It called the $3.2 million a little over a quarter of profit; the refund sits in pre-tax gross profit and net income is after tax, so the 26% now says so. It said the Fossil quarter was read last week and that the two filings were a month apart; they were read on 26 August and filed thirteen days apart. It called the 0.7% the growth of Movado's own name; it is the owned brands category, Movado, Concord, EBEL, Olivia Burton and MVMT. Two readings are labelled as Carat Capital's. 9 places corrected: the owned-brands sentence, the refund paragraph (three sentences), the desk's view (three sentences), the tariff-suit sentence, Method. Raised by the Editor's old-page triage. What was right as published: every sales, profit and margin figure.",
+    "Corrected, 30 December 2026, re-read whole as a second correction inside seven days: a subhead still called the owned brands category 'the company's own name', which the note of 29 December had corrected in the body only; it now says owned brands. The table caption said everything grew; the filing's 'Other' line, which Table I omits, fell $1.4 million, so the caption now says every line charted grew, and names the omitted line. The prior-year net sales were $161.8 million, the filing's $161,829 thousand, not $161.9 million. A subhead said a quarter of the profit is a tariff refund; the $3.2 million sits in pre-tax gross profit and net income is after tax, so it now says the refunds lifted gross profit, as the filing's 190 basis points do. Two table rows said United States and International; they are the Watch & Accessory segment's locations, and now say so. 7 places corrected: the second and third subheads, the table caption, the net-sales key figure, the hero line and two table rows. Raised by Standards (the subhead and the caption) and by the Editor's whole re-read (the prior-year figure, the third subhead and the two rows). What was right as published: every other sales, profit and margin figure."
    ]
   },
   "next": {
@@ -11373,7 +11374,7 @@
       "fig": "$169.8M",
       "delta": "+4.9%",
       "dir": "up",
-      "lab": "net sales, against $161.9M"
+      "lab": "net sales, against $161.8M"
      },
      {
       "fig": "$12.3M",
@@ -11407,7 +11408,7 @@
      "p": 0
     },
     {
-     "sub": "Licensed brands grew thirteen times faster than the company's own name.",
+     "sub": "Licensed brands grew thirteen times faster than owned brands.",
      "n": "§2"
     },
     {
@@ -11423,7 +11424,7 @@
      }
     },
     {
-     "sub": "A quarter of the profit is a tariff refund.",
+     "sub": "Tariff refunds lifted gross profit.",
      "n": "§3"
     },
     {
@@ -11473,7 +11474,7 @@
        "hi": true
       },
       {
-       "l": "UNITED STATES",
+       "l": "WATCH & ACCESSORY, US",
        "v": 59,
        "d": "+5.9%"
       },
@@ -11483,7 +11484,7 @@
        "d": "+5.3%"
       },
       {
-       "l": "INTERNATIONAL",
+       "l": "WATCH & ACCESSORY, INTERNATIONAL",
        "v": 50,
        "d": "+5.0%"
       },
@@ -11498,7 +11499,7 @@
        "d": "+0.7%"
       }
      ],
-     "note": "Everything grew; the company's own brands grew least",
+     "note": "Every line charted grew; the owned brands grew least. The table omits the filing's 'Other' line, which fell $1.4m.",
      "cap": "Bars scaled at ten times the percentage. The spread between licensed and owned is the quarter's real story. Carat Capital graphics desk, on Movado's Form 10-Q. &nbsp;CC/2026/046"
     }
    ]
@@ -80437,27 +80438,27 @@
   "hero": {
    "bars": [
     {
-     "l": "Anglo'S Stake, For Sale",
+     "l": "Anglo's stake, for sale",
      "v": 85.0,
-     "d": "85",
+     "d": "85% of De Beers",
      "hi": false
     },
     {
-     "l": "Diamonds' Share Of Foreign-Exchange Earnings",
+     "l": "Diamonds' share of foreign-exchange earnings",
      "v": 75.0,
-     "d": "~75",
+     "d": "~75%",
      "hi": true
     },
     {
-     "l": "Diamonds' Share Of Fiscal Revenue",
+     "l": "Diamonds' share of fiscal revenue",
      "v": 33.0,
-     "d": "~33",
+     "d": "~33%",
      "hi": false
     },
     {
-     "l": "Botswana'S Stake, 17 July",
+     "l": "Botswana's stake, 17 July",
      "v": 15.0,
-     "d": "15",
+     "d": "15%",
      "hi": false
     }
    ],
@@ -80474,7 +80475,7 @@
   "means": [
    {
     "who": "Carat Capital's reading: Anglo has chosen its buyer, but Botswana gets to choose the deal.",
-    "text": "A pre-emption right held by a seller's most important partner is close to a veto, and on 17 July Gaborone said in parliament that it would use its right as it saw fit."
+    "text": "A pre-emption right held by a seller's most important partner is close to a veto, and on 17 July Gaborone said in parliament that it would use its right as it saw fit. A mining executive told Miningmx that Boko is finding it difficult to raise funds."
    }
   ],
   "visual": {
@@ -80487,20 +80488,20 @@
    ],
    "rows": [
     [
-     "Anglo'S Stake, For Sale",
-     "85"
+     "Anglo's stake, for sale",
+     "85% of De Beers"
     ],
     [
-     "Diamonds' Share Of Foreign-Exchange Earnings",
-     "~75"
+     "Diamonds' share of foreign-exchange earnings",
+     "~75%"
     ],
     [
-     "Diamonds' Share Of Fiscal Revenue",
-     "~33"
+     "Diamonds' share of fiscal revenue",
+     "~33%"
     ],
     [
-     "Botswana'S Stake, 17 July",
-     "15"
+     "Botswana's stake, 17 July",
+     "15%"
     ]
    ],
    "hi": 1,
@@ -80539,7 +80540,7 @@
     "p": [
      {
       "lead": "The stakes are national.",
-      "text": "Diamonds typically account for about a third of Botswana's fiscal revenues and roughly three-quarters of its foreign-exchange earnings, Reuters reported on 25 June. President Duma Boko has always said he wanted to increase Botswana's stake in De Beers, James Campbell of Botswana Minerals told Miningmx."
+      "text": "Diamonds typically account for about a third of Botswana's fiscal revenues and roughly three-quarters of its foreign-exchange earnings, Reuters reported on 25 June. President Duma Boko has always said he wanted to increase Botswana's stake in De Beers, James Campbell of Botswana Minerals told Miningmx; he added that Boko is finding it difficult to raise funds."
      }
     ]
    }
@@ -80548,7 +80549,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Read by the sentence on 29 December 2026 against Reuters' 17 July report as carried by Mining.com (tools/door.py 200, 127,209 bytes, 06:20:38 EST, ls -lT), Miningmx (200, 121,090 bytes), JCK (200, 112,929 bytes) and Reuters' 25 June report as carried by Kitco (200, 181,106 bytes). Mining Weekly returned 403, 5,568 bytes; Rapaport 403, 103 bytes; US News 000, not measured. The ledger is newsroom/sources/2026-12-29/desk/ledger-gaborone-answers-penny.txt.",
+   "method": "Read by the sentence on 29 December 2026 against Reuters' 17 July report as carried by Mining.com (tools/door.py 200, 127,209 bytes, 06:20:38 EST, ls -lT), Miningmx (200, 121,090 bytes), JCK (200, 112,929 bytes) and Reuters' 25 June report as carried by Kitco (200, 181,106 bytes). Mining Weekly returned 403, 5,568 bytes; Rapaport 403, 103 bytes; US News 000, not measured. The ledger is newsroom/sources/2026-12-29/desk/ledger-gaborone-answers-penny.txt. Added 30 December 2026: the saved Miningmx bytes (121,090) carry the remark's second half, 'he is finding it difficult to raise funds', 1 hit.",
    "prior": [
     {
      "date": "2026-07-18",
@@ -80604,7 +80605,8 @@
     }
    ],
    "corrections": [
-    "Corrected, 29 December 2026, read by the sentence: this page put Israeli businessman Nir Livnat in Gareth Penny's consortium; JCK reported that Livnat led a rival group. It said Anglo was aiming to close by the fourth quarter; that was the estimate of Botswana's minister, Moeti Mohwasa. It said the preferred bidder was named in London; Mohwasa named it to Botswana's parliament. It said diamonds are roughly 80% of Botswana's exports and that the government wants a controlling position, with no source; Reuters puts diamonds at about a third of fiscal revenue and roughly three-quarters of foreign-exchange earnings, and a mining executive told Miningmx that President Boko wants a larger stake. The fall from six bidders to two is now attributed to Reuters' sources, beside the minister's three shortlisted bidders. Two unsourced sentences and a pull quote are cut, status lines are dated 17 July, and the desk's view is labelled as Carat Capital's reading. 14 places corrected: the dek, What changed, five body paragraphs, the desk's view, the preferred-bidder cell, the chart and Table I (two rows each), the spec's partners and close rows, Method and Sources. Raised by the Editor's old-page triage. What was right as published: the 15% and 85% stakes, the minister's three options, Penny's De Beers years and the May 2024 sale date."
+    "Corrected, 29 December 2026, read by the sentence: this page put Israeli businessman Nir Livnat in Gareth Penny's consortium; JCK reported that Livnat led a rival group. It said Anglo was aiming to close by the fourth quarter; that was the estimate of Botswana's minister, Moeti Mohwasa. It said the preferred bidder was named in London; Mohwasa named it to Botswana's parliament. It said diamonds are roughly 80% of Botswana's exports and that the government wants a controlling position, with no source; Reuters puts diamonds at about a third of fiscal revenue and roughly three-quarters of foreign-exchange earnings, and a mining executive told Miningmx that President Boko wants a larger stake but, the same executive added, is finding it difficult to raise funds. The fall from six bidders to two is now attributed to Reuters' sources, beside the minister's three shortlisted bidders. Two unsourced sentences and a pull quote are cut, status lines are dated 17 July, and the desk's view is labelled as Carat Capital's reading. 14 places corrected: the dek, What changed, five body paragraphs, the desk's view, the preferred-bidder cell, the chart and Table I (two rows each), the spec's partners and close rows, Method and Sources. Raised by the Editor's old-page triage. What was right as published: the 15% and 85% stakes, the minister's three options, Penny's De Beers years and the May 2024 sale date.",
+    "Corrected, 30 December 2026, re-read whole as a second correction inside seven days: the last paragraph printed the first half of a remark James Campbell of Botswana Minerals made to Miningmx, that President Boko wants a larger stake in De Beers, and left out the second: that he is finding it difficult to raise funds. That half bears on whether Botswana's right can be used, so it is now in the paragraph and in the desk's view, and the note of 29 December quotes both halves. Table I's row labels were recapitalised and its figures given their unit. The dek's closing line said he expects a close by the fourth quarter; it now says he said so on 17 July. 4 places corrected: the paragraph, the desk's view, the 29 December note and the dek. Raised by Standards. What was right as published: every figure, the minister's statement and every other attribution."
    ]
   },
   "next": {
@@ -157168,7 +157170,13 @@
    "slug": "seventy-three-percent-cheaper",
    "why": "The 24 July report this updates: BriteCo's 72.8%, and the ring share."
   },
-  "corrections": []
+  "corrections": [],
+  "evergreen": "price-gap",
+  "mentions": [
+   "CaratRadar",
+   "IDEX",
+   "Lepdo"
+  ]
  },
  "richemont-jewellery-sales-rise-19-percent-at-constant-rates-in-the-half": {
   "v": 3,
@@ -170681,7 +170689,7 @@
     "title": "Three layers between notice and page",
     "text": "Rolex's notices go to customers. Jiemian News reported the China notice and China Daily reported Jiemian; JCK reported the 18 December notice. Neither notice was opened for this page."
    },
-   "method": "Doors, tools/door.py, 06:03:37 EST 24 December 2026 (ls -lT): China Daily, 200, 56,426 bytes, 'Updated: 2026-12-23 21:25', byline Wang Zhuoqiong; JCK, 200, 108,024 bytes, dated 21 December 2026, an AI-assisted draft reviewed by staff, its own note says; BleepingComputer (Omega), 301 then 200, 86,813 bytes, dated 16 December 2026; WatchPro, 403, 772 bytes, not read. Counts in China Daily's text: 'passport numbers' 1, 'wrist measurements' 1, 'Dec 23' 1, 'Jiemian News' 1, 'has not been publicly disclosed' 1; 'password' 1, about Omega only. In JCK's text: 'Dec. 18' 1, 'social media profiles' 1, 'no passwords were stolen' 1, 'treated as separate' 1. 'Eight' is Carat Capital's count of China Daily's list. Rolex's own notices and any Swiss or Hong Kong regulator statement were not reached; a customer count seen in one Chinese-language headline is not carried. Quotes on the page: none.",
+   "method": "Doors, tools/door.py, 06:03:37 EST 24 December 2026 (ls -lT; the BleepingComputer copy 06:08:06): China Daily, 200, 56,426 bytes, 'Updated: 2026-12-23 21:25', byline Wang Zhuoqiong; JCK, 200, 108,024 bytes, dated 21 December 2026, an AI-assisted draft reviewed by staff, its own note says; BleepingComputer (Omega), 301 then 200, 86,813 bytes, dated 16 December 2026; WatchPro, 403, 772 bytes, not read. Counts in China Daily's text: 'passport numbers' 1, 'wrist measurements' 1, 'Dec 23' 1, 'Jiemian News' 1, 'has not been publicly disclosed' 1; 'password' 1, about Omega only. In JCK's text: 'Dec. 18' 1, 'social media profiles' 1, 'no passwords were stolen' 1, 'treated as separate' 1. 'Eight' is Carat Capital's count of China Daily's list. Rolex's own notices and any Swiss or Hong Kong regulator statement were not reached; a customer count seen in one Chinese-language headline is not carried. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-07-23",
@@ -173161,7 +173169,7 @@
   "watch": [
    {
     "when": "No date set",
-    "what": "A later SpendingPulse reading for the season; Mastercard calls the 22 December figures preliminary insights."
+    "what": "A final holiday reading, if Mastercard publishes one; the release gives no date."
    },
    {
     "when": "2027",
@@ -173193,6 +173201,293 @@
   "next": {
    "slug": "six-percent-to-december-twenty-four",
    "why": "Mastercard's September forecast, for a window to 24 December."
+  }
+ },
+ "shanghai-gold-exchange-to-cut-gold-margin-to-12-percent-after-new-year": {
+  "v": 3,
+  "kicker": "Exchange rules, China",
+  "figures": {
+   "asof": "Shanghai Gold Exchange notice, 30 December 2026; levels apply after trading resumes on 4 January 2027",
+   "cells": [
+    {
+     "n": "12%",
+     "dir": "down",
+     "label": "Gold margin ratio",
+     "q": "contracts including Au(T+D)",
+     "src": 0
+    },
+    {
+     "n": "11%",
+     "dir": "down",
+     "label": "Gold price limit",
+     "q": "including Au(T+D), next day",
+     "src": 0
+    },
+    {
+     "n": "18%",
+     "dir": "down",
+     "label": "Silver margin ratio",
+     "q": "Ag(T+D), lowered to",
+     "src": 0
+    },
+    {
+     "n": "120,000 yuan",
+     "dir": "down",
+     "label": "Price-asking contract margin",
+     "q": "per lot, the exchange expects",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Margins fall after the break.",
+   "text": "The Shanghai Gold Exchange will lower margins and price limits on named gold and silver contracts after its 1 to 3 January closure. Current levels hold until then."
+  },
+  "means": [
+   {
+    "who": "If you hold Shanghai deferred gold:",
+    "text": "plan the closure on current margins; the lower ratio starts only from the settlement of the first unlocked session."
+   },
+   {
+    "who": "If you price off Shanghai:",
+    "text": "the exchange runs no night session on 31 December and reopens on 4 January."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "the levels being lowered, or the date of the cut."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "New levels in the 30 December notice",
+   "asof": "Shanghai Gold Exchange, 30 December 2026",
+   "cols": [
+    "Contracts",
+    "Margin ratio",
+    "Price limit"
+   ],
+   "rows": [
+    [
+     "Contracts including Au(T+D), mAu(T+D), Au(T+N1), Au(T+N2), NYAuTN06 and NYAuTN12",
+     "12%",
+     "11%"
+    ],
+    [
+     "Ag(T+D)",
+     "18%",
+     "17%"
+    ],
+    [
+     "Gold performance-guarantee price-asking contracts",
+     "120,000 yuan per lot, expected",
+     "not given"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, Shanghai Gold Exchange notice of 30 December 2026</b> Margins apply from the settlement of the first trading day from 4 January without a limit-locked market; price limits from the next trading day. The notice gives the new levels only.",
+   "plate": "CC/2026/452"
+  },
+  "sections": [
+   {
+    "h": "Current levels hold over the closure",
+    "p": [
+     {
+      "lead": "Three days shut.",
+      "text": "The exchange closes from Friday 1 January to Sunday 3 January and resumes normal trading on Monday 4 January. It runs no night session on Thursday 31 December."
+     },
+     {
+      "lead": "Nothing changes first.",
+      "text": "Over the holiday, current price limits and margin ratios for gold and silver deferred contracts stay unchanged, the notice says."
+     }
+    ]
+   },
+   {
+    "h": "Cut waits for an unlocked session",
+    "p": [
+     {
+      "lead": "A market trigger.",
+      "text": "The lower margins start from the settlement of the first trading day from 4 January without a limit-locked market. The lower price limits follow from the next trading day. The table lists the contracts the notice names."
+     }
+    ]
+   },
+   {
+    "h": "Members told to control positions",
+    "p": [
+     {
+      "lead": "The exchange's instruction.",
+      "text": "The notice asks members to make risk contingency plans, remind investors to be prudent and keep positions reasonable through the period."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Thu 31 Dec",
+    "what": "No night session at the exchange before the closure."
+   },
+   {
+    "when": "Mon 4 Jan",
+    "what": "Trading resumes; after it, the first session that settles without a limit-locked market sets the new margins."
+   },
+   {
+    "when": "No date set",
+    "what": "Confirmation of the 120,000-yuan margin, which the notice says is expected."
+   }
+  ],
+  "depth": {
+   "reverse": "A limit-locked session from 4 January would keep the current margins in place until a session settles unlocked.",
+   "built": {
+    "title": "How the two levels work",
+    "text": "A margin ratio is the share of a contract's value a holder posts as collateral. A price limit caps how far a contract may move from its reference price in one trading day. A limit-locked market is one held at that cap."
+   },
+   "method": "Searched newsroom/sources/2026-12-30/bureau/sge-notice.html (the exchange's notice, tools/door.py 200, 41,906 bytes, ls -lT 04:31:12 EST 30 December) on 30 December: '12%' 1 hit, '11%' 1, '18%' 1, '17%' 1, '120,000' 1, 'remain unchanged' 1, 'limit-locked' 1, 'December 30, 2026' 1, 'no night trading session' 1. Weekdays computed with date -j: 31 December Thursday, 1 January Friday, 3 January Sunday, 4 January Monday. Searched the web for '上海黄金交易所 Au(T+D) 保证金比例 涨跌幅 调整 2026年' on 30 December: 10 results, press copies of earlier notices with URLs dated February to May 2026; none was opened, so no prior level is printed. Quotes on the page: none. Method strings: 10, longest 6 words (the search query).",
+   "prior": [
+    {
+     "date": "2026-12-23",
+     "slug": "shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03",
+     "claim": "Shanghai Gold Exchange cuts its 2027 spot gold fee to 0.0275%"
+    },
+    {
+     "date": "2026-09-20",
+     "slug": "icbc-margin-at-one-ninety",
+     "claim": "ICBC sets its own gold margin at 190%, forced-sale line at 170%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Shanghai Gold Exchange, 'Notice on Market Risk Control Measures During the 2027 New Year's Day Holiday', 30 December 2026",
+     "url": "https://en.sge.com.cn/eng_news_Announcement/10002793",
+     "published": "2026-12-30"
+    }
+   ]
+  },
+  "next": {
+   "slug": "shanghai-gold-exchange-cuts-2027-spot-gold-fee-to-0-0275-from-0-03",
+   "why": "The exchange's other year-end notice, on what it charges in 2027."
+  }
+ },
+ "stargems-sells-about-100-carats-of-rough-in-surat-s-notified-zone": {
+  "v": 3,
+  "kicker": "Rough trade, India",
+  "figures": {
+   "asof": "PTI and The New Indian Express, 29 December 2026",
+   "cells": [
+    {
+     "n": "About 100 ct",
+     "dir": "",
+     "label": "Rough sold",
+     "q": "per The New Indian Express",
+     "src": 1
+    },
+    {
+     "n": "$1.2m",
+     "dir": "",
+     "label": "Reported value",
+     "q": "one outlet, approximately, no source named",
+     "src": 1
+    },
+    {
+     "n": "Stargems DMCC",
+     "dir": "",
+     "label": "Seller",
+     "q": "UAE-based, per the SIDC chairman",
+     "src": 0
+    },
+    {
+     "n": "Venus Jewel",
+     "dir": "",
+     "label": "First buyer",
+     "q": "Surat, per the SIDC chairman",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "A first, the chairman says.",
+   "text": "UAE-based Stargems DMCC sold rough diamonds to Surat's Venus Jewel on 29 December, PTI reported. It was the first rough sale inside the Surat Diamond Bourse's Special Notified Zone, the centre's chairman said."
+  },
+  "means": [
+   {
+    "who": "If you buy rough abroad:",
+    "text": "a foreign seller can now sell and deliver in Surat, but one sale sets no price."
+   },
+   {
+    "who": "If you sell rough into India:",
+    "text": "zone goods could earlier only be viewed before being sent back, PTI reported."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "a price per carat, the bidder count or a second sale date."
+   }
+  ],
+  "sections": [
+   {
+    "h": "One seller, one named buyer",
+    "p": [
+     {
+      "lead": "He said who traded.",
+      "text": "Jayanti Savaliya chairs the Surat International Diatrade Centre, where the auction was held. He named Stargems DMCC as seller and Venus Jewel as first buyer, PTI reported."
+     },
+     {
+      "lead": "About 100 carats.",
+      "text": "The New Indian Express put the sale at around 100 carats worth approximately $1.2m, naming no source. Savaliya told PTI it was a sale of 100-carat rough diamonds."
+     }
+    ]
+   },
+   {
+    "h": "Delivery now happens on site",
+    "p": [
+     {
+      "lead": "New rules allow it.",
+      "text": "Recent policy, tax and customs reforms let foreign firms bring rough into the zone, auction it and deliver on the premises, Savaliya said."
+     },
+     {
+      "lead": "More than 100 attended.",
+      "text": "More than 100 rough importers, manufacturers and industry representatives attended, alongside customs and zone officials, PTI reported. Savaliya said small businesses would save time and travel costs."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Mid-January",
+    "what": "GJEPC's December trade statement, on its usual mid-month rhythm: the next official reading of India's rough imports."
+   },
+   {
+    "when": "No date set",
+    "what": "A second sale at the zone; neither report names one."
+   }
+  ],
+  "depth": {
+   "reverse": "A primary account from GJEPC, the Bourse or Stargems giving a different weight or value would replace both reported figures.",
+   "built": {
+    "title": "What a notified zone is",
+    "text": "A Special Notified Zone is a customs-notified area where foreign miners and traders may hold rough diamonds without importing them. Until the recent reforms, PTI reported, goods there could only be displayed for viewing before being sent back abroad."
+   },
+   "method": "Searched newsroom/sources/2026-12-30/bureau/nie_48fa51.html (PTI via Rediff, 77,555 bytes, ls -lT 04:30:51 EST 30 December) on 30 December: 'Venus Jewel became the first buyer' 3 hits, 'Stargems DMCC was the seller' 3, '100-carat rough diamonds' 3, 'Dec 29, 2026 21:33' 5 (each repeated in the page's summary and metadata). Searched nie_7cae9a.html (The New Indian Express, 1,479,418 bytes, ls -lT 04:30:50 EST) on 30 December: 'around 100 carats' 3, 'approximately $1.2 million' 3, 'Surat-based Jewels' 3; it spells the seller Star Gems DMCC and names the buyer only as 'Surat-based Jewels'. Venus Jewel is the PTI name. The $1.2m and the 100 carats come from different reports, so no price per carat is computed. Rapaport's report of the sale and its feed each returned 403, 103 bytes (tools/door.py, ls -lT 06:05:29 and 06:05:33 EST). Searched the web for 'Surat Diamond Bourse SNZ first rough diamond sale Star Gems Venus Jewel GJEPC' on 30 December: 18 results, none a post-sale notice from GJEPC, the Bourse or Stargems. 'More than 100 leading rough diamond importers' 3 hits in the PTI copy. 'First' is the chairman's word and PTI's. Searched dg-march.html (DeshGujarat, 25 March 2026, tools/door.py 200, 55,363 bytes) for 'sold' on 30 December: 0 hits; it describes a seven-day pre-auction exhibition of Stargems goods at the Bourse, for inspection before an auction. No other earlier event was checked. Quotes on the page: none. Method strings: 11, longest 13 words (the search query).",
+   "prior": [
+    {
+     "date": "2026-12-26",
+     "slug": "surats-notified-zone-to-host-a-rough-sale-on-29-december",
+     "claim": "Star Gems DMCC to run a rough sale at Surat's notified zone"
+    }
+   ],
+   "sources": [
+    {
+     "title": "PTI, 'Surat Diamond Bourse Hosts India's First Rough Diamond Sale', Rediff Money, 29 December 2026",
+     "url": "https://money.rediff.com/news/market/surat-diamond-bourse-hosts-india-s-first-rough-diamond-sale/61055020261229",
+     "published": "2026-12-29T21:33:00+05:30"
+    },
+    {
+     "title": "The New Indian Express, 'Surat Diamond Bourse boosts India's rough diamond trade, bringing global suppliers closer', 29 December 2026",
+     "url": "https://www.newindianexpress.com/states/gujarat/2026/Dec/29/surat-diamond-bourse-boosts-indias-rough-diamond-trade-bringing-global-suppliers-closer",
+     "published": "2026-12-29T11:13:02Z"
+    }
+   ]
+  },
+  "next": {
+   "slug": "surats-notified-zone-to-host-a-rough-sale-on-29-december",
+   "why": "The 26 December preview, before the sale had a size or a buyer."
   }
  }
 }

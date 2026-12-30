@@ -1,25 +1,25 @@
 {
- "edition": "Vol. I - No. 138",
+ "edition": "Vol. I - No. 139",
  "items": [
   {
-   "slug": "india-polished-exports-fall-7-48-percent-to-10-85bn-in-january-november",
-   "desk": "Diamonds",
-   "title": "India's gross polished exports fall 7.48% to $10.85bn in Jan-Nov"
+   "slug": "shanghai-gold-exchange-to-cut-gold-margin-to-12-percent-after-new-year",
+   "desk": "Gold & Metals",
+   "title": "Shanghai Gold Exchange cuts Au(T+D) margin to 12% after New Year"
   },
   {
-   "slug": "sebi-sets-7-january-start-for-bullion-vault-rules-covering-etfs",
-   "desk": "Gold & Metals",
-   "title": "SEBI sets 7 January start for bullion vault rules, including ETFs"
+   "slug": "stargems-sells-about-100-carats-of-rough-in-surat-s-notified-zone",
+   "desk": "Diamonds",
+   "title": "Stargems sells about 100 carats of rough in Surat's notified zone"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-29T09:58:58Z, tape's 05:00 ET opening mark 29 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-30T09:58:55Z, tape's 05:00 ET opening mark 30 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,609.90",
-   "chg": "+0.1554% vs 28 Dec mark",
-   "dir": "up",
+   "px": "3,547.30",
+   "chg": "-1.7341% vs 29 Dec mark",
+   "dir": "down",
    "pts": [
     5,
     6,
@@ -93,9 +93,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.532",
-   "chg": "+1.9634% vs 28 Dec mark",
-   "dir": "up",
+   "px": "40.967",
+   "chg": "-3.6796% vs 29 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -110,10 +110,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-29",
+ "editionDate": "2026-12-30",
  "printed": {
-  "editionDate": "2026-12-27",
-  "clock": "06:19 EST",
+  "editionDate": "2026-12-30",
+  "clock": "06:20 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }

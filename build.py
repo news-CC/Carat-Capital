@@ -1389,6 +1389,32 @@ def px_flag(text):
             f'<p style="font-family:var(--text);font-size:14.5px;line-height:1.62;color:var(--ink-2)">{text}</p></div>')
 
 
+def _gap_line():
+    # Price-gap patch (caratreach 2026-11-11, chief order 3a, shipped 30 Dec 2026): the newest
+    # article the Editor marks evergreen "price-gap", with its own title and date; nothing typed.
+    for _g in ARTICLES:
+        _ge = EDITORIAL.get(_g["slug"]) or {}
+        if _ge.get("evergreen") == "price-gap":
+            return ('<p class="px-gap rv" style="font-family:var(--mono);font-size:13px;letter-spacing:.04em;margin-top:22px">'
+                    'Latest on the gap: <a href="a-%s.html">%s</a> (%s)</p>' % (_g["slug"], _g["title"], _rd_date(_g["date"][:10])))
+    return ""
+
+def _list_dataset(name, desc, path, as_of):
+    # IV.6 Dataset for a price list. dateModified is the list's own as_of, never later than the page says.
+    import re as _re
+    from datetime import datetime as _dt
+    m = _re.match(r"(\d{4}-\d{2}-\d{2})", str(as_of))
+    iso = m.group(1) if m else None
+    if not iso:
+        m = _re.match(r"(\d{1,2} [A-Z][a-z]+ \d{4})", str(as_of))
+        iso = _dt.strptime(m.group(1), "%d %B %Y").strftime("%Y-%m-%d") if m else None
+    if not iso:
+        return ""
+    b = seo.dataset_block(name, seo.metadesc(desc), "%s/%s" % (BASE_URL, path), seo.iso_ts(iso),
+                          ["shape", "weight", "colour", "clarity"])
+    b["inLanguage"] = "en"
+    return seo.script_tag(json.dumps(b, ensure_ascii=False))
+
 def prices_page():
     P = PRICES
     hd = P["headline"]
@@ -1491,7 +1517,8 @@ def prices_page():
 
     return f"""{head("The Natural Diamond Price List — every shape, every weight — Carat Capital",
                      "Natural diamond prices for 2026: wholesale trade benchmark and retail asking price side by side, across ten shapes and eleven weight bands, with colour and clarity ladders, sources and method.",
-                     "natural-diamond-prices.html")}
+                     "natural-diamond-prices.html",
+                     extra=_list_dataset("The Natural Diamond Price List", "Natural diamond prices for 2026: wholesale trade benchmark and retail asking price side by side, across ten shapes and eleven weight bands, with colour and clarity ladders, sources and method.", "natural-diamond-prices", P["as_of"]))}
 {folio("The Price Desk · Natural diamonds")}
 {navbar()}
 {omenu()}
@@ -1565,6 +1592,7 @@ def prices_page():
   {px_sec("Against lab-grown", "where the two markets now sit")}
   {lb_tbl}
   {px_flag(lb['inversion'])}
+  {_gap_line()}
 </div></section>
 
 <section class="briefing"><div class="wrap">
@@ -1911,7 +1939,8 @@ def lab_prices_page():
 
     return f"""{head("The Lab-Grown Diamond Price List — every shape, every weight — Carat Capital",
                      "Lab-grown diamond prices for 2026: retail asking prices and the published wholesale band side by side, across seven shapes and six weights, with the CVD-against-HPHT split, the wholesale index, resale, sources and method.",
-                     "lab-grown-diamond-prices.html")}
+                     "lab-grown-diamond-prices.html",
+                     extra=_list_dataset("The Lab-Grown Diamond Price List", "Lab-grown diamond prices for 2026: retail asking prices and the published wholesale band side by side, across seven shapes and six weights, with the CVD-against-HPHT split, the wholesale index, resale, sources and method.", "lab-grown-diamond-prices", P["as_of"]))}
 {folio("The Price Desk · Lab-grown")}
 {navbar()}
 {omenu()}
@@ -2003,6 +2032,7 @@ def lab_prices_page():
       {dvtbl}
       {lx_note(ix['note'], "Where the saving went")}
       {lx_src(ix['src'])}
+      {_gap_line()}
     </div>
     <div>
       {lx_head("08", "Resale —", "the number that started at zero")}
@@ -3720,8 +3750,22 @@ def article_page_v3(a):
         "articleSection": desk_name, "mainEntityOfPage": "%s/a-%s" % (BASE_URL, a["slug"]),
         "wordCount": l1 + l2,
     })
+    _crumb = ""
+    if ed.get("evergreen") == "price-gap":
+        # Price-gap patch (caratreach 2026-11-11), IV.3 and IV.5: names only sources the text names.
+        _j = json.loads(jsonld)
+        _j["url"] = "%s/a-%s" % (BASE_URL, a["slug"])
+        _j["isAccessibleForFree"] = True
+        _j["inLanguage"] = "en"
+        if ed.get("mentions"):
+            _j["mentions"] = [{"@type": "Organization", "name": n} for n in ed["mentions"]]
+        jsonld = json.dumps(_j)
+        _bc = seo.breadcrumbs([("Home", BASE_URL + "/"), (desk_name, "%s/%s" % (BASE_URL, a["desk"])),
+                               (a["title"], "%s/a-%s" % (BASE_URL, a["slug"]))])
+        _bc = {"@context": "https://schema.org", **_bc}
+        _crumb = "\n" + seo.script_tag(json.dumps(_bc, ensure_ascii=False))
     ogimg = ("%s/assets/ph/%s.jpg" % (BASE_URL, a["slug"])) if a["slug"] in PH else None
-    extra = ('<scr' + 'ipt type="application/ld+json">%s</scr' + 'ipt>') % jsonld + "\n" + seo.og_article_tags(a, desk_name, ogimg)
+    extra = ('<scr' + 'ipt type="application/ld+json">%s</scr' + 'ipt>') % jsonld + _crumb + "\n" + seo.og_article_tags(a, desk_name, ogimg)
     date = a["date"][:10]
     byline = ('<div class="s-by"><p class="who">By %s</p><p class="when"><time datetime="%s">%s</time>%s</p></div>'
               % (a["byline"], date, _rd_date(date), ' <a class="corr" href="#corrections">Corrected</a>' if corr else ""))
