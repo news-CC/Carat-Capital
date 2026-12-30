@@ -961,7 +961,7 @@
     {
      "date": "2026-08-25",
      "slug": "five-ninety-four-from-china",
-     "title": "$594 million from China, and a prototype press at IIT Madras",
+     "title": "$594 million from China and Hong Kong, and a prototype press at IIT Madras",
      "claim": ""
     },
     {
@@ -1844,11 +1844,11 @@
   "means": [
    {
     "who": "",
-    "text": "The number worth carrying out of Penzance is not £59,000, it is £5,000. That was a professional valuation on a watch that made almost twelve times it, which says the reference material for mid-century steel Patek is thinner than the estimate assumed."
+    "text": "The number worth carrying out of Penzance is not £59,000, it is £5,000. That was a professional valuation on a watch that made almost twelve times it, which in Carat Capital's reading says the reference material for 1930s steel Patek is thinner than the estimate assumed."
    },
    {
     "who": "",
-    "text": "A jeweller holding estate stock, or writing valuations off a book more than a year or two old, should read this as a pricing problem rather than as a good story about a lucky family. The stock in the back room is being valued against the same tables that produced the £5,000."
+    "text": "A jeweller holding estate stock, or writing valuations off a book more than a year or two old, should read this as a pricing problem rather than as a good story about a lucky family. Stock in the back room may be valued against the same tables that produced the £5,000."
    }
   ],
   "visual": {
@@ -1883,7 +1883,7 @@
     "p": [
      {
       "lead": "",
-      "text": "The watch was found in a jewellery box during a house clearance in Camborne after the owner's death, and had passed within the same family for decades as a gift from a grandmother to her husband. The auctioneer records serial number 822731 and case number 610667, and dates the watch to the 1930s."
+      "text": "The watch was found in a jewellery box during a house clearance in Camborne after the owner's death, and had passed within the same family for decades; InStore calls it a gift from a grandmother to her husband, and National Jeweler says the family thinks it may have been. National Jeweler gives serial number 822731 and case number 610667, and dates the watch to about the 1930s."
      },
      {
       "lead": "The buyer bid by telephone from Hong Kong.",
@@ -1904,7 +1904,7 @@
      },
      {
       "lead": "",
-      "text": "None of the reports state whether £59,000 is the hammer price or includes the buyer's premium."
+      "text": "National Jeweler calls £59,000 the final bid, which reads as the hammer; none of the reports gives a buyer's premium."
      }
     ]
    },
@@ -1913,11 +1913,11 @@
     "p": [
      {
       "lead": "",
-      "text": "The scarcity argument belongs to the auctioneer and it is the ordinary one for this material. Hansons' senior valuer put the interest down to how few stainless steel watches Patek Philippe made in the period, which leaves surviving examples thin on the ground."
+      "text": "The scarcity argument belongs to the auctioneer. Hansons' senior valuer put the interest down to how few stainless steel watches Patek Philippe made in the period, which leaves surviving examples thin on the ground."
      },
      {
       "lead": "",
-      "text": "The house also reports that the watch was still running when it arrived, after roughly nine decades in one Cornish family. Bidding is described as international, with competition from Japan and China before the telephone line from Hong Kong took it."
+      "text": "The valuer also says the watch, about 90 years old and decades in one Cornish family, was still ticking when it reached him. Bidders came from the United States, Japan, China and Saudi Arabia, National Jeweler reported, before a telephone bidder in Hong Kong won."
      }
     ]
    },
@@ -1926,15 +1926,15 @@
     "p": [
      {
       "lead": "",
-      "text": "The result lands in an unusually empty stretch of the calendar, which is worth stating rather than glossing. This desk checked the salerooms this morning."
+      "text": "On 2 September the result landed in an empty stretch of the calendar. Two salerooms were checked that morning."
      },
      {
       "lead": "",
-      "text": "Sotheby's next jewellery sales are The Gem Drop in New York from 14 to 17 September and High Jewelry in Hong Kong on 17 September. Bonhams closed jewellery sales on 1 and 2 September and publishes no totals for either."
+      "text": "As of 2 September, Sotheby's calendar listed its next jewellery sales as The Gem Drop in New York from 14 to 17 September and High Jewelry in Hong Kong on 17 September. Bonhams closed jewellery sales on 1 and 2 September and had published no totals for either by that morning."
      },
      {
       "lead": "",
-      "text": "A £59,000 lot from a regional Cornish room is, at present, the most substantial dated jewellery or watch auction figure this desk could find among the houses it checked this morning."
+      "text": "On 2 September a £59,000 lot from a regional Cornish room was the largest dated jewellery or watch auction figure at the two houses checked."
      }
     ]
    }
@@ -1943,7 +1943,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Reported dollar equivalents for the same £59,000 differ across outlets, $79,892 and $78,765, so this paper prints the pound.",
+   "method": "Reported dollar equivalents for the same £59,000 differ across outlets, $79,892 and $78,765, so this paper prints the pound. Read by the sentence on 30 December 2026 against National Jeweler (tools/door.py 200, 88,079 bytes, ls -lT 06:23:00 EST) and InStore (200, 193,863 bytes, 06:23:02); Talker News returned 520, 7,321 bytes. Searched pz-nj.html for 'final bid' on 30 December: 1 hit; 'premium' 0; 'may have been gifted' 1; 'around 90 years' 1; 'Saudi' 1. 59,000 / 5,000 = 11.8; 59,000 / 10,000 = 5.9 (National Jeweler's 'more than six times its high estimate' is not carried). The ledger is newsroom/sources/2026-12-30/desk/ledger-fifty-nine-thousand-in-penzance.txt.",
    "prior": [
     {
      "date": "2026-09-02",
@@ -1987,7 +1987,8 @@
     }
    ],
    "corrections": [
-    "Correction, 3 September 2026: an earlier version of this article called the £59,000 Calatrava the most substantial dated jewellery or watch auction figure available to print anywhere in the trade. The paragraph disclosed a check of two houses, Sotheby's and Bonhams, which is not the whole trade, and the sentence is narrowed here to what was actually checked. This paper's standards desk searched independently on 2 September for a larger dated total in the same window, across Christie's, Phillips and Heritage, and found none, so the claim may well have been true; the fault was the scope it asserted rather than the number it rested on. Every figure in the piece, including both dollar conversions and both estimate multiples, was correct as published."
+    "Correction, 3 September 2026: an earlier version of this article called the £59,000 Calatrava the most substantial dated jewellery or watch auction figure available to print anywhere in the trade. The paragraph disclosed a check of two houses, Sotheby's and Bonhams, which is not the whole trade, and the sentence is narrowed here to what was actually checked. This paper's standards desk searched independently on 2 September for a larger dated total in the same window, across Christie's, Phillips and Heritage, and found none, so the claim may well have been true; the fault was the scope it asserted rather than the number it rested on. Every figure in the piece, including both dollar conversions and both estimate multiples, was correct as published.",
+    "Corrected, 30 December 2026, read by the sentence: this page said none of the reports stated whether £59,000 was the hammer; National Jeweler calls it the final bid. It called the watch mid-century steel Patek; it dates to about the 1930s. It said the watch spent roughly nine decades in one family; the valuer says it is about 90 years old and spent decades in the family. It named bidders from Japan and China; National Jeweler names the United States, Japan, China and Saudi Arabia. It gave the gift as fact; National Jeweler says the family thinks it may have been one. Status lines about the 2 September calendar are now dated, and two readings are labelled as Carat Capital's. 9 places corrected: the gift sentence, the serial-number sentence, the premium sentence, the scarcity sentence, the ticking sentence, the bidders sentence, the calendar paragraph (four sentences), the desk's view (two sentences), Method. Raised by the Editor's old-page triage. What was right as published: every figure, both estimate multiples and both dollar conversions."
    ]
   },
   "next": {
@@ -10506,7 +10507,7 @@
   },
   "changed": {
    "lead": "",
-   "text": "Jewellers in Ahmedabad and Surat report Raksha Bandhan buying holding up at the highest gold and silver prices Indian counters have carried, on an account published 27 August by Diamond City, the Gujarati fortnightly that serves the Surat trade."
+   "text": "Jewellers in Ahmedabad and Surat report Raksha Bandhan buying holding up at the highest gold and silver prices Indian counters have carried, on an account published 27 August by Diamond City, a Gujarati trade newspaper in Surat."
   },
   "means": [
    {
@@ -10554,7 +10555,7 @@
   },
   "sections": [
    {
-    "h": "A Gujarati trade fortnightly, with its own disclaimer attached",
+    "h": "A Gujarati trade newspaper, with its own disclaimer attached",
     "p": [
      {
       "lead": "",
@@ -10638,7 +10639,9 @@
      "url": "https://www.diamondcitynews.com/raksha-bandhan-brings-a-sparkle-to-the-gold-and-silver-market/"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 30 December 2026: this page called Diamond City a fortnightly, which its own site does not state; the word is cut. 2 places corrected: the sourcing sentence and a table caption. Found by the Editor's old-page triage of a sibling page. What was right as published: every figure."
+   ]
   },
   "next": {
    "slug": "one-fifty-one-sixty-a-carat",
@@ -10677,7 +10680,7 @@
    },
    "flow": [
     {
-     "sub": "A Gujarati trade fortnightly, with its own disclaimer attached.",
+     "sub": "A Gujarati trade newspaper, with its own disclaimer attached.",
      "n": "§1"
     },
     {
@@ -14127,7 +14130,7 @@
     {
      "date": "2026-08-25",
      "slug": "five-ninety-four-from-china",
-     "title": "$594 million from China, and a prototype press at IIT Madras",
+     "title": "$594 million from China and Hong Kong, and a prototype press at IIT Madras",
      "claim": ""
     },
     {
@@ -14985,7 +14988,7 @@
  "five-ninety-four-from-china": {
   "v": 3,
   "figures": {
-   "asof": "InCent-LGD, IIT Madras",
+   "asof": "Diamond City, 24 August 2026 (single source)",
    "cells": [
     {
      "n": "$594m",
@@ -15016,13 +15019,13 @@
   "hero": {
    "bars": [
     {
-     "l": "Rough Lgd Imports From China And Hk, Fy2025-26",
+     "l": "Rough lab-grown imports from China and Hong Kong, FY2025-26",
      "v": 594.0,
      "d": "$594m",
      "hi": true
     },
     {
-     "l": "The Iit Madras Programme, ₹242 Crore",
+     "l": "The IIT Madras programme, ₹242 crore",
      "v": 29.0,
      "d": "~$29m",
      "hi": false
@@ -15036,7 +15039,7 @@
   },
   "changed": {
    "lead": "",
-   "text": "India has completed successful trials of a domestically designed high-pressure high-temperature diamond press, and grew HPHT rough on it, according to a report published on 24 August by Diamond City, the Gujarati fortnightly that serves the Surat trade."
+   "text": "India has completed successful trials of a domestically designed high-pressure high-temperature diamond press, and grew HPHT rough on it, according to a report published on 24 August by Diamond City, a Gujarati trade newspaper in Surat."
   },
   "means": [
    {
@@ -15045,11 +15048,11 @@
    },
    {
     "who": "",
-    "text": "November and December are the dates to hold this against, and if the announcement comes without a carat figure and a cost, it is a ribbon and not a result. The number worth watching is not the press."
+    "text": "On 25 August, November and December were the dates to hold this against, and an announcement without a carat figure and a cost would be a ribbon and not a result. The number worth watching is not the press."
    },
    {
     "who": "",
-    "text": "It is whether that $594 million import line is smaller in FY2026-27 than it is now."
+    "text": "It is whether that $594 million import line is smaller in FY2026-27 than in FY2025-26."
    }
   ],
   "visual": {
@@ -15062,11 +15065,11 @@
    ],
    "rows": [
     [
-     "Rough Lgd Imports From China And Hk, Fy2025-26",
+     "Rough lab-grown imports from China and Hong Kong, FY2025-26",
      "$594m"
     ],
     [
-     "The Iit Madras Programme, ₹242 Crore",
+     "The IIT Madras programme, ₹242 crore",
      "~$29m"
     ]
    ],
@@ -15084,7 +15087,7 @@
      },
      {
       "lead": "",
-      "text": "The report rests on unnamed industry and technical sources, InCent has made no statement of its own, and this desk found no English-language trade coverage of it at press time. The figures below are the outlet's; the arithmetic on them is this desk's."
+      "text": "The report rests on unnamed industry and technical sources, and says the InCent team had so far avoided any official statement. The figures below are the outlet's; the arithmetic on them is this desk's."
      },
      {
       "lead": "The money is the part that scales.",
@@ -15096,7 +15099,7 @@
      },
      {
       "lead": "",
-      "text": "A research grant equal to one twentieth of one year's purchases is not a substitution plan. It is a licence to stop paying a licence."
+      "text": "In Carat Capital's reading, a research grant equal to one twentieth of one year's purchases is not a substitution plan."
      }
     ]
    },
@@ -15104,7 +15107,7 @@
     "h": "The bill it is aimed at",
     "p": [
      {
-      "lead": "The next phase is already in motion and it has dates attached.",
+      "lead": "On 24 August the report put the next phase in motion, with dates attached.",
       "text": "Large components for a full-scale commercial press have been manufactured across units in north India and shipped to IIT Madras for integration, assembly and final testing, and the team is collecting feedstock from around the country to standardise raw material and process parameters."
      },
      {
@@ -15118,15 +15121,15 @@
     ]
    },
    {
-    "h": "What HPHT holds that CVD does not",
+    "h": "Where China still supplies",
     "p": [
      {
       "lead": "The gap it addresses is specific.",
-      "text": "India already holds a commanding share of world production by chemical vapour deposition, the other route to a grown stone, and Surat cuts and polishes more than 90% of the world's diamonds."
+      "text": "India already holds a large share of world production by chemical vapour deposition, the other route to a grown stone, the report says, and Surat cuts and polishes more than 90% of the world's diamonds."
      },
      {
       "lead": "",
-      "text": "What it has not held is HPHT press capacity, where China's equipment base and scale have made it the supplier of record, and HPHT rough carries a premium for clarity and colour that CVD material does not automatically match."
+      "text": "What it has not held is HPHT press capacity: the report calls China the leading supplier on its technology, infrastructure and scale, and says HPHT stones command high value for clarity and colour."
      },
      {
       "lead": "",
@@ -15139,7 +15142,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Both figures are from Diamond City's report of 24 August 2026. The dollar value of the programme is this desk's arithmetic on the outlet's own implied rate of about 82.5 rupees to the dollar, taken from its conversion of $594 million to more than 4,900 crore rupees, and not a market rate this desk has verified. Single-source item.",
+   "method": "Both figures are from Diamond City's report of 24 August 2026. The dollar value of the programme is this desk's arithmetic on the outlet's own implied rate of about 82.5 rupees to the dollar, taken from its conversion of $594 million to more than 4,900 crore rupees, and not a market rate this desk has verified. Single-source item. Read by the sentence on 30 December 2026 against Diamond City's page (tools/door.py 200, 418,576 bytes; datePublished 2026-08-24T07:00:49+00:00), in Gujarati: '$૫૯૪ મિલિયન' (594 million), '₹૪,૯૦૦ કરોડથી વધુ' (more than 4,900 crore), '૯૦% થી વધુ' (more than 90%), 'નવેમ્બર' (November) and 'ડિસેમ્બર' (December) 1 hit each. 4,900 crore / 594 million = 82.5 rupees to the dollar; 242 crore / 82.5 = $29.3m; 29.3 / 594 = 4.9%. The ledger is newsroom/sources/2026-12-30/desk/ledger-five-ninety-four-from-china.txt.",
    "prior": [
     {
      "date": "2026-08-21",
@@ -15166,7 +15169,9 @@
      "url": "https://www.diamondcitynews.com/india-creates-history-in-the-field-of-lab-grown-diamonds/"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 30 December 2026, read by the sentence: the headline put the $594 million on China alone; the report gives China and Hong Kong. A subhead and a sentence said HPHT rough carries a premium that CVD material does not match; the report says HPHT stones command high value for clarity and colour and makes no comparison with CVD. The page said no English-language trade coverage was found, with no search named, and that a grant was 'a licence to stop paying a licence', which no source supports; both are cut. It called Diamond City a fortnightly, which its own site does not state; the word is cut. The key figures were credited to InCent-LGD; they are Diamond City's. Status lines and the November and December dates are now dated to 24 and 25 August, and two readings are labelled as Carat Capital's. 12 places corrected: the headline (and its copies as link text), the dek, What changed, the sources paragraph, the grant paragraph, the next-phase lead-in, the third subhead, the CVD and HPHT sentences, the desk's view (two sentences), the as-of line and Method. Raised by the Editor's old-page triage. What was right as published: every figure and the arithmetic on them."
+   ]
   },
   "next": {
    "slug": "ten-oh-four-twenty-one",
@@ -15245,7 +15250,7 @@
      }
     },
     {
-     "sub": "What HPHT holds that CVD does not.",
+     "sub": "Where China still supplies.",
      "n": "§3"
     },
     {
@@ -15448,7 +15453,7 @@
     {
      "date": "2026-08-25",
      "slug": "five-ninety-four-from-china",
-     "title": "$594 million from China, and a prototype press at IIT Madras",
+     "title": "$594 million from China and Hong Kong, and a prototype press at IIT Madras",
      "claim": ""
     },
     {
@@ -16080,7 +16085,7 @@
     {
      "date": "2026-08-25",
      "slug": "five-ninety-four-from-china",
-     "title": "$594 million from China, and a prototype press at IIT Madras",
+     "title": "$594 million from China and Hong Kong, and a prototype press at IIT Madras",
      "claim": ""
     }
    ],
@@ -16391,7 +16396,7 @@
     {
      "date": "2026-08-25",
      "slug": "five-ninety-four-from-china",
-     "title": "$594 million from China, and a prototype press at IIT Madras",
+     "title": "$594 million from China and Hong Kong, and a prototype press at IIT Madras",
      "claim": ""
     },
     {
@@ -164003,7 +164008,7 @@
     "title": "What the depository is",
     "text": "The Texas Bullion Depository opened in 2018 and operates as a state agency under the Comptroller's oversight, the release says. Until this delivery it stored metal for citizens, businesses and institutions."
    },
-   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:0x EST, 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is in the release's own voice and is attributed to the Comptroller's release; the same release says gold once held in New York for Texas university systems was later sold.",
+   "method": "Comptroller release, door.py 06:04 EST 12 December 2026, 200, 84,525 bytes, the same count as the Bureau's read; fact sheet PDF (linked in the release as 'Comptroller's website (PDF)'), door.py 06:05:10 EST (ls -lT), 200, 339,524 bytes, text by tools/pdf-text.swift. Greps on the release text: '$500 million' 1; '133,000' 1; '334' 1; '400-ounce' 1; '99.5%' 1; 'five armored' 1; 'Leander' 1; 'less than 2%' 1; 'Rainy Day Fund' 1; 'December 11, 2026' 1; 'in modern history' 1; 'owned no bullion' 1; 'opening in 2018' 1. Fact sheet: 'exchange-traded fund' 1; 'change in implementation' 1; '$0 storage fee' 1; 'less than 2%' 1; 'more cost-effective' 1. Neither document gives a purchase date, a price per ounce or the size of the ETF holding, read in full (release body 10,062 characters extracted; fact sheet 2,593). Arithmetic, Carat Capital's: 334 x 400 = 133,600 nominal ounces, against the release's 'approximately 133,000'. $500,000,000 / 133,000 = $3,759 an ounce at most, because the release says 'nearly'; it is not printed as a price paid. The tape's 05:00 gold mark on 11 December was 3,726.70. The 'first time in modern history' line is in the release's own voice and is attributed to the Comptroller's release; the same release says gold once held in New York for Texas university systems was later sold.",
    "prior": [
     {
      "date": "2026-12-08",
@@ -164555,7 +164560,7 @@
     "title": "What a QIP is",
     "text": "A qualified institutions placement sells new shares only to qualified institutional buyers, under Chapter VI of SEBI's issue rules. The floor price comes from a set formula, and a company may offer up to 5% below it with its shareholders' approval."
    },
-   "method": "Allotment letter (PDF), door.py 06:1x EST 13 December 2026, 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. What is new: the allotment letter is dated 10 December; it is three days old. PLACEMENT DOCUMENTS: the 30 November letter says the company 'shall file the preliminary placement document dated November 30, 2026' with BSE and NSE that day and put a copy on its website; the 9 December letter says the committee 'adopted the placement document dated December 09, 2026' and does not say where it goes. Neither document was opened for this page. Searched by Carat Capital's Standards desk on 13 December: NSE's PC Jeweller announcements list as saved (875 rows) 0 rows titled 'placement document'; the 29 November newspaper filing (text 48,095 characters) and the 8 October update (752,244 bytes) 0 hits for 'placement'; www.pcjeweller.com home page (381,023 bytes) 0 hits for 'placement'. Whether either document gives the issue size is not established.",
+   "method": "Allotment letter (PDF), door.py 06:01:58 EST 13 December 2026 (ls -lT), 200, 951,333 bytes, the Bureau's count; text by tools/pdf-text.swift, 5,512 bytes. Committee letters of 9 December (200, 891,291 bytes; text 2,857) and 30 November (200, 986,296 bytes; text 4,354), found in NSE's PC Jeweller announcements list (browser request, 200, 695,638 bytes, newest row 10 December 09:35:30). Greps on the allotment text: '38,11,72,152' 3; '13.65' 19; '4.75%' 1; '14.33' 1; '520,29,99,874.80' 2; 'subsequent tranche' 1; '9,80,77,57,077' 1; '10,18,89,29,229' 1; 'MAYBANK' 1; '36.52' 1. 30 November letter: '14.33' 2; 'not more than 5%' 1; 'Regulation 176' 3. Absences, each grep on all three letter texts, case-insensitive: 'proceeds' 0, 'utilisation' 0, 'utilization' 0, 'objects' 0, 'issue size' 0 (the allottee table's column header reads 'Total Issue size', the only hit for 'Issue size'); no letter states the full size of the issue or what the money is for. Arithmetic, Carat Capital's: 38,11,72,152 x 13.65 = ₹520,29,99,874.80, printed as ₹520.30 crore; 38,11,72,152 is 38.1 crore; 0.68 / 14.33 = 4.75%, the filing's own figure, a share of the floor; 381,172,152 / 9,807,757,077 = 3.89% more shares, printed as 3.9%; Maybank 13,91,94,139 is 13.9 crore; 139,194,139 + 54,945,054 + 51,282,051 = 245,421,244, / 381,172,152 = 64.39%, printed as 64.4%. The allottee table's percentages reproduce on the shares allotted so far, so they are printed as shares of this allotment, not of the company. The letter names no holder behind the ODI. What is new: the allotment letter is dated 10 December; it is three days old. PLACEMENT DOCUMENTS: the 30 November letter says the company 'shall file the preliminary placement document dated November 30, 2026' with BSE and NSE that day and put a copy on its website; the 9 December letter says the committee 'adopted the placement document dated December 09, 2026' and does not say where it goes. Neither document was opened for this page. Searched by Carat Capital's Standards desk on 13 December: NSE's PC Jeweller announcements list as saved (875 rows) 0 rows titled 'placement document'; the 29 November newspaper filing (text 48,095 characters) and the 8 October update (752,244 bytes) 0 hits for 'placement'; www.pcjeweller.com home page (381,023 bytes) 0 hits for 'placement'. Whether either document gives the issue size is not established.",
    "prior": [
     {
      "date": "2026-11-14",
@@ -164751,7 +164756,7 @@
    ],
    "corrections": [
     "Corrected, 14 December 2026: a reader line opened 'If you ship bars to Hong Kong:'. The Secretary's words cover gold going into the new clearing system, not every bar shipped to the city; it now reads 'If you plan to deliver gold into Hong Kong's new clearing system:'. The page said the licence 'covers a vault'; the LBMA's page summary says it covers 'the operation of a vault', and the page now says so. Raised by Carat Capital's Standards desk on 13 December 2026. What was right as published: every date and figure.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -165357,7 +165362,7 @@
     "title": "How the council counts",
     "text": "The Gem & Jewellery Export Promotion Council compiles provisional monthly export and import figures and sends them to India's Commerce Ministry. They are later reconciled with DGCI&S, the official trade statistics office. A lakh is 100,000 carats."
    },
-   "method": "GJEPC November report (PDF), door.py 06:01 EST 15 December 2026, 200, 579,385 bytes, byte-identical (cmp) to the Bureau's 04:3x save; text by tools/pdf-text.swift, 13,098 bytes, 13 pages, of which pages 9 to 13 (the annexure tables) carry no text layer and were not read. Linked from the council's statistics page (Bureau, 200, 608,155 bytes). The letter is dated 'Date: 11/12/2026' (day/month/year); the date the council posted it is not established. Greps on the text, exact strings: '735.36' 1; '919.74' 1; '20.05' 1; '537.31' 1; '918.66' 1; '41.51' 1; '55.66' 1; '102.12' 1; '45.49' 1; '95.12' 1; '74.88' 1; '27.03' 1; '2247.53' 2; '2527.4' 2; '11.07' 2; '104.10' 1; '45.12' 1; '7684.52' 1; '6.24' 2; '111.03' 1; '5.51' 1; '692.11' 1; '727.92' 1; '12.84' 1; '6309.44' 1; '13.67' 1; '950.89' 2; '26.07' 2; '143.16' 1; '66.42' 1; 'Provisional' 13 (the footer). Absences, case-insensitive on the same text: 'due to' 0, 'because' 0, 'reason' 0, 'Diwali' 0, 'festiv' 0; the November letter gives no reason for the fall. The council's own volume line names 'Worked Lab Grown diamonds' for carats and 'Polished Lab Grown Diamonds' for value; both are printed with the council's label. The April-to-October decline of 4.50% and the Diwali dates are copied from Carat Capital's 14 November page, which reported the council's October statement ('down 4.50% since April'; 'Diwali fell in October last year and in November this year'). Arithmetic, Carat Capital's: 735.36 / 919.74 = 79.95% of a year earlier, 20.05% below, the council's figure; 537.31 / 918.66 = 58.49%, 41.51% below.",
+   "method": "GJEPC November report (PDF), door.py 06:01 EST 15 December 2026, 200, 579,385 bytes, byte-identical (cmp) to the Bureau's save (ls -lT 04:30:47); text by tools/pdf-text.swift, 13,098 bytes, 13 pages, of which pages 9 to 13 (the annexure tables) carry no text layer and were not read. Linked from the council's statistics page (Bureau, 200, 608,155 bytes). The letter is dated 'Date: 11/12/2026' (day/month/year); the date the council posted it is not established. Greps on the text, exact strings: '735.36' 1; '919.74' 1; '20.05' 1; '537.31' 1; '918.66' 1; '41.51' 1; '55.66' 1; '102.12' 1; '45.49' 1; '95.12' 1; '74.88' 1; '27.03' 1; '2247.53' 2; '2527.4' 2; '11.07' 2; '104.10' 1; '45.12' 1; '7684.52' 1; '6.24' 2; '111.03' 1; '5.51' 1; '692.11' 1; '727.92' 1; '12.84' 1; '6309.44' 1; '13.67' 1; '950.89' 2; '26.07' 2; '143.16' 1; '66.42' 1; 'Provisional' 13 (the footer). Absences, case-insensitive on the same text: 'due to' 0, 'because' 0, 'reason' 0, 'Diwali' 0, 'festiv' 0; the November letter gives no reason for the fall. The council's own volume line names 'Worked Lab Grown diamonds' for carats and 'Polished Lab Grown Diamonds' for value; both are printed with the council's label. The April-to-October decline of 4.50% and the Diwali dates are copied from Carat Capital's 14 November page, which reported the council's October statement ('down 4.50% since April'; 'Diwali fell in October last year and in November this year'). Arithmetic, Carat Capital's: 735.36 / 919.74 = 79.95% of a year earlier, 20.05% below, the council's figure; 537.31 / 918.66 = 58.49%, 41.51% below.",
    "prior": [
     {
      "date": "2026-11-14",
@@ -167091,7 +167096,7 @@
     "title": "How the withdrawal figure is built",
     "text": "Withdrawals are the gold physically taken out of the Shanghai Gold Exchange's vaults in a month. The World Gold Council reads them as China's wholesale gold demand. They come before retail sales and are not a count of them."
    },
-   "method": "Door, tools/door.py, 06:1x EST 18 December 2026: the council's page, 200, 88,279 bytes (the same count as the Bureau's 04:3x save). JSON-LD datePublished 2026-12-14T14:00:00+00:00, four days before this page. Text stripped of tags, 13,837 bytes. Greps on the saved page, exact strings: '144t' 1; '53% m/m' 1; '71% y/y' 1; '8.2%' 1; '6.6%' 1; '8.5t' 1; 'RMB6.6bn' 1; '302t' 1; 'RMB237bn' 1; '490t' 1; '92t' 1; '31%' 1; '20t' 2; '2,455t' 1; 'top 20' 1; '11%' 1; '90% m/m' 1; 'first monthly outflow in five months' 1; 'strongest November since 2021' 1; 'worst month since June' 1. The page's sub-head says 'highest in five years' and its highlights 'strongest November in five years'; this page prints the body's 'since 2021'. The causes are the council's: 'Dip buying' and seasonality for withdrawals, the weaker price and an equity rebound for the ETF outflow. The jewellery line is the council's sentence 'with gold jewellery demand weakening, seasonality now plays a smaller role'. 'Retailers may follow' is the council's 'potentially lead to more active retailer replenishment'. The council's highlights give price figures as of 11 December; the table uses November's. No spot price is printed here; the edition's metal chips carry the 05:00 EST tape. The council also writes that it saw 'strong gold jewellery consumption as the gold price pulled back' (wgc.html, 88,279 bytes, 1 hit).",
+   "method": "Door, tools/door.py, 06:02:25 EST 18 December 2026 (ls -lT): the council's page, 200, 88,279 bytes (the same count as the Bureau's save, ls -lT 04:30:54). JSON-LD datePublished 2026-12-14T14:00:00+00:00, four days before this page. Text stripped of tags, 13,837 bytes. Greps on the saved page, exact strings: '144t' 1; '53% m/m' 1; '71% y/y' 1; '8.2%' 1; '6.6%' 1; '8.5t' 1; 'RMB6.6bn' 1; '302t' 1; 'RMB237bn' 1; '490t' 1; '92t' 1; '31%' 1; '20t' 2; '2,455t' 1; 'top 20' 1; '11%' 1; '90% m/m' 1; 'first monthly outflow in five months' 1; 'strongest November since 2021' 1; 'worst month since June' 1. The page's sub-head says 'highest in five years' and its highlights 'strongest November in five years'; this page prints the body's 'since 2021'. The causes are the council's: 'Dip buying' and seasonality for withdrawals, the weaker price and an equity rebound for the ETF outflow. The jewellery line is the council's sentence 'with gold jewellery demand weakening, seasonality now plays a smaller role'. 'Retailers may follow' is the council's 'potentially lead to more active retailer replenishment'. The council's highlights give price figures as of 11 December; the table uses November's. No spot price is printed here; the edition's metal chips carry the 05:00 EST tape. The council also writes that it saw 'strong gold jewellery consumption as the gold price pulled back' (wgc.html, 88,279 bytes, 1 hit).",
    "prior": [
     {
      "date": "2026-12-11",
@@ -167303,7 +167308,7 @@
     "title": "How a Luxury Week is counted",
     "text": "Christie's groups a city's jewelry, watch, handbag and wine sales into one Luxury Week and reports one total. Each sale's total is the house's figure. The release gives a hammer-versus-low-estimate figure per sale and does not define it."
    },
-   "method": "Door, tools/door.py, 06:1x EST 18 December 2026: the release, 301 to 200, 174,021 bytes (the same count as the Bureau's save). Dateline 'NEW YORK' and '17 December 2026' in the page text (2 hits after tags are stripped). Text stripped of tags, 16,265 bytes. Greps on the saved page, exact strings: '43,475,200' 2; '29,413,880' 2; '8,149,120' 4; '3,415,936' 2; '3,297,408' 4; '1,093,188' 2; 'Up 18% Year-On-Year' 2; '158% Hammer Versus Low Estimate' 2; '90% Sold by Lot' 2; '100% Sold by Lot' 2; '148% Hammer' 2; '203% Hammer' 2; '27%' 4; '36%' 5; 'highest-ever total for a watch auction' 4; 'Americas leading' 2. Carat Capital's arithmetic: 43,475,200 + 29,413,880 + 8,149,120 + 3,415,936 + 3,297,408 + 1,093,188 = 88,844,732, which agrees with the house's $88.8m; the two live sales 72,889,080, 82.0% of the sum; the four online sales 15,955,652, 18.0%. The release prints no 2025 total ('2025' 0 hits in the text) and no premium basis ('premium' 0 hits, case-insensitive, in the 174,021 bytes), so the 18% is the house's and is not checked here. The wine sale's block prints no sold rate or hammer figure. 'Highest-ever total for a watch auction at Christie's New York' is the house's claim and is attributed. The online sale dates are the release's.",
+   "method": "Door, tools/door.py, 06:02:39 EST 18 December 2026 (ls -lT): the release, 301 to 200, 174,021 bytes (the same count as the Bureau's save). Dateline 'NEW YORK' and '17 December 2026' in the page text (2 hits after tags are stripped). Text stripped of tags, 16,265 bytes. Greps on the saved page, exact strings: '43,475,200' 2; '29,413,880' 2; '8,149,120' 4; '3,415,936' 2; '3,297,408' 4; '1,093,188' 2; 'Up 18% Year-On-Year' 2; '158% Hammer Versus Low Estimate' 2; '90% Sold by Lot' 2; '100% Sold by Lot' 2; '148% Hammer' 2; '203% Hammer' 2; '27%' 4; '36%' 5; 'highest-ever total for a watch auction' 4; 'Americas leading' 2. Carat Capital's arithmetic: 43,475,200 + 29,413,880 + 8,149,120 + 3,415,936 + 3,297,408 + 1,093,188 = 88,844,732, which agrees with the house's $88.8m; the two live sales 72,889,080, 82.0% of the sum; the four online sales 15,955,652, 18.0%. The release prints no 2025 total ('2025' 0 hits in the text) and no premium basis ('premium' 0 hits, case-insensitive, in the 174,021 bytes), so the 18% is the house's and is not checked here. The wine sale's block prints no sold rate or hammer figure. 'Highest-ever total for a watch auction at Christie's New York' is the house's claim and is attributed. The online sale dates are the release's.",
    "prior": [
     {
      "date": "2026-12-14",
@@ -167511,7 +167516,7 @@
     "title": "How the store tiers are built",
     "text": "Finance730 reports that the group sorts its stores into global flagships, Signature Boutiques, fashion boutiques and mainstream stores. The presentation measures Signature Boutiques' sales against average same-store sales."
    },
-   "method": "Doors, tools/door.py, 06:0x EST 19 December 2026: Finance730, 200, 1,001,931 bytes; Sing Tao Headline, 200, 196,845 bytes; HKEX presentation PDF, 200, 3,468,229 bytes, text by tools/pdf-text.swift, 31,634 bytes. Both articles quote chief operating officer 黃燕琼 with the same figures; Finance730 says she spoke in an interview ('接受訪問時'), and Sing Tao does not say how ('訪問' 0 and '專訪' 0 in its bytes); no company release on the store is cited by either. Greps on the stripped text, exact strings: Finance730 '今日（18日）投入營運' 1, '逾7,000平方呎' 1, '約4,000萬增至6,000萬' 1, '65個增至2030財年的100個' 1, '13間臻選精品店' 1, '8至10倍' 1; Sing Tao '試業' 2 (its title and headline only), '投入營運' 1, '4月或5月' 1, '新客戶數目增長50%' 1, '近50%' 1, '中端至高端' 1, '更新時間：03:00 2026-12-18 HKT' 1. Presentation: '~ 8-10x' 2, 'Boutiques to 13 as of Sep 2026' 1, '50 Signature Boutiques' 1, 'over 100 POS' 1 across a line break (international footprint). 'Signature Boutique' is the presentation's English for 臻選精品店. Finance730 calls the store 首間全球旗艦店 in its headline, the first in the mainland, and the second worldwide in its body; the page follows the body. Finance730 also reports e-commerce retail value 'up 27.7%'; the presentation gives 27.7% as e-commerce's share of mainland retail value, so the figure is not printed. The 40m-to-60m rise and the 50% new-customer rise are separate figures. Neither outlet gives a sales figure for the K11 store: the one sentence in either text that names K11 beside a sales word (Sing Tao, 營收) gives Canton Road's revenue and private-appointment share, not K11's.",
+   "method": "Doors, tools/door.py, 06:03:07 to 06:03:10 EST 19 December 2026 (ls -lT): Finance730, 200, 1,001,931 bytes; Sing Tao Headline, 200, 196,845 bytes; HKEX presentation PDF, 200, 3,468,229 bytes, text by tools/pdf-text.swift, 31,634 bytes. Both articles quote chief operating officer 黃燕琼 with the same figures; Finance730 says she spoke in an interview ('接受訪問時'), and Sing Tao does not say how ('訪問' 0 and '專訪' 0 in its bytes); no company release on the store is cited by either. Greps on the stripped text, exact strings: Finance730 '今日（18日）投入營運' 1, '逾7,000平方呎' 1, '約4,000萬增至6,000萬' 1, '65個增至2030財年的100個' 1, '13間臻選精品店' 1, '8至10倍' 1; Sing Tao '試業' 2 (its title and headline only), '投入營運' 1, '4月或5月' 1, '新客戶數目增長50%' 1, '近50%' 1, '中端至高端' 1, '更新時間：03:00 2026-12-18 HKT' 1. Presentation: '~ 8-10x' 2, 'Boutiques to 13 as of Sep 2026' 1, '50 Signature Boutiques' 1, 'over 100 POS' 1 across a line break (international footprint). 'Signature Boutique' is the presentation's English for 臻選精品店. Finance730 calls the store 首間全球旗艦店 in its headline, the first in the mainland, and the second worldwide in its body; the page follows the body. Finance730 also reports e-commerce retail value 'up 27.7%'; the presentation gives 27.7% as e-commerce's share of mainland retail value, so the figure is not printed. The 40m-to-60m rise and the 50% new-customer rise are separate figures. Neither outlet gives a sales figure for the K11 store: the one sentence in either text that names K11 beside a sales word (Sing Tao, 營收) gives Canton Road's revenue and private-appointment share, not K11's.",
    "prior": [
     {
      "date": "2026-12-07",
@@ -167679,7 +167684,7 @@
     "title": "How the term is applied",
     "text": "The lab will print Cornflower Blue on its reports for sapphires that meet all eight criteria, judged stone by stone. The criteria are the lab's own and apply whatever the origin."
    },
-   "method": "Door, tools/door.py, 06:0x EST 19 December 2026: the lab's post, 200, 327,914 bytes (the same count as the Bureau's save). JSON-LD datePublished 2026-09-18T14:30:45+00:00 (2 hits): the announcement is 92 days old; what falls due is the 1 January start. Text stripped of tags, 5,188 bytes. Greps on the stripped text, exact strings: 'beginning January 1st 2027' 1; 'within the past five years' 1; '75% discount on the applicable service fee' 1; 'Only a small proportion of blue sapphires' 1; 'independent of geographical origin' 1; 'interpretations of its exact definition vary' 1; 'No signs of treatment, including heat or clarity enhancement' 1. The lab gives no fee amount: 'fee' appears once, in the discount sentence, and no currency mark appears in the post body. The eight criteria are counted from the lab's bulleted list.",
+   "method": "Door, tools/door.py, 06:03:07 EST 19 December 2026 (ls -lT): the lab's post, 200, 327,914 bytes (the same count as the Bureau's save). JSON-LD datePublished 2026-09-18T14:30:45+00:00 (2 hits): the announcement is 92 days old; what falls due is the 1 January start. Text stripped of tags, 5,188 bytes. Greps on the stripped text, exact strings: 'beginning January 1st 2027' 1; 'within the past five years' 1; '75% discount on the applicable service fee' 1; 'Only a small proportion of blue sapphires' 1; 'independent of geographical origin' 1; 'interpretations of its exact definition vary' 1; 'No signs of treatment, including heat or clarity enhancement' 1. The lab gives no fee amount: 'fee' appears once, in the discount sentence, and no currency mark appears in the post body. The eight criteria are counted from the lab's bulleted list.",
    "prior": [
     {
      "date": "2026-11-10",
@@ -167758,7 +167763,7 @@
   "visual": {
    "type": "table",
    "cap": "Seiko Star Time The Moment, HHM001J",
-   "asof": "Seiko Watch Corporation product page, read 06:0x EST 19 December 2026",
+   "asof": "Seiko Watch Corporation product page, read 06:03 EST 19 December 2026",
    "cols": [
     "Specification",
     "Seiko's figure"
@@ -167841,7 +167846,7 @@
     "title": "How the price is stated",
     "text": "Seiko lists the watch at ¥1,100,000 including tax. The edition is limited to Japan, and the page gives no price in another currency."
    },
-   "method": "Door, tools/door.py, 06:0x EST 19 December 2026: Seiko's page, 200, 94,509 bytes (the same count as the Bureau's save). Text stripped of tags, 6,452 bytes. Greps on the stripped text, exact strings: '1,100,000 円（税込）' 1; '国内限定705本' 1; '2027年3月 発売予定' 1; '2026年12月16日(水)12時（正午）から予約受付を開始' 1; 'LA17' 1; '日差＋25秒～－15秒' 1; '最大巻上時約50時間持続' 1; '24石' 1; '38.4 mm' 1; '43.4 mm' 1; '13.2 mm' 1; '日常生活用強化防水（10気圧）' 1; 'セイコーウオッチサロン専用モデル' 1. '31日' 0, so no sale day is printed. '抽選' (lottery) 0. The page gives no allocation method. 705 at ¥1.1m would be ¥775.5m at list price, Carat Capital's arithmetic, not a Seiko figure, and not printed above.",
+   "method": "Door, tools/door.py, 06:03:06 EST 19 December 2026 (ls -lT): Seiko's page, 200, 94,509 bytes (the same count as the Bureau's save). Text stripped of tags, 6,452 bytes. Greps on the stripped text, exact strings: '1,100,000 円（税込）' 1; '国内限定705本' 1; '2027年3月 発売予定' 1; '2026年12月16日(水)12時（正午）から予約受付を開始' 1; 'LA17' 1; '日差＋25秒～－15秒' 1; '最大巻上時約50時間持続' 1; '24石' 1; '38.4 mm' 1; '43.4 mm' 1; '13.2 mm' 1; '日常生活用強化防水（10気圧）' 1; 'セイコーウオッチサロン専用モデル' 1. '31日' 0, so no sale day is printed. '抽選' (lottery) 0. The page gives no allocation method. 705 at ¥1.1m would be ¥775.5m at list price, Carat Capital's arithmetic, not a Seiko figure, and not printed above.",
    "prior": [
     {
      "date": "2026-11-14",
@@ -168007,7 +168012,7 @@
     "title": "How the capacity is stated",
     "text": "Forbes África Lusófona gives 36,000 carats a year as installed capacity, a monthly average of 3,000, with output to rise gradually. Lusa takes the figure from the ministry's press release."
    },
-   "method": "Doors, tools/door.py, 06:0x EST 19 December 2026: VerAngola English, 200, 83,160 bytes; Forbes África Lusófona, 200, 90,311 bytes. Greps on the stripped text, exact strings: VerAngola 'four million dollars' 1, '36 thousand carats per year' 1, '70 direct jobs, a number that should double in one year' 1, 'three other cutting units are under construction' 1, 'in 2017 Angola had only one cutting factory' 1, 'around a dozen industrial units' 1, 'Lusa' present in the dateline; Forbes 'quatro milhões de dólares' 4, '36 mil quilates' 2, 'três mil quilates' 1, '70 trabalhadores' 1, '150 colaboradores nos próximos dois anos' 1, 'Integralmente detida pela ENDIAMA' 1, '15 Dezembro 2026' 1. Forbes' headline calls the plant Endiama's 'primeira fábrica própria' (first own factory); the page does not print 'first', because the minister's count of about a dozen units does not say who owns them. The ministry's note is cited by Lusa and was not opened. The 140 in What to watch is Carat Capital's arithmetic, 70 doubled.",
+   "method": "Doors, tools/door.py, 06:03:11 EST 19 December 2026 (ls -lT; Forbes 06:03:12): VerAngola English, 200, 83,160 bytes; Forbes África Lusófona, 200, 90,311 bytes. Greps on the stripped text, exact strings: VerAngola 'four million dollars' 1, '36 thousand carats per year' 1, '70 direct jobs, a number that should double in one year' 1, 'three other cutting units are under construction' 1, 'in 2017 Angola had only one cutting factory' 1, 'around a dozen industrial units' 1, 'Lusa' present in the dateline; Forbes 'quatro milhões de dólares' 4, '36 mil quilates' 2, 'três mil quilates' 1, '70 trabalhadores' 1, '150 colaboradores nos próximos dois anos' 1, 'Integralmente detida pela ENDIAMA' 1, '15 Dezembro 2026' 1. Forbes' headline calls the plant Endiama's 'primeira fábrica própria' (first own factory); the page does not print 'first', because the minister's count of about a dozen units does not say who owns them. The ministry's note is cited by Lusa and was not opened. The 140 in What to watch is Carat Capital's arithmetic, 70 doubled.",
    "prior": [
     {
      "date": "2026-10-17",
@@ -168236,7 +168241,7 @@
    ],
    "corrections": [
     "Corrected, 21 December 2026: the headline, dek and What changed carried the company's denial of bribery, and the page never said what the allegation was. IDEX reports the investigation concerns allegations that Brilliant Star secured preferential supplies of rough from NDTC by providing financial or other benefits to officials. What changed and the section on the denial now state the allegation before the denial. Raised by Carat Capital's Standards desk on 20 December 2026. What was right as published: every figure and date.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -168399,7 +168404,7 @@
     "title": "How the offer is built",
     "text": "It is a book-built offer: bids fall within the ₹512 to ₹539 band, and the company and its bankers set the price on demand after the book closes. New shares raise money for Anjali; offer-for-sale shares pay the three selling holders."
    },
-   "method": "Doors, tools/door.py, 06:1x EST 20 December 2026: SEBI abridged prospectus, 200, 323,425 bytes (another desk measured 551,395 bytes on the same URL earlier; the PDF's cross-reference table is damaged, PDFKit refuses it, and the text was read with PyMuPDF, 45,416 bytes, whitespace-joined 43,324 bytes); company addendum, 200, 12,393,716 bytes, a scan with no text layer, read on the rendered page images and an OCR file (31,956 bytes). Greps on the joined prospectus text: '9,250.00' 1, '1,750.00' 1, '11,000.00' 1, 'Tuesday, December 22, 2026' 1, 'Friday, December 18, 2026' 1, '5,149.69' 1, '742.67' 1, '6,155.13' 2, '2,009.23' 3, '31.84%' 1, '38.95%' 1, '5:00 PM' 1, in the line 'UPI mandate end time and date shall be at 5:00 PM', on the closing date; '17:00' 0, 'cut-off' 0 (re-fetched 21 December, 200, 510,593 bytes). The red herring prospectus was not opened. Read on the addendum's page images: 'Price Band (₹512)' and 'Price Band (₹539)' in the shareholding table header; 48 numbered transfer rows dated 16 December 2026, total 4,148,395 shares and ₹2,235.98m; the transferor's stake 8.29% before and 5.53% after; post-offer total at the upper end 167,161,410 shares, assuming full subscription. OCR: '4,148,395' 2, '2,235.98' 2. Arithmetic: 167,161,410 x 539 = ₹90,099,999,990, about ₹90.1bn; 90,100 / 2,009.23 = 44.8, about 45 times; 4,148,395 x 539 = ₹2,235,984,905. The multiple sets fiscal 2026 profit, before the offer, against the share count after it. The weekday is the prospectus's own: 22 December 2026 is a Tuesday. 'First and leading' is the prospectus's claim from a commissioned industry report and is not printed above. Quotes on the page: none.",
+   "method": "Doors, tools/door.py, 06:04:00 EST 20 December 2026 (ls -lT; the company addendum 06:07:35): SEBI abridged prospectus, 200, 323,425 bytes (another desk measured 551,395 bytes on the same URL earlier; the PDF's cross-reference table is damaged, PDFKit refuses it, and the text was read with PyMuPDF, 45,416 bytes, whitespace-joined 43,324 bytes); company addendum, 200, 12,393,716 bytes, a scan with no text layer, read on the rendered page images and an OCR file (31,956 bytes). Greps on the joined prospectus text: '9,250.00' 1, '1,750.00' 1, '11,000.00' 1, 'Tuesday, December 22, 2026' 1, 'Friday, December 18, 2026' 1, '5,149.69' 1, '742.67' 1, '6,155.13' 2, '2,009.23' 3, '31.84%' 1, '38.95%' 1, '5:00 PM' 1, in the line 'UPI mandate end time and date shall be at 5:00 PM', on the closing date; '17:00' 0, 'cut-off' 0 (re-fetched 21 December, 200, 510,593 bytes). The red herring prospectus was not opened. Read on the addendum's page images: 'Price Band (₹512)' and 'Price Band (₹539)' in the shareholding table header; 48 numbered transfer rows dated 16 December 2026, total 4,148,395 shares and ₹2,235.98m; the transferor's stake 8.29% before and 5.53% after; post-offer total at the upper end 167,161,410 shares, assuming full subscription. OCR: '4,148,395' 2, '2,235.98' 2. Arithmetic: 167,161,410 x 539 = ₹90,099,999,990, about ₹90.1bn; 90,100 / 2,009.23 = 44.8, about 45 times; 4,148,395 x 539 = ₹2,235,984,905. The multiple sets fiscal 2026 profit, before the offer, against the share count after it. The weekday is the prospectus's own: 22 December 2026 is a Tuesday. 'First and leading' is the prospectus's claim from a commissioned industry report and is not printed above. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-15",
@@ -168587,7 +168592,7 @@
     "title": "How the lease and the loans fit",
     "text": "Letšeng holds the lease under Lesotho's Mines and Minerals Act, 2005, and keeps an exclusive right to apply for renewal no later than 12 months before expiry. The revolving facilities are separate: they fund the group, and each lender line is listed in the table."
    },
-   "method": "Door, tools/door.py, 06:1x EST 21 December 2026: Investigate copy of the RNS, 200, 83,217 bytes (stripped text 8,630 bytes). The page's 'AI Summary' box was not used; every figure is from the release body. Greps on the raw bytes, exact strings: '22.5' 2, '32.1' 2, '16 December 2036' 2, '17 December 2026' 2, '2029' 2, '21 December 2026' 4, 'substantially the same terms' 2, 'Nedbank' 4. Arithmetic: 13.5 + 9.0 = 22.5; 2.1 + 12.9 + 17.1 = 32.1. The 4 November sentences are copied from Carat Capital's page of that date: 'Gem's revolving credit facilities expire on 21 December.' and 'It says commercial terms are being finalised with Nedbank and Standard Bank.' That page has no line on the lease. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:01:34 EST 21 December 2026 (ls -lT): Investigate copy of the RNS, 200, 83,217 bytes (stripped text 8,630 bytes). The page's 'AI Summary' box was not used; every figure is from the release body. Greps on the raw bytes, exact strings: '22.5' 2, '32.1' 2, '16 December 2036' 2, '17 December 2026' 2, '2029' 2, '21 December 2026' 4, 'substantially the same terms' 2, 'Nedbank' 4. Arithmetic: 13.5 + 9.0 = 22.5; 2.1 + 12.9 + 17.1 = 32.1. The 4 November sentences are copied from Carat Capital's page of that date: 'Gem's revolving credit facilities expire on 21 December.' and 'It says commercial terms are being finalised with Nedbank and Standard Bank.' That page has no line on the lease. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-11-04",
@@ -168777,7 +168782,7 @@
     "title": "How the deal is built",
     "text": "It is a court-approved plan of arrangement: Endeavour holders and optionholders vote, a court approves, and each Endeavour share is exchanged at the fixed 0.752 ratio. Endeavour's 0.25% convertible notes due 2031 stay outstanding and become convertible into First Majestic shares."
    },
-   "method": "Door: SEC EDGAR, exhibit 99.1, fetched 06:1x EST 21 December 2026 with tools/door.py's identifying header, 301 then 200, 43,760 bytes (the SEC refuses a browser identity). Greps on the raw bytes, exact strings: '8.85' 1, '0.752' 2, 'US$2.6 billion' 1, 'December 16, 2026' 2, '32%' 2, '39%' 2, 'US$106 million' 1, 'second quarter of 2027' 1, '66⅔%' 1. The release dates itself 16 December; this page prints it five days later. The US$8.85 and US$2.6bn are the companies' figures at First Majestic's 15 December close; no later price was read. Footnote 1 opens 'Based on each company's most recently issued production guidance for 2026' (13 words; 'guidance for 2026' 1 in fm-ex99.txt, 24 December), so the 37 million and the 20 million add two 2026 guidance figures. The approvals list opens 'including', so the two named clearances are not the whole list. Silver-equivalent ounces are the release's measure; footnote 1's third sentence gives the prices behind the conversion: 'Adjusted for 2026 Street consensus metal price assumptions of US$69.98/oz Ag, US$4,467/oz Au' (raw text: '69.98' 1, '4,467' 1, grep -c -F on fm-ex99.txt, 23 December). Those are assumptions, not the tape's price. Footnote 1 to the forecast says First Majestic's guidance 'assumes normalized production from the San Dimas Mine for 2026' and that production there 'has been suspended since September 18, 2026' (raw bytes: 'San Dimas' 4; 'restart' 2 and 'resume' 1, both about Jerritt Canyon, so no San Dimas restart date; grep -o -i on fm-ex99.txt, 22 December). Quotes on the page: none.",
+   "method": "Door: SEC EDGAR, exhibit 99.1, fetched 06:01:34 EST 21 December 2026 (ls -lT) with tools/door.py's identifying header, 301 then 200, 43,760 bytes (the SEC refuses a browser identity). Greps on the raw bytes, exact strings: '8.85' 1, '0.752' 2, 'US$2.6 billion' 1, 'December 16, 2026' 2, '32%' 2, '39%' 2, 'US$106 million' 1, 'second quarter of 2027' 1, '66⅔%' 1. The release dates itself 16 December; this page prints it five days later. The US$8.85 and US$2.6bn are the companies' figures at First Majestic's 15 December close; no later price was read. Footnote 1 opens 'Based on each company's most recently issued production guidance for 2026' (13 words; 'guidance for 2026' 1 in fm-ex99.txt, 24 December), so the 37 million and the 20 million add two 2026 guidance figures. The approvals list opens 'including', so the two named clearances are not the whole list. Silver-equivalent ounces are the release's measure; footnote 1's third sentence gives the prices behind the conversion: 'Adjusted for 2026 Street consensus metal price assumptions of US$69.98/oz Ag, US$4,467/oz Au' (raw text: '69.98' 1, '4,467' 1, grep -c -F on fm-ex99.txt, 23 December). Those are assumptions, not the tape's price. Footnote 1 to the forecast says First Majestic's guidance 'assumes normalized production from the San Dimas Mine for 2026' and that production there 'has been suspended since September 18, 2026' (raw bytes: 'San Dimas' 4; 'restart' 2 and 'resume' 1, both about Jerritt Canyon, so no San Dimas restart date; grep -o -i on fm-ex99.txt, 22 December). Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-17",
@@ -168807,7 +168812,7 @@
   "v": 3,
   "kicker": "Paris auction",
   "figures": {
-   "asof": "Christie's sale page for online sale 24620, read 06:1x EST 21 December 2026; the sale closed 16 December",
+   "asof": "Christie's sale page for online sale 24620, read 06:01 EST 21 December 2026; the sale closed 16 December",
    "cells": [
     {
      "n": "€7,627,008",
@@ -168941,7 +168946,7 @@
     "title": "How the sale page reports",
     "text": "An online sale page carries a running total, which Christie's defines as hammer price plus buyer's premium, and lot records with estimates and prices realised. Estimates exclude buyer's premium, the page says; it gives no basis for each lot's price."
    },
-   "method": "Door, tools/door.py, 06:1x EST 21 December 2026: Christie's sale page, 301, 301, then 200, 502,046 bytes. Greps on the raw bytes, exact strings: '7,627,008' 3, 'Sales totals are hammer price plus buyer' 2, 'Lots 2 - 230' 1, 'EUR 1,024,000' 1, 'EUR 600,000 - 800,000' 2, 'Kashmir, no indication of heating' 2. Lots in the page data: 84, numbered 1 to 85; 70 carry a price realised, summing €4,028,416, so lots not loaded hold the rest of the total. This page does not call lot 19 the sale's top lot. The 14 loaded lots without a price are not counted as unsold. The page does not state whether each lot's price includes buyer's premium, so no lot is compared with its estimate above. Quotes on the page: none.",
+   "method": "Door, tools/door.py, 06:01:35 EST 21 December 2026 (ls -lT): Christie's sale page, 301, 301, then 200, 502,046 bytes. Greps on the raw bytes, exact strings: '7,627,008' 3, 'Sales totals are hammer price plus buyer' 2, 'Lots 2 - 230' 1, 'EUR 1,024,000' 1, 'EUR 600,000 - 800,000' 2, 'Kashmir, no indication of heating' 2. Lots in the page data: 84, numbered 1 to 85; 70 carry a price realised, summing €4,028,416, so lots not loaded hold the rest of the total. This page does not call lot 19 the sale's top lot. The 14 loaded lots without a price are not counted as unsold. The page does not state whether each lot's price includes buyer's premium, so no lot is compared with its estimate above. Quotes on the page: none.",
    "prior": [
     {
      "date": "2026-12-10",
