@@ -81,6 +81,47 @@
   ]
  },
  {
+  "slug": "three-trade-rules-take-effect-on-1-january-2027",
+  "desk": "diamonds",
+  "date": "2026-12-31",
+  "lead": false,
+  "kicker": "Calendar, 1 January",
+  "title": "Three trade rules take effect on 1 January 2027",
+  "dek": "China moves jewellery tax to the counter, the UAE checks declared rough values, and Gübelin prints a new sapphire colour. Each row of the table links the report it comes from.",
+  "byline": "Carat Capital",
+  "sources": [
+   {
+    "title": "Carat Capital, 'China sets one 5% jewellery tax rate, collected at retail', 16 December 2026",
+    "url": "https://caratcapital.org/a-china-sets-one-5-percent-jewellery-tax-rate-collected-at-retail.html",
+    "published": "2026-12-16"
+   },
+   {
+    "title": "Carat Capital, 'Gübelin's Cornflower Blue sapphire colour takes effect 1 January 2027', 19 December 2026",
+    "url": "https://caratcapital.org/a-gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027.html",
+    "published": "2026-12-19"
+   },
+   {
+    "title": "Carat Capital, 'UAE to check rough diamond values against 3,566 categories', 25 December 2026",
+    "url": "https://caratcapital.org/a-uae-to-check-rough-diamond-values-against-3-566-categories.html",
+    "published": "2026-12-25"
+   }
+  ],
+  "tags": [
+   "1 January 2027",
+   "China consumption tax",
+   "UAE Kimberley Process",
+   "Gübelin",
+   "Cornflower Blue"
+  ],
+  "body": [
+   "Three start together. 3 rules take effect on Friday 1 January 2027. They are China's retail jewellery tax, the UAE's rough value check and Gübelin's Cornflower Blue.",
+   "One rate, at retail. From 1 January 2027, China collects consumption tax on all precious jewellery and gemstones at retail, at one 5% rate. Other precious jewellery and gemstones, taxed at 10% at the factory or import gate, move to 5%. Pearls leave the tax. Gold, silver, platinum and diamond jewellery keep their rate, and cultured pearls leave the tax, under Announcement No. 31.",
+   "A price book. From 1 January 2027 the UAE Kimberley Process Office will check every rough shipment's declared value against an independent market benchmark. DMCC announced the system on 22 December; the benchmark has 3,566 categories. Gaps may be reviewed. Significant discrepancies may be reviewed further, and valuation disputes go to the KP Office's expert committee.",
+   "No treated stones. From 1 January 2027 Gübelin Gem Lab will print Cornflower Blue on reports for natural blue sapphires that meet its criteria. They exclude stones showing signs of heat or clarity treatment. Clients may ask. Clients who submitted a sapphire within five years may ask for reconsideration at 75% off the service fee.",
+   "The desk's view: If you sell jewellery in China: the consumption tax is collected at your counter, at one 5% rate. If you ship rough through Dubai: each declared value meets a 3,566-category price book. What the sources do not say: how large a valuation gap triggers a UAE review."
+  ]
+ },
+ {
   "slug": "shanghai-gold-exchange-to-cut-gold-margin-to-12-percent-after-new-year",
   "desk": "gold-metals",
   "date": "2026-12-30",
@@ -9916,11 +9957,12 @@
   "title": "Shoplifting falls 12.4%, and the fraud desk fills up",
   "dek": "The National Retail Federation's 2026 study has shoplifting incidents down 12.4% and merchandise theft down 8.1%, while 69% of retailers report rising phone scams and 42% report gift-card fraud.",
   "body": [
-   "The theft numbers improved and the loss numbers did not, which is the whole of the 2026 retail crime picture in one sentence. The National Retail Federation's Impact of Retail Theft and Violence study, published in late July, found shoplifting incidents down 12.4% in 2025 and merchandise theft down 8.1% against 2024. Against that, 69% of retailers reported an increase in phone scams, 42% reported growth in gift-card theft and fraud, 40% reported organised retail crime driving shoplifting, 36% reported rising cargo and supply-chain theft, and half reported more repeat offenders. Jewellery, gold and watches rank among the categories generating the highest dollar losses to organised groups.",
-   "The jewellery-specific series says the same thing in harder numbers. The Jewelers' Security Alliance annual report, published in May, counted 1,233 crimes against United States jewellery firms in 2025, down 13% from 1,420. Total dollar losses rose to $144.7 million from $142.5 million. On-premises burglaries fell 14% to 262 and robberies were flat at 218. Fewer incidents, each one more expensive, is the same divergence the federation found across all of retail, and it is what happens when casual theft declines while organised theft does not.",
-   "The violence line is the one that should change behaviour. Robberies involving guns, mace or vehicles rose to 27% of the total in 2025 from 17% in 2024. Incidents involving mace or pepper spray went from 3 to 14. Vehicles driven into stores during or shortly after trading hours went from none reported in 2024 to 13. Crimes at jewellers' own homes rose from 4 to 11. Two people in the industry died in 2025, against four the year before. Scott Guginsky of the alliance framed the priority in six words: \"Jewelry can be replaced. Human lives can't.\"",
-   "For an independent the practical exposure has migrated away from the display case. A phone scam, a fraudulent gift-card transaction or a diverted shipment does not require anyone to enter the shop, does not appear on the security camera, and is frequently written off as a bad debt rather than logged as a crime, which means the true figure sits above the reported one. The categories growing fastest are precisely the ones least likely to be counted, and a 12.4% fall in shoplifting is not evidence that the total is falling.",
-   "The desk's view: the declining headline is the dangerous part of this data set, because a jeweller reading only the first line will conclude the risk is receding at exactly the point the loss per incident is rising and the weapons are more common. Insurance schedules, opening procedures and shipment verification should be written against the second and third paragraphs of these reports, not the first. Two deaths is a better year than four and is not a good year. The correct reading of 2025 is that the trade got hit less often and hurt more each time."
+   "The theft counts improved; the jewellery trade's loss figure did not. The National Retail Federation's Impact of Retail Theft and Violence study, published in late July, found shoplifting incidents down 12.4% in 2025 and merchandise theft down 8.1% against 2024, JCK reported on 31 July. Against that, 69% of retailers reported an increase in phone scams, 42% reported growth in gift-card theft and fraud, 40% reported more shoplifting tied to organised retail crime, 36% reported rising cargo and supply-chain theft, and half reported more repeat offenders. Jewellery, gold and watches rank among the categories generating the highest dollar losses to organised groups.",
+   "The jewellery-specific series says the same thing in harder numbers. The Jewelers' Security Alliance annual report, released in late April according to National Jeweler, counted 1,233 crimes against United States jewellery firms in 2025, down 13% from 1,420. Total dollar losses, adjusted for inflation but not for the gold price, rose to $144.7 million from $142.5 million. On-premises burglaries fell 14% to 262 and robberies were flat at 218. In Carat Capital's reading, fewer incidents at higher cost matches the federation's survey, which found casual theft falling and organised schemes rising.",
+   "The violence line is the one that should change behaviour. On-premises robberies involving guns, mace or vehicles rose to 27% in 2025 from 17% in 2024. Mace or pepper spray in smash-and-grab robberies went from 3 incidents to 14. Vehicles driven into occupied stores went from none reported in 2024 to 13. Burglaries at the homes of industry staff rose to seven from three, AGTA reported. Two members of the industry were killed on the job in 2025, against four the year before. Scott Guginsky of the alliance framed the priority in six words: \"Jewelry can be replaced. Human lives can't.\"",
+   "In Carat Capital's reading, an independent's exposure has moved away from the display case. A phone scam, a fraudulent gift-card transaction or a diverted shipment needs nobody in the shop and no camera sees it. Neither report says how often such losses go unlogged. A 12.4% fall in shoplifting incidents does not show that total losses fell.",
+   "The desk's view: in Carat Capital's reading, the falling headline is the risky part of this data, because a jeweller reading only the first line may conclude the risk is receding while losses and weapons rise. Insurance schedules, opening procedures and shipment verification should be written against the second and third paragraphs of these reports, not the first. Two deaths is a better year than four and is not a good year. On the JSA's figures, the trade was hit less often in 2025 and lost slightly more in total.",
+   "Corrected, 31 December 2026, read by the sentence: the page said crimes at jewellers' own homes rose from 4 to 11; AGTA's account of the JSA report gives burglaries at the residences of industry staff, seven in 2025 against three, and the page now says so. It said the JSA report was published in May; National Jeweler, on 13 May, says it was released late the month before. The dollar losses now carry the JSA's basis, adjusted for inflation but not for the gold price. Vehicle robberies were 'during or shortly after trading hours'; the sources say occupied stores. The 27% is of on-premises robberies and the mace count is of smash-and-grab robberies. 'Two people died' is now 'killed on the job', as reported. Claims that unlogged fraud puts the true figure above the reported one, and that the categories growing fastest are least counted, had no source and are cut; three readings are now labelled Carat Capital's. 13 places corrected: What changed, the first subhead, a key-figure label, five paragraphs of the first and second sections, three of the third, and the desk's view (two paragraphs). What was right as published: every figure the sources print."
   ],
   "sources": [
    {

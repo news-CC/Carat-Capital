@@ -48374,7 +48374,7 @@
     {
      "n": "27%",
      "dir": "up",
-     "label": "robberies with a weapon, from 17%",
+     "label": "on-premises robberies with guns, mace or vehicles, from 17%",
      "q": ""
     }
    ]
@@ -48420,16 +48420,16 @@
   },
   "changed": {
    "lead": "",
-   "text": "The theft numbers improved and the loss numbers did not, which is the whole of the 2026 retail crime picture in one sentence. The National Retail Federation's Impact of Retail Theft and Violence study, published in late July, found shoplifting incidents down 12.4% in 2025 and merchandise theft down 8.1% against 2024."
+   "text": "The theft counts improved; the jewellery trade's loss figure did not. The National Retail Federation's Impact of Retail Theft and Violence study, published in late July, found shoplifting incidents down 12.4% in 2025 and merchandise theft down 8.1% against 2024, JCK reported on 31 July."
   },
   "means": [
    {
     "who": "",
-    "text": "The declining headline is the dangerous part of this data set, because a jeweller reading only the first line will conclude the risk is receding at exactly the point the loss per incident is rising and the weapons are more common. Insurance schedules, opening procedures and shipment verification should be written against the second and third paragraphs of these reports, not the first."
+    "text": "In Carat Capital's reading, the falling headline is the risky part of this data, because a jeweller reading only the first line may conclude the risk is receding while losses and weapons rise. Insurance schedules, opening procedures and shipment verification should be written against the second and third paragraphs of these reports, not the first."
    },
    {
     "who": "",
-    "text": "Two deaths is a better year than four and is not a good year. The correct reading of 2025 is that the trade got hit less often and hurt more each time."
+    "text": "Two deaths is a better year than four and is not a good year. On the JSA's figures, the trade was hit less often in 2025 and lost slightly more in total."
    }
   ],
   "visual": {
@@ -48468,19 +48468,19 @@
   },
   "sections": [
    {
-    "h": "Theft down, losses up",
+    "h": "Theft counts down, losses up",
     "p": [
      {
       "lead": "",
-      "text": "Against that, 69% of retailers reported an increase in phone scams, 42% reported growth in gift-card theft and fraud, 40% reported organised retail crime driving shoplifting, 36% reported rising cargo and supply-chain theft, and half reported more repeat offenders. Jewellery, gold and watches rank among the categories generating the highest dollar losses to organised groups."
+      "text": "Against that, 69% of retailers reported an increase in phone scams, 42% reported growth in gift-card theft and fraud, 40% reported more shoplifting tied to organised retail crime, 36% reported rising cargo and supply-chain theft, and half reported more repeat offenders. Jewellery, gold and watches rank among the categories generating the highest dollar losses to organised groups."
      },
      {
       "lead": "The jewellery-specific series says the same thing in harder numbers.",
-      "text": "The Jewelers' Security Alliance annual report, published in May, counted 1,233 crimes against United States jewellery firms in 2025, down 13% from 1,420. Total dollar losses rose to $144.7 million from $142.5 million. On-premises burglaries fell 14% to 262 and robberies were flat at 218."
+      "text": "The Jewelers' Security Alliance annual report, released in late April according to National Jeweler, counted 1,233 crimes against United States jewellery firms in 2025, down 13% from 1,420. Total dollar losses, adjusted for inflation but not for the gold price, rose to $144.7 million from $142.5 million. On-premises burglaries fell 14% to 262 and robberies were flat at 218."
      },
      {
       "lead": "",
-      "text": "Fewer incidents, each one more expensive, is the same divergence the federation found across all of retail, and it is what happens when casual theft declines while organised theft does not."
+      "text": "In Carat Capital's reading, fewer incidents at higher cost matches the federation's survey, which found casual theft falling and organised schemes rising."
      }
     ]
    },
@@ -48489,11 +48489,11 @@
     "p": [
      {
       "lead": "The violence line is the one that should change behaviour.",
-      "text": "Robberies involving guns, mace or vehicles rose to 27% of the total in 2025 from 17% in 2024. Incidents involving mace or pepper spray went from 3 to 14."
+      "text": "On-premises robberies involving guns, mace or vehicles rose to 27% in 2025 from 17% in 2024. Mace or pepper spray in smash-and-grab robberies went from 3 incidents to 14."
      },
      {
       "lead": "",
-      "text": "Vehicles driven into stores during or shortly after trading hours went from none reported in 2024 to 13. Crimes at jewellers' own homes rose from 4 to 11. Two people in the industry died in 2025, against four the year before."
+      "text": "Vehicles driven into occupied stores went from none reported in 2024 to 13. Burglaries at the homes of industry staff rose to seven from three, AGTA reported. Two members of the industry were killed on the job in 2025, against four the year before."
      },
      {
       "lead": "",
@@ -48506,15 +48506,15 @@
     "p": [
      {
       "lead": "",
-      "text": "For an independent the practical exposure has migrated away from the display case."
+      "text": "In Carat Capital's reading, an independent's exposure has moved away from the display case."
      },
      {
       "lead": "",
-      "text": "A phone scam, a fraudulent gift-card transaction or a diverted shipment does not require anyone to enter the shop, does not appear on the security camera, and is frequently written off as a bad debt rather than logged as a crime, which means the true figure sits above the reported one."
+      "text": "A phone scam, a fraudulent gift-card transaction or a diverted shipment needs nobody in the shop and no camera sees it. Neither report says how often such losses go unlogged."
      },
      {
       "lead": "",
-      "text": "The categories growing fastest are precisely the ones least likely to be counted, and a 12.4% fall in shoplifting is not evidence that the total is falling."
+      "text": "A 12.4% fall in shoplifting incidents does not show that total losses fell."
      }
     ]
    }
@@ -48523,7 +48523,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "National Retail Federation, Impact of Retail Theft and Violence, 2026.",
+   "method": "National Retail Federation, Impact of Retail Theft and Violence, 2026, as reported by JCK. Read by the sentence on 31 December 2026: JCK (tools/door.py 200, 110,055 bytes): '12.4% fewer shoplifting incidents' 1 hit, '8.1%' 1, '69%' 1, '42%' 1, '40%' 2, '36%' 1, 'Half of the survey respondents' 1; National Jeweler, 13 May 2026 (200, 89,114 bytes): '1,233' 1, '1,420' 1, '144.7' 1, '142.5' 1, '262' 1, '218' 2, 'adjusted for inflation but not the price of gold' 1, 'Released late last month' 1, '27 percent' 1, 'Jewelry can be replaced' 1; AGTA (200, 167,980 bytes): 'while stores were occupied' 1, 'residences of jewelry' 1, 'seven in 2025' 1, 'three the previous year' 1. Searched sl-nj.txt and sl-jsa.txt (the JSA page, 211,474 bytes) for 'homes|residence': 0 hits each. The ledger is newsroom/sources/2026-12-31/desk/ledger-shoplifting-down-fraud-up.txt.",
    "prior": [
     {
      "date": "2026-07-31",
@@ -48556,7 +48556,9 @@
      "url": "https://agta.org/dollar-losses-up-number-of-crimes-down-takeaways-from-the-jewelers-security-alliance-2025-annual-crime-report/"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 31 December 2026, read by the sentence: the page said crimes at jewellers' own homes rose from 4 to 11; AGTA's account of the JSA report gives burglaries at the residences of industry staff, seven in 2025 against three, and the page now says so. It said the JSA report was published in May; National Jeweler, on 13 May, says it was released late the month before. The dollar losses now carry the JSA's basis, adjusted for inflation but not for the gold price. Vehicle robberies were 'during or shortly after trading hours'; the sources say occupied stores. The 27% is of on-premises robberies and the mace count is of smash-and-grab robberies. 'Two people died' is now 'killed on the job', as reported. Claims that unlogged fraud puts the true figure above the reported one, and that the categories growing fastest are least counted, had no source and are cut; three readings are now labelled Carat Capital's. 13 places corrected: What changed, the first subhead, a key-figure label, five paragraphs of the first and second sections, three of the third, and the desk's view (two paragraphs). What was right as published: every figure the sources print."
+   ]
   },
   "next": {
    "slug": "the-storefront-that-isnt",
@@ -48585,7 +48587,7 @@
      {
       "fig": "27%",
       "dir": "up",
-      "lab": "robberies with a weapon, from 17%"
+      "lab": "on-premises robberies with guns, mace or vehicles, from 17%"
      },
      {
       "fig": "13",
@@ -48632,7 +48634,7 @@
    ],
    "flow": [
     {
-     "sub": "Theft down, losses up.",
+     "sub": "Theft counts down, losses up.",
      "n": "§1"
     },
     {
@@ -159958,7 +159960,7 @@
    "corrections": [
     "Corrected, 6 December 2026: two sentences from FH's commentary quoted in the method note ran to 18 and 15 words. They are now paraphrased with the commentary named, under this paper's rule that a quoted source string is under 15 words. Raised by Carat Capital's Standards desk on 5 December 2026. What was right as published: every figure.",
     "Corrected, 7 December 2026: a sub-head read 'Steel and bimetal led value', which reads as a level. FH's figures here are about the rise: steel and gold-steel watches grew fastest, while precious-metal watches, rising least, are not shown to be smaller by value. It now reads 'Steel and bimetal led the rise'. Raised by Carat Capital's Managing Editor and Standards desk on 6 December 2026. What was right as published: every figure.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -160328,7 +160330,7 @@
     "title": "Operating income",
     "text": "Gross profit less selling, general and administrative costs, before other income, interest and tax. Movado's segment table splits the $17.1m into $14.5m from watch and accessory brands and $2.6m from company stores."
    },
-   "method": "Movado Group Form 10-Q for the three months to 31 October 2026, EDGAR, saved by the Bureau with an identifying user agent at 04:3x EST 6 December 2026, 3,591,683 bytes, text 174,965 characters, read by me in those bytes. EDGAR filing index, curl with an identifying user agent 06:4x EST 6 December 2026, 200, 10,058 bytes: Filing Date 2026-11-24, Accepted 2026-11-24 09:50:00. Greps: '198,292' 7, '186,132' 7, '17,140' 2, '11,725' 2, '111,771' 2, '101,056' 2, '94,631' and '89,331' each 2, '56.4%' 1, '54.3%' 1, '12,853' 2, '9,583' 2. Statement of operations, thousands: net sales 198,292 against 186,132; gross profit 111,771 against 101,056; selling, general and administrative 94,631 against 89,331; operating income 17,140 against 11,725; nine months 39,033 against 16,023; net income attributable to Movado 12,853 against 9,583. The 10-Q says net sales 'included approximately $5.0 million of customer shipments that occurred earlier than originally anticipated' (13 words). Segment text: US watch and accessory sales $63.7m, up 17.6%; International $111.3m, up 2.5%; licensed brands up 8.3%, owned brands up 5.0%; marketing up $5.4m; segment operating income 14,531 and 2,609. EBEL, Note 3: agreement effective 5 October 2026, about $66.5m for 95%, close expected in the fourth quarter of fiscal 2027. Carat Capital's arithmetic: 198,292/186,132 = 1.0653, 6.5% higher; 17,140/11,725 = 1.4618, 46.2% higher, 46% in the headline; 111,771/101,056 = 1.1060; 94,631/89,331 = 1.0593; 12,853/9,583 = 1.3412. 39,033 less 17,140 = 21,893, equal to the first-half operating income reported here on 4 September. The 10-Q carries no sales forecast: 'outlook' returns 0 hits in its text, and its 10 'guidance' hits are accounting standards.",
+   "method": "Movado Group Form 10-Q for the three months to 31 October 2026, EDGAR, saved by the Bureau with an identifying user agent on 6 December 2026, 3,591,683 bytes, text 174,965 characters, read by me in those bytes. EDGAR filing index, curl with an identifying user agent 06:05:58 EST 6 December 2026 (ls -lT), 200, 10,058 bytes: Filing Date 2026-11-24, Accepted 2026-11-24 09:50:00. Greps: '198,292' 7, '186,132' 7, '17,140' 2, '11,725' 2, '111,771' 2, '101,056' 2, '94,631' and '89,331' each 2, '56.4%' 1, '54.3%' 1, '12,853' 2, '9,583' 2. Statement of operations, thousands: net sales 198,292 against 186,132; gross profit 111,771 against 101,056; selling, general and administrative 94,631 against 89,331; operating income 17,140 against 11,725; nine months 39,033 against 16,023; net income attributable to Movado 12,853 against 9,583. The 10-Q says net sales 'included approximately $5.0 million of customer shipments that occurred earlier than originally anticipated' (13 words). Segment text: US watch and accessory sales $63.7m, up 17.6%; International $111.3m, up 2.5%; licensed brands up 8.3%, owned brands up 5.0%; marketing up $5.4m; segment operating income 14,531 and 2,609. EBEL, Note 3: agreement effective 5 October 2026, about $66.5m for 95%, close expected in the fourth quarter of fiscal 2027. Carat Capital's arithmetic: 198,292/186,132 = 1.0653, 6.5% higher; 17,140/11,725 = 1.4618, 46.2% higher, 46% in the headline; 111,771/101,056 = 1.1060; 94,631/89,331 = 1.0593; 12,853/9,583 = 1.3412. 39,033 less 17,140 = 21,893, equal to the first-half operating income reported here on 4 September. The 10-Q carries no sales forecast: 'outlook' returns 0 hits in its text, and its 10 'guidance' hits are accounting standards.",
    "prior": [
     {
      "date": "2026-10-09",
@@ -160508,7 +160510,7 @@
     "title": "Sold by lot, sold by value",
     "text": "Phillips prints both at 100%: every lot offered found a buyer. Its prices achieved include the hammer price plus buyer's premium; its estimates do not, so a price over a high estimate includes the premium."
    },
-   "method": "Phillips release PDF, door.py 06:3x EST 6 December 2026, 200, 556,366 bytes, identical by cmp to the Bureau's 04:3x copy; text extracted with PDFKit, 13,188 bytes. Greps: '601,225,900' 1, '76,716,425' 1, '34,175,000' 2, '28,730,000' 3, '25,100,000' 1, '20,562,500' 1, '1,800' 2, 'Lots Sold: 325 | Lots Offered: 325' 1, 'HK$1 = US$0.1276' 1. Its footnote: 'prices achieved include the hammer price plus buyer's premium' (9 words). The Asian record Phillips names belongs to the 19 lots above US$1m, not to the total; for the total Phillips says it is the first watch auction in Asia past HK$600m and the most valuable staged in the region. Its comparison with its full-year 2025 Asian watch total carries no figure: '2025' appears 6 times in the text, once in that headline line with no number beside it, and five times in lines on its Geneva sales and its worldwide 2025 watch total, above $290 million. Carat Capital's arithmetic: 601,225,900 x 0.1276 = 76,716,425; 20,562,500/12,000,000 = 1.71, Phillips' multiple, on the HK$12m high estimate reported here on 21 October. No prior Asian record was traced by Carat Capital. The watch item's Sotheby's estimate is from Sotheby's 20 October release (door.py 06:1x EST 7 December 2026, 200, 6,040,002 bytes): 'expected to achieve in excess of $9 million' (8 words). 20,562,500 x 0.1276 = 2,623,775.",
+   "method": "Phillips release PDF, door.py 06:06:40 EST 6 December 2026 (ls -lT), 200, 556,366 bytes, identical by cmp to the Bureau's copy; text extracted with PDFKit, 13,188 bytes. Greps: '601,225,900' 1, '76,716,425' 1, '34,175,000' 2, '28,730,000' 3, '25,100,000' 1, '20,562,500' 1, '1,800' 2, 'Lots Sold: 325 | Lots Offered: 325' 1, 'HK$1 = US$0.1276' 1. Its footnote: 'prices achieved include the hammer price plus buyer's premium' (9 words). The Asian record Phillips names belongs to the 19 lots above US$1m, not to the total; for the total Phillips says it is the first watch auction in Asia past HK$600m and the most valuable staged in the region. Its comparison with its full-year 2025 Asian watch total carries no figure: '2025' appears 6 times in the text, once in that headline line with no number beside it, and five times in lines on its Geneva sales and its worldwide 2025 watch total, above $290 million. Carat Capital's arithmetic: 601,225,900 x 0.1276 = 76,716,425; 20,562,500/12,000,000 = 1.71, Phillips' multiple, on the HK$12m high estimate reported here on 21 October. No prior Asian record was traced by Carat Capital. The watch item's Sotheby's estimate is from Sotheby's 20 October release (door.py 06:01:21 EST 7 December 2026 (ls -lT), 200, 6,040,002 bytes): 'expected to achieve in excess of $9 million' (8 words). 20,562,500 x 0.1276 = 2,623,775.",
    "prior": [
     {
      "date": "2026-11-08",
@@ -160674,7 +160676,7 @@
     "title": "The notice",
     "text": "The exchange tells its members of admissions and withdrawals by notice. This one, signed and dated 3 December 2026, agrees two admissions and two withdrawals in one decision, after the exchange's review."
    },
-   "method": "Shanghai Gold Exchange notice, door.py 06:3x EST 6 December 2026, 200, 44,629 bytes, identical by cmp to the Bureau's 04:3x copy, read in Chinese. Greps: '高盛' 1 (title), '六福' 1, '天津银行' 2, '秦金' 1, '2026-12-03' 1. The body says the exchange, after review, agrees to admit Goldman Sachs International and 香港六福集团有限公司 as international members, and agrees to the withdrawal of 天津银行股份有限公司上海分行 and 香港秦金国际有限公司; it is signed '上海黄金交易所 2026年12月3日'. Body length: three sentences, the third being 特此通知, 'hereby notified'; the notice's only figures are its dates. English renderings of the three Chinese names are Carat Capital's. The Bureau's Google News searches in English for the admission returned no item on it (53 and 6 items, 04:3x EST 6 December 2026); wire services were not searched, so no claim of being first is made. The September admission is from Chow Tai Seng's filing 2026-043, reported here on 5 September. Identity: the listed jeweller is Luk Fook Holdings (International) Ltd, HKEX 0590, whose Chinese name is 六福集团(国际)有限公司; the notice's 香港六福集团有限公司 is a different string, and no filing or statement tying the two was found by Carat Capital or its Standards desk (two web searches, 6 December 2026).",
+   "method": "Shanghai Gold Exchange notice, door.py 06:06:40 EST 6 December 2026 (ls -lT), 200, 44,629 bytes, identical by cmp to the Bureau's copy, read in Chinese. Greps: '高盛' 1 (title), '六福' 1, '天津银行' 2, '秦金' 1, '2026-12-03' 1. The body says the exchange, after review, agrees to admit Goldman Sachs International and 香港六福集团有限公司 as international members, and agrees to the withdrawal of 天津银行股份有限公司上海分行 and 香港秦金国际有限公司; it is signed '上海黄金交易所 2026年12月3日'. Body length: three sentences, the third being 特此通知, 'hereby notified'; the notice's only figures are its dates. English renderings of the three Chinese names are Carat Capital's. The Bureau's Google News searches in English for the admission returned no item on it (53 and 6 items, 6 December 2026); wire services were not searched, so no claim of being first is made. The September admission is from Chow Tai Seng's filing 2026-043, reported here on 5 September. Identity: the listed jeweller is Luk Fook Holdings (International) Ltd, HKEX 0590, whose Chinese name is 六福集团(国际)有限公司; the notice's 香港六福集团有限公司 is a different string, and no filing or statement tying the two was found by Carat Capital or its Standards desk (two web searches, 6 December 2026).",
    "prior": [
     {
      "date": "2026-10-27",
@@ -160871,7 +160873,7 @@
     "title": "Average realised price",
     "text": "Sales proceeds divided by carats sold. It moves with the mix of sizes and qualities sold as well as with market prices, so one quarter's change is not a like-for-like price change."
    },
-   "method": "Mountain Province release, door.py 06:3x EST 6 December 2026, 200, 142,294 bytes, the Bureau's byte count. The release says all figures are in Canadian dollars unless otherwise noted. Greps: '913,255' 3, '49.8 million' 3, 'US$35.7' 3, '$55 per carat' 3, 'US$39' 4, '409,081' 2, '$71 per carat' 2, 'US$52' 2, '38.4 million' 2, '3.7 million' 2, '371.7' 2, '2,088,104' 2, '2.30 carats' 2. The release gives Q3 2025 sales as $29.2m (US$21.2 million) from 409,081 carats at $71 (US$52). Carat Capital's arithmetic: 49,800,000/913,255 = C$54.5 a carat, which the release rounds to C$55; 35,700,000/913,255 = US$39.1; 913,255/409,081 = 2.23, so more than twice as many carats. No percentage is printed for the price fall, because the Canadian and US dollar falls differ with the exchange rate: 55/71 = 0.775 and 39/52 = 0.750. The release prints the derecognition and impairment charge as '$314,883' with no unit, so no amount is printed here. Restructuring terms, the 49% option to 31 December 2029 and the six-month suspension are from the chairman's statement in the release. Added 7 December 2026 from the same saved release text (23,845 bytes): 'Adjusted EBITDA 1 of ($4.1) million compared to ($29.0) million in Q3 2025' and '$47 per carat recovered (2025: $121 per carat)'; the charge reads 'derecognition and impairment charge of $314,883' with no unit, so no amount is printed.",
+   "method": "Mountain Province release, door.py 06:06:40 EST 6 December 2026 (ls -lT), 200, 142,294 bytes, the Bureau's byte count. The release says all figures are in Canadian dollars unless otherwise noted. Greps: '913,255' 3, '49.8 million' 3, 'US$35.7' 3, '$55 per carat' 3, 'US$39' 4, '409,081' 2, '$71 per carat' 2, 'US$52' 2, '38.4 million' 2, '3.7 million' 2, '371.7' 2, '2,088,104' 2, '2.30 carats' 2. The release gives Q3 2025 sales as $29.2m (US$21.2 million) from 409,081 carats at $71 (US$52). Carat Capital's arithmetic: 49,800,000/913,255 = C$54.5 a carat, which the release rounds to C$55; 35,700,000/913,255 = US$39.1; 913,255/409,081 = 2.23, so more than twice as many carats. No percentage is printed for the price fall, because the Canadian and US dollar falls differ with the exchange rate: 55/71 = 0.775 and 39/52 = 0.750. The release prints the derecognition and impairment charge as '$314,883' with no unit, so no amount is printed here. Restructuring terms, the 49% option to 31 December 2029 and the six-month suspension are from the chairman's statement in the release. Added 7 December 2026 from the same saved release text (23,845 bytes): 'Adjusted EBITDA 1 of ($4.1) million compared to ($29.0) million in Q3 2025' and '$47 per carat recovered (2025: $121 per carat)'; the charge reads 'derecognition and impairment charge of $314,883' with no unit, so no amount is printed.",
    "prior": [
     {
      "date": "2026-10-03",
@@ -161075,7 +161077,7 @@
     "title": "Price achieved",
     "text": "Phillips' prices achieved include the hammer price plus buyer's premium; its estimates do not. A lot that beat its high estimate did so with the premium added. The TimeForArt charity lots inside the sale gave all proceeds, premium included, to Swiss Institute."
    },
-   "method": "Phillips release PDF, door.py 06:02 EST 7 December 2026, 200, 5,666,331 bytes, identical by cmp to the Bureau's 04:3x copy. Text by OCR (tools/ocr-pdf.swift, 10,533 bytes); the 'Top Ten Lots' table read from page 3 rendered as an image, because OCR splits its columns. Greps in the OCR text: '110,110,445' 1, 'Lots Sold: 196 | Lots Offered: 196' 1, '8,832,000' 1, '7,017,000' 2, '6,049,000' 1, '5,565,000' 2, '4,960,000' 2, '3,629,000' 1, '2,600,500' 1, '22 Watches Sold Above $1 Million' 1. The footnote says estimates exclude buyer's premium and prices achieved include it. Phillips' 'second watch auction in international history to surpass $100 million' and its 'third time in a year' for a US watch-auction record are the house's statements; no comparison list was traced by Carat Capital. Carat Capital's arithmetic: 8,832,000 + 7,017,000 + 6,049,000 + 5,565,000 + 4,960,000 + 4,960,000 = 37,383,000; 37,383,000/110,110,445 = 34.0%; 7,017,000/600,000 = 11.7, which Phillips calls nearly twelve times. The 2499's 'in excess of $3 million' estimate was reported here on 17 October. Sotheby's estimate is from its 20 October release (200, 6,040,002 bytes, fetched 06:1x EST 7 December 2026).",
+   "method": "Phillips release PDF, door.py 06:02 EST 7 December 2026, 200, 5,666,331 bytes, identical by cmp to the Bureau's copy. Text by OCR (tools/ocr-pdf.swift, 10,533 bytes); the 'Top Ten Lots' table read from page 3 rendered as an image, because OCR splits its columns. Greps in the OCR text: '110,110,445' 1, 'Lots Sold: 196 | Lots Offered: 196' 1, '8,832,000' 1, '7,017,000' 2, '6,049,000' 1, '5,565,000' 2, '4,960,000' 2, '3,629,000' 1, '2,600,500' 1, '22 Watches Sold Above $1 Million' 1. The footnote says estimates exclude buyer's premium and prices achieved include it. Phillips' 'second watch auction in international history to surpass $100 million' and its 'third time in a year' for a US watch-auction record are the house's statements; no comparison list was traced by Carat Capital. Carat Capital's arithmetic: 8,832,000 + 7,017,000 + 6,049,000 + 5,565,000 + 4,960,000 + 4,960,000 = 37,383,000; 37,383,000/110,110,445 = 34.0%; 7,017,000/600,000 = 11.7, which Phillips calls nearly twelve times. The 2499's 'in excess of $3 million' estimate was reported here on 17 October. Sotheby's estimate is from its 20 October release (200, 6,040,002 bytes, fetched 06:01:21 EST 7 December 2026, ls -lT).",
    "prior": [
     {
      "date": "2026-12-06",
@@ -161633,7 +161635,7 @@
     "title": "What SAFE's table counts",
     "text": "SAFE publishes China's official reserve assets each month: foreign-exchange reserves, the IMF reserve position, SDRs, gold and other assets, in US dollars and SDRs. Gold appears twice, in ounces and as a dollar value. The table does not print the gold price it uses."
    },
-   "method": "SAFE PDF, door.py 06:04 EST 8 December 2026, 200, 125,652 bytes, the same count as the Bureau's copy; text layer by tools/pdf-text.swift, 2,788 bytes. Gold ounce row as printed: '7544万盎司' (June), '7608万盎司', '7673万盎司', '7747万盎司', '7830万盎司', '7894万盎司' (November), 2 hits each. Gold value row, US$100m: 3037.24, 3063.54, 3500.80, 3235.17, 3064.11, 2883.98. Total row: 37775.61 (October), 37383.16 (November). Foreign currency reserves: 34051.78, 33841.31. Monthly additions from the ounce row, in 10,000 oz: February 3, March 16, April 26, May 32, June 48, July 64, August 65, September 74, October 83, November 64; January's addition cannot be read from this table. Carat Capital's arithmetic: 2883.98/3064.11 = 0.941, 5.9% lower; 7894/7830 = 1.008, 0.8% more ounces; 640,000/32,150.7 = 19.9 t; 78.94m x 31.1035 g = 2,455.3 t; 2883.98e8/78.94e6 = 3,653.4 and 3064.11e8/78.30e6 = 3,913.3 an ounce, 0.934, 6.6% lower; 2883.98/37383.16 = 7.7%; 3064.11/37775.61 = 8.1%; 33841.31/34051.78 = 0.994, 0.6% lower. Futures: Yahoo Finance chart API for GC=F, curl 200, 3,976 bytes on 8 December; re-read 06:1x EST 9 December 2026 at the two-month range now cited, curl 200, 5,215 bytes, the same two closes. The series is Yahoo's continuous GC=F, which names no contract and rolls, so the closes will not be reproducible from that URL after about February 2027; daily closes 3898.89990234375 (30 October) and 3665.800048828125 (30 November); 3665.8/3898.9 = 0.940, 6.0% lower. That is a futures contract, not the price SAFE uses. LBMA's gold_pm feed returned 403, 4,545 bytes, on door.py and curl at 06:0x EST, so the fix is not used. The '24th month' of additions to October is our 7 November page's count, taken from Sina and Eastmoney; it is not shown in SAFE's table and is not printed here.",
+   "method": "SAFE PDF, door.py 06:04 EST 8 December 2026, 200, 125,652 bytes, the same count as the Bureau's copy; text layer by tools/pdf-text.swift, 2,788 bytes. Gold ounce row as printed: '7544万盎司' (June), '7608万盎司', '7673万盎司', '7747万盎司', '7830万盎司', '7894万盎司' (November), 2 hits each. Gold value row, US$100m: 3037.24, 3063.54, 3500.80, 3235.17, 3064.11, 2883.98. Total row: 37775.61 (October), 37383.16 (November). Foreign currency reserves: 34051.78, 33841.31. Monthly additions from the ounce row, in 10,000 oz: February 3, March 16, April 26, May 32, June 48, July 64, August 65, September 74, October 83, November 64; January's addition cannot be read from this table. Carat Capital's arithmetic: 2883.98/3064.11 = 0.941, 5.9% lower; 7894/7830 = 1.008, 0.8% more ounces; 640,000/32,150.7 = 19.9 t; 78.94m x 31.1035 g = 2,455.3 t; 2883.98e8/78.94e6 = 3,653.4 and 3064.11e8/78.30e6 = 3,913.3 an ounce, 0.934, 6.6% lower; 2883.98/37383.16 = 7.7%; 3064.11/37775.61 = 8.1%; 33841.31/34051.78 = 0.994, 0.6% lower. Futures: Yahoo Finance chart API for GC=F, curl 200, 3,976 bytes on 8 December; re-read 06:01:44 EST 9 December 2026 (ls -lT) at the two-month range now cited, curl 200, 5,215 bytes, the same two closes. The series is Yahoo's continuous GC=F, which names no contract and rolls, so the closes will not be reproducible from that URL after about February 2027; daily closes 3898.89990234375 (30 October) and 3665.800048828125 (30 November); 3665.8/3898.9 = 0.940, 6.0% lower. That is a futures contract, not the price SAFE uses. LBMA's gold_pm feed returned 403, 4,545 bytes, on door.py and curl, so the fix is not used. The '24th month' of additions to October is our 7 November page's count, taken from Sina and Eastmoney; it is not shown in SAFE's table and is not printed here.",
    "prior": [
     {
      "date": "2026-11-07",
@@ -162849,7 +162851,7 @@
     "title": "Price realised",
     "text": "Christie's prices are hammer plus buyer's premium, its sale page says, and its estimates are hammer only. Every price-to-estimate multiple on this page divides one basis by the other."
    },
-   "method": "Christie's release, door.py 06:0x EST 10 December 2026, 301 then 200, 165,200 bytes, the same count as the Bureau's read; JSON-LD datePublished 2026-12-09T15:09:03+00:00. Greps on the release text: '$43,475,200' 1, '1,856,000' 1, '1,792,000' 2 (caption and body), '1,280,000' 1, '537,600' 1, '7,585,280' 1, '1,152,000' 2, '90% sold by lot' 1, 'nine lots' 1; 'premium' 0 in the release bytes. Sale page auction-31157, door.py 06:0x EST, 200, 235,775 bytes: 'Sales totals are hammer price plus buyer's premium' 1; auction_total 'USD 43,475,200' 1; startDate 2026-12-08T15:00Z. The saved page loads 84 lots summing $26,031,360, so it is partial; the Tom May and Harry Winston emerald lots are not among them and their figures are the release's. Laboratory lines read from lots 20 and 39: AGL 'no gemological evidence of heat' and Gübelin 'indications of heating'. Carat Capital's arithmetic: 1,856,000/4.26 = 435,681 a carat; 1,856,000/800,000 = 2.32; 1,792,000/600,000 = 2.99; 1,344,000/200,000 = 6.72; 1,280,000/700,000 = 1.83; 537,600/70,000 = 7.68. The release's 'new mark' claim for the black opal is not traced and is not printed. Sotheby's Karpidas release, door.py 200, 131,308 bytes: its body in those bytes holds no figure, so no Sotheby's total is printed.",
+   "method": "Christie's release, door.py 06:00:40 EST 10 December 2026 (ls -lT), 301 then 200, 165,200 bytes, the same count as the Bureau's read; JSON-LD datePublished 2026-12-09T15:09:03+00:00. Greps on the release text: '$43,475,200' 1, '1,856,000' 1, '1,792,000' 2 (caption and body), '1,280,000' 1, '537,600' 1, '7,585,280' 1, '1,152,000' 2, '90% sold by lot' 1, 'nine lots' 1; 'premium' 0 in the release bytes. Sale page auction-31157, door.py 06:01:28 EST (ls -lT), 200, 235,775 bytes: 'Sales totals are hammer price plus buyer's premium' 1; auction_total 'USD 43,475,200' 1; startDate 2026-12-08T15:00Z. The saved page loads 84 lots summing $26,031,360, so it is partial; the Tom May and Harry Winston emerald lots are not among them and their figures are the release's. Laboratory lines read from lots 20 and 39: AGL 'no gemological evidence of heat' and Gübelin 'indications of heating'. Carat Capital's arithmetic: 1,856,000/4.26 = 435,681 a carat; 1,856,000/800,000 = 2.32; 1,792,000/600,000 = 2.99; 1,344,000/200,000 = 6.72; 1,280,000/700,000 = 1.83; 537,600/70,000 = 7.68. The release's 'new mark' claim for the black opal is not traced and is not printed. Sotheby's Karpidas release, door.py 200, 131,308 bytes: its body in those bytes holds no figure, so no Sotheby's total is printed.",
    "prior": [
     {
      "date": "2026-12-09",
@@ -163030,7 +163032,7 @@
     "title": "What the index is",
     "text": "Gold jewellery is one line in China's consumer price index, which NBS prices each month. The commentary gives the line's percentage changes and its pull on CPI, not a yuan-per-gram level."
    },
-   "method": "NBS commentary, door.py 06:0x EST 10 December 2026, 200, 31,469 bytes, the same count as the Bureau's read. Greps on the text with tags and spaces stripped: '黄金饰品价格由上月上涨4.5%转为下降8.5%' 1 (from up 4.5% to down 8.5%); '为2022年3月以来首次转降' 1 (first turn to decline since March 2022); '影响CPI同比下降约0.05个百分点' 1 (pulls CPI down about 0.05 points); '黄金饰品价格下降5.9%，降幅与上月相同' 1 (down 5.9%, same as last month); '受国际市场价格变动影响' 1 (affected by international price moves); '2026年12月09日' 1; '董莉娟' 1. English renderings are Carat Capital's. The commentary gives no weight for gold jewellery in the basket ('权重' 0). The main NBS release table was not opened. The counter-price line is pasted from the 10 October page's dek. No year-ago figure for November 2025 is printed: none was read from an NBS primary.",
+   "method": "NBS commentary, door.py 06:00:42 EST 10 December 2026 (ls -lT), 200, 31,469 bytes, the same count as the Bureau's read. Greps on the text with tags and spaces stripped: '黄金饰品价格由上月上涨4.5%转为下降8.5%' 1 (from up 4.5% to down 8.5%); '为2022年3月以来首次转降' 1 (first turn to decline since March 2022); '影响CPI同比下降约0.05个百分点' 1 (pulls CPI down about 0.05 points); '黄金饰品价格下降5.9%，降幅与上月相同' 1 (down 5.9%, same as last month); '受国际市场价格变动影响' 1 (affected by international price moves); '2026年12月09日' 1; '董莉娟' 1. English renderings are Carat Capital's. The commentary gives no weight for gold jewellery in the basket ('权重' 0). The main NBS release table was not opened. The counter-price line is pasted from the 10 October page's dek. No year-ago figure for November 2025 is printed: none was read from an NBS primary.",
    "prior": [
     {
      "date": "2026-10-10",
@@ -163201,7 +163203,7 @@
     "title": "Type IIb",
     "text": "Alrosa files the crystal under type IIb, a diamond class it calls the rarest. The release does not say what gives the stone its blue colour."
    },
-   "method": "Alrosa release, door.py 06:0x EST 10 December 2026, 200, 225,298 bytes, the same count as the Bureau's read. Greps on the bytes: '8 дек 2026' 1 (page date), 'во вторник, 8 декабря' 1 (on Tuesday, 8 December), '1,37 карата' 1, '2,74 карата' 1, 'VVS1' 1, 'Fancy Intense Blue' 1, 'типу IIb' 1, 'из 11' 1, 'почти год' 1 (almost a year), 'ГОСТ 70856-2023' 1, 'Метрополь' 1. Price words: 'млн' 0, 'долл' 0, 'руб' 0. The first-claim wording is the release's: 'первого в истории отечественной алмазодобычи природного голубого алмаза ювелирного качества', first natural blue diamond of jewellery quality in domestic mining; its own headline says 'first in Russian history'. English renderings are Carat Capital's. The page's related-news list dates the certificate release 4 December. The sanctions line is pasted from the 20 July page's dek; the duty date from the 21 August page's dek. 1.37/2.74 = 0.500.",
+   "method": "Alrosa release, door.py 06:00:43 EST 10 December 2026 (ls -lT), 200, 225,298 bytes, the same count as the Bureau's read. Greps on the bytes: '8 дек 2026' 1 (page date), 'во вторник, 8 декабря' 1 (on Tuesday, 8 December), '1,37 карата' 1, '2,74 карата' 1, 'VVS1' 1, 'Fancy Intense Blue' 1, 'типу IIb' 1, 'из 11' 1, 'почти год' 1 (almost a year), 'ГОСТ 70856-2023' 1, 'Метрополь' 1. Price words: 'млн' 0, 'долл' 0, 'руб' 0. The first-claim wording is the release's: 'первого в истории отечественной алмазодобычи природного голубого алмаза ювелирного качества', first natural blue diamond of jewellery quality in domestic mining; its own headline says 'first in Russian history'. English renderings are Carat Capital's. The page's related-news list dates the certificate release 4 December. The sanctions line is pasted from the 20 July page's dek; the duty date from the 21 August page's dek. 1.37/2.74 = 0.500.",
    "prior": [
     {
      "date": "2026-08-21",
@@ -163452,7 +163454,7 @@
    ],
    "corrections": [
     "Corrected, 12 December 2026: a sub-head said 'WGC blames rates and the dollar.' WGC lists three headwinds, a stronger dollar, higher interest rates and shifting investor sentiment, and the sub-head now says so. The page said the US 10-year Treasury yield 'gained nearly 1 point'; WGC wrote 'nearly 1%', which need not mean a percentage point, and the line now carries WGC's wording. A watch line said a date was 'not yet announced'; it now says the outlook does not give one. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -163624,7 +163626,7 @@
    ],
    "corrections": [
     "Clarified, 12 December 2026: the holders' line said 'Interest was paid separately', a past-tense statement about this tranche that the 10 December release does not make. It now gives the 2019 scheme's terms: interest is paid half-yearly on the nominal value. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -163850,7 +163852,7 @@
    ],
    "corrections": [
     "Corrected, 12 December 2026: the key figure, table row, sub-head and body gave net debt as £24.5m without saying it is the group's measure before lease liabilities (pre-IFRS 16). Including £406.9m of lease liabilities, the group's total net debt at 1 November was £430.2m. Each line now says 'before leases'. A lead-in, 'The US led.', is now 'US revenue grew faster.', because UK adjusted EBIT grew faster than US adjusted EBIT. Raised by Carat Capital's Standards desk on 11 December 2026. What was right as published: every figure.",
-    "Corrected, 28 December 2026: Method gave a fetch time as '06:2x EST', a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
+    "Corrected, 28 December 2026: Method gave a fetch time with its minute left unfilled, a placeholder rather than a time. It now gives the minute the saved copy of the page was written, which is when the fetch landed. Raised by Carat Capital's Standards desk on 27 December 2026. What was right as published: every figure and byte count."
    ]
   },
   "next": {
@@ -164203,7 +164205,7 @@
     "title": "Hammer plus premium",
     "text": "Sotheby's prices include the hammer price plus buyer's premium, net of any fees paid to a buyer who gave an irrevocable bid, the release's footnote says. Its estimates exclude the premium, so a price above the high estimate overstates the margin at the hammer."
    },
-   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 is about half; no decimal is printed, because the $25m is the house's rounded total; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. The release has been public since 8 December; trade reports carried the $25m on 9 December. Phillips: the press list https://www.phillips.com/press was read by the Bureau at 04:3x EST on 13 December, 200, 890,826 bytes, newest release id 1903, a 10 December watch release, with no jewels result; the Bureau found the results PDF 404 on 12 December; this desk's own door.py at 06:1x EST read 403, 6,154 bytes.",
+   "method": "Sotheby's post-sale release (PDF), door.py 06:04 EST 12 December 2026, 200, 372,444 bytes, the same count as the Bureau's read; text by tools/pdf-text.swift, 8,838 bytes. Greps on the text: '8 DECEMBER 2026' 1; '$25m' 2; '68' 2; '100%' 1; '90%' 3; '$5m' 2; '$501,089' 2; '$12.6m' 1; '$200m' 2; '34 countries' 1; '20 lots' 1; '3 bidders' 1; '$1.5m' 1; '$1.3m' 1; '$1.2m' 1; '$953,600' 1; '$870,400' 1; '$691,200' 1. The release names 26 lots with estimates ('(est' 26). It says 5 lots made over $1m (lots 65, 62, 61, 36, 29) and prices four of them above $1m in its list. Arithmetic, Carat Capital's: 12.6 / 25 is about half; no decimal is printed, because the $25m is the house's rounded total; the ring's $5m against its $3.5m high estimate is 1.43 times; the ruby ring's $1.2m against $100,000 is 12 times. All three compare a premium-inclusive price with a premium-exclusive estimate, as the release's footnote says. The 'record' is Sotheby's, for price per carat in one colour grade. The release has been public since 8 December; trade reports carried the $25m on 9 December. Phillips: the press list https://www.phillips.com/press was read by the Bureau at 04:32:35 EST on 13 December (ls -lT), 200, 890,826 bytes, newest release id 1903, a 10 December watch release, with no jewels result; the Bureau found the results PDF 404 on 12 December; this desk's own door.py read 403, 6,154 bytes.",
    "prior": [
     {
      "date": "2026-12-10",
@@ -164380,7 +164382,7 @@
     "title": "What a reference is",
     "text": "Sotheby's counts the collection in references, 300 in all, sold across 2026. The release does not say whether each reference was a single watch."
    },
-   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:0x EST, 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, all present), each 'ResultHidden' (48 hits), so the page shows no prices; the same data gives 'totalCount':58 with a next page, so lots 55 and 56 sit on a page that did not load. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. JCK preview https://www.jckonline.com/editorial-article/cartier-watch-sothebys-abu-dhabi/, door.py 06:1x EST 13 December 2026, 200, 110,828 bytes: 'estimated at $100,000 to $150,000' 1, for 'a circa 1970–1971 Cartier London Driver's watch'. Arithmetic, Carat Capital's: 896,000 / 150,000 = 5.97. Not established as lot 55.",
+   "method": "Sotheby's results release (PDF), door.py 06:04 EST 12 December 2026, 200, 272,025 bytes, text by tools/pdf-text.swift, 8,974 bytes; its release page, 200, 130,567 bytes, datePublished 2026-12-10T20:30Z. Sale page, door.py 06:05:39 EST (ls -lT), 200, 977,550 bytes: 'goesLive' 2026-12-09T14:30Z and 'closed' 2026-12-09T16:24Z, so the sale date is 9 December; 48 lots load in the saved page data (lot display numbers 1 to 48, all present), each 'ResultHidden' (48 hits), so the page shows no prices; the same data gives 'totalCount':58 with a next page, so lots 55 and 56 sit on a page that did not load. Greps on the release text: '$896,000' 1; '$128,000' 1; 'last 58 references' 1; '300-strong' 1; 'Fifth Consecutive 100% Sold' 1; '$58 Million' 1; '$1 million' 1; '$1.1 million' 1; '$704,000' 1; 'Over 50 Countries' 1; 'Over 20% from the UAE' 1; 'three world records' 1, followed by two named lots. The $58m covers seven auctions, including cars and art; the release prints no total for the Cartier sale, and no estimates for lots 55 and 56, so the multiples are the house's and are not checked. The release's '$85 million' Middle East total is not used. JCK preview https://www.jckonline.com/editorial-article/cartier-watch-sothebys-abu-dhabi/, door.py 06:01:08 EST 13 December 2026 (ls -lT), 200, 110,828 bytes: 'estimated at $100,000 to $150,000' 1, for 'a circa 1970–1971 Cartier London Driver's watch'. Arithmetic, Carat Capital's: 896,000 / 150,000 = 5.97. Not established as lot 55.",
    "prior": [
     {
      "date": "2026-12-09",
@@ -173858,6 +173860,192 @@
   "next": {
    "slug": "thirty-eight-percent-paid-in-old-gold",
    "why": "The quarter before: PNG's second-quarter results and its count at 30 September."
+  }
+ },
+ "three-trade-rules-take-effect-on-1-january-2027": {
+  "v": 3,
+  "kicker": "Calendar, 1 January",
+  "figures": {
+   "asof": "Carat Capital's reports of 16, 19 and 25 December 2026",
+   "cells": [
+    {
+     "n": "5%",
+     "dir": "",
+     "label": "China's one jewellery tax rate",
+     "q": "collected at retail",
+     "src": 0
+    },
+    {
+     "n": "3,566",
+     "dir": "",
+     "label": "UAE rough value categories",
+     "q": "DMCC, 22 December",
+     "src": 2
+    },
+    {
+     "n": "75%",
+     "dir": "",
+     "label": "Off Gübelin's reconsideration fee",
+     "q": "clients may ask, within five years",
+     "src": 1
+    },
+    {
+     "n": "3",
+     "dir": "",
+     "label": "Rules starting 1 January 2027",
+     "q": "China, the UAE, Gübelin",
+     "src": 0
+    }
+   ]
+  },
+  "changed": {
+   "lead": "Three start together.",
+   "text": "3 rules take effect on Friday 1 January 2027. They are China's retail jewellery tax, the UAE's rough value check and Gübelin's Cornflower Blue."
+  },
+  "means": [
+   {
+    "who": "If you sell jewellery in China:",
+    "text": "the consumption tax is collected at your counter, at one 5% rate."
+   },
+   {
+    "who": "If you ship rough through Dubai:",
+    "text": "each declared value meets a 3,566-category price book."
+   },
+   {
+    "who": "What the sources do not say:",
+    "text": "how large a valuation gap triggers a UAE review."
+   }
+  ],
+  "visual": {
+   "type": "table",
+   "cap": "What takes effect on 1 January 2027",
+   "asof": "Carat Capital, 16 to 25 December 2026",
+   "cols": [
+    "Rule",
+    "Set by",
+    "What changes",
+    "Reported"
+   ],
+   "rows": [
+    [
+     "China consumption tax",
+     "Ministry of Finance, Customs and State Taxation Administration, Announcement No. 31",
+     "One 5% rate on precious jewellery and gemstones, collected at retail; cultured pearls leave the tax",
+     "16 Dec"
+    ],
+    [
+     "UAE rough valuation",
+     "UAE Kimberley Process Office, announced by DMCC",
+     "Each rough shipment's declared value checked against a 3,566-category benchmark",
+     "25 Dec"
+    ],
+    [
+     "Cornflower Blue",
+     "Gübelin Gem Lab",
+     "New colour term on reports for natural blue sapphires with no sign of heat or clarity treatment",
+     "19 Dec"
+    ]
+   ],
+   "hi": 0,
+   "note": "<b>Source, Carat Capital's own reports</b> Each row is copied from the page listed under Prior coverage. No figure is added here.",
+   "plate": "CC/2026/454"
+  },
+  "sections": [
+   {
+    "h": "China taxes jewellery at the counter",
+    "p": [
+     {
+      "lead": "One rate, at retail.",
+      "text": "From 1 January 2027, China collects consumption tax on all precious jewellery and gemstones at retail, at one 5% rate. Other precious jewellery and gemstones, taxed at 10% at the factory or import gate, move to 5%."
+     },
+     {
+      "lead": "Pearls leave the tax.",
+      "text": "Gold, silver, platinum and diamond jewellery keep their rate, and cultured pearls leave the tax, under Announcement No. 31."
+     }
+    ]
+   },
+   {
+    "h": "The UAE checks declared rough values",
+    "p": [
+     {
+      "lead": "A price book.",
+      "text": "From 1 January 2027 the UAE Kimberley Process Office will check every rough shipment's declared value against an independent market benchmark. DMCC announced the system on 22 December; the benchmark has 3,566 categories."
+     },
+     {
+      "lead": "Gaps may be reviewed.",
+      "text": "Significant discrepancies may be reviewed further, and valuation disputes go to the KP Office's expert committee."
+     }
+    ]
+   },
+   {
+    "h": "Gübelin prints Cornflower Blue",
+    "p": [
+     {
+      "lead": "No treated stones.",
+      "text": "From 1 January 2027 Gübelin Gem Lab will print Cornflower Blue on reports for natural blue sapphires that meet its criteria. They exclude stones showing signs of heat or clarity treatment."
+     },
+     {
+      "lead": "Clients may ask.",
+      "text": "Clients who submitted a sapphire within five years may ask for reconsideration at 75% off the service fee."
+     }
+    ]
+   }
+  ],
+  "watch": [
+   {
+    "when": "Fri 1 Jan 2027",
+    "what": "All three rules take effect."
+   },
+   {
+    "when": "No date set",
+    "what": "Whether DMCC or the KP Office says how large a gap triggers a review."
+   }
+  ],
+  "depth": {
+   "reverse": "A notice deferring any of the three rules would remove its row.",
+   "built": {
+    "title": "How this table is built",
+    "text": "Each row and each paragraph is copied from the page Carat Capital printed on the rule. The three pages, and the primaries they read, are listed under Prior coverage."
+   },
+   "method": "Copied on 31 December 2026 from the built pages a-china-sets-one-5-percent-jewellery-tax-rate-collected-at-retail.html, a-uae-to-check-rough-diamond-values-against-3-566-categories.html and a-gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027.html, stripped of tags: grep -o -F of each copied sentence returned 1 or 2 hits (2 where the sentence also sits in the dek or the desk's view). The weekday from date -j: 1 January 2027, Friday. Quotes on the page: none. Method strings: 0.",
+   "prior": [
+    {
+     "date": "2026-12-16",
+     "slug": "china-sets-one-5-percent-jewellery-tax-rate-collected-at-retail",
+     "claim": "China sets one 5% jewellery tax rate, collected at retail"
+    },
+    {
+     "date": "2026-12-19",
+     "slug": "gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027",
+     "claim": "Gübelin's Cornflower Blue takes effect 1 January 2027"
+    },
+    {
+     "date": "2026-12-25",
+     "slug": "uae-to-check-rough-diamond-values-against-3-566-categories",
+     "claim": "UAE to check rough diamond values against 3,566 categories"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Carat Capital, 'China sets one 5% jewellery tax rate, collected at retail', 16 December 2026",
+     "url": "https://caratcapital.org/a-china-sets-one-5-percent-jewellery-tax-rate-collected-at-retail.html",
+     "published": "2026-12-16"
+    },
+    {
+     "title": "Carat Capital, 'Gübelin's Cornflower Blue sapphire colour takes effect 1 January 2027', 19 December 2026",
+     "url": "https://caratcapital.org/a-gubelins-cornflower-blue-sapphire-colour-takes-effect-1-january-2027.html",
+     "published": "2026-12-19"
+    },
+    {
+     "title": "Carat Capital, 'UAE to check rough diamond values against 3,566 categories', 25 December 2026",
+     "url": "https://caratcapital.org/a-uae-to-check-rough-diamond-values-against-3-566-categories.html",
+     "published": "2026-12-25"
+    }
+   ]
+  },
+  "next": {
+   "slug": "uae-to-check-rough-diamond-values-against-3-566-categories",
+   "why": "The newest of the three: how the UAE's rough value check will work."
   }
  }
 }
