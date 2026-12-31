@@ -1,5 +1,5 @@
 {
- "edition": "Vol. I - No. 139",
+ "edition": "Vol. I - No. 140",
  "items": [
   {
    "slug": "shanghai-gold-exchange-to-cut-gold-margin-to-12-percent-after-new-year",
@@ -12,14 +12,14 @@
    "title": "Stargems sells about 100 carats of rough in Surat's notified zone"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-30T09:58:55Z, tape's 05:00 ET opening mark 30 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-31T09:59:58Z, tape's 05:00 ET opening mark 31 Dec",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,547.30",
-   "chg": "-1.7341% vs 29 Dec mark",
-   "dir": "down",
+   "px": "3,565.30",
+   "chg": "+0.5074% vs 30 Dec mark",
+   "dir": "up",
    "pts": [
     5,
     6,
@@ -74,8 +74,8 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "—",
-   "chg": "not verified",
+   "px": "1,439.00",
+   "chg": "no prior mark",
    "dir": "flat",
    "pts": [
     2,
@@ -93,9 +93,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "40.967",
-   "chg": "-3.6796% vs 29 Dec mark",
-   "dir": "down",
+   "px": "42.163",
+   "chg": "+2.9194% vs 30 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -110,10 +110,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-30",
+ "editionDate": "2026-12-31",
  "printed": {
-  "editionDate": "2026-12-30",
-  "clock": "06:20 EST",
+  "editionDate": "2026-12-31",
+  "clock": "06:15 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }

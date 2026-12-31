@@ -734,5 +734,34 @@
   ],
   "retail_as_of": "2026-07-30",
   "date_note": "This page now carries two ages, not one. The dual-basis trade headline above (trade_ct, rapi_ct) refreshes from IDEX and RAPI and is dated by its own source point for each leg - IDEX 2026-10-26, RAPI 2026-10-25 (the index publishes daily as of 2026-09-07). The retail, retailers and shapes figures below are dated 2026-07-30 and move only when we can re-drive each retailer's live filter, which not all of them allow from a static fetch - see the retail_as_of field on each section. Chief's ruling, 2026-09-09: a composite page carries one date per section, never a single page-wide date holding every section hostage to the slowest one.",
-  "date_label": "26 Oct 2026 · IDEX trade basis & RAPI / 30 Jul 2026 · retail sections"
+  "date_label": "26 Oct 2026 · IDEX trade basis & RAPI / 30 Jul 2026 · retail sections",
+  "since": {
+    "prev_as_of": "2026-10-19",
+    "as_of": "2026-10-26",
+    "prev_commit": "f4032b1b",
+    "cells": [
+      {
+        "cell": "IDEX 1 ct",
+        "dir": "down",
+        "pct": -0.2,
+        "from": 3025,
+        "to": 3019
+      },
+      {
+        "cell": "RAPI 1 ct",
+        "dir": "down",
+        "pct": -0.4,
+        "from": 3891.97,
+        "to": 3876.42
+      },
+      {
+        "cell": "retail median 1 ct",
+        "dir": "unch.",
+        "pct": null,
+        "from": 5454,
+        "to": 5454
+      }
+    ],
+    "generated_by": "tools/price-since.py"
+  }
 }

@@ -374,6 +374,12 @@ def _lock_metal_qualifiers():
         # no price, no change and no board bits on its chip.
         if _m and _m.get("value") is None and (_m.get("status") or "") == "unreachable":
             _t["px"], _t["chg"], _t["dir"], _t["held"] = "\u2014", "not verified", "flat", True
+            # caratdesk 31 Dec (carateditor 30 Dec order 3, Standards 29 Dec): the chip carries a hover
+            # title that says why it prints no price. It names no figure: the tape holds no field for
+            # the gap between the two boards, and a builder may not type one.
+            _t["hold_tip"] = ("The two price boards disagreed at the 05:00 ET read, so no price is printed"
+                              if (_m.get("reason") or "") == "split" or "split" in (_m.get("note") or "").lower()
+                              else "No verified price at the 05:00 ET read, so none is printed")
             continue
         if not _m or _m.get("changePct") is None or _m.get("value") is None:
             continue
@@ -439,6 +445,8 @@ def _lock_metal_qualifiers():
         # chip prints no board bits at all, because they belong to a reading it does not carry.
         if _t.get("held"):
             _t.pop("tip", None)
+            if _t.get("hold_tip"):
+                _t["tip"] = _t["hold_tip"]
             continue
         if _bits:
             _t["tip"] = "Kitco's own figures: " + " · ".join(_bits) + " (Kitco's day change is against its own prior close)"
@@ -1399,6 +1407,25 @@ def _gap_line():
                     'Latest on the gap: <a href="a-%s.html">%s</a> (%s)</p>' % (_g["slug"], _g["title"], _rd_date(_g["date"][:10])))
     return ""
 
+def _since_line(D):
+    # Chief order 28 Dec 2026, 3b (caratdesk 31 Dec): one generated dated line under the table, from
+    # the list's own two latest prints. tools/price-since.py writes D["since"] from the site repo's
+    # committed history; this prints it. Nothing typed: no block, no line.
+    _s = D.get("since") or {}
+    if not _s.get("cells"):
+        return ""
+    def _d(x):
+        return _rd_date(x) if len(x) == 10 and x[4] == "-" else x
+    _parts = []
+    for _c in _s["cells"]:
+        if _c.get("pct") is None:
+            _parts.append("%s %s" % (_c["cell"], _c["dir"]))
+        else:
+            _parts.append("%s %s %.1f%%" % (_c["cell"], _c["dir"], abs(_c["pct"])))
+    return ('<p class="px-since rv" style="font-family:var(--mono);font-size:13px;letter-spacing:.04em;margin-top:14px">'
+            'Since %s: %s (this list\'s print of %s against its print of %s)</p>' % (
+                _d(_s["prev_as_of"]), ", ".join(_parts), _d(_s["as_of"]), _d(_s["prev_as_of"])))
+
 def _list_dataset(name, desc, path, as_of):
     # IV.6 Dataset for a price list. dateModified is the list's own as_of, never later than the page says.
     import re as _re
@@ -1593,6 +1620,7 @@ def prices_page():
   {lb_tbl}
   {px_flag(lb['inversion'])}
   {_gap_line()}
+  {_since_line(P)}
 </div></section>
 
 <section class="briefing"><div class="wrap">
@@ -2033,6 +2061,7 @@ def lab_prices_page():
       {lx_note(ix['note'], "Where the saving went")}
       {lx_src(ix['src'])}
       {_gap_line()}
+      {_since_line(P)}
     </div>
     <div>
       {lx_head("08", "Resale —", "the number that started at zero")}

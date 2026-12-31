@@ -61,6 +61,15 @@ def main():
             held += 1
             continue
         before = (row.get("px"), row.get("chg"))
+        # caratdesk 31 Dec: a fresh price with no prior mark (the Wire's prev null) prints the
+        # price and no change figure.
+        if m.get("changePct") is None or m.get("change") is None:
+            row["px"] = fmt(m["value"])
+            row["chg"] = "no prior mark"
+            row["dir"] = "flat"
+            changed += 1
+            print("  %-5s %s / %s  ->  %s / no prior mark" % (k, before[0], before[1], row["px"]))
+            continue
         row["px"] = fmt(m["value"])
         row["chg"] = "%+.4f%% vs %d %s mark" % (m["changePct"], prev_day.day, prev_day.strftime("%b"))
         row["dir"] = "up" if m["change"] > 0 else ("down" if m["change"] < 0 else "flat")
