@@ -29,6 +29,8 @@ NUM = re.compile(r"[$£€¥₹]?\d[\d,]*(?:\.\d+)?%?")
 def nums(s):
     return {n.replace(",", "").rstrip(".") for n in NUM.findall(strip_tags(s))}
 
+PLACEHOLDER = re.compile(r"[0-9]:[0-9][x?]|ARCHIVE:|NOT OPENED|\bTBD\b")
+
 BANNED = [r"\bthis paper\b", r"\bthis desk\b", r"\bthis tape\b", r"\bre-read\b", r"\bwritten back\b", r"\bagreement band\b", r"\btoday\b", r"\byesterday\b", r"\bthis morning\b"]
 
 def check(a, e):
@@ -105,7 +107,7 @@ def check(a, e):
     gate("number · every plate figure carried by the prose, not just the table",
          not orphan, ", ".join(orphan))
     t = a["title"]
-    gate("headline · no ? ! ALL-CAPS, ≤75 chars", ("?" not in t and "!" not in t and len(t) <= 75 and not re.search(r"\b[A-Z]{4,}\b", re.sub(r"\b(RAPI|GIA|GJEPC|AWDC|DMCC|LBMA|OFAC|IIGJ|IIT|CEO|CFO|LVMH|BIS|CIBJO|IDEX|LGD|RNS|SEC|WOSG|HK|US|UK|USD|EUR|GBP)\b", "", t))), "%d chars" % len(t), hard=False)
+    gate("headline · no ? ! ALL-CAPS, ≤75 chars", ("?" not in t and "!" not in t and len(t) <= 75 and not re.search(r"\b[A-Z]{4,}\b", re.sub(r"\b(RAPI|GIA|GJEPC|AWDC|DMCC|LBMA|OFAC|IIGJ|IIT|CEO|CFO|LVMH|BIS|CIBJO|IDEX|DKSH|LGD|RNS|SEC|SEBI|WOSG|HK|US|UK|USD|EUR|GBP)\b", "", t))), "%d chars" % len(t), hard=False)
     d1 = sentences(a["dek"])
     gate("dek · 25–40 words, first sentence ≤150 chars", 20 <= words(a["dek"]) <= 45 and (not d1 or len(d1[0]) <= 150), "%d words, first %d chars" % (words(a["dek"]), len(d1[0]) if d1 else 0), hard=False)
     banned = [b for b in BANNED if re.search(b, strip_tags(ch.get("text", "") + " " + " ".join(m.get("text", "") for m in means) + " " + " ".join(p.get("text", "") for s in secs for p in s.get("p", []))), re.I)]
@@ -113,6 +115,18 @@ def check(a, e):
     quotes = re.findall(r"[\"“]([^\"”]{5,})[\"”]", strip_tags(" ".join(a.get("body", []))))
     over = [q for q in quotes if len(q.split()) > 15]
     gate("quote · none over 15 words", not over, "%d over" % len(over))
+    # Academy week 2026-52, request 1 (applied by caratchief 2026-12-28): a placeholder time or a desk
+    # marker is never printed. '06:2x EST' sat on 11 pages for six weeks; 'ARCHIVE:' in seven Methods.
+    page = ROOT / ("a-%s.html" % a["slug"])
+    ptext = ""
+    if page.exists():
+        ptext = re.sub(r"<script.*?</script>|<style.*?</style>", " ", page.read_text(errors="ignore"), flags=re.S)
+        ptext = re.sub(r"\s+", " ", strip_tags(ptext))
+    marks = []
+    for where, txt in (("page " + page.name, ptext), ("editorial.json", json.dumps(e, ensure_ascii=False))):
+        for m in PLACEHOLDER.finditer(txt):
+            marks.append("%s: %r" % (where, txt[max(0, m.start() - 40):m.end() + 10]))
+    gate("print · no placeholder time (06:2x) or desk marker (ARCHIVE:, NOT OPENED, TBD)", not marks, "; ".join(marks[:6]) + (" (+%d more)" % (len(marks) - 6) if len(marks) > 6 else ""))
     return out, hard_fail
 
 def main():

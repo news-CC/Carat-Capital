@@ -1,24 +1,24 @@
 {
- "edition": "Vol. I - No. 140",
+ "edition": "Vol. I - No. 141",
  "items": [
   {
-   "slug": "shanghai-gold-exchange-to-cut-gold-margin-to-12-percent-after-new-year",
-   "desk": "Gold & Metals",
-   "title": "Shanghai Gold Exchange cuts Au(T+D) margin to 12% after New Year"
+   "slug": "petra-diamonds-says-it-cannot-pay-us-12m-second-lien-coupon",
+   "desk": "Diamonds",
+   "title": "Petra Diamonds says it cannot pay about US$12m second-lien coupon"
   },
   {
-   "slug": "stargems-sells-about-100-carats-of-rough-in-surat-s-notified-zone",
-   "desk": "Diamonds",
-   "title": "Stargems sells about 100 carats of rough in Surat's notified zone"
+   "slug": "gold-ends-2026-14-percent-below-its-5-august-print",
+   "desk": "Gold & Metals",
+   "title": "Gold ends 2026 at $3,575.40, 14.0% below its 5 August print"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-31T09:59:58Z, tape's 05:00 ET opening mark 31 Dec",
+ "tape_ts": "Kitco bid, board stamp 2026-12-31T22:00:00Z, tape's 05:00 ET opening mark 1 Jan",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
-   "px": "3,565.30",
-   "chg": "+0.5074% vs 30 Dec mark",
+   "px": "3,575.40",
+   "chg": "+0.2833% vs 31 Dec mark",
    "dir": "up",
    "pts": [
     5,
@@ -74,9 +74,9 @@
   {
    "name": "Platinum / oz",
    "code": "XPT",
-   "px": "1,439.00",
-   "chg": "no prior mark",
-   "dir": "flat",
+   "px": "1,448.00",
+   "chg": "+0.6254% vs 31 Dec mark",
+   "dir": "up",
    "pts": [
     2,
     4,
@@ -93,9 +93,9 @@
   {
    "name": "Silver / oz",
    "code": "XAG",
-   "px": "42.163",
-   "chg": "+2.9194% vs 30 Dec mark",
-   "dir": "up",
+   "px": "42.153",
+   "chg": "-0.0237% vs 31 Dec mark",
+   "dir": "down",
    "pts": [
     2,
     4,
@@ -110,10 +110,10 @@
    ]
   }
  ],
- "editionDate": "2026-12-31",
+ "editionDate": "2027-01-01",
  "printed": {
-  "editionDate": "2026-12-31",
-  "clock": "06:15 EST",
+  "editionDate": "2027-01-01",
+  "clock": "06:14 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }
