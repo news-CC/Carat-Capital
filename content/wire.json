@@ -1,5 +1,5 @@
 {
- "edition": "Vol. I - No. 141",
+ "edition": "Vol. I - No. 142",
  "items": [
   {
    "slug": "petra-diamonds-says-it-cannot-pay-us-12m-second-lien-coupon",
@@ -12,14 +12,14 @@
    "title": "Gold ends 2026 at $3,575.40, 14.0% below its 5 August print"
   }
  ],
- "tape_ts": "Kitco bid, board stamp 2026-12-31T22:00:00Z, tape's 05:00 ET opening mark 1 Jan",
+ "tape_ts": "Kitco bid, board stamp 2026-12-31T22:00:00Z, tape's 05:00 ET opening mark 2 Jan",
  "tape": [
   {
    "name": "Gold / oz",
    "code": "XAU",
    "px": "3,575.40",
-   "chg": "+0.2833% vs 31 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 1 Jan mark",
+   "dir": "flat",
    "pts": [
     5,
     6,
@@ -75,8 +75,8 @@
    "name": "Platinum / oz",
    "code": "XPT",
    "px": "1,448.00",
-   "chg": "+0.6254% vs 31 Dec mark",
-   "dir": "up",
+   "chg": "+0.0000% vs 1 Jan mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -94,8 +94,8 @@
    "name": "Silver / oz",
    "code": "XAG",
    "px": "42.153",
-   "chg": "-0.0237% vs 31 Dec mark",
-   "dir": "down",
+   "chg": "+0.0000% vs 1 Jan mark",
+   "dir": "flat",
    "pts": [
     2,
     4,
@@ -110,10 +110,10 @@
    ]
   }
  ],
- "editionDate": "2027-01-01",
+ "editionDate": "2027-01-02",
  "printed": {
-  "editionDate": "2027-01-01",
-  "clock": "06:14 EST",
+  "editionDate": "2027-01-02",
+  "clock": "06:20 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }

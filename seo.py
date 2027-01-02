@@ -58,13 +58,9 @@ def seo_title(headline, suffix=" — Carat Capital", limit=60):
     headline = (headline or "").strip()
     if len(headline) + len(suffix) <= limit:
         return headline + suffix
-    if len(headline) <= limit:
-        return headline
-    cut = headline[:limit]
-    sp = cut.rfind(" ")
-    if sp > limit * 0.6:
-        cut = cut[:sp]
-    return cut.rstrip(" ,;:.—-") + "…"
+    # T1 ruling (caratchief, 1 Jan 2027): a headline over the limit is printed WHOLE, never cut
+    # with an ellipsis; a cut headline can break the promise the Attention Doctrine makes it keep.
+    return headline
 
 
 def metadesc(text, limit=155):

@@ -937,7 +937,7 @@ def dekcut(dek, cap=150):
     return dek[:cap].rsplit(" ", 1)[0].rstrip(",;:") + "\u2026"
 
 
-def head(title, desc, path="", extra="", og_type="website", og_image=None, body_cls=""):
+def head(title, desc, path="", extra="", og_type="website", og_image=None, body_cls="", og_title=None):
     canonical = cu(f"{BASE_URL}/{path}") if path else BASE_URL
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -948,7 +948,7 @@ def head(title, desc, path="", extra="", og_type="website", og_image=None, body_
 <meta name="description" content="{H.escape(desc)}">
 <link rel="canonical" href="{canonical}">
 <meta property="og:site_name" content="Carat Capital">
-<meta property="og:title" content="{H.escape(title)}">
+<meta property="og:title" content="{H.escape(og_title or title)}">
 <meta property="og:description" content="{H.escape(desc)}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{canonical}">
@@ -3422,7 +3422,8 @@ def article_page_v2(a):
         "datePublished": seo.iso_ts(a["date"]), "dateModified": seo.iso_ts(a.get("modified", a["date"])),
         "author": {"@type": "Organization", "name": f"Carat Capital — {a['byline']}"},
         "publisher": {"@type": "Organization", "name": "Carat Capital", "url": BASE_URL},
-        "articleSection": desk_name, "mainEntityOfPage": f"{BASE_URL}/a-{a['slug']}"
+        "articleSection": desk_name, "mainEntityOfPage": f"{BASE_URL}/a-{a['slug']}",
+        "image": _article_image(a["slug"]),
     })
     _own = a["slug"] in PH
     ogimg = f"{BASE_URL}/assets/ph/{a['slug']}.jpg" if _own else None
@@ -3432,7 +3433,7 @@ def article_page_v2(a):
     art_photo = photo_plate(a["slug"], cls="art-photo", eager=True, label="Plate") or motif_plate(a.get("desk","diamonds"), f"CC/{a['date'][-5:]}")
     prog = ('<div id="artprog"></div><scr' + 'ipt>addEventListener("scroll",function(){var h=document.documentElement;'
             'document.getElementById("artprog").style.width=h.scrollTop/(h.scrollHeight-h.clientHeight)*100+"%"})</scr' + 'ipt>')
-    return f"""{head(f"{a['title']} — Carat Capital", metadesc(a['dek']), f"a-{a['slug']}.html", extra, og_type="article", og_image=ogimg)}
+    return f"""{head(seo.seo_title(a['title']), metadesc(a['dek']), f"a-{a['slug']}.html", extra, og_type="article", og_image=ogimg, og_title=f"{a['title']} — Carat Capital")}
 {prog}
 {folio(f"{a['date']} · {desk_name}")}
 {navbar(a['desk'])}
@@ -3762,6 +3763,10 @@ _RD_SIGNUP = ('<aside class="signup"><h2 class="lbl">The Morning Brief</h2><p cl
               '<p class="su-p">Prices, tenders and the one story that moved the industry overnight, in ninety seconds. Free, daily.</p>'
               '<a class="btn" href="https://caratcapital.beehiiv.com" target="_blank" rel="noopener">Subscribe free</a></aside>')
 
+def _article_image(slug):
+    """T7 part (1), caratchief 1 Jan 2027: the article's own photo when it has one, else the 1200x630 share card."""
+    return ("%s/assets/ph/%s.jpg" % (BASE_URL, slug)) if slug in PH else BASE_URL + "/assets/share-card.png"
+
 def article_page_v3(a):
     ed = a["ed"]
     desk_name = DESK_NAMES.get(a["desk"], a["desk"])
@@ -3777,7 +3782,7 @@ def article_page_v3(a):
         "author": {"@type": "Organization", "name": "Carat Capital — %s" % a["byline"]},
         "publisher": {"@type": "Organization", "name": "Carat Capital", "url": BASE_URL},
         "articleSection": desk_name, "mainEntityOfPage": "%s/a-%s" % (BASE_URL, a["slug"]),
-        "wordCount": l1 + l2,
+        "wordCount": l1 + l2, "image": _article_image(a["slug"]),
     })
     _crumb = ""
     if ed.get("evergreen") == "price-gap":
@@ -3805,7 +3810,7 @@ def article_page_v3(a):
         + '<div class="s-body">%s</div>' % _rd_sections(secs, (_rd_series(ed.get("series")), _rd_chart(ed), _rd_exhibit(ed.get("visual"))))
         + _rd_watch(ed) + _rd_sofar(ed) + _rd_depth(ed, a) + _rd_next(ed, a) + _RD_SIGNUP)
     return "%s\n%s\n%s\n<main id=\"main\"><article class=\"story\">%s</article></main>\n%s\n%s" % (
-        head("%s — Carat Capital" % title, metadesc(a["dek"]), "a-%s.html" % a["slug"], extra, "article", ogimg, body_cls="rd"),
+        head(seo.seo_title(title), metadesc(a["dek"]), "a-%s.html" % a["slug"], extra, "article", ogimg, body_cls="rd", og_title="%s — Carat Capital" % title),
         navbar(a["desk"], "true"), omenu(), story, colophon(), SCRIPT)
 
 
@@ -3823,12 +3828,13 @@ def article_page(a):
         "datePublished": seo.iso_ts(a["date"]), "dateModified": seo.iso_ts(a.get("modified", a["date"])),
         "author": {"@type": "Organization", "name": f"Carat Capital — {a['byline']}"},
         "publisher": {"@type": "Organization", "name": "Carat Capital", "url": BASE_URL},
-        "articleSection": desk_name, "mainEntityOfPage": f"{BASE_URL}/a-{a['slug']}"
+        "articleSection": desk_name, "mainEntityOfPage": f"{BASE_URL}/a-{a['slug']}",
+        "image": _article_image(a["slug"]),
     })
     _own = a["slug"] in PH
     ogimg = f"{BASE_URL}/assets/ph/{a['slug']}.jpg" if _own else None
     extra = f'<scr' + f'ipt type="application/ld+json">{jsonld}</scr' + f'ipt>' + "\n" + seo.og_article_tags(a, desk_name, ogimg)
-    return f"""{head(f"{a['title']} — Carat Capital", metadesc(a['dek']), f"a-{a['slug']}.html", extra, og_type="article", og_image=ogimg)}
+    return f"""{head(seo.seo_title(a['title']), metadesc(a['dek']), f"a-{a['slug']}.html", extra, og_type="article", og_image=ogimg, og_title=f"{a['title']} — Carat Capital")}
 {folio(f"{a['date']} · {desk_name}")}
 {navbar(a['desk'])}
 {omenu()}
@@ -4119,6 +4125,12 @@ def index_page():
       "__LEAD_HREF__": lead_href, "__LEAD_IMG__": lead_img, "__LEAD_PLATE__": lead_plate,
     }.items():
         html = html.replace(k, str(v))
+    # A4 / IV.1 (caratchief 1 Jan 2027): define https://caratcapital.org/#org once, on the homepage.
+    # sameAs: only profiles we control that answered 200 on 2 Jan 2027 (Instagram, YouTube).
+    _org = {"@context": "https://schema.org", **seo.org_block(same_as=[
+        "https://www.instagram.com/caratcapitalorg/", "https://www.youtube.com/@caratcapital-news"])}
+    if html.count("</head>") == 1:
+        html = html.replace("</head>", seo.script_tag(_json.dumps(_org, ensure_ascii=False)) + "\n</head>")
     return html
 
 def field_guide():
