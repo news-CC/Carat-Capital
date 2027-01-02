@@ -9934,7 +9934,7 @@
     {
      "date": "2026-08-27",
      "slug": "ten-counters-seven-yuan",
-     "title": "Ten Chinese gold counters priced within seven yuan of each other",
+     "title": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August",
      "claim": ""
     },
     {
@@ -10982,7 +10982,7 @@
     {
      "date": "2026-08-27",
      "slug": "ten-counters-seven-yuan",
-     "title": "Ten Chinese gold counters priced within seven yuan of each other",
+     "title": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August",
      "claim": ""
     }
    ],
@@ -11722,7 +11722,7 @@
   },
   "next": {
    "slug": "ten-counters-seven-yuan",
-   "why": "Ten Chinese brand counters priced within seven yuan a gram of each other on a single named day."
+   "why": "Chinese brand gold counters as read on 25 August, 1,403 to 1,410 yuan a gram."
   },
   "migrated": "2026-09-03",
   "v2": {
@@ -11806,7 +11806,7 @@
     "lead": {
      "slug": "ten-counters-seven-yuan",
      "tag": "Gold & Metals",
-     "blurb": "Ten Chinese brand counters priced within seven yuan a gram of each other on a single named day."
+     "blurb": "Chinese brand gold counters as read on 25 August, 1,403 to 1,410 yuan a gram."
     },
     "minis": [
      {
@@ -11860,97 +11860,60 @@
  "ten-counters-seven-yuan": {
   "v": 3,
   "figures": {
-   "asof": "Chinese brand gold counters, 25 August",
+   "asof": "Brand gold counter boards, as read on 25 August 2026; not re-readable on 2 January 2027",
    "cells": [
     {
      "n": "1,410",
      "dir": "",
-     "label": "yuan a gram, four brands at the high",
-     "q": ""
+     "label": "yuan a gram, Chow Tai Fook",
+     "q": "as read 25 August"
     },
     {
      "n": "1,403",
      "dir": "",
-     "label": "yuan a gram, China Gold at the low",
-     "q": ""
+     "label": "yuan a gram, China Gold",
+     "q": "the lowest printed"
     },
     {
      "n": "0.499%",
      "dir": "",
-     "label": "spread across all ten boards",
-     "q": ""
+     "label": "spread, high over low",
+     "q": "Carat Capital's arithmetic"
     },
     {
      "n": "+18",
      "dir": "up",
      "label": "yuan, Chow Sang Sang in one session",
-     "q": ""
+     "q": "24 to 25 August"
     }
    ]
   },
   "hero": {
-   "bars": [
-    {
-     "l": "Chow Tai Fook / Tse Sui Luen",
-     "v": 1410.0,
-     "d": "1,410",
-     "hi": true
-    },
-    {
-     "l": "Chow Sang Sang / Luk Fook",
-     "v": 1408.0,
-     "d": "1,408",
-     "hi": false
-    },
-    {
-     "l": "Lao Miao",
-     "v": 1407.0,
-     "d": "1,407",
-     "hi": false
-    },
-    {
-     "l": "Lao Feng Xiang",
-     "v": 1406.0,
-     "d": "1,406",
-     "hi": false
-    },
-    {
-     "l": "Zhou Liu Fu",
-     "v": 1405.0,
-     "d": "1,405",
-     "hi": false
-    },
-    {
-     "l": "China Gold",
-     "v": 1403.0,
-     "d": "1,403",
-     "hi": false
-    }
-   ],
-   "bars_cap": "Brand gold counters, 25 August - yuan a gram",
+   "bars": [],
+   "bars_cap": "",
    "n": "1,410",
-   "what": "yuan a gram, four brands at the high",
+   "what": "yuan a gram, Chow Tai Fook, as read 25 August",
    "since": "",
-   "src": "Chinese brand gold counters, 25 August"
+   "src": "Brand gold counter boards, 25 August 2026"
   },
   "changed": {
    "lead": "",
-   "text": "Ten Chinese jewellery brands posted gold counter prices on 25 August inside a range of seven yuan a gram. Chow Tai Fook, Chow Tai Seng, Chow Hong Ji and Tse Sui Luen all read 1,410 yuan. Lao Miao read 1,407."
+   "text": "Chinese brand gold counters read from 1,403 to 1,410 yuan a gram on 25 August, as read that morning. Chow Tai Fook, Chow Tai Seng, Chow Hong Ji and Tse Sui Luen read 1,410."
   },
   "means": [
    {
-    "who": "",
-    "text": "The number to keep is 1,403 to 1,410, because it is a rare clean reading of what Chinese consumers were actually asked to pay for gold jewellery on a single named day, and it sits about 30% above the 1,082 to 1,090 band these same counters occupied in the spring. The tightness is the signal."
+    "who": "If you price gold jewellery in China:",
+    "text": "these are counter prices for one day in August, carried as read then."
    },
    {
-    "who": "",
-    "text": "When ten retailers price within half a percent of each other, none of them believes it has room to hold a level the metal has left."
+    "who": "What the sources do not say:",
+    "text": "a 25 August figure that can still be read; the boards now carry later prices."
    }
   ],
   "visual": {
    "type": "table",
-   "cap": "Table I · Brand gold counters, 25 August - yuan a gram",
-   "asof": "",
+   "cap": "Table I · Brand gold counters, 25 August, yuan a gram",
+   "asof": "As read on 25 August 2026; the boards have since rolled over",
    "cols": [
     "",
     "Figure"
@@ -11982,62 +11945,46 @@
     ]
    ],
    "hi": 0,
-   "note": "Seven yuan separates the highest counter from the lowest Retail counter prices for finished jewellery, each carrying its own workmanship charge above the metal. The 26 August board could not be confirmed and is not shown. Carat Capital graphics desk. &nbsp;CC/2026/046",
+   "note": "<b>Source, cngold, jinjia.com.cn and huangjinjiage.cn</b> Boards as read on 25 August 2026. 7 / 1,403 = 0.499%. A 26 August board was not confirmed at the time and is not shown.",
    "plate": ""
   },
   "sections": [
    {
-    "h": "Ten boards, seven yuan, one morning",
+    "h": "The range on 25 August",
     "p": [
      {
-      "lead": "Chow Sang Sang and Luk Fook read 1,408.",
-      "text": "Lao Feng Xiang read 1,406. Zhou Liu Fu read 1,405. China Gold read 1,403, the lowest of the ten. The spread from lowest to highest is 7 yuan, or 0.499% of the low, this desk's arithmetic on the published board."
+      "lead": "",
+      "text": "Chow Sang Sang and Luk Fook read 1,408. Lao Miao read 1,407, Lao Feng Xiang 1,406 and Zhou Liu Fu 1,405."
+     },
+     {
+      "lead": "",
+      "text": "China Gold read 1,403, the lowest printed. The spread from lowest to highest is 7 yuan, or 0.499% of the low, Carat Capital's arithmetic."
      }
     ]
    },
    {
-    "h": "The day's move was three times the distance across the field",
+    "h": "A move larger than the spread",
     "p": [
      {
-      "lead": "The move into that level was larger than the distance across it.",
+      "lead": "",
       "text": "On 24 August, Chow Tai Fook read 1,393 and Chow Sang Sang 1,390, with Lao Miao also at 1,393."
      },
      {
       "lead": "",
-      "text": "A session later Chow Sang Sang had added 18 yuan, or 1.295%, Chow Tai Fook 17 yuan, or 1.220%, and Lao Miao 14 yuan, or 1.005%."
+      "text": "By 25 August Chow Sang Sang had added 18 yuan, or 1.295%. Chow Tai Fook added 17 yuan, or 1.220%, and Lao Miao 14, or 1.005%."
      },
      {
       "lead": "",
-      "text": "So the counters moved between two and three times further in one day than they sit apart from one another, which is the ordinary condition of this market and the reason the tight spread is worth stating rather than assuming."
+      "text": "Those moves were 2.0 to 2.6 times the 7-yuan spread, Carat Capital's arithmetic."
      }
     ]
    },
    {
-    "h": "What a counter price is, and what it is not",
+    "h": "What the figures are",
     "p": [
      {
-      "lead": "What the tightness means is narrower than it looks.",
-      "text": "These are retail counter prices for finished gold jewellery, not a spot quotation, and they carry each brand's own workmanship charge and margin above the metal."
-     },
-     {
       "lead": "",
-      "text": "A half-percent spread across ten independent retailers on the same morning indicates the brands are pricing off a common metal reference and competing on a very thin band above it, not that they have agreed anything."
-     },
-     {
-      "lead": "",
-      "text": "Where brands genuinely differ is in the per-gram labour charge added at the till, which these board figures do not disclose and this desk therefore does not report."
-     },
-     {
-      "lead": "One half of this story is not printed here.",
-      "text": "A 26 August pullback, with figures circulating for four of these brands, reached this desk from a single source with its day-over-day change back-calculated rather than published."
-     },
-     {
-      "lead": "",
-      "text": "This desk could not confirm the 26 August board against a second independent source this morning, so those four figures do not appear above and no 25-to-26 August change is stated."
-     },
-     {
-      "lead": "",
-      "text": "The 25 August board is carried because ten brand quotations for that session were confirmed, and the 24 August figures for three brands were confirmed alongside them."
+      "text": "They are brand counter prices for gold jewellery, not a spot quotation, as the boards showed them on 25 August."
      }
     ]
    }
@@ -12046,7 +11993,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "Seven yuan separates the highest counter from the lowest",
+   "method": "Read by the sentence on 2 January 2027; the ledger is newsroom/sources/2027-01-02/desk/ledger-ten-counters-seven-yuan.txt, 27 of 27 sentences. The four boards are live daily pages: tools/door.py, 2 January 2027, cngold lm47 200, 51,520 bytes; cngold lm71 200, 51,581 bytes; jinjia.com.cn 200, 35,335 bytes; huangjinjiage 301 to 200, 17,075 bytes. Searched each for '1410': 0 hits; '1403': 0 hits. No August copy is saved, so the figures are carried as read, and the count of brands and the readings built on it are cut. The paper's own record of 28 August says jinjia's history then confirmed Chow Tai Fook at 1,410 on 25 August (content/edition-log.md, 1 hit). Arithmetic (python3): 7 / 1,403 = 0.499%; 18 / 1,390 = 1.295%; 17 / 1,393 = 1.220%; 14 / 1,393 = 1.005%; 14 / 7 = 2.0; 18 / 7 = 2.6.",
    "prior": [
     {
      "date": "2026-08-27",
@@ -12085,146 +12032,15 @@
      "url": "http://www.huangjinjiage.cn/11909.html"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 2 January 2027, read by the sentence: the page counted ten brands inside seven yuan, called the board a rare clean reading, set it about 30% above a spring band it gave no source for, and said the counters moved two to three times the spread. The boards are daily pages that have rolled over and could not be re-read on 2 January, so the count, the superlative, the spring comparison and the readings on pricing and margins are cut; the prices are carried as read on 25 August. The moves were 2.0 to 2.6 times the spread, not three. 8 places corrected: the headline, the dek, What changed, the desk's view, all three sections, the key figures, the table note and Method. Raised by the Editor's old-page triage. What was right as published: every price and every percentage."
+   ]
   },
   "next": {
    "slug": "the-mark-that-left-the-range",
    "why": "A carried platinum mark sat above the whole day range, so the tape was rewritten at press time."
   },
-  "migrated": "2026-09-03",
-  "v2": {
-   "strip": {
-    "cap": "By the numbers - Chinese brand gold counters, 25 August",
-    "cells": [
-     {
-      "fig": "1,410",
-      "lab": "yuan a gram, four brands at the high"
-     },
-     {
-      "fig": "1,403",
-      "lab": "yuan a gram, China Gold at the low"
-     },
-     {
-      "fig": "0.499%",
-      "lab": "spread across all ten boards"
-     },
-     {
-      "fig": "+18",
-      "delta": "+1.295%",
-      "dir": "up",
-      "lab": "yuan, Chow Sang Sang in one session"
-     },
-     {
-      "fig": "10",
-      "lab": "brands confirmed on the 25 August board"
-     }
-    ]
-   },
-   "flow": [
-    {
-     "sub": "Ten boards, seven yuan, one morning.",
-     "n": "§1"
-    },
-    {
-     "p": 0
-    },
-    {
-     "sub": "The day's move was three times the distance across the field.",
-     "n": "§2"
-    },
-    {
-     "p": 1
-    },
-    {
-     "fig": 0
-    },
-    {
-     "pull": {
-      "q": "Ten independent boards, one price, and half a percent of daylight between them.",
-      "attr": "The Metals Desk"
-     }
-    },
-    {
-     "sub": "What a counter price is, and what it is not.",
-     "n": "§3"
-    },
-    {
-     "p": 2,
-     "split": "Where brands genuinely differ"
-    },
-    {
-     "p": 3,
-     "split": "One half of this story is not printed here"
-    },
-    {
-     "also": {
-      "t": "Platinum's held mark broke after seven sessions",
-      "href": "a-the-mark-that-left-the-range.html"
-     }
-    }
-   ],
-   "desk": {
-    "split": "The tightness is the signal"
-   },
-   "next": {
-    "lead": {
-     "slug": "the-mark-that-left-the-range",
-     "tag": "Gold & Metals",
-     "blurb": "A carried platinum mark sat above the whole day range, so the tape was rewritten at press time."
-    },
-    "minis": [
-     {
-      "slug": "eighty-eight-and-the-payout",
-      "tag": "Retail & Tech"
-     },
-     {
-      "slug": "the-same-figure-the-other-way",
-      "tag": "Watches"
-     }
-    ]
-   },
-   "figs": [
-    {
-     "no": "Plate I",
-     "title": "Brand gold counters, 25 August - yuan a gram",
-     "rows": [
-      {
-       "l": "CHOW TAI FOOK / TSE SUI LUEN",
-       "v": 1410,
-       "d": "1,410",
-       "hi": true
-      },
-      {
-       "l": "CHOW SANG SANG / LUK FOOK",
-       "v": 1408,
-       "d": "1,408"
-      },
-      {
-       "l": "LAO MIAO",
-       "v": 1407,
-       "d": "1,407"
-      },
-      {
-       "l": "LAO FENG XIANG",
-       "v": 1406,
-       "d": "1,406"
-      },
-      {
-       "l": "ZHOU LIU FU",
-       "v": 1405,
-       "d": "1,405"
-      },
-      {
-       "l": "CHINA GOLD",
-       "v": 1403,
-       "d": "1,403"
-      }
-     ],
-     "note": "Seven yuan separates the highest counter from the lowest",
-     "cap": "Retail counter prices for finished jewellery, each carrying its own workmanship charge above the metal. The 26 August board could not be confirmed and is not shown. Carat Capital graphics desk. &nbsp;CC/2026/046"
-    }
-   ]
-  }
+  "migrated": "2026-09-03"
  },
  "the-mark-that-left-the-range": {
   "v": 3,
@@ -12416,7 +12232,7 @@
     {
      "date": "2026-08-27",
      "slug": "ten-counters-seven-yuan",
-     "title": "Ten Chinese gold counters priced within seven yuan",
+     "title": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August",
      "claim": ""
     },
     {
@@ -12522,7 +12338,7 @@
     },
     {
      "also": {
-      "t": "Ten Chinese gold counters priced within seven yuan",
+      "t": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August",
       "href": "a-ten-counters-seven-yuan.html"
      }
     }
@@ -45706,7 +45522,7 @@
   },
   "next": {
    "slug": "cartier-secondhand-heat",
-   "why": "Cartier's heat built 3.5 times faster than any rival."
+   "why": "Cartier's June ChronoPulse reading, as WatchPro reported it."
   },
   "migrated": "2026-09-03",
   "v2": {
@@ -45820,7 +45636,7 @@
     "lead": {
      "slug": "cartier-secondhand-heat",
      "tag": "Pre-owned",
-     "blurb": "Cartier's heat built 3.5 times faster than any rival."
+     "blurb": "Cartier's June ChronoPulse reading, as WatchPro reported it."
     },
     "minis": [
      {
@@ -57591,7 +57407,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     },
     {
@@ -74378,7 +74194,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     },
     {
@@ -76858,7 +76674,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     },
     {
@@ -77478,7 +77294,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     }
    ],
@@ -83398,7 +83214,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     }
    ],
@@ -84557,7 +84373,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     }
    ],
@@ -88980,7 +88796,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "Cartier leads the pre-owned turn: June's ChronoPulse reading",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     },
     {
@@ -89097,7 +88913,7 @@
     },
     {
      "also": {
-      "t": "Cartier leads the pre-owned turn: June's ChronoPulse reading",
+      "t": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
       "href": "a-cartier-secondhand-heat.html"
      }
     }
@@ -92143,152 +91959,130 @@
  "cartier-secondhand-heat": {
   "v": 3,
   "figures": {
-   "asof": "Chrono24 ChronoPulse, June",
+   "asof": "ChronoPulse figures as WatchPro reported them on 15 July 2026 (403 on 2 January 2027); Richemont's release of 15 July 2026",
    "cells": [
-    {
-     "n": "3.5×",
-     "dir": "",
-     "label": "Cartier's heat vs any rival",
-     "q": ""
-    },
     {
      "n": "+5.9%",
      "dir": "up",
-     "label": "Cartier, month on month",
-     "q": ""
+     "label": "Cartier, June, month on month",
+     "q": "as WatchPro reported"
     },
     {
-     "n": "13 of 13",
-     "dir": "",
-     "label": "brands positive over six months",
-     "q": ""
-    },
-    {
-     "n": "+12.2%",
+     "n": "≈10%",
      "dir": "up",
-     "label": "Patek Philippe on the year",
-     "q": ""
+     "label": "Cartier, six months",
+     "q": "nearly, as WatchPro reported"
+    },
+    {
+     "n": "+5.5%",
+     "dir": "up",
+     "label": "Market average, six months",
+     "q": "as WatchPro reported"
+    },
+    {
+     "n": "+20%",
+     "dir": "up",
+     "label": "Richemont group sales, quarter to 30 June",
+     "q": "at constant exchange rates"
     }
    ]
   },
   "hero": {
-   "bars": [
-    {
-     "l": "Cartier",
-     "v": 10.0,
-     "d": "≈10%",
-     "hi": true
-    },
-    {
-     "l": "Jaeger-Lecoultre",
-     "v": 8.6,
-     "d": "+8.6%",
-     "hi": false
-    },
-    {
-     "l": "Patek Philippe",
-     "v": 6.8,
-     "d": "+6.8%",
-     "hi": false
-    },
-    {
-     "l": "Market Average",
-     "v": 5.5,
-     "d": "+5.5%",
-     "hi": false
-    }
-   ],
-   "bars_cap": "Six-month market heat · % change",
-   "n": "3.5×",
-   "what": "Cartier's heat vs any rival",
+   "bars": [],
+   "bars_cap": "",
+   "n": "+5.9%",
+   "what": "Cartier, June, month on month, as WatchPro reported",
    "since": "",
-   "src": "Chrono24 ChronoPulse, June"
+   "src": "WatchPro, 15 July 2026, citing Chrono24's ChronoPulse"
   },
   "changed": {
    "lead": "",
-   "text": "The pre-owned watch market has spent three years as the industry's cold plunge; the June data says the water is warming, and the surprise is who's making it boil."
+   "text": "WatchPro reported on 15 July that Chrono24's ChronoPulse index showed Cartier up 5.9% month on month in June, against a market average of 1.2%."
   },
   "means": [
    {
-    "who": "",
-    "text": "For jewelers who trade pre-owned, the June table is a stocking list — shaped Cartier first, complicated Jaeger-LeCoultre second, and patience with sports steel, which recovers last because it fell from highest. The number to respect is that 28.1 percent gap: it is the margin the market is offering today and expects to close tomorrow."
+    "who": "If you trade pre-owned Cartier:",
+    "text": "the June reading is one index's, carried as WatchPro reported it; its page returned 403 on 2 January."
    },
    {
-    "who": "",
-    "text": "Buy the heat while it still comes with a discount."
+    "who": "What the sources do not say:",
+    "text": "a sales figure for Cartier alone; Richemont reports Cartier inside its Jewellery Maisons."
    }
   ],
   "visual": {
    "type": "table",
-   "cap": "Table I · Six-month market heat · % change",
-   "asof": "",
+   "cap": "Table I · The June reading and Richemont's quarter",
+   "asof": "WatchPro, 15 July 2026; Richemont, 15 July 2026",
    "cols": [
-    "",
-    "Figure"
+    "Measure",
+    "Figure",
+    "Source"
    ],
    "rows": [
     [
-     "Cartier",
-     "≈10%"
+     "Cartier, June, month on month",
+     "+5.9%",
+     "WatchPro, citing ChronoPulse"
     ],
     [
-     "Jaeger-Lecoultre",
-     "+8.6%"
+     "Cartier, six months",
+     "nearly 10%",
+     "WatchPro, citing ChronoPulse"
     ],
     [
-     "Patek Philippe",
-     "+6.8%"
+     "Market average, June / six months",
+     "1.2% / 5.5%",
+     "WatchPro, citing ChronoPulse"
     ],
     [
-     "Market Average",
-     "+5.5%"
+     "Patek Philippe, six months / year",
+     "6.8% / 12.2%",
+     "WatchPro, citing ChronoPulse"
+    ],
+    [
+     "Richemont group sales, quarter to 30 June",
+     "+20%, constant rates",
+     "Richemont"
+    ],
+    [
+     "Jewellery Maisons, incl. Cartier",
+     "+24%, constant rates",
+     "Richemont"
+    ],
+    [
+     "Specialist Watchmakers",
+     "+8%, constant rates",
+     "Richemont"
     ]
    ],
    "hi": 0,
-   "note": "All 13 tracked brands now positive over the half The cold plunge warms: Cartier's near-10 percent half against a 5.5 percent market. Carat Capital graphics desk. &nbsp;CC/2026/014",
+   "note": "<b>Source, WatchPro and Richemont</b> The ChronoPulse rows are as WatchPro reported them on 15 July 2026; its page returned 403 on 2 January 2027. The Richemont rows are from its release of the same day.",
    "plate": ""
   },
   "sections": [
    {
-    "h": "The water is warming, and Cartier is making it boil",
+    "h": "The June reading, as reported",
     "p": [
      {
       "lead": "",
-      "text": "Chrono24's ChronoPulse index — which tracks roughly 140 models across 13 major luxury brands — shows Cartier's market heat building 3.5 times faster than any other brand it follows, per WatchPro's Wednesday report: up 5.9 percent month on month in June and nearly 10 percent over six months, against a market average of 1.2 and 5.5 percent respectively."
+      "text": "WatchPro reported that Cartier's ChronoPulse reading rose nearly 10% over six months. The market average was 5.5% over the same period."
+     },
+     {
+      "lead": "",
+      "text": "The same report put Patek Philippe up 6.8% over six months and 12.2% on the year."
      }
     ]
    },
    {
-    "h": "The breadth matters as much as the leader",
+    "h": "Richemont's quarter, the same day",
     "p": [
      {
-      "lead": "The breadth matters as much as the leader.",
-      "text": "Ten of the thirteen tracked brands moved higher in June, and — per Chrono24's head of brand engagement Balazs Ferenczi — \"every brand we track is now in positive territory\" over the six-month window."
+      "lead": "",
+      "text": "Richemont, Cartier's owner, said on 15 July that group sales rose 20% at constant exchange rates in the quarter to 30 June."
      },
      {
       "lead": "",
-      "text": "Patek Philippe is up 6.8 percent over six months and 12.2 percent on the year; Jaeger-LeCoultre has recovered 8.6 percent. After the great 2022–2024 deflation, the secondary market has stopped being a short and started being a base."
-     }
-    ]
-   },
-   {
-    "h": "Cartier owns the shaped-watch moment — at a discount",
-    "p": [
-     {
-      "lead": "Cartier's outperformance has a shape.",
-      "text": "The brand owns the shaped-watch moment — Tank, Panthère, Baignoire, Crash — exactly the silhouettes the auction market and the under-forty buyer have been bidding up while round sports steel consolidates."
-     },
-     {
-      "lead": "",
-      "text": "And the arbitrage is still open: pre-owned Cartier trades roughly 28.1 percent below retail on WatchCharts and Morgan Stanley's first-quarter data, a discount that functions as an invitation. Heat plus discount is how rallies start; heat minus discount is how they end. Cartier is still in the first phase."
-     },
-     {
-      "lead": "",
-      "text": "The corporate echo arrived the same day, with Richemont — Cartier's owner — printing a 20 percent group quarter and its watch division back to 8 percent growth."
-     },
-     {
-      "lead": "",
-      "text": "Primary and secondary markets confirming each other is the configuration the trade has not seen since 2021: new-watch demand pulling, resale values firming beneath it, and the gap between the two narrow enough that neither cannibalizes the other."
+      "text": "Its Specialist Watchmakers rose 8% at constant rates. Cartier is reported inside the Jewellery Maisons, which rose 24%."
      }
     ]
    }
@@ -92297,7 +92091,7 @@
   "depth": {
    "reverse": "",
    "built": null,
-   "method": "All 13 tracked brands now positive over the half",
+   "method": "Read by the sentence on 2 January 2027; the ledger is newsroom/sources/2027-01-02/desk/ledger-cartier-secondhand-heat.txt, 18 of 18 sentences. WatchPro's two pages returned 403 (772 bytes each, tools/door.py, 2 January 2027) and the archive.org copy 404 (4,722 bytes); no July copy is saved, so the ChronoPulse figures are carried as reported and every superlative and count resting only on them is cut. Richemont's release (200, 116,295 bytes, ls -lT 06:17:00 EST 2 January), searched in its stripped text for 'up by 20% at constant exchange rates': 1 hit; 'Specialist Watchmakers up by 8%': 1; 'Jewellery Maisons 4 732 3 914 +24%': 1; 'Cartier': 3 hits, each a list of Maisons. 15 July 2026 was a Wednesday (python3).",
    "prior": [
     {
      "date": "2026-07-16",
@@ -92320,145 +92114,27 @@
    ],
    "sources": [
     {
-     "title": "WatchPro USA — Secondary market heat builds around Cartier",
+     "title": "WatchPro USA, 'Secondary market heat builds around Cartier', 15 July 2026 (403 on 2 January 2027)",
      "url": "https://usa.watchpro.com/secondary-market-heat-builds-around-cartier/"
     },
     {
-     "title": "WatchPro — Richemont's watchmakers return to significant growth",
+     "title": "Richemont, first-quarter sales to 30 June 2026, release of 15 July 2026",
+     "url": "https://www.richemont.com/news-media/press-releases-news/richemont-posts-strong-start-to-the-year-with-sales-up-by-20-at-constant-rates-for-its-first-quarter-ended-30-june-2026/"
+    },
+    {
+     "title": "WatchPro, 'Richemont's watchmakers return to significant growth' (403 on 2 January 2027)",
      "url": "https://www.watchpro.com/richemont-watchmakers-grow-8/"
     }
    ],
-   "corrections": []
+   "corrections": [
+    "Corrected, 2 January 2027, read by the sentence: the headline and page said Cartier's heat was building 3.5 times faster than any other brand and that all 13 tracked brands were positive over six months. Both rest on a WatchPro report that returns 403 and could not be re-read on 2 January, so they are cut, with the brand counts, the Chrono24 quote, the 28.1% resale discount (no source was listed for it) and the readings built on them. The ChronoPulse percentages are carried as WatchPro reported them. Richemont's figures now come from its own release, at constant exchange rates, and the page says Cartier sits in the Jewellery Maisons, not the watch division. 9 places corrected: the headline, the dek, What changed, the desk's view, both sections, the key figures, the table and its note, and Method. Raised by the Editor's old-page triage. What was right as published: Richemont's 20% and 8%."
+   ]
   },
   "next": {
    "slug": "richemont-twenty-percent-quarter",
-   "why": "The corporate echo: a 20 percent group quarter, watchmakers back to growth."
+   "why": "Richemont's quarter to 30 June."
   },
-  "migrated": "2026-09-03",
-  "v2": {
-   "strip": {
-    "cap": "By the numbers · Chrono24 ChronoPulse, June",
-    "cells": [
-     {
-      "fig": "3.5×",
-      "lab": "Cartier's heat vs any rival"
-     },
-     {
-      "fig": "+5.9%",
-      "delta": "▲",
-      "dir": "up",
-      "lab": "Cartier, month on month"
-     },
-     {
-      "fig": "13 of 13",
-      "lab": "brands positive over six months"
-     },
-     {
-      "fig": "+12.2%",
-      "delta": "▲",
-      "dir": "up",
-      "lab": "Patek Philippe on the year"
-     },
-     {
-      "fig": "−28.1%",
-      "lab": "pre-owned Cartier vs retail"
-     }
-    ]
-   },
-   "figs": [
-    {
-     "no": "Plate I",
-     "title": "Six-month market heat · % change",
-     "rows": [
-      {
-       "l": "CARTIER",
-       "v": 10,
-       "d": "≈10%",
-       "hi": true
-      },
-      {
-       "l": "JAEGER-LECOULTRE",
-       "v": 8.6,
-       "d": "+8.6%"
-      },
-      {
-       "l": "PATEK PHILIPPE",
-       "v": 6.8,
-       "d": "+6.8%"
-      },
-      {
-       "l": "MARKET AVERAGE",
-       "v": 5.5,
-       "d": "+5.5%"
-      }
-     ],
-     "note": "All 13 tracked brands now positive over the half",
-     "cap": "The cold plunge warms: Cartier's near-10 percent half against a 5.5 percent market. Carat Capital graphics desk. &nbsp;CC/2026/014"
-    }
-   ],
-   "flow": [
-    {
-     "sub": "The water is warming, and Cartier is making it boil.",
-     "n": "§1"
-    },
-    {
-     "p": 0
-    },
-    {
-     "sub": "The breadth matters as much as the leader.",
-     "n": "§2"
-    },
-    {
-     "p": 1
-    },
-    {
-     "fig": 0
-    },
-    {
-     "sub": "Cartier owns the shaped-watch moment — at a discount.",
-     "n": "§3"
-    },
-    {
-     "p": 2,
-     "split": "And the arbitrage is still open"
-    },
-    {
-     "p": 3
-    },
-    {
-     "pull": {
-      "q": "Heat plus discount is how rallies start; heat minus discount is how they end.",
-      "attr": "The Counter Desk"
-     }
-    },
-    {
-     "also": {
-      "t": "Twenty percent: Richemont's quarter calls the luxury turn",
-      "href": "a-richemont-twenty-percent-quarter.html"
-     }
-    }
-   ],
-   "desk": {
-    "split": "The number to respect is that 28.1 percent gap"
-   },
-   "next": {
-    "lead": {
-     "slug": "richemont-twenty-percent-quarter",
-     "tag": "Lead Story",
-     "blurb": "The corporate echo: a 20 percent group quarter, watchmakers back to growth."
-    },
-    "minis": [
-     {
-      "slug": "phillips-235-million-spring",
-      "tag": "Auctions"
-     },
-     {
-      "slug": "watch-pawn-goes-algorithmic",
-      "tag": "Retail &amp; Tech"
-     }
-    ]
-   }
-  }
+  "migrated": "2026-09-03"
  },
  "foundrae-takes-mount-street": {
   "v": 3,
@@ -96938,7 +96614,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     }
    ],
@@ -102479,7 +102155,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "title": "3.5 times hotter: Cartier leads the pre-owned recovery",
+     "title": "Cartier's pre-owned index rose 5.9% in June, WatchPro reported",
      "claim": ""
     }
    ],
@@ -111020,7 +110696,7 @@
     {
      "date": "2026-07-16",
      "slug": "cartier-secondhand-heat",
-     "claim": "Cartier ran 3.5 times hotter on Chrono24's ChronoPulse index"
+     "claim": "Cartier's ChronoPulse reading rose 5.9% in June, WatchPro reported"
     },
     {
      "date": "2026-07-16",
@@ -126069,7 +125745,7 @@
     {
      "date": "2026-08-27",
      "slug": "ten-counters-seven-yuan",
-     "claim": "Ten Chinese counters priced within seven yuan on 25 August"
+     "claim": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August"
     },
     {
      "date": "2026-08-23",
@@ -127542,7 +127218,7 @@
     {
      "date": "2026-08-27",
      "slug": "ten-counters-seven-yuan",
-     "claim": "Ten Chinese gold counters priced within seven yuan of each other"
+     "claim": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August"
     },
     {
      "date": "2026-08-23",
@@ -148805,7 +148481,7 @@
      "published": "2026-10-25"
     },
     {
-     "title": "Carat Capital, 'Ten Chinese gold counters priced within seven yuan of each other', 27 August 2026",
+     "title": "Carat Capital, 'Chinese gold counters read 1,403 to 1,410 yuan on 25 August', 27 August 2026",
      "url": "https://caratcapital.org/a-ten-counters-seven-yuan.html",
      "published": "2026-08-27"
     },
@@ -163006,7 +162682,7 @@
     {
      "date": "2026-08-27",
      "slug": "ten-counters-seven-yuan",
-     "claim": "Ten Chinese gold counters priced within seven yuan of each other"
+     "claim": "Chinese gold counters read 1,403 to 1,410 yuan on 25 August"
     }
    ],
    "sources": [
