@@ -113,7 +113,7 @@
  "editionDate": "2027-01-02",
  "printed": {
   "editionDate": "2027-01-02",
-  "clock": "06:20 EST",
+  "clock": "06:16 EST",
   "note": "the Editor's press time for this edition, written once at push; build.py reads it so later rebuilds by other desks do not move it. It is press time, not the CI publish time."
  }
 }
